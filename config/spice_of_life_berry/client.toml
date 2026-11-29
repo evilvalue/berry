@@ -15,9 +15,9 @@
 		requireShiftForFoodTooltip = true
 
 	[compat.visuals]
-		enableHudCloud = false
+		enableHudCloud = true
 		enableInventoryCloud = true
-		enableHudItems = false
+		enableHudItems = true
 		enableInventoryItems = true
 		enableModdedInventoryCloud = true
 		showModdedInventoryCloudCloseButton = true
@@ -66,7 +66,7 @@
 		# Default: 0.25
 		# Range: 0.0 ~ 1.0
 		dreamSoundVolume = 0.25
-		candyHudEnabled = false
+		candyHudEnabled = true
 		candyInventoryEnabled = true
 		candyCooldownHudEnabled = true
 		candyCooldownInventoryEnabled = true

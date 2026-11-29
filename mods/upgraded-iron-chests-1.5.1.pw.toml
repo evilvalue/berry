@@ -1,0 +1,13 @@
+name = "Iron Chests"
+filename = "upgraded-iron-chests-1.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gie37Jxu/versions/moQjNLmD/upgraded-iron-chests-1.5.1.jar"
+hash-format = "sha512"
+hash = "0ba0f11397a0db8269ab6576cc1e43a5c877367a0adc9152bd25c7c5a634bd4d148a0a18391626bc27732b32483ba23ee8a086a9c00bed34d6ae2cbceed1d6fe"
+
+[update]
+[update.modrinth]
+mod-id = "gie37Jxu"
+version = "moQjNLmD"
