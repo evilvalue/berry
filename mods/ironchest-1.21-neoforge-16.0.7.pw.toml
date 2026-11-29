@@ -1,0 +1,13 @@
+name = "Iron Chests"
+filename = "ironchest-1.21-neoforge-16.0.7.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/5491/156/ironchest-1.21-neoforge-16.0.7.jar"
+hash-format = "sha512"
+hash = "8cd23bf931f3334e1d9c1b0a5fac0e92b022039c4cd01ee0ee95e74310a91588b72a350fb45bf542a242ab2fa271d182721b53a618cf841dd8c56f78ca0e1a97"
+
+[update]
+[update.curseforge]
+mod-id = 228756
+file-id = 5491156

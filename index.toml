@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "berry-retired.txt"
-hash = "5e44cb6f215e6e2440f9419cb5d4fe215d120c1e690c33ff39124dcf70b49111"
+hash = "18c14d818c098133c7a6d9999aa95667030d5c0ca9452572ccb27ff3bbbba1a2"
 
 [[files]]
 file = "config/BBEConfig.json"
@@ -690,11 +690,11 @@ hash = "1891dbd41e4ee43dd72b406be3978de69457c852e7dd63f3caee544d48469271"
 
 [[files]]
 file = "config/spice_of_life_berry/client.toml"
-hash = "e9c2467bc667d49be55064321f96dbe23b3defdc578890f5732d0ca59d16e0af"
+hash = "ee63724984aef5cd41bfbf4fb3057f56b4a082a19e293f25ff2aa570cc462ab0"
 
 [[files]]
 file = "config/spice_of_life_berry/server.toml"
-hash = "4a4ca4523df3884768d361dad3ff3bbfbd66e1ca44fae651005786109b55faf0"
+hash = "bb4363092d342ee6ee45e6a6606d362069b83e0aef7c8c00c5254a516febaf7d"
 
 [[files]]
 file = "config/starcatcher-client.toml"
@@ -1349,6 +1349,15 @@ hash = "07a4d9588657fac6dc29dcff897ae484f90d1147859382053acd6d18eb662d65"
 metafile = true
 
 [[files]]
+file = "mods/ironchest-1.21-neoforge-16.0.7.jar"
+hash = "dae66a38a33c2adac6ca0b7a4fbf4b365ba37a6a1f7a10961028617965c1fcaf"
+
+[[files]]
+file = "mods/ironchest-1.21-neoforge-16.0.7.pw.toml"
+hash = "41c0ac6f8f0a97fdf4ef068a1de592889186c38c83daa6cdefa7aabeaceaf1e8"
+metafile = true
+
+[[files]]
 file = "mods/ironfurnaces-neoforge-1.21.1-4.3.2.pw.toml"
 hash = "cd73757a8c093f490d5c7673ad17f4404622a485234b79dc43efa0e67788d66e"
 metafile = true
@@ -1505,6 +1514,15 @@ metafile = true
 [[files]]
 file = "mods/lodestone-1.21.1-1.8.2.pw.toml"
 hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
+metafile = true
+
+[[files]]
+file = "mods/lootr-neoforge-1.21.1-1.11.38.127.jar"
+hash = "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c"
+
+[[files]]
+file = "mods/lootr-neoforge-1.21.1-1.11.38.127.pw.toml"
+hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
 metafile = true
 
 [[files]]
@@ -1764,15 +1782,6 @@ metafile = true
 [[files]]
 file = "mods/unusual_furniture-2.0.7_1.21.1-neoforge.pw.toml"
 hash = "b9e007af8471a28b3fcf80bbd4d29f26294dc7f49f3fbccce488399f079145ac"
-metafile = true
-
-[[files]]
-file = "mods/upgraded-iron-chests-1.5.1.jar"
-hash = "14f524920c7333389570b89117fc831435af16a80a1982aaf0eb3d88f1320491"
-
-[[files]]
-file = "mods/upgraded-iron-chests-1.5.1.pw.toml"
-hash = "6d129dfd7d8ff7784a30506b4880e697e8b6f229afa0a2f0334ec7ccc85d2cb3"
 metafile = true
 
 [[files]]

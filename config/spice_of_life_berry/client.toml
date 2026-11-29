@@ -1,6 +1,6 @@
 [presets_ui_state]
 	lastAppliedPresetId = "builtin:normal_food_only"
-	presetsIntroSeen = false
+	presetsIntroSeen = true
 	firstRunSetupNoticeSeen = true
 	fullResetCeremonyCompleted = false
 	importedPresetCodes = []
@@ -303,7 +303,7 @@
 			applyToInventoryCloud = true
 
 		[compat.visuals.craving_particles]
-			enabled = false
+			enabled = true
 			#Allowed Values: random_safe, gentle_green, hearts, sparkle, meal_complete
 			particleStyle = "random_safe"
 			cravingFoodParticle = "minecraft:happy_villager"
@@ -431,8 +431,8 @@
 		guiEnabled = true
 		# Default: 0.82
 		# Range: 0.0 ~ 1.0
-		guiStrength = 0.82
+		guiStrength = 0.35
 
 	[compat.starvation_motion_blur]
-		enabled = true
+		enabled = false
 		safetyNoticeSeen = true
