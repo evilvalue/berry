@@ -16,3 +16,817 @@ mods/manaweave_and_runes-1.21.1-0.2.0-alpha1.jar sha512:8544090e37694e2adbba4d3e
 mods/kawaiidishes-1.13.jar sha512:8f16b9ab944e56aea40c495d0052e31ebf6f4d325ffb3d7b6e9d93b1d9594b2f8873bf74155208333ca81656786d5322e89e5da20621bb44492110cfd4e03aec
 mods/pop_up_emotes-1.5.6.jar sha512:414463f7b00fcf1fb89fd57ec8953ba2ae045fa616520987bf18013af597ba95e16c1bb1055a7e735f39737cf49d9b97c7fc20558278b476d87c9034dc5b9e8a
 mods/upgraded-iron-chests-1.5.1.jar sha512:0ba0f11397a0db8269ab6576cc1e43a5c877367a0adc9152bd25c7c5a634bd4d148a0a18391626bc27732b32483ba23ee8a086a9c00bed34d6ae2cbceed1d6fe
+
+# Эмоции переведены в бинарный формат .emotecraft: старые JSON больше не нужны.
+emotes/SPE_A blow with a heavy sword1.json
+emotes/SPE_A blow with a heavy sword2.json
+emotes/SPE_A blow with a heavy sword3.json
+emotes/SPE_A hammer1.json
+emotes/SPE_A hammer2.json
+emotes/SPE_A terrible laugh.json
+emotes/SPE_Admire the snowfall.json
+emotes/SPE_Admire.json
+emotes/SPE_aim lying down.json
+emotes/SPE_Air kiss.json
+emotes/SPE_Albedo Stand.json
+emotes/SPE_Anasui Pose.json
+emotes/SPE_Animatronics movements.json
+emotes/SPE_Ankha Dance.json
+emotes/SPE_Apologize on my knees.json
+emotes/SPE_Apologize.json
+emotes/SPE_Armory Pass.json
+emotes/SPE_Arrogant gait.json
+emotes/SPE_Arsonist.json
+emotes/SPE_Ashi.json
+emotes/SPE_Aski Pose.json
+emotes/SPE_Awkward to fall.json
+emotes/SPE_Ayanami Rei Pose.json
+emotes/SPE_Babylon.json
+emotes/SPE_Backflip.json
+emotes/SPE_Ballet.json
+emotes/SPE_Banani.json
+emotes/SPE_Bandage hand.json
+emotes/SPE_Bang on the table.json
+emotes/SPE_BangBang.json
+emotes/SPE_Bask by the fire.json
+emotes/SPE_Battle stance tanks.json
+emotes/SPE_Be sad.json
+emotes/SPE_Be shy.json
+emotes/SPE_Bells.json
+emotes/SPE_Bench press with barbell.json
+emotes/SPE_Beyond the way.json
+emotes/SPE_Be_ashamed.json
+emotes/SPE_Birch.json
+emotes/SPE_Bit Jock.json
+emotes/SPE_Bitter Choco Decoration.json
+emotes/SPE_Black Widow Pose.json
+emotes/SPE_Bloody Pop.json
+emotes/SPE_Boba Fett Stand.json
+emotes/SPE_Bodybuilding pose1.json
+emotes/SPE_Bodybuilding pose2.json
+emotes/SPE_Bodybuilding pose3.json
+emotes/SPE_Boogie down.json
+emotes/SPE_Boom Boom.json
+emotes/SPE_Boomer.json
+emotes/SPE_Boring sit.json
+emotes/SPE_Boring Talk.json
+emotes/SPE_Bosom friends.json
+emotes/SPE_Bouncing gait.json
+emotes/SPE_Bow.json
+emotes/SPE_Boxing1.json
+emotes/SPE_Boy With Luv.json
+emotes/SPE_Boyfriend Singing.json
+emotes/SPE_Bridge.json
+emotes/SPE_Broad gait.json
+emotes/SPE_Buba Pose.json
+emotes/SPE_Bunny.json
+emotes/SPE_Burpee.json
+emotes/SPE_Bye.json
+emotes/SPE_Caramel.json
+emotes/SPE_Catching a snowball.json
+emotes/SPE_Chill Gait.json
+emotes/SPE_Chill to sit.json
+emotes/SPE_Chop down a tree.json
+emotes/SPE_ChristmasDance.json
+emotes/SPE_Circular kick in the air.json
+emotes/SPE_Clap.json
+emotes/SPE_Clap1.json
+emotes/SPE_Clap2.json
+emotes/SPE_Clean up the snow.json
+emotes/SPE_Cleanfloor.json
+emotes/SPE_Clink glasses.json
+emotes/SPE_Clown Dance.json
+emotes/SPE_Come to senses.json
+emotes/SPE_Consider the subject.json
+emotes/SPE_CookOnPan.json
+emotes/SPE_Cool Drink water.json
+emotes/SPE_Corps de Ballet.json
+emotes/SPE_Cough.json
+emotes/SPE_Crawl.json
+emotes/SPE_Cross from left to right.json
+emotes/SPE_Cross from right to left.json
+emotes/SPE_Cross out the throat.json
+emotes/SPE_Crossroad.json
+emotes/SPE_crouch.json
+emotes/SPE_Cry.json
+emotes/SPE_Cuddle.json
+emotes/SPE_Cutting food with a knife.json
+emotes/SPE_D4DJ_Dance.json
+emotes/SPE_D4DJ_Dance1.json
+emotes/SPE_D4DJ_Dance2.json
+emotes/SPE_D4DJ_Dance3.json
+emotes/SPE_Dab.json
+emotes/SPE_Dance of little chickens.json
+emotes/SPE_Dance of the Fire God.json
+emotes/SPE_Dance.json
+emotes/SPE_Dance1.json
+emotes/SPE_Dance2.json
+emotes/SPE_Dancing gait.json
+emotes/SPE_Dancing.json
+emotes/SPE_Dare.json
+emotes/SPE_Dart Vader Stand.json
+emotes/SPE_Dawn of the Phoenix.json
+emotes/SPE_DeadDance.json
+emotes/SPE_Delight.json
+emotes/SPE_Die with the loss of hands.json
+emotes/SPE_Die.json
+emotes/SPE_Dig into the ground.json
+emotes/SPE_DiggingBayonetShovel.json
+emotes/SPE_Diluc Stand.json
+emotes/SPE_Diskomania.json
+emotes/SPE_Diva.json
+emotes/SPE_DJ.json
+emotes/SPE_Do artificial respiration.json
+emotes/SPE_DoIt.json
+emotes/SPE_Doll.json
+emotes/SPE_Domino.json
+emotes/SPE_Doom.json
+emotes/SPE_Doomer.json
+emotes/SPE_Dr. Livesey's gait.json
+emotes/SPE_Draw on an easel.json
+emotes/SPE_Drink some water.json
+emotes/SPE_Drive away insects.json
+emotes/SPE_Dynamite.json
+emotes/SPE_Eat food1.json
+emotes/SPE_Eat food2.json
+emotes/SPE_EatFromFork.json
+emotes/SPE_EatFromSpoon.json
+emotes/SPE_Egoist.json
+emotes/SPE_EgoRock.json
+emotes/SPE_Elusive gift.json
+emotes/SPE_Embarrassing to sit.json
+emotes/SPE_Envy Baby.json
+emotes/SPE_Epic jump.json
+emotes/SPE_Evelynn Stand.json
+emotes/SPE_Expectation.json
+emotes/SPE_Explain near the blackboard.json
+emotes/SPE_Explain something on the table.json
+emotes/SPE_Extend your arms forward.json
+emotes/SPE_Facepalm.json
+emotes/SPE_Fall drunk.json
+emotes/SPE_Fall like a soldier.json
+emotes/SPE_Fall1.json
+emotes/SPE_Fall2.json
+emotes/SPE_FameIsAGun.json
+emotes/SPE_Fantastic pose1.json
+emotes/SPE_Fantastic pose2.json
+emotes/SPE_Fantastic pose3.json
+emotes/SPE_Fantastic pose4.json
+emotes/SPE_Fantastic pose5.json
+emotes/SPE_Fantastic pose6.json
+emotes/SPE_Fantastic pose7.json
+emotes/SPE_Fantastic pose8.json
+emotes/SPE_Fantastic pose9.json
+emotes/SPE_Fart.json
+emotes/SPE_Fast Forward.json
+emotes/SPE_Fatigue.json
+emotes/SPE_Fear.json
+emotes/SPE_FearDropItem.json
+emotes/SPE_FearFall.json
+emotes/SPE_FearRun.json
+emotes/SPE_Feel Special.json
+emotes/SPE_FeelGood.json
+emotes/SPE_Feels.json
+emotes/SPE_Feet down.json
+emotes/SPE_Few halves.json
+emotes/SPE_Fighting pose with a bow.json
+emotes/SPE_Fighting pose with shild.json
+emotes/SPE_Fighting pose.json
+emotes/SPE_Fighting stance with swords.json
+emotes/SPE_Fighting stance.json
+emotes/SPE_Finishing with a knife.json
+emotes/SPE_Finishing.json
+emotes/SPE_Fishing standing up.json
+emotes/SPE_Fishing while sitting in a boat.json
+emotes/SPE_FistMockery.json
+emotes/SPE_FixWithMonkeyWrench.json
+emotes/SPE_Flight of Superman.json
+emotes/SPE_Flight of the Witch.json
+emotes/SPE_Floss.json
+emotes/SPE_Flying face down.json
+emotes/SPE_Flying on a broom.json
+emotes/SPE_Flying on the sword.json
+emotes/SPE_FlyingLimbs.json
+emotes/SPE_FlyOnUmbrella.json
+emotes/SPE_Fold your hands in front of you.json
+emotes/SPE_FOMO.json
+emotes/SPE_Foot tapping.json
+emotes/SPE_Footsteps.json
+emotes/SPE_Forge.json
+emotes/SPE_Fortnite Dance.json
+emotes/SPE_Forward somersault.json
+emotes/SPE_Frankenstein Pose.json
+emotes/SPE_Freeze.json
+emotes/SPE_Fucking lying down.json
+emotes/SPE_Fucking sitting down.json
+emotes/SPE_Gait with a sword on belt.json
+emotes/SPE_Gait1.json
+emotes/SPE_Gait2.json
+emotes/SPE_Gait3.json
+emotes/SPE_Gait4.json
+emotes/SPE_Gait5.json
+emotes/SPE_Gait7.json
+emotes/SPE_Gangnam style1.json
+emotes/SPE_Gangnam style2.json
+emotes/SPE_Gentelman.json
+emotes/SPE_Get Griddy.json
+emotes/SPE_Get on one knee.json
+emotes/SPE_Get out of the ground.json
+emotes/SPE_Get scared.json
+emotes/SPE_GhostFaceAttack.json
+emotes/SPE_GhostFacePose.json
+emotes/SPE_GhostFaceRun.json
+emotes/SPE_GhostFaceWalk.json
+emotes/SPE_GhostFaceWalkSit.json
+emotes/SPE_Giorno giovanna pose.json
+emotes/SPE_GirlLikeMe.json
+emotes/SPE_Give it here.json
+emotes/SPE_Give money from the cash register.json
+emotes/SPE_Give That Wolf A Banana.json
+emotes/SPE_GlaiveStrike1.json
+emotes/SPE_GlaiveStrike2.json
+emotes/SPE_GlaiveStrike3.json
+emotes/SPE_Go crazy.json
+emotes/SPE_Goat.json
+emotes/SPE_Gopnik.json
+emotes/SPE_Groove1.json
+emotes/SPE_Gun Trick.json
+emotes/SPE_Gymnastic1.json
+emotes/SPE_Gymnastic2.json
+emotes/SPE_Gymnastic3.json
+emotes/SPE_Hand in the sky.json
+emotes/SPE_Hand on heart.json
+emotes/SPE_Hand strike.json
+emotes/SPE_Hand strike1.json
+emotes/SPE_Hand strike2.json
+emotes/SPE_Hand strike3.json
+emotes/SPE_Hand waving.json
+emotes/SPE_Hands behind.json
+emotes/SPE_Hands on the belt.json
+emotes/SPE_Handshake.json
+emotes/SPE_Hands_up.json
+emotes/SPE_Hang a Christmas tree toy.json
+emotes/SPE_Hang yourself.json
+emotes/SPE_Hanging out under substances.json
+emotes/SPE_Happy Night.json
+emotes/SPE_Hay harvesting.json
+emotes/SPE_Haymaking with a scythe.json
+emotes/SPE_Head tilts.json
+emotes/SPE_Headphones.json
+emotes/SPE_Heart.json
+emotes/SPE_Heart1.json
+emotes/SPE_Heart2.json
+emotes/SPE_Heartbeat.json
+emotes/SPE_HeatAbnormal.json
+emotes/SPE_Heavy blow of the stand.json
+emotes/SPE_Hello.json
+emotes/SPE_Helltaker.json
+emotes/SPE_Hide.json
+emotes/SPE_Hit the door with an axe.json
+emotes/SPE_Hit the ground with a sledgehammer.json
+emotes/SPE_Hit with a stick.json
+emotes/SPE_Hold the microphone.json
+emotes/SPE_Hold the microphone1.json
+emotes/SPE_Hold.json
+emotes/SPE_Holding hands.json
+emotes/SPE_Holding hands1.json
+emotes/SPE_HootieFrutti.json
+emotes/SPE_Hopalong.json
+emotes/SPE_Hopeless gait.json
+emotes/SPE_Hopeless to sit.json
+emotes/SPE_Hopelessness.json
+emotes/SPE_Hugs.json
+emotes/SPE_HuntressAttack.json
+emotes/SPE_HuntressBait.json
+emotes/SPE_HuntressPose.json
+emotes/SPE_HuntressRun.json
+emotes/SPE_HuntressThrowAxe.json
+emotes/SPE_HuntressWalk.json
+emotes/SPE_Hype.json
+emotes/SPE_Hypnosis.json
+emotes/SPE_Hypnotize.json
+emotes/SPE_I lean against the wall to smoke.json
+emotes/SPE_IChooseYou.json
+emotes/SPE_Idol.json
+emotes/SPE_Imagine sitting down to work.json
+emotes/SPE_Imagine working standing up.json
+emotes/SPE_Important gait.json
+emotes/SPE_Incomprehensible.json
+emotes/SPE_Inject adrenaline.json
+emotes/SPE_Internet.json
+emotes/SPE_Iron Man Pose.json
+emotes/SPE_IroningThings.json
+emotes/SPE_It's time to shift.json
+emotes/SPE_It's tragic to die.json
+emotes/SPE_Its TIme.json
+emotes/SPE_JasonAttack.json
+emotes/SPE_JasonPose.json
+emotes/SPE_JasonRun.json
+emotes/SPE_JasonTalkToMom.json
+emotes/SPE_JasonWalk.json
+emotes/SPE_Jerk.json
+emotes/SPE_Jerk1.json
+emotes/SPE_Jinx Stand.json
+emotes/SPE_Jojo-pose1.json
+emotes/SPE_Jojo-pose2.json
+emotes/SPE_Jojo-pose3.json
+emotes/SPE_Jojo-pose4.json
+emotes/SPE_Jojo-pose5.json
+emotes/SPE_Jojo-pose6.json
+emotes/SPE_Jojo-pose7.json
+emotes/SPE_Jojo-pose8.json
+emotes/SPE_Joy.json
+emotes/SPE_Jump on the spot.json
+emotes/SPE_Jump over a block.json
+emotes/SPE_Jump shot.json
+emotes/SPE_Jump sideways over a block1.json
+emotes/SPE_Jump sideways over a block2.json
+emotes/SPE_Jump to the floor.json
+emotes/SPE_Jump.json
+emotes/SPE_Jumping.json
+emotes/SPE_Jumpstyle.json
+emotes/SPE_JustDance.json
+emotes/SPE_Kakashi Pose.json
+emotes/SPE_Kaoru Pose.json
+emotes/SPE_Karate.json
+emotes/SPE_KashimashiPose.json
+emotes/SPE_KashimashiRun.json
+emotes/SPE_KashimashiWalk.json
+emotes/SPE_Katana strike1.json
+emotes/SPE_Katana strike2.json
+emotes/SPE_Katana strike3.json
+emotes/SPE_KatanaStrike4.json
+emotes/SPE_KatanaStrike5.json
+emotes/SPE_KatanaStrike6.json
+emotes/SPE_Kazotsky Kick.json
+emotes/SPE_KDA_Popstar.json
+emotes/SPE_Keep the safety on the weapon.json
+emotes/SPE_Kick out.json
+emotes/SPE_Kick.json
+emotes/SPE_Kickboxing.json
+emotes/SPE_Kill yourself with a katana.json
+emotes/SPE_Killer's gait.json
+emotes/SPE_KillerDance.json
+emotes/SPE_Kira Yoshikage 's pose.json
+emotes/SPE_Kiss your feet.json
+emotes/SPE_KissNTell.json
+emotes/SPE_Knee twists.json
+emotes/SPE_Kneel down with your hands back.json
+emotes/SPE_Kneel down.json
+emotes/SPE_KnifeCheck.json
+emotes/SPE_Knocking on the door.json
+emotes/SPE_Kochak.json
+emotes/SPE_Koi.json
+emotes/SPE_KontonBoogie.json
+emotes/SPE_Kotinash.json
+emotes/SPE_Laugh.json
+emotes/SPE_Lay.json
+emotes/SPE_Lean back on the block.json
+emotes/SPE_Lean in front of the block.json
+emotes/SPE_Lean with a straight hand against the wall.json
+emotes/SPE_Lean with a straight hand against the wall1.json
+emotes/SPE_Lean your elbow on the wall.json
+emotes/SPE_Lean your elbow on the wall1.json
+emotes/SPE_Lean your hand on the block.json
+emotes/SPE_Lean your hand on the block1.json
+emotes/SPE_Leaning to the sides.json
+emotes/SPE_Lemonade2.json
+emotes/SPE_Levitating ecco stand.json
+emotes/SPE_Levitation of the mob.json
+emotes/SPE_Lezginka.json
+emotes/SPE_Lie on your stomach.json
+emotes/SPE_Lifting the legs lying down.json
+emotes/SPE_ListenTapeRecorder.json
+emotes/SPE_Little babijon.json
+emotes/SPE_Look at the sky.json
+emotes/SPE_Look back.json
+emotes/SPE_Look into the distance.json
+emotes/SPE_look through a magnifying glass.json
+emotes/SPE_look through the telescope.json
+emotes/SPE_Looking at the earth.json
+emotes/SPE_Lose consciousness.json
+emotes/SPE_Lublin.json
+emotes/SPE_Luck.json
+emotes/SPE_Luffy Stand.json
+emotes/SPE_Lumbar puncture.json
+emotes/SPE_Lying in a boat.json
+emotes/SPE_Lying in a trolley.json
+emotes/SPE_Lying on a Hellish Baldezh.json
+emotes/SPE_Lying on a hellish baldezh1.json
+emotes/SPE_Lying Sex.json
+emotes/SPE_Lying sideways1.json
+emotes/SPE_Lying sideways2.json
+emotes/SPE_Lying with your hands behind your head.json
+emotes/SPE_lying with your hands tied.json
+emotes/SPE_MadeMyNight.json
+emotes/SPE_Malicious refusal.json
+emotes/SPE_Maniac.json
+emotes/SPE_Manipulation of chaos energy.json
+emotes/SPE_Manner.json
+emotes/SPE_March.json
+emotes/SPE_Marie 's pose.json
+emotes/SPE_Masturbate.json
+emotes/SPE_MemePose1.json
+emotes/SPE_MemePose2.json
+emotes/SPE_MemePose3.json
+emotes/SPE_MemePose4.json
+emotes/SPE_MemePose5.json
+emotes/SPE_MemePose6.json
+emotes/SPE_MidnightSun.json
+emotes/SPE_Miku.json
+emotes/SPE_Milkshake.json
+emotes/SPE_Mine ore with a pickaxe.json
+emotes/SPE_Miss.json
+emotes/SPE_Misunderstanding.json
+emotes/SPE_Mjolnir Strike.json
+emotes/SPE_Model Gait.json
+emotes/SPE_ModelPose.json
+emotes/SPE_Modelpose1.json
+emotes/SPE_modelpose2.json
+emotes/SPE_Modelpose3.json
+emotes/SPE_Modelpose4.json
+emotes/SPE_Modelpose5.json
+emotes/SPE_Modelpose6.json
+emotes/SPE_Modelpose7.json
+emotes/SPE_Modelpose8.json
+emotes/SPE_Mogged.json
+emotes/SPE_Moonwalk.json
+emotes/SPE_MoreJumpMore.json
+emotes/SPE_Move sideways.json
+emotes/SPE_Move your ass.json
+emotes/SPE_Move1.json
+emotes/SPE_Mystery.json
+emotes/SPE_MysticalMagical.json
+emotes/SPE_Naruto Pose.json
+emotes/SPE_NarutoRun.json
+emotes/SPE_Nausea.json
+emotes/SPE_New Year.json
+emotes/SPE_Nice to sit.json
+emotes/SPE_No.json
+emotes/SPE_NonsenseBungaku.json
+emotes/SPE_Nostalgia.json
+emotes/SPE_NowkieDance.json
+emotes/SPE_Nutcracker's Gait.json
+emotes/SPE_Obi-Van Stand.json
+emotes/SPE_Oddloop.json
+emotes/SPE_OfficialPose.json
+emotes/SPE_On the floor.json
+emotes/SPE_Outrage.json
+emotes/SPE_Panama hat.json
+emotes/SPE_Pearl.json
+emotes/SPE_Pee.json
+emotes/SPE_Peeking out from behind the wall.json
+emotes/SPE_Peeking out from behind the wall1.json
+emotes/SPE_Penguin Club.json
+emotes/SPE_PetitionStand.json
+emotes/SPE_Petting a dog.json
+emotes/SPE_Phit hon.json
+emotes/SPE_Photogenic pose.json
+emotes/SPE_Photogenic pose1.json
+emotes/SPE_Photogenic pose2.json
+emotes/SPE_Photogenic pose3.json
+emotes/SPE_Photogenic pose4.json
+emotes/SPE_Photogenic pose5.json
+emotes/SPE_Photogenic pose6.json
+emotes/SPE_Photogenic pose7.json
+emotes/SPE_Photogenic pose8.json
+emotes/SPE_Pico Singing.json
+emotes/SPE_Pinched back.json
+emotes/SPE_PinkyUp.json
+emotes/SPE_Pistol pirouette.json
+emotes/SPE_PistolsPose.json
+emotes/SPE_Plant a flower.json
+emotes/SPE_Play the double bass.json
+emotes/SPE_Play the drum kit.json
+emotes/SPE_Play the guitar slowly.json
+emotes/SPE_Play the guitar vigorously.json
+emotes/SPE_Play the synthesizer.json
+emotes/SPE_Play the violin.json
+emotes/SPE_Plus Boy.json
+emotes/SPE_Point directly.json
+emotes/SPE_Point out.json
+emotes/SPE_Point with your left hand.json
+emotes/SPE_Pointing down.json
+emotes/SPE_Pointing up.json
+emotes/SPE_Poke.json
+emotes/SPE_Polite hello.json
+emotes/SPE_Pomegranate.json
+emotes/SPE_Poop running.json
+emotes/SPE_PopOff.json
+emotes/SPE_Popular Vibe.json
+emotes/SPE_Pose with a cane1.json
+emotes/SPE_Pose with a cane2.json
+emotes/SPE_PoseWithLantern.json
+emotes/SPE_Pray.json
+emotes/SPE_Protect from sun.json
+emotes/SPE_Protest.json
+emotes/SPE_Pull - ups.json
+emotes/SPE_Pull out the weed.json
+emotes/SPE_Purple Man.json
+emotes/SPE_Push-ups.json
+emotes/SPE_Put on a hat.json
+emotes/SPE_Put on outerwear.json
+emotes/SPE_Put on shoes.json
+emotes/SPE_Put on your pants.json
+emotes/SPE_PutDishOnTable.json
+emotes/SPE_PyramidHeadAttack.json
+emotes/SPE_PyramidHeadCut.json
+emotes/SPE_PyramidHeadPose.json
+emotes/SPE_PyramidHeadRun.json
+emotes/SPE_PyramidHeadWalk.json
+emotes/SPE_Quick break.json
+emotes/SPE_Quietly.json
+emotes/SPE_Rasputin.json
+emotes/SPE_Read a book sitting down.json
+emotes/SPE_ReadNewspaper.json
+emotes/SPE_Reassure.json
+emotes/SPE_RechargePistol.json
+emotes/SPE_Reigen 's Arataka Pose.json
+emotes/SPE_Reload your weapon.json
+emotes/SPE_Repair under the plane.json
+emotes/SPE_Requiem.json
+emotes/SPE_Rhythmic clapping.json
+emotes/SPE_Rhythmic guitar playing.json
+emotes/SPE_Rhythmic jock.json
+emotes/SPE_Rickroll.json
+emotes/SPE_Ride a Chopper.json
+emotes/SPE_Ride Sanchez.json
+emotes/SPE_Rider.json
+emotes/SPE_Riding a chainsaw.json
+emotes/SPE_Riding a horse with a sword.json
+emotes/SPE_Riding a pig.json
+emotes/SPE_Riding standing on a horse.json
+emotes/SPE_Rock Climber.json
+emotes/SPE_Rock Paper Scissors.json
+emotes/SPE_Romantic Sit.json
+emotes/SPE_Run.json
+emotes/SPE_Running Giyu Tomioki.json
+emotes/SPE_Running on ice.json
+emotes/SPE_Running on the spot.json
+emotes/SPE_Running on the wall.json
+emotes/SPE_Running on the wall1.json
+emotes/SPE_Running with a briefcase.json
+emotes/SPE_Running with gun.json
+emotes/SPE_Running with gun1.json
+emotes/SPE_Running with swords.json
+emotes/SPE_Running.json
+emotes/SPE_RunWithLantern.json
+emotes/SPE_SadCat.json
+emotes/SPE_SadCat1.json
+emotes/SPE_Sailor Mars Pose.json
+emotes/SPE_Sailor Mercury Pose.json
+emotes/SPE_Sailor Moon Pose.json
+emotes/SPE_Sakura Pose.json
+emotes/SPE_Salute.json
+emotes/SPE_Salute1.json
+emotes/SPE_Samsa.json
+emotes/SPE_Sasuke 's pose.json
+emotes/SPE_SaWaDiKa.json
+emotes/SPE_Say so.json
+emotes/SPE_Scare.json
+emotes/SPE_Scenario.json
+emotes/SPE_Scratching head.json
+emotes/SPE_Scuba.json
+emotes/SPE_ScytheStrike1.json
+emotes/SPE_ScytheStrike2.json
+emotes/SPE_Search for information in the tablet.json
+emotes/SPE_Search.json
+emotes/SPE_Search2.json
+emotes/SPE_Selfie.json
+emotes/SPE_Send.json
+emotes/SPE_Separation of the head.json
+emotes/SPE_Set the arm.json
+emotes/SPE_Seven.json
+emotes/SPE_SexAct.json
+emotes/SPE_Sexpass.json
+emotes/SPE_Shadow Cloning Technique.json
+emotes/SPE_Shake the dust.json
+emotes/SPE_Shaolin.json
+emotes/SPE_Sheep Ritual.json
+emotes/SPE_Shigeo Kageyama Pose.json
+emotes/SPE_Shinji Pose.json
+emotes/SPE_Shit.json
+emotes/SPE_Shock.json
+emotes/SPE_Shoot a bow.json
+emotes/SPE_Shoot a bow1.json
+emotes/SPE_Shoot a bow2.json
+emotes/SPE_ShootFromMachiineGun.json
+emotes/SPE_ShootFromPistol.json
+emotes/SPE_ShootYourself.json
+emotes/SPE_ShovelingSnow.json
+emotes/SPE_Show.json
+emotes/SPE_ShowingInMirror.json
+emotes/SPE_ShowPass.json
+emotes/SPE_Shrug your shoulders.json
+emotes/SPE_Shrug your shoulders1.json
+emotes/SPE_Shuffle.json
+emotes/SPE_Side scissors1.json
+emotes/SPE_Side scissors2.json
+emotes/SPE_Sing into the microphone on the stand.json
+emotes/SPE_Sing into the microphone.json
+emotes/SPE_Sing slowly into the microphone.json
+emotes/SPE_Sing vigorously into the microphone.json
+emotes/SPE_Sing.json
+emotes/SPE_Sit by the fire.json
+emotes/SPE_Sit cross-legged.json
+emotes/SPE_sit down like a boss.json
+emotes/SPE_Sit down like a genius.json
+emotes/SPE_Sit elegantly.json
+emotes/SPE_Sit on the raslabon.json
+emotes/SPE_Sit relaxed.json
+emotes/SPE_Sit thoughtfully.json
+emotes/SPE_Sit thoughtfully1.json
+emotes/SPE_Sit with swords.json
+emotes/SPE_Sit with your hands back.json
+emotes/SPE_Sit with your hands on your knees.json
+emotes/SPE_Sit.json
+emotes/SPE_sit2.json
+emotes/SPE_Sitting down to play the guitar.json
+emotes/SPE_SkateJump.json
+emotes/SPE_SkatePose.json
+emotes/SPE_SkateRide.json
+emotes/SPE_SkateSide1.json
+emotes/SPE_SkateSide2.json
+emotes/SPE_SkateTrick1.json
+emotes/SPE_SkateTrick2.json
+emotes/SPE_Skibidi.json
+emotes/SPE_Slam.json
+emotes/SPE_Slamming with two hands.json
+emotes/SPE_Sleep.json
+emotes/SPE_Sleeping on a pig.json
+emotes/SPE_Sleeping standing up.json
+emotes/SPE_Slick Back.json
+emotes/SPE_Slip up.json
+emotes/SPE_Slip.json
+emotes/SPE_Sloth.json
+emotes/SPE_Slow hands.json
+emotes/SPE_Smooth movements.json
+emotes/SPE_Sneak around.json
+emotes/SPE_Sneeze.json
+emotes/SPE_Snow Angel.json
+emotes/SPE_Snowball.json
+emotes/SPE_Snowdrift.json
+emotes/SPE_Snowman.json
+emotes/SPE_SnowWaltz1.json
+emotes/SPE_SnowWaltz2.json
+emotes/SPE_Solo.json
+emotes/SPE_Somersault forward.json
+emotes/SPE_Somersault.json
+emotes/SPE_Spear Stand1.json
+emotes/SPE_Spear Stand2.json
+emotes/SPE_Spear Stand3.json
+emotes/SPE_Spear strike1.json
+emotes/SPE_Spear strike2.json
+emotes/SPE_Spear strike3.json
+emotes/SPE_Specify the time.json
+emotes/SPE_Spider-Man Pose.json
+emotes/SPE_Spider-Man Pose1.json
+emotes/SPE_Spider.json
+emotes/SPE_SplitDance.json
+emotes/SPE_Spooky.json
+emotes/SPE_Stand on your hands.json
+emotes/SPE_Stand under substances.json
+emotes/SPE_Stand with a heavy sword1.json
+emotes/SPE_Stand with a heavy sword2.json
+emotes/SPE_Stand with a heavy sword3.json
+emotes/SPE_Stand with a katana.json
+emotes/SPE_Stand with a katana2.json
+emotes/SPE_Stand with a katana3.json
+emotes/SPE_Start the fireworks.json
+emotes/SPE_StickHit1.json
+emotes/SPE_StickHit2.json
+emotes/SPE_StickPose.json
+emotes/SPE_Stomach pain.json
+emotes/SPE_Strange Dance.json
+emotes/SPE_Strange to shoot.json
+emotes/SPE_Stretch out.json
+emotes/SPE_Strike with a sword1.json
+emotes/SPE_Strike with a sword2.json
+emotes/SPE_Strike with a sword3.json
+emotes/SPE_Striptease.json
+emotes/SPE_Stylish pose1.json
+emotes/SPE_Stylish pose2.json
+emotes/SPE_Stylish pose3.json
+emotes/SPE_Stylish pose4.json
+emotes/SPE_Stylish pose5.json
+emotes/SPE_Stylish pose6.json
+emotes/SPE_Stylish pose7.json
+emotes/SPE_Stylish pose8.json
+emotes/SPE_Stylish pose9.json
+emotes/SPE_Stytsaman.json
+emotes/SPE_Successful pose.json
+emotes/SPE_Suicide.json
+emotes/SPE_Super shy.json
+emotes/SPE_Swallow.json
+emotes/SPE_Swim.json
+emotes/SPE_Swing the sword.json
+emotes/SPE_Swinging a katana.json
+emotes/SPE_t-pose.json
+emotes/SPE_Tackle on knees.json
+emotes/SPE_Tackle.json
+emotes/SPE_Tadam.json
+emotes/SPE_Tadam1.json
+emotes/SPE_Take advantage of the Peep-Boy.json
+emotes/SPE_Take offence.json
+emotes/SPE_Take on me.json
+emotes/SPE_Take pictures with a camera.json
+emotes/SPE_Take pictures with the camera.json
+emotes/SPE_Talking at the bar.json
+emotes/SPE_Talking on a phone.json
+emotes/SPE_Talking.json
+emotes/SPE_Talking1.json
+emotes/SPE_Talking2.json
+emotes/SPE_Tectonic Wave.json
+emotes/SPE_Tectonic.json
+emotes/SPE_Tedious to sit.json
+emotes/SPE_Teleportation Tracer.json
+emotes/SPE_the bar1.json
+emotes/SPE_the bar2.json
+emotes/SPE_The curse of Vecna.json
+emotes/SPE_The curse of Vecna1.json
+emotes/SPE_The Deadly Leg.json
+emotes/SPE_The Flight of the Ghost.json
+emotes/SPE_The Gats Pose.json
+emotes/SPE_The Harley Quinn Pose.json
+emotes/SPE_The Killer's Stance.json
+emotes/SPE_The worm.json
+emotes/SPE_Think.json
+emotes/SPE_Throw a grenade.json
+emotes/SPE_Throw a snowball.json
+emotes/SPE_Tilt Head.json
+emotes/SPE_to die by hitting the wall.json
+emotes/SPE_To die from a severe blow.json
+emotes/SPE_To die in one place.json
+emotes/SPE_To die with a bounce.json
+emotes/SPE_To die with my arms crossed.json
+emotes/SPE_To give a gift.json
+emotes/SPE_To sit on the throne.json
+emotes/SPE_To smoke.json
+emotes/SPE_TondemoWonderz.json
+emotes/SPE_Torture crackdown.json
+emotes/SPE_Touch my face.json
+emotes/SPE_Touch.json
+emotes/SPE_TrimScissors.json
+emotes/SPE_TryGetLetterOutBottle.json
+emotes/SPE_Tumbler.json
+emotes/SPE_Tune the guitar.json
+emotes/SPE_Turns to the sides.json
+emotes/SPE_Tverk.json
+emotes/SPE_Twine.json
+emotes/SPE_Twist the sword.json
+emotes/SPE_Twisting.json
+emotes/SPE_Typing on the keyboard.json
+emotes/SPE_UnknownPose.json
+emotes/SPE_UnknownPose1.json
+emotes/SPE_UnknownRun.json
+emotes/SPE_UnknownWalk.json
+emotes/SPE_Unsuccessfully feed the animal.json
+emotes/SPE_Vai Stand.json
+emotes/SPE_Vampire.json
+emotes/SPE_View flowers.json
+emotes/SPE_Villain.json
+emotes/SPE_Vindictive pose.json
+emotes/SPE_Vulgarity sit.json
+emotes/SPE_Wait at the wall.json
+emotes/SPE_Waiting for a Boyfriend.json
+emotes/SPE_Waiting for Pico.json
+emotes/SPE_Waiting for the race.json
+emotes/SPE_Walking Head dance.json
+emotes/SPE_Walking Head hit1.json
+emotes/SPE_Walking Head hit2.json
+emotes/SPE_Walking Head Jump.json
+emotes/SPE_Walking head lay.json
+emotes/SPE_Walking Head run.json
+emotes/SPE_Walking head sit.json
+emotes/SPE_Walking Head Somersault.json
+emotes/SPE_Walking Head Tackle.json
+emotes/SPE_Walking head waiting.json
+emotes/SPE_Walking head.json
+emotes/SPE_Walking on crutches.json
+emotes/SPE_Walking with a cane.json
+emotes/SPE_Walking with a gun.json
+emotes/SPE_Walking with a gun1.json
+emotes/SPE_WalkWithLantern.json
+emotes/SPE_Waltz1.json
+emotes/SPE_Waltz2.json
+emotes/SPE_Wash up.json
+emotes/SPE_Wash your hands.json
+emotes/SPE_WashFloorMop.json
+emotes/SPE_Wave your hand.json
+emotes/SPE_WednesdayDance.json
+emotes/SPE_WednesdayPose.json
+emotes/SPE_WipeTable.json
+emotes/SPE_Witch Pose.json
+emotes/SPE_Witch's Suffocation.json
+emotes/SPE_Withdrawal.json
+emotes/SPE_Worried about sitting.json
+emotes/SPE_Worship.json
+emotes/SPE_Wounded gait.json
+emotes/SPE_Wounded Running.json
+emotes/SPE_Writing a book.json
+emotes/SPE_Yandere Pose.json
+emotes/SPE_Yandere Run.json
+emotes/SPE_Yararara.json
+emotes/SPE_Yes.json
+emotes/SPE_Zoro Pose.json
+emotes/SPE_Zweihander strike.json
