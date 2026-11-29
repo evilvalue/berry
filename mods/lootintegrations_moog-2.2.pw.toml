@@ -1,0 +1,13 @@
+name = "Loot Integrations: Moog's Voyager, Soaring, End & Nether Structures"
+filename = "lootintegrations_moog-2.2.jar"
+side = "server"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8920/358/lootintegrations_moog-2.2.jar"
+hash-format = "sha512"
+hash = "600b4c012ff78c08ca63ddef4eb9726bf13df643c28a2f44ede732f2aea3137013ca9e0b0f13b5dc92e428bed3f03ca1a154435ef3fa1ee87eec5c780658a6fb"
+
+[update]
+[update.curseforge]
+mod-id = 1152715
+file-id = 8920358

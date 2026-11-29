@@ -1,0 +1,13 @@
+name = "Loot Integrations"
+filename = "lootintegrations-1.21.1-4.9.jar"
+side = "server"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9600/289/lootintegrations-1.21.1-4.9.jar"
+hash-format = "sha512"
+hash = "bf7ac0df4ca830ce71f5a6e46ad6b51bc60ffc6f606bac1886835b9b5fad341d99e780475a056f65bc77a58f8c3c567ed05e7a5c77edd0078b937e8a9a92cc3c"
+
+[update]
+[update.curseforge]
+mod-id = 580689
+file-id = 9600289
