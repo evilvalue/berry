@@ -1,6 +1,6 @@
 name = "BerryTrip"
 author = "NEO server"
-version = "4.2.19"
+version = "4.2.20"
 pack-format = "packwiz:1.1.0"
 
 [index]
