@@ -877,6 +877,10 @@ file = "config/visualworkbench-server.toml"
 hash = "31e78df15ea394de05862d3b24c5031ea3eddf102cd117834f62acd3491314e6"
 
 [[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "4135732cad099348e864a092ddc837a9499c80a2735632e7fcacfe8385bc132b"
+
+[[files]]
 file = "config/wildernature-common.toml"
 hash = "a439cd6c416bd441f8b9d14a7e91391c9527def44a5460cabe56c07db253b34f"
 
