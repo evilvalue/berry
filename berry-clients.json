@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "revision": 1,
+  "mods": [
+    {
+      "key": "shouldersurfing",
+      "label": "ShoulderSurfing",
+      "hint": "вид от плеча",
+      "default": true,
+      "prefixes": ["shouldersurfing"]
+    },
+    {
+      "key": "lights",
+      "label": "LambDynamicLights",
+      "hint": "динамический свет",
+      "default": true,
+      "prefixes": ["lambdynamiclights"]
+    },
+    {
+      "key": "tooltips",
+      "label": "Obscure Tooltips",
+      "hint": "подсказки предметов",
+      "default": true,
+      "prefixes": ["obscure_tooltips", "obscuretooltips"]
+    },
+    {
+      "key": "quickskin",
+      "label": "Мод скинов",
+      "hint": "скины игроков",
+      "default": true,
+      "prefixes": ["quick_skin", "quickskin"]
+    },
+    {
+      "key": "distanthorizons",
+      "label": "Distant Horizons",
+      "hint": "дальние чанки; по умолчанию выключен",
+      "default": false,
+      "prefixes": ["distanthorizons"],
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "urlFallback": "https://mediafilez.forgecdn.net/files/9004/764/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "sha512": "d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed",
+      "filename": "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "size": 28289212
+    }
+  ],
+  "packs": {
+    "default": true
+  },
+  "shaders": {
+    "default": false
+  },
+  "options": []
+}
