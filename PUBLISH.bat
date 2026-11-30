@@ -71,6 +71,18 @@ echo [*] Пересчитываю index.toml...
 echo.
 echo [*] Коммит и пуш...
 git add -A
+echo [*] Проверяю, что в коммит не попали секреты...
+powershell -NoProfile -ExecutionPolicy Bypass -File "scripts\check-secrets.ps1"
+if errorlevel 1 (
+  git reset >nul
+  echo.
+  echo [!] Публикация отменена: в папке пака лежит секрет или токен.
+  echo     Убери его в .env ^(он не коммитится и не входит в пак^) и запусти снова.
+  echo.
+  if not defined NO_PAUSE pause
+  if defined NO_PAUSE exit /b 1
+  goto :menu
+)
 git diff --cached --quiet
 if not errorlevel 1 (
   echo [i] Изменений нет - публиковать нечего.

@@ -1,1 +1,15 @@
 new-mods/
+
+# Секреты не должны попадать ни в репозиторий, ни в пак для игроков.
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.key
+*.jks
+config/berryauth-secret.txt
+config/berryauth-users.json
+config/berryauth-token.json
+config/berryauth-link.json

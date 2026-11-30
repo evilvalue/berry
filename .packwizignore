@@ -13,3 +13,17 @@
 /.packwizignore
 /PUBLISH.bat
 /README.md
+/scripts/
+
+# Секреты никогда не входят в манифест пака, даже если окажутся в папке.
+/.env
+/.env.*
+*.p12
+*.pfx
+*.pem
+*.key
+*.jks
+/config/berryauth-secret.txt
+/config/berryauth-users.json
+/config/berryauth-token.json
+/config/berryauth-link.json
