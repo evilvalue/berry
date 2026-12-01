@@ -6,7 +6,7 @@ hash = "75b1cc5280e6a25431783fea2f56f86c8bb944e1370896ae2f502d1003f96b27"
 
 [[files]]
 file = "berry-retired.txt"
-hash = "fcb28a3ef87e6a89733a67706333b40099373e863fbebd21dc4d57c227f9a7bb"
+hash = "d5cbf7a83813a764f9f824a9561992eb72ac610804b7a5b72eb3efbdb68031e0"
 
 [[files]]
 file = "config/BBEConfig.json"
@@ -7645,8 +7645,8 @@ hash = "bbbbce815fee9757a1119cdb3e59ef7ec5562319412c62d2004a251c9ae34074"
 metafile = true
 
 [[files]]
-file = "mods/berryauth-1.3.1.jar"
-hash = "dd08cbde0d73d3b33a49274063dc7cd8ac9b9c37ecc9b5841a5e26f8ee68fbdd"
+file = "mods/berryauth-1.3.2.jar"
+hash = "5510636bd3e9346af7e8eda0297e799e0ee5298fcb280021029fd5d6df3c8463"
 
 [[files]]
 file = "mods/bf_blockpack-neoforge-1.21.1-1.1.2.pw.toml"
