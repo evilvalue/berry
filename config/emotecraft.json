@@ -7,7 +7,7 @@
   "perspective": true,
   "default3rdPersonFront": false,
   "showicon": true,
-  "enableNSFW": false,
+  "enableNSFW": true,
   "alwaysOpenScreen": false,
   "debug": true,
   "validate": false,
