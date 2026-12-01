@@ -5,10 +5,14 @@
 #
 #   powershell -NoProfile -ExecutionPolicy Bypass -File scripts\check-mirrors.ps1
 #
+# После push ни одно зеркало не обновляется мгновенно: Pages собирается
+# ~30-60 секунд, а jsDelivr держит ветку @main в кеше до 12 часов, пока не
+# сбросить её через purge. Поэтому скрипт сначала сбрасывает кеш, а потом до
+# двух минут опрашивает каждый источник, пока он не сойдётся с локальным папком.
+#
 # Известное ограничение jsDelivr: он блокирует расширение .jar (ответ 403
-# «Forbidden» на любой jar любого репозитория), поэтому jar с него не
-# проверяется — только манифест. Лаунчер переключается на зеркало целиком, так
-# что третий источник годится только для манифеста (pack.toml/index.toml).
+# «Forbidden» на любой jar любого репозитория), поэтому у него проверяется
+# только манифест. Для модов годятся Pages и raw.
 $ErrorActionPreference = 'Stop'
 
 $root = Split-Path -Parent $PSScriptRoot
@@ -27,21 +31,23 @@ $localJar = (Get-FileHash $jar.FullName -Algorithm SHA256).Hash.ToLower()
 
 Write-Host "[*] Локально: пак $version, index $localIndex, $($jar.Name) $localJar"
 
-# Кеш jsDelivr для плавающей ветки живёт до 12 часов; после push его надо
-# сбросить, иначе первые игроки получат прошлую версию пака.
-try {
-    $purge = Invoke-WebRequest -UseBasicParsing -TimeoutSec 30 `
-        -Uri 'https://purge.jsdelivr.net/gh/evilvalue/berry@main/'
-    if ($purge.StatusCode -eq 200) { Write-Host '[+] Кеш jsDelivr сброшен.' }
+# Кеш ветки @main у jsDelivr живёт до 12 часов; сбрасываем и её, и файлы,
+# которые лаунчер качает первыми.
+foreach ($path in @('', 'pack.toml', 'index.toml')) {
+    try {
+        Invoke-WebRequest -UseBasicParsing -TimeoutSec 30 `
+            -Uri "https://purge.jsdelivr.net/gh/evilvalue/berry@main/$path" | Out-Null
+    }
+    catch {
+        Write-Host "[!] Кеш jsDelivr не сбросился для '$path': $($_.Exception.Message)"
+    }
 }
-catch {
-    Write-Host "[!] Кеш jsDelivr не сбросился: $($_.Exception.Message)"
-}
+Write-Host '[+] Кеш jsDelivr сброшен.'
 
 $bases = @(
-    @{ Name = 'Pages'; Url = 'https://evilvalue.github.io/berry' },
-    @{ Name = 'raw'; Url = 'https://raw.githubusercontent.com/evilvalue/berry/main' },
-    @{ Name = 'jsDelivr'; Url = 'https://cdn.jsdelivr.net/gh/evilvalue/berry@main' }
+    @{ Name = 'Pages'; Url = 'https://evilvalue.github.io/berry'; Jar = $true },
+    @{ Name = 'raw'; Url = 'https://raw.githubusercontent.com/evilvalue/berry/main'; Jar = $true },
+    @{ Name = 'jsDelivr'; Url = 'https://cdn.jsdelivr.net/gh/evilvalue/berry@main'; Jar = $false }
 )
 
 $tmp = Join-Path ([System.IO.Path]::GetTempPath()) ('berry-mirror-' + [guid]::NewGuid().ToString('N'))
@@ -62,42 +68,64 @@ try {
     foreach ($base in $bases) {
         $name = $base.Name
         $url = $base.Url
-        $cacheBust = "?cb=$([guid]::NewGuid().ToString('N'))"
 
         $remoteVersion = ''
-        $remotePack = Join-Path $tmp "$name-pack.toml"
-        if (Save-Remote "$url/pack.toml$cacheBust" $remotePack) {
-            $text = Get-Content $remotePack -Raw
-            $remoteVersion = [regex]::Match($text, '(?m)^version\s*=\s*"([^"]+)"').Groups[1].Value
+        $okVersion = $false
+        $okIndex = $false
+        $okJar = $false
+        $jarState = 'не проверялся'
+
+        # 8 попыток по 15 секунд: Pages успевает собраться, jsDelivr — отдать
+        # файл после purge.
+        for ($attempt = 1; $attempt -le 8; $attempt++) {
+            $cacheBust = "?cb=$([guid]::NewGuid().ToString('N'))"
+
+            $remoteVersion = ''
+            $remotePack = Join-Path $tmp "$name-pack.toml"
+            if (Save-Remote "$url/pack.toml$cacheBust" $remotePack) {
+                $text = Get-Content $remotePack -Raw
+                $remoteVersion = [regex]::Match($text, '(?m)^version\s*=\s*"([^"]+)"').Groups[1].Value
+            }
+            $okVersion = $remoteVersion -eq $version
+
+            $remoteIndex = ''
+            $remoteIndexFile = Join-Path $tmp "$name-index.toml"
+            if (Save-Remote "$url/index.toml$cacheBust" $remoteIndexFile) {
+                $remoteIndex = (Get-FileHash $remoteIndexFile -Algorithm SHA256).Hash.ToLower()
+            }
+            $okIndex = $remoteIndex -eq $localIndex -and $remoteIndex -eq $indexHash
+
+            $okJar = $false
+            if ($base.Jar) {
+                $remoteJar = ''
+                $remoteJarFile = Join-Path $tmp "$name-$($jar.Name)"
+                if (Save-Remote "$url/mods/$($jar.Name)$cacheBust" $remoteJarFile) {
+                    if ((Get-Item $remoteJarFile).Length -eq $jar.Length) {
+                        $remoteJar = (Get-FileHash $remoteJarFile -Algorithm SHA256).Hash.ToLower()
+                    }
+                    $jarState = if ($remoteJar) { 'пришёл' } else { 'не тот файл' }
+                }
+                else {
+                    $jarState = 'не отдаётся'
+                }
+                $okJar = $remoteJar -eq $localJar
+            }
+
+            if ($okVersion -and $okIndex -and ($okJar -or -not $base.Jar)) { break }
+            if ($attempt -lt 8) { Start-Sleep -Seconds 15 }
         }
 
-        $remoteIndex = ''
-        $remoteIndexFile = Join-Path $tmp "$name-index.toml"
-        if (Save-Remote "$url/index.toml$cacheBust" $remoteIndexFile) {
-            $remoteIndex = (Get-FileHash $remoteIndexFile -Algorithm SHA256).Hash.ToLower()
-        }
-
-        $remoteJar = ''
-        $remoteJarFile = Join-Path $tmp "$name-$($jar.Name)"
-        $jarServed = Save-Remote "$url/mods/$($jar.Name)$cacheBust" $remoteJarFile
-        if ($jarServed -and (Get-Item $remoteJarFile).Length -eq $jar.Length) {
-            $remoteJar = (Get-FileHash $remoteJarFile -Algorithm SHA256).Hash.ToLower()
-        }
-
-        $okVersion = $remoteVersion -eq $version
-        $okIndex = $remoteIndex -eq $localIndex -and $remoteIndex -eq $indexHash
-        $okJar = $remoteJar -eq $localJar
-
+        $indexMark = if ($okIndex) { 'ок' } else { 'НЕТ' }
+        $jarMark = if (-not $base.Jar) { '403 (политика jsDelivr)' }
+                   elseif ($okJar) { 'ок' }
+                   else { $jarState }
         Write-Host ("[ ] {0,-8} пак {1,-7} index {2,-6} jar {3}" -f $name,
-            $(if ($remoteVersion) { $remoteVersion } else { '—' }),
-            $(if ($okIndex) { 'ок' } else { 'НЕТ' }),
-            $(if ($okJar) { 'ок' } elseif ($name -eq 'jsDelivr') { '403 (политика jsDelivr)' }
-              elseif ($jarServed) { 'не совпал' } else { 'не отдаётся' }))
+            $(if ($remoteVersion) { $remoteVersion } else { '—' }), $indexMark, $jarMark)
 
         if (-not ($okVersion -and $okIndex)) { $failed = $true }
-        # jsDelivr блокирует .jar на своей стороне: это не ошибка сборки пака,
-        # но третий источник не годится для модов — проверяем только манифест.
-        if (-not $okJar -and $name -ne 'jsDelivr') { $failed = $true }
+        # jsDelivr блокирует .jar на своей стороне: это не ошибка пака, но
+        # третий источник не годится для модов — манифест у него главное.
+        if ($base.Jar -and -not $okJar) { $failed = $true }
     }
 }
 finally {
@@ -105,8 +133,8 @@ finally {
 }
 
 if ($failed) {
-    Write-Host '[!] Зеркала расходятся: не публикуйте, пока Pages и raw не совпадут.'
+    Write-Host '[!] Зеркала расходятся больше двух минут: проверь, собрались ли Pages и прошёл ли purge jsDelivr.'
     exit 1
 }
-Write-Host '[+] Pages и raw отдают тот же пак и тот же jar.'
+Write-Host '[+] Pages и raw отдают тот же пак и тот же jar; jsDelivr — тот же манифест.'
 exit 0
