@@ -65,6 +65,21 @@ JavaScript; статические ссылки ведут на страницу
 не ломается при смене версии. SHA-256 берётся из поля `digest` GitHub API.
 Статус сервера на сайте — через `api.mcstatus.io`, запасной — `api.mcsrvstat.us`.
 
+### Зеркала и их проверка
+
+Если Pages не ответил, лаунчер переключается на зеркало целиком:
+`raw.githubusercontent.com/evilvalue/berry/main` и затем
+`cdn.jsdelivr.net/gh/evilvalue/berry@main`. Важное ограничение: jsDelivr
+блокирует расширение `.jar` (403 на любой jar любого репозитория), так что
+третий источник годится только для `pack.toml`/`index.toml` — моды с него не
+скачиваются. Два первых зеркала отдают всё.
+
+После каждого `PUBLISH.bat publish` скрипт сам сбрасывает кеш jsDelivr
+(ветка `@main` кешируется до 12 часов) и сверяет все три источника:
+`scripts/check-mirrors.ps1` сравнивает версию пака, sha256 `index.toml` и
+sha256 своего `berryauth-*.jar`, а при расхождении Pages/raw завершается с
+кодом 1. Вручную: `powershell -NoProfile -File scripts\check-mirrors.ps1`.
+
 Старые файлы `launcher/BerryUp.*` и `launcher/latest*.json` остаются только
 для совместимости с BerryUp 3. Новый сайт на них не ссылается.
 

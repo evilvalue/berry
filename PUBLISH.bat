@@ -97,6 +97,9 @@ echo [+] Отправлено. GitHub Pages пересоберёт пак за ~
 echo     Проверка: https://evilvalue.github.io/berry/pack.toml
 echo     (в браузере должен открыться текст pack.toml)
 echo.
+echo [*] Сверяю Pages, raw и jsDelivr (версия, sha256 индекса и своего jar)...
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0scripts\check-mirrors.ps1"
+echo.
 if not defined NO_PAUSE pause
 if defined NO_PAUSE goto :eof
 goto :menu
