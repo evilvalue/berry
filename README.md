@@ -10,7 +10,7 @@ Create и все его аддоны (включая физику Sable/Aeronaut
 
 ## Вход через Telegram
 
-`mods/berryauth-1.3.2.jar` (BerryTrip Auth) едет и клиентам, и серверу. Лаунчер
+`mods/berryauth-1.3.3.jar` (BerryTrip Auth) едет и клиентам, и серверу. Лаунчер
 просит у мода одноразовую ссылку, бот @killberriesbot по `/start` сразу привязывает
 ник к Telegram и добавляет его в вайтлист, а лаунчер забирает готовый токен.
 На сервере настройка — в `config/berryauth-server.toml`, ключ подписи создаётся сам;
@@ -80,8 +80,10 @@ JavaScript; статические ссылки ведут на страницу
 sha256 своего `berryauth-*.jar`, а при расхождении Pages/raw завершается с
 кодом 1. Вручную: `powershell -NoProfile -File scripts\check-mirrors.ps1`.
 
-Старые файлы `launcher/BerryUp.*` и `launcher/latest*.json` остаются только
-для совместимости с BerryUp 3. Новый сайт на них не ссылается.
+Старый лаунчер BerryUp снят с поддержки: его файлы (`launcher/BerryUp.*`,
+`launcher/latest*.json`) удалены, сайт и пак на них не ссылаются. В
+`launcher/` остались только `instance.zip` и `configs.zip` для свежих
+установок BerryTrip.
 
 ### Как обновить сайт
 
