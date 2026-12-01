@@ -10,7 +10,7 @@ where packwiz >nul 2>&1
 if not errorlevel 1 set "PACKWIZ=packwiz"
 if not defined PACKWIZ if exist "%USERPROFILE%\go\bin\packwiz.exe" set "PACKWIZ=%USERPROFILE%\go\bin\packwiz.exe"
 if not defined PACKWIZ if exist "%LOCALAPPDATA%\Programs\Go\bin\packwiz.exe" set "PACKWIZ=%LOCALAPPDATA%\Programs\Go\bin\packwiz.exe"
-if not defined PACKWIZ if exist "C:\Program Files\Go\bin\packwiz.exe" set "PACKWIZ=C:\Program Files\Go\bin\packwiz.exe"
+if not defined PACKWIZ if exist "%ProgramFiles%\Go\bin\packwiz.exe" set "PACKWIZ=%ProgramFiles%\Go\bin\packwiz.exe"
 
 if /i "%~1"=="addmods" set "NO_PAUSE=1" & goto :addmods
 if /i "%~1"=="update"  set "NO_PAUSE=1" & goto :updateall
@@ -120,7 +120,7 @@ goto :menu
 :no_packwiz
 echo.
 echo [!] packwiz не найден. Установи его: go install github.com/packwiz/packwiz@latest
-echo     или положи packwiz.exe в C:\Users\<ты>\go\bin
+echo     или положи packwiz.exe в %USERPROFILE%\go\bin
 echo.
 if not defined NO_PAUSE pause
 if defined NO_PAUSE goto :eof
