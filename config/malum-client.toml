@@ -19,4 +19,4 @@
 
 [renderpass]
 	#Enable or disable the parallel world renderer, used for various effects related to a certain feature. Disable if it causes framerate issues.
-	renderParallelWorld = true
+	renderParallelWorld = false

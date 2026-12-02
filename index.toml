@@ -282,7 +282,7 @@ hash = "2885a870b53534c8f8d3c580973a1fee8a303e7919b482b7ccf946bb6822d6ba"
 
 [[files]]
 file = "config/immediatelyfast.json"
-hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
+hash = "c141817a12fcd1b6e2eb4c20198156230fc6016fb243e29c4314dc78a8a6067f"
 
 [[files]]
 file = "config/immersive_paintings/client_config.toml"
@@ -442,7 +442,7 @@ hash = "f45c8a86136d387e8001f0e798412eba95abff4a61c0bac0581bb0846373d2e4"
 
 [[files]]
 file = "config/malum-client.toml"
-hash = "2218854e9912e1c46d070ea3f55d258083642cac9b91499a79383a22c3ea28b9"
+hash = "927376ec885bf624aaf07b8d02517dbb5e3af1de87a664cac3cee0c9de0dbcee"
 
 [[files]]
 file = "config/malum-common.toml"
