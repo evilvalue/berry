@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BerryTrip — лаунчер и сервер Minecraft 1.21.1</title>
-<meta name="description" content="BerryTrip Launcher — один установщик для сервера BerryTrip. Без Prism, Java и ручной сборки: скачай, запусти и войди через Telegram.">
+<meta name="description" content="BerryTrip Launcher — один установщик для сервера BerryTrip. Без Prism, Java и ручной сборки: скачай, запусти и войди через Telegram. Редактор сборки — отдельный модуль разработчика.">
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="berry.png" type="image/png">
 <style>
@@ -34,12 +34,15 @@
     --nav:76px;
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth; scroll-padding-top:calc(var(--nav) + 18px)}
+  /* No scroll-behavior:smooth: in Chromium it swallows fragment navigation
+     (clicks and #hash loads leave the page at the old offset), and the site
+     must jump to its sections reliably. */
+  html{scroll-padding-top:calc(var(--nav) + 18px)}
   body{
     margin:0; background:var(--bg); color:var(--fg);
     font-family:"MinecraftRus","Consolas",monospace;
     font-size:15px; line-height:1.7; letter-spacing:.02em;
-    -webkit-font-smoothing:none; overflow-x:hidden;
+    -webkit-font-smoothing:none;
   }
   body::before{
     content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
@@ -49,19 +52,25 @@
     background-size:32px 32px;
   }
   a{color:inherit; text-decoration:none}
-  img{max-width:100%; display:block}
+  img{max-width:100%; display:block; height:auto}
+  :focus-visible{outline:3px solid var(--pink-hi); outline-offset:3px}
   .wrap{max-width:1120px; margin:0 auto; padding:0 24px}
   .pxicon{width:16px; height:16px; flex:none; shape-rendering:crispEdges}
+  .skip{
+    position:absolute; left:12px; top:-60px; z-index:100;
+    padding:10px 14px; background:var(--pink); color:#1a0b11; font-weight:700;
+  }
+  .skip:focus{top:12px}
 
   header{
     position:fixed; top:0; left:0; right:0; z-index:50;
     background:var(--bg); border-bottom:2px solid transparent;
   }
   header.scrolled{border-bottom-color:var(--line); background:var(--bg-soft)}
-  .nav{display:flex; align-items:center; gap:22px; height:var(--nav)}
+  .nav{display:flex; align-items:center; gap:22px; min-height:var(--nav)}
   .brand{
     display:flex; align-items:center; gap:11px; font-weight:700; font-size:18px;
-    letter-spacing:.02em;
+    letter-spacing:.02em; min-width:0;
   }
   .brand img{
     width:38px; height:38px; image-rendering:pixelated;
@@ -70,6 +79,7 @@
   .nav-links{
     display:flex; gap:22px; margin-left:auto;
     font-size:12px; font-weight:600; color:var(--muted); text-transform:uppercase;
+    flex-wrap:wrap;
   }
   .nav-links a{padding:4px 0; border-bottom:2px solid transparent}
   .nav-links a:hover{color:var(--fg); border-bottom-color:var(--pink)}
@@ -192,11 +202,38 @@
   .feature p{margin:0; color:var(--muted); font-size:12.5px}
   .feature b{color:var(--fg); font-weight:600}
   .feature-shot{display:grid; grid-template-columns:1fr 1.05fr; gap:24px; align-items:center; margin-top:16px}
-  .feature-shot .txt{color:var(--muted); font-size:13.5px}
+  .feature-shot .txt{color:var(--muted); font-size:13.5px; min-width:0}
   .feature-shot .txt h3{color:var(--fg); font-size:18px; margin:0 0 8px}
   .feature-shot .txt ul{margin:12px 0 0; padding-left:18px}
   .feature-shot .txt li{margin:5px 0}
   .feature-shot img{border:3px solid var(--line); box-shadow:7px 7px 0 var(--shadow); width:100%}
+
+  .dev{display:grid; grid-template-columns:1.1fr .9fr; gap:24px; align-items:start}
+  .dev-list{margin:0; padding:0; list-style:none; display:grid; gap:10px}
+  .dev-list li{
+    padding:13px 15px; border:2px solid var(--line); background:var(--panel);
+    color:var(--muted); font-size:13px;
+  }
+  .dev-list li b{color:var(--fg); font-weight:700}
+  .dev-card{
+    padding:20px; border:3px solid var(--line); background:var(--panel-2);
+    box-shadow:7px 7px 0 var(--shadow);
+  }
+  .dev-card h3{margin:0 0 8px; font-size:16px}
+  .dev-card p{margin:0 0 12px; color:var(--muted); font-size:12.5px}
+  .dev-card p:last-child{margin-bottom:0}
+  .dev-card code{font-size:11px}
+  .mono-list{margin:10px 0 0; padding:0; list-style:none; font-size:12px; color:var(--dim)}
+  .mono-list li{padding:5px 0; border-top:1px dashed var(--line)}
+  .mono-list li:first-child{border-top:0}
+
+  .facts{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:8px}
+  .fact{padding:18px; background:var(--panel); border:2px solid var(--line); box-shadow:5px 5px 0 var(--shadow)}
+  .fact h3{margin:0 0 7px; font-size:14px}
+  .fact p{margin:0; color:var(--muted); font-size:12.5px}
+  .world{margin-top:16px; border:3px solid var(--line); box-shadow:8px 8px 0 var(--shadow); background:var(--panel)}
+  .world img{width:100%; aspect-ratio:1390/789; object-fit:cover}
+  .world figcaption{color:var(--dim); font-size:11.5px; padding:9px 12px; border-top:2px solid var(--line-soft)}
 
   .dl{
     display:flex; align-items:center; gap:22px; flex-wrap:wrap;
@@ -249,7 +286,7 @@
   details p{color:var(--muted); margin:0; padding:0 16px 16px; font-size:13px}
   details a{color:var(--pink-hi); border-bottom:2px solid var(--pink-deep)}
 
-  .berry-strip{display:flex; gap:14px; align-items:flex-end; justify-content:center; padding:64px 0 0}
+  .berry-strip{display:flex; gap:14px; align-items:flex-end; justify-content:center; padding:64px 0 0; flex-wrap:wrap}
   .berry-strip img{width:20px; height:20px; image-rendering:pixelated; opacity:.75}
   .berry-strip img:nth-child(2n){width:14px; height:14px; opacity:.5}
   .berry-strip img:nth-child(3n){width:26px; height:26px; opacity:.9}
@@ -267,15 +304,22 @@
     .hero-grid{grid-template-columns:1fr; gap:34px}
     .hero{padding-top:calc(var(--nav) + 38px)}
     .shot{max-width:720px}
-    .steps,.features{grid-template-columns:1fr 1fr}
-    .feature-shot{grid-template-columns:1fr}
+    .steps,.features,.facts{grid-template-columns:1fr 1fr}
+    .feature-shot,.dev{grid-template-columns:1fr}
+  }
+  @media (max-width:900px){
+    :root{--nav:118px}
+    .nav{height:auto; padding:10px 0; flex-wrap:wrap; row-gap:6px}
+    .nav-links{order:3; width:100%; margin-left:0; gap:14px; font-size:11px}
+    .nav .btn{margin-left:auto}
   }
   @media (max-width:720px){
-    .steps,.features,.rules{grid-template-columns:1fr}
-    .nav-links{display:none}
+    .steps,.features,.facts,.rules{grid-template-columns:1fr}
   }
   @media (max-width:680px){
+    :root{--nav:126px}
     .wrap{padding-left:18px; padding-right:18px}
+    .nav-links{gap:10px; row-gap:8px; font-size:10px}
     section.wrap{padding-top:58px; padding-left:18px; padding-right:18px}
     .hero-actions .btn{width:100%}
     .hero-actions .count{width:100%; justify-content:center}
@@ -284,20 +328,26 @@
     .dl-action .btn{flex:1}
     .foot nav{margin-left:0; width:100%}
   }
+  @media (prefers-reduced-motion:reduce){
+    .btn:hover,.btn:active{transform:none}
+  }
 </style>
 </head>
 <body>
 
+<a class="skip" href="#top">Перейти к содержимому</a>
+
 <header id="header">
   <div class="wrap nav">
-    <a class="brand" href="#top"><img src="berry.png" alt="">BerryTrip</a>
-    <nav class="nav-links">
+    <a class="brand" href="#top"><img src="berry.png" alt="" width="38" height="38">BerryTrip</a>
+    <nav class="nav-links" aria-label="Разделы страницы">
       <a href="#start">Как начать</a>
       <a href="#features">Возможности</a>
+      <a href="#instance">Экземпляр</a>
+      <a href="#devtools">Редактор сборки</a>
       <a href="#download">Скачать</a>
       <a href="#rules">Правила</a>
       <a href="#faq">Вопросы</a>
-      <a href="https://t.me/killberriesbot" target="_blank" rel="noopener">Telegram-бот</a>
     </nav>
     <a class="btn" href="#download">Скачать</a>
   </div>
@@ -307,7 +357,7 @@
   <div class="wrap hero">
     <div class="hero-grid">
       <div>
-        <p class="live" id="live"><span class="dot"></span><span id="live-text">Проверяю сервер…</span></p>
+        <p class="live" id="live"><span class="dot" aria-hidden="true"></span><span id="live-text" aria-live="polite">Проверяю сервер…</span></p>
         <h1>BerryTrip</h1>
         <p class="tagline">Лаунчер и сервер<br>Minecraft 1.21.1</p>
         <p class="lead">Один установщик вместо Prism, Java и ручной сборки. Скачай, запусти и нажми <b>«Играть»</b> — лаунчер сам скачает Java, моды и подключение к серверу.</p>
@@ -319,33 +369,33 @@
           <a class="btn btn-ghost btn-lg" href="#start">Как начать</a>
           <span class="count" data-downloads aria-live="polite" title="Скачивания лаунчера с GitHub Releases">…</span>
         </div>
-        <p class="note">Windows 10/11 x64 · <b id="hero-size">≈ 14 МБ</b> · <b id="hero-version">v0.9.23</b> · обновляется сам</p>
+        <p class="note">Windows 10/11 x64 · <b id="hero-size">≈ 14 МБ</b> · <b id="hero-version">v0.9.27</b> · обновляется сам</p>
       </div>
       <div class="shot">
-        <img src="img/launcher-home.png" alt="Главный экран BerryTrip Launcher с 3D-скином">
-        <span class="shot-tag">BERRYTRIP LAUNCHER 0.7</span>
+        <img src="img/launcher-home.png" alt="Главный экран BerryTrip Launcher с 3D-скином" width="1240" height="760">
+        <span class="shot-tag">BERRYTRIP LAUNCHER</span>
       </div>
     </div>
   </div>
 
-  <section id="start" class="wrap">
-    <h2>Три шага</h2>
+  <section id="start" class="wrap" aria-labelledby="start-title">
+    <h2 id="start-title">Три шага</h2>
     <p class="sub">Никаких «сначала поставь Prism». Лаунчер самостоятельный: внутри уже есть Prism-ядро, Qt и загрузчик Java.</p>
     <ol class="steps">
       <li class="step">
-        <div class="n">1</div>
+        <div class="n" aria-hidden="true">1</div>
         <h3>Скачай установщик</h3>
         <p>Один <code>BerryTrip-Setup.exe</code> для Windows. Установка в <code>%LOCALAPPDATA%</code>, права администратора не нужны.</p>
         <a href="#download">К скачиванию →</a>
       </li>
       <li class="step">
-        <div class="n">2</div>
+        <div class="n" aria-hidden="true">2</div>
         <h3>Запусти и нажми «Играть»</h3>
         <p>Лаунчер сам скачает Java, сборку, моды и ресурсы. Первый запуск занимает пару минут, дальше — только обновления.</p>
         <a href="#faq">Нужен ли Prism? →</a>
       </li>
       <li class="step">
-        <div class="n">3</div>
+        <div class="n" aria-hidden="true">3</div>
         <h3>Войди через Telegram</h3>
         <p>Вкладка «Аккаунт» → ник → «Войти» → Start в <a href="https://t.me/killberriesbot" target="_blank" rel="noopener">@killberriesbot</a>. Вайтлист и вход произойдут сами.</p>
         <a href="https://t.me/killberriesbot" target="_blank" rel="noopener">Открыть бота →</a>
@@ -354,37 +404,37 @@
     <div class="callout"><b>Prism больше не нужен.</b> BerryTrip Launcher — отдельный форк Prism Launcher: весь Prism уже внутри <code>berrytrip.exe</code>. Старый BerryUp, который искал установленный Prism, можно удалить.</div>
   </section>
 
-  <section id="features" class="wrap">
-    <h2>Что уже внутри</h2>
+  <section id="features" class="wrap" aria-labelledby="features-title">
+    <h2 id="features-title">Что уже внутри</h2>
     <p class="sub">Не просто запуск игры, а весь путь от чистой Windows до сервера BerryTrip.</p>
     <div class="features">
       <div class="feature">
-        <div class="ico"></div>
+        <div class="ico" aria-hidden="true"></div>
         <h3>3D-скин на главной</h3>
         <p>Модель Quick Skin с плащом, слоями и живым вращением мышью. Скин и плащ ставятся в библиотеку мода прямо из лаунчера.</p>
       </div>
       <div class="feature">
-        <div class="ico"></div>
+        <div class="ico" aria-hidden="true"></div>
         <h3>Вход через Telegram</h3>
         <p>Одна кнопка, никакого Microsoft-аккаунта и кодов. Бот привязывает ник к Telegram и сразу добавляет его в вайтлист.</p>
       </div>
       <div class="feature">
-        <div class="ico"></div>
+        <div class="ico" aria-hidden="true"></div>
         <h3>Сборка по SHA-256</h3>
         <p>Каждый файл сверяется с манифестом. Скачиваются только изменения, повреждённые и лишние файлы не остаются.</p>
       </div>
       <div class="feature">
-        <div class="ico"></div>
+        <div class="ico" aria-hidden="true"></div>
         <h3>Автообновление</h3>
         <p>Лаунчер сам проверяет GitHub при запуске, скачивает установщик, проверяет SHA-256 и перезапускается уже на новой версии.</p>
       </div>
       <div class="feature">
-        <div class="ico"></div>
+        <div class="ico" aria-hidden="true"></div>
         <h3>Настройки и диагностика</h3>
         <p>Память, Java, моды, ресурспаки и шейдеры — в одном окне. Диагностика показывает Java, моды, память и свободное место.</p>
       </div>
       <div class="feature">
-        <div class="ico"></div>
+        <div class="ico" aria-hidden="true"></div>
         <h3>Сервер и статус</h3>
         <p>Ping, онлайн, MOTD и быстрый вход на <b>135.181.126.167:25737</b>. Сервер и сборка обновляются отдельно от лаунчера.</p>
       </div>
@@ -400,16 +450,66 @@
           <li>обновление лаунчера и сборки</li>
         </ul>
       </div>
-      <img src="img/launcher-settings.png" alt="Настройки BerryTrip Launcher">
+      <img src="img/launcher-settings.png" alt="Настройки BerryTrip Launcher" width="1240" height="760" loading="lazy">
     </div>
   </section>
 
-  <section id="download" class="wrap">
-    <h2>Скачать</h2>
+  <section id="devtools" class="wrap" aria-labelledby="devtools-title">
+    <h2 id="devtools-title">Редактор сборки</h2>
+    <p class="sub">Всё, что связано с выпуском сборки, живёт в отдельном модуле разработчика <b>berry-devtools</b>. В лаунчере его нет: игроку он не нужен.</p>
+    <div class="dev">
+      <ul class="dev-list">
+        <li><b>Файлы пака.</b> Категории — моды, ресурспаки, шейдеры, конфиги, эмоции, клиентские файлы — с поиском и галочками. Отметки запоминаются в <code>.publish-state.json</code>.</li>
+        <li><b>Предпросмотр.</b> До публикации видно, что добавится, обновится, удалится или останется без изменений.</li>
+        <li><b>Публикация.</b> Собирает <code>instance.zip</code> и <code>configs.zip</code>, обновляет пак через <code>packwiz refresh</code>, заливает jar на сервер и делает коммит с push.</li>
+        <li><b>Клиентские моды.</b> <code>berry-clients.json</code>: что лаунчер предлагает игроку и какие настройки навязывает; сохранение поднимает <code>revision</code>.</li>
+        <li><b>Бекапы.</b> Снимок инстанса перед публикацией и вручную; восстановление сначала снимает текущее состояние.</li>
+        <li><b>Консоль packwiz и SFTP.</b> Команды в папке пака и параметры заливки на сервер — там же.</li>
+      </ul>
+      <aside class="dev-card" aria-label="Как устроен модуль">
+        <h3>Отдельная программа, а не страница лаунчера</h3>
+        <p>Модуль ставится рядом с лаунчером и содержит своё окно редактора. Лаунчер умеет только найти папку с <code>push.ps1</code>, показать карточку «Сборка» в настройках и запустить <code>berry-devtools-qt.exe</code>.</p>
+        <p>Без модуля карточки «Сборка» нет ни у одного игрока, и никакой публикации в лаунчере не осталось.</p>
+        <ul class="mono-list">
+          <li><code>%APPDATA%\BerryTrip\devtools</code> — папка модуля</li>
+          <li><code>install.ps1</code> — установка копией или <code>-Link</code></li>
+          <li><code>.env</code> — пути пака, инстанса и SFTP</li>
+          <li><code>backups/</code> — снимки инстанса</li>
+        </ul>
+      </aside>
+    </div>
+    <div class="callout"><b>Публичного архива модуля нет.</b> Он ставится из рабочей папки проекта и у игроков не появляется: скачивание с сайта всегда только лаунчер. Если тебе нужен редактор сборки — это к автору сборки, а не к установщику.</div>
+  </section>
+
+  <section id="instance" class="wrap" aria-labelledby="instance-title">
+    <h2 id="instance-title">Экземпляр</h2>
+    <p class="sub">Лаунчер создаёт один инстанс <code>BerryTrip</code> и сам поддерживает его в актуальном состоянии.</p>
+    <div class="facts">
+      <div class="fact">
+        <h3>Где лежит</h3>
+        <p><code>%APPDATA%\PrismLauncher\instances\BerryTrip</code>. Миры — в <code>minecraft\saves</code>, настройки — в <code>minecraft\options.txt</code> и <code>config</code>.</p>
+      </div>
+      <div class="fact">
+        <h3>Что обновляется</h3>
+        <p>Моды, конфиги, ресурспаки и шейдеры приходят из пака по SHA-256. Сохранения и личные настройки обновление не трогает.</p>
+      </div>
+      <div class="fact">
+        <h3>Java</h3>
+        <p>Подходящая JRE скачивается автоматически. Свою можно указать в «Настройках» → «Java».</p>
+      </div>
+    </div>
+    <figure class="world">
+      <img src="img/hero.jpg" alt="Пейзаж сервера BerryTrip: цветущая сакура, водопады и парящие острова на закате" width="1390" height="789" loading="lazy">
+      <figcaption>Мир BerryTrip: сборка 1.21.1 с шейдерами и своими ресурспаками.</figcaption>
+    </figure>
+  </section>
+
+  <section id="download" class="wrap" aria-labelledby="download-title">
+    <h2 id="download-title">Скачать</h2>
     <p class="sub">Одна актуальная версия. Ссылки и SHA-256 подтягиваются из последнего GitHub-релиза.</p>
     <div class="dl">
       <div class="txt">
-        <h3>BerryTrip Launcher <span id="dl-version">0.9.23</span></h3>
+        <h3>BerryTrip Launcher <span id="dl-version">0.9.27</span></h3>
         <div class="meta">Windows 10/11 x64 · установщик · <span id="dl-size">≈ 14 МБ</span> · без прав администратора</div>
         <span class="hash">SHA-256: <code id="dl-hash">уточняется…</code></span>
       </div>
@@ -423,16 +523,16 @@
     </div>
     <div class="packline">
       Портативная версия: <a id="dl-zip" href="https://github.com/evilvalue/prism-berry/releases/latest">BerryTrip-win64.zip</a>
-      <span>·</span>
+      <span aria-hidden="true">·</span>
       <a href="https://github.com/evilvalue/prism-berry/releases" target="_blank" rel="noopener">все релизы</a>
-      <span>·</span>
+      <span aria-hidden="true">·</span>
       <a href="https://github.com/evilvalue/prism-berry/blob/berry/SIGNING.md" target="_blank" rel="noopener">как проверить подпись</a>
     </div>
     <p class="small">Установщик подписан сертификатом BerryTrip. Если Windows покажет SmartScreen, нажми «Подробнее» → «Выполнить в любом случае»; SHA-256 выше можно сверить с GitHub.</p>
   </section>
 
-  <section id="rules" class="wrap">
-    <h2>Правила</h2>
+  <section id="rules" class="wrap" aria-labelledby="rules-title">
+    <h2 id="rules-title">Правила</h2>
     <p class="sub">Коротко: играй честно и не мешай другим.</p>
     <ul class="rules">
       <li>Без читов, автокликера и X-ray. Моды из сборки — можно.</li>
@@ -444,9 +544,9 @@
     </ul>
   </section>
 
-  <section id="faq" class="wrap">
+  <section id="faq" class="wrap" aria-labelledby="faq-title">
     <div class="faq">
-      <h2>Вопросы</h2>
+      <h2 id="faq-title">Вопросы</h2>
       <p class="sub">Коротко о том, что обычно спрашивают перед первым запуском.</p>
 
       <details>
@@ -456,6 +556,10 @@
       <details>
         <summary>Нужно ли ставить Java?</summary>
         <p>Обычно нет. В лаунчере включён автоматический загрузчик Java: если подходящей JRE нет, он скачает её сам. Если Java уже стоит или ты хочешь указать свою, путь можно задать в «Настройках» → «Java».</p>
+      </details>
+      <details>
+        <summary>Где редактор сборки и публикация?</summary>
+        <p>В модуле <b>berry-devtools</b>, отдельной программе автора сборки. Она ставится рядом с лаунчером и не входит в установщик игрока: без неё в настройках лаунчера нет даже карточки «Сборка». Публикация, бекапы, консоль packwiz и заливка на сервер — только там. Игроку для игры ничего из этого не нужно.</p>
       </details>
       <details>
         <summary>SmartScreen или антивирус ругается на установщик</summary>
@@ -493,17 +597,17 @@
   </section>
 
   <div class="berry-strip" aria-hidden="true">
-    <img src="berry.png" alt=""><img src="berry.png" alt=""><img src="berry.png" alt="">
-    <img src="berry.png" alt=""><img src="berry.png" alt=""><img src="berry.png" alt="">
-    <img src="berry.png" alt="">
+    <img src="berry.png" alt="" width="16" height="16"><img src="berry.png" alt="" width="16" height="16"><img src="berry.png" alt="" width="16" height="16">
+    <img src="berry.png" alt="" width="16" height="16"><img src="berry.png" alt="" width="16" height="16"><img src="berry.png" alt="" width="16" height="16">
+    <img src="berry.png" alt="" width="16" height="16">
   </div>
 </main>
 
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="foot-brand" href="#top"><img src="berry.png" alt="">BerryTrip</a>
-      <nav>
+      <a class="foot-brand" href="#top"><img src="berry.png" alt="" width="28" height="28">BerryTrip</a>
+      <nav aria-label="Ссылки">
         <a href="https://t.me/killberriesbot" target="_blank" rel="noopener">Telegram-бот</a>
         <a href="https://github.com/evilvalue/prism-berry" target="_blank" rel="noopener">Лаунчер на GitHub</a>
         <a href="https://github.com/evilvalue/berry" target="_blank" rel="noopener">Сборка на GitHub</a>
@@ -518,18 +622,18 @@
   (function(){
     var live = document.getElementById('live');
     var liveText = document.getElementById('live-text');
-    function show(html, online){
-      liveText.innerHTML = html;
+    function show(text, online){
+      liveText.textContent = text;
       live.classList.toggle('on', !!online);
     }
     function render(d){
       var p = d.players || {};
-      var n = p.online || 0, m = p.max || 0;
-      show('<b>' + n + '</b>' + (m ? ' / ' + m : '') + ' игроков в сети', true);
+      var n = Number(p.online || 0), m = Number(p.max || 0);
+      show(m ? n + ' / ' + m + ' игроков в сети' : n + ' игроков в сети', true);
     }
     function fallback(){
       fetch('https://api.mcstatus.io/v2/status/java/135.181.126.167:25737', {cache:'no-store'})
-        .then(function(r){ return r.json(); })
+        .then(function(r){ return r.ok ? r.json() : Promise.reject(); })
         .then(function(d){
           if (d && d.online === true) return render(d);
           show('Сервер выключен', false);
@@ -538,7 +642,7 @@
     }
     function poll(){
       fetch('https://api.mcsrvstat.us/3/135.181.126.167:25737', {cache:'no-store'})
-        .then(function(r){ return r.json(); })
+        .then(function(r){ return r.ok ? r.json() : Promise.reject(); })
         .then(function(d){
           if (d && d.online === true) return render(d);
           fallback();
@@ -565,7 +669,7 @@
         var assets = release.assets || [];
         var setup = assets.filter(function(a){ return /^BerryTrip-Setup-.*\.exe$/i.test(a.name || ''); })[0];
         var zip = assets.filter(function(a){ return (a.name || '') === 'BerryTrip-win64.zip'; })[0];
-        var version = (release.tag_name || '').replace(/^v/i, '') || '0.9.23';
+        var version = (release.tag_name || '').replace(/^v/i, '') || '0.9.27';
 
         set('dl-version', version);
         set('hero-version', 'v' + version);
@@ -576,8 +680,10 @@
           var digest = (setup.digest || '').replace(/^sha256:/i, '');
           set('dl-hash', digest || 'см. страницу релиза');
         }
-        if (zip)
-          document.getElementById('dl-zip').href = zip.browser_download_url;
+        if (zip) {
+          var zipLink = document.getElementById('dl-zip');
+          if (zipLink) zipLink.href = zip.browser_download_url;
+        }
       })
       .catch(function(){
         each('#dl-setup, #hero-download', function(a){ a.href = api; });
@@ -622,12 +728,40 @@
         } catch (ignored) {}
       });
   })();
-
+</script>
+<script>
+  // Own script block: the header must still initialise if the status or
+  // release requests above ever throw synchronously.
   (function(){
     var header = document.getElementById('header');
+    var nav = header.querySelector('.nav');
+    var root = document.documentElement;
+    // The header is fixed, and its links wrap to two or three rows on narrow
+    // screens. Measure it instead of trusting a hard-coded height, so the page
+    // below never slides under the bar and #anchors stop at the right offset.
+    function fitHeader(){
+      var min = window.matchMedia('(max-width:900px)').matches ? 118 : 76;
+      nav.style.minHeight = '0px';
+      var content = header.getBoundingClientRect().height;
+      nav.style.minHeight = '';
+      root.style.setProperty('--nav', Math.ceil(Math.max(content, min)) + 'px');
+    }
     function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 8); }
     onScroll();
     window.addEventListener('scroll', onScroll, {passive:true});
+    // Resize events can arrive before the new media-query layout is ready, so
+    // measure on the next frame instead of reading a stale height.
+    var pendingFit = false;
+    function scheduleFit(){
+      if (pendingFit) return;
+      pendingFit = true;
+      requestAnimationFrame(function(){ pendingFit = false; fitHeader(); });
+    }
+    window.addEventListener('resize', scheduleFit, {passive:true});
+    var narrow = window.matchMedia('(max-width:900px)');
+    if (narrow.addEventListener) narrow.addEventListener('change', scheduleFit);
+    fitHeader();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHeader);
   })();
 </script>
 </body>
