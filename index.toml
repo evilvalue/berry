@@ -717,14 +717,6 @@ file = "config/streamsreflowing.properties"
 hash = "5c24d6f9de2fe392cc43942bc5d43c7a78bbff54319a74f758d9b1bb64c8f9c1"
 
 [[files]]
-file = "config/streamsreflowing/bank_features/.guide_version"
-hash = "7f6c7f7d318e4df46c87ad2651ca22658a2fc90ddfd66150b8e642d82db205d8"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/.withdrew_2_13_2"
-hash = "47b8a74a89873686ce4c3400289a2fe8cfc7ff7f1f7f25ef4fb781f101aaf9a2"
-
-[[files]]
 file = "config/streamsreflowing/bank_features/GUIDE.md"
 hash = "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007"
 
@@ -755,10 +747,6 @@ hash = "bc4f2c2e2894ea2b38d5a3abbf6664a07d87a318adebbc59ddbe6d6e53d3fe38"
 [[files]]
 file = "config/streamsreflowing/bank_features/examples/riverside_stumps.json"
 hash = "3fefd4ede5d87fe46e74c19e642fb8ffc90dffee1b8ee255f1ae823a6bcb7178"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/.guide_version"
-hash = "7f6c7f7d318e4df46c87ad2651ca22658a2fc90ddfd66150b8e642d82db205d8"
 
 [[files]]
 file = "config/streamsreflowing/bank_styles/GUIDE.md"
