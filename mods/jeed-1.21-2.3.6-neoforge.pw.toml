@@ -1,6 +1,6 @@
 name = "Just Enough Effect Descriptions (JEED)"
 filename = "jeed-1.21-2.3.6-neoforge.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/EO27GKs1/versions/v3C29Jz9/jeed-1.21-2.3.6-neoforge.jar"

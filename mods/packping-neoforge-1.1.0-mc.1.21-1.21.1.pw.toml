@@ -1,6 +1,6 @@
 name = "PackPing"
 filename = "packping-neoforge-1.1.0-mc.1.21-1.21.1.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/ZHYSEYHD/versions/Ew99xuEp/packping-neoforge-1.1.0-mc.1.21-1.21.1.jar"

@@ -1,6 +1,6 @@
 name = "Shoulder Surfing Reloaded"
 filename = "ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/kepjj2sy/versions/ESA9aXtk/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar"
