@@ -437,6 +437,14 @@ file = "config/jei/world/server/Сервер Minecraft (135_181_126_167 25737)/l
 hash = "ba9c827f53582b26b6457badb18d6de286b511e709043c80e1b3e3b336bccbb4"
 
 [[files]]
+file = "config/jmsharedmaps-common.toml"
+hash = "c17c7b76c92d2ac5862c434c1627f132df8a6386d14398aa6e3c2d168e2e4c4d"
+
+[[files]]
+file = "config/jmsharedmaps-server.toml"
+hash = "3992ef33b84848b66ebb4d5c1b641ffa755a6d20b8d8791f0eef924f009a4f6e"
+
+[[files]]
 file = "config/journeymap-server.toml"
 hash = "914e767b44a8e0504767fa60bd1e3779259f6363afb299ed4282b9001f7db61b"
 
@@ -8387,7 +8395,7 @@ metafile = true
 
 [[files]]
 file = "mods/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.pw.toml"
-hash = "f8d08bc8e4586caada4f3c2fa72a8bb740240059f95653fd41dc1f5a0ac8ff5d"
+hash = "9dd80250a1bf6e1c91cc3a88d57e2b80d9611141b8f429e8e740905a98c8bb64"
 metafile = true
 
 [[files]]
@@ -8899,12 +8907,12 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap-neoforge-1.21.1-6.0.10.pw.toml"
-hash = "a10e34148c915899d0cfa6829c00aa37e348a17138d59bbb6f1180b7e47234ad"
+hash = "168c767567176b497c0a4d855e3bd14f0884f8d9a74de8080492be3d0d056603"
 metafile = true
 
 [[files]]
 file = "mods/journeymap-shared-maps.pw.toml"
-hash = "1e2173de49e09be053a53ae35b8700aaff65df63cfe49bb863c90e91088e2630"
+hash = "fb4bd754775cecd9c85eba9627558677e1b59271fc268953d58dcaf2562df744"
 metafile = true
 
 [[files]]
@@ -9317,7 +9325,7 @@ metafile = true
 
 [[files]]
 file = "mods/torohealth-continued-neoforge-1.21.1-1.4.0-beta.pw.toml"
-hash = "4050555b88f693a754e7a9a23dbdde4ac88b14e1e24092eeff8a3ceb8954bfa0"
+hash = "8db1f05ea24321491385fd5ef7a216fa9926ef0cbff6c98aaf980c3dabcfa222"
 metafile = true
 
 [[files]]

@@ -1,6 +1,6 @@
 name = "JourneyMap Shared Maps"
 filename = "jmsharedmaps-1.8-1.21.1-neoforge.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/xHyp5AYg/versions/O117et6X/jmsharedmaps-1.8-1.21.1-neoforge.jar"
