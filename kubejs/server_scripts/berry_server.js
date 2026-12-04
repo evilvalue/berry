@@ -1,14 +1,18 @@
-// BerryTrip: чистый чат без чужого вывода команд.
+// BerryTrip: подтверждения команд видит только тот, кто их ввёл.
 //
-// sendCommandFeedback=false убирает из чата подтверждения команд (/tp,
-// /gamemode, /give ...) — ванильный сервер иначе рассылает их всем операторам.
-// Команды продолжают работать; автор команды тоже не видит подтверждения,
-// но результат виден по самой игре. Команды из командных блоков скрываются
-// отдельно (commandBlockOutput), а запись в лог сервера остаётся.
+// В ванили /tp, /gamemode, /give, /locate ... шлют результат и автору, и всем
+// игрокам (это делает gamerule logAdminCommands=true, по умолчанию).
+// sendCommandFeedback управляет ТОЛЬКО сообщением автору, поэтому его выключение
+// прятало подтверждение у автора, а чужим игрокам всё равно рассылало.
+// Правильная пара: sendCommandFeedback=true (автор видит свой результат)
+// + logAdminCommands=false (остальным не рассылается).
+// Побочный эффект: админ-команды больше не пишутся в лог сервера.
+// Вывод командных блоков скрыт отдельно — commandBlockOutput.
 ServerEvents.loaded(event => {
   const server = event.server
 
-  server.runCommandSilent('gamerule sendCommandFeedback false')
+  server.runCommandSilent('gamerule sendCommandFeedback true')
+  server.runCommandSilent('gamerule logAdminCommands false')
   server.runCommandSilent('gamerule commandBlockOutput false')
 })
 

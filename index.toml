@@ -8494,7 +8494,7 @@ hash = "b60b9a438bd39f8748c3d9a73b5b6618795d0395fd5a23a474b3dcf9214f5588"
 
 [[files]]
 file = "kubejs/server_scripts/berry_server.js"
-hash = "3885b845a6dca995c8c42c021e3ddf4a0130a62992b2e7ce09d7db4ad76935e0"
+hash = "6c840054d7faa6ff5ff2e92da6643900f8a265ce64cbd5b27ee16ef2340ff7b1"
 
 [[files]]
 file = "mods/BadOptimizations-2.4.1-1.21.1.pw.toml"
