@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "berry-clients.json"
-hash = "3eb183228d96dd05bc6f2e65a2ab4da5f286b7bc83b27995fb0533fbcfa98079"
+hash = "04a45d5f24e3a4e92ca64dd82dccf8532510804834f25bec32278cf9a6306ba5"
 
 [[files]]
 file = "berry-retired.txt"

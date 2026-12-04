@@ -64,1032 +64,1032 @@
     {
       "key": "key_accessories.key.open_accessories_screen",
       "value": "key.keyboard.h",
-      "force": true
+      "force": false
     },
     {
       "key": "key_cos.key.opencosarmorinventory",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_create.keyinfo.alt_modifier",
       "value": "key.keyboard.left.alt",
-      "force": true
+      "force": false
     },
     {
       "key": "key_create.keyinfo.ctrl_modifier",
       "value": "key.keyboard.left.control",
-      "force": true
+      "force": false
     },
     {
       "key": "key_create.keyinfo.rotate_menu",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_create.keyinfo.shift_modifier",
       "value": "key.keyboard.left.shift",
-      "force": true
+      "force": false
     },
     {
       "key": "key_create.keyinfo.toolbelt",
       "value": "key.keyboard.left.alt",
-      "force": true
+      "force": false
     },
     {
       "key": "key_create.keyinfo.toolmenu",
       "value": "key.keyboard.left.alt",
-      "force": true
+      "force": false
     },
     {
       "key": "key_dndesires.keyinfo.drill_active",
       "value": "key.keyboard.left.alt",
-      "force": true
+      "force": false
     },
     {
       "key": "key_dndesires.keyinfo.saw_active",
       "value": "key.keyboard.left.alt",
-      "force": true
+      "force": false
     },
     {
       "key": "key_framedblocks.key.update_cull",
       "value": "key.keyboard.f9",
-      "force": true
+      "force": false
     },
     {
       "key": "key_framedblocks.key.wipe_cache",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_iris.keybind.reload",
       "value": "key.keyboard.r",
-      "force": true
+      "force": false
     },
     {
       "key": "key_iris.keybind.shaderPackSelection",
       "value": "key.keyboard.o",
-      "force": true
+      "force": false
     },
     {
       "key": "key_iris.keybind.toggleShaders",
       "value": "key.keyboard.k",
-      "force": true
+      "force": false
     },
     {
       "key": "key_iris.keybind.wireframe",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.advancements",
       "value": "key.keyboard.l",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.attack",
       "value": "key.mouse.left",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.back",
       "value": "key.keyboard.s",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.bits_n_tracks.next_mode",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.bits_n_tracks.previous_mode",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.bits_n_tracks.step_down",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.bits_n_tracks.step_up",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.botania_corporea_request",
       "value": "key.keyboard.c",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.camping.open",
       "value": "key.keyboard.b",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.carry.desc",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.chat",
       "value": "key.keyboard.t",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.command",
       "value": "key.keyboard.slash",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.create_thaumaturgy.aura_view_hovered",
       "value": "key.keyboard.left.alt",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.create_thaumaturgy.aura_view_mark",
       "value": "key.keyboard.i",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.create_thaumaturgy.aura_view_mode",
       "value": "key.keyboard.u",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.createbigcannons.fire_controlled_cannon",
       "value": "key.mouse.left",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.createbigcannons.pitch_mode",
       "value": "key.keyboard.c",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.curios.open.desc",
       "value": "key.keyboard.g",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.deeperdarker.boost",
       "value": "key.keyboard.b",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.deeperdarker.transmit",
       "value": "key.keyboard.v",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.disable_voice_chat",
       "value": "key.keyboard.n",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.drop",
       "value": "key.keyboard.q",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.dynamic_fps.toggle_disabled",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.dynamic_fps.toggle_forced",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.emotecraft.fastchoose",
       "value": "key.keyboard.b",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.emotecraft.stop",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.entityculling.toggle",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.extrabotany.legacy_skill",
       "value": "key.keyboard.r",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.forward",
       "value": "key.keyboard.w",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.fullscreen",
       "value": "key.keyboard.f11",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hide_icons",
       "value": "key.keyboard.h",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.1",
       "value": "key.keyboard.1",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.2",
       "value": "key.keyboard.2",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.3",
       "value": "key.keyboard.3",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.4",
       "value": "key.keyboard.4",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.5",
       "value": "key.keyboard.5",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.6",
       "value": "key.keyboard.6",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.7",
       "value": "key.keyboard.7",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.8",
       "value": "key.keyboard.8",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.hotbar.9",
       "value": "key.keyboard.9",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.inventory",
       "value": "key.keyboard.e",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.invtweaks_sort_either.desc",
       "value": "key.mouse.middle",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.invtweaks_sort_inventory.desc",
       "value": "key.keyboard.grave.accent",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.invtweaks_sort_player.desc",
       "value": "key.keyboard.backslash",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jade.config",
       "value": "key.keyboard.keypad.0",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jade.narrate",
       "value": "key.keyboard.keypad.5",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jade.show_details",
       "value": "key.keyboard.left.shift",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jade.show_overlay",
       "value": "key.keyboard.keypad.1",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jade.show_recipes",
       "value": "key.keyboard.keypad.3",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jade.show_uses",
       "value": "key.keyboard.keypad.4",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jade.toggle_liquid",
       "value": "key.keyboard.keypad.2",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.bookmark",
       "value": "key.keyboard.a",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.cheatItemStack",
       "value": "key.mouse.left:SHIFT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.cheatItemStack2",
       "value": "key.mouse.middle",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.cheatItemStackToInventory",
       "value": "key.mouse.left:ALT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.cheatOneItem",
       "value": "key.mouse.left",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.cheatOneItem2",
       "value": "key.mouse.right",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.cheatOneItemToInventory",
       "value": "key.mouse.right:ALT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.clearSearchBar",
       "value": "key.mouse.right",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.closeRecipeGui",
       "value": "key.keyboard.escape",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.copy.recipe.id",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.focusSearch",
       "value": "key.keyboard.f:CONTROL",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.maxTransferRecipeBookmark",
       "value": "key.mouse.left:CONTROL",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.maxTransferRecipeGui",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.nextCategory",
       "value": "key.keyboard.page.down:SHIFT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.nextPage",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.nextRecipePage",
       "value": "key.keyboard.page.down",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.nextSearch",
       "value": "key.keyboard.down:ALT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.pauseRecipeCycling",
       "value": "key.keyboard.left.shift",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.previousCategory",
       "value": "key.keyboard.page.up:SHIFT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.previousPage",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.previousRecipePage",
       "value": "key.keyboard.page.up",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.previousSearch",
       "value": "key.keyboard.up:ALT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.quickMove",
       "value": "key.mouse.left:SHIFT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.recipeBack",
       "value": "key.keyboard.backspace",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.recipeForward",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.shareToChat",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.showRecipe",
       "value": "key.keyboard.r",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.showRecipe2",
       "value": "key.mouse.left",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.showUses",
       "value": "key.keyboard.u",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.showUses2",
       "value": "key.mouse.right",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.toggleBookmarkOverlay",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.toggleCheatMode",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.toggleCheatModeConfigButton",
       "value": "key.mouse.left:CONTROL",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.toggleEditMode",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.toggleHideIngredient",
       "value": "key.mouse.left:CONTROL",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.toggleHideIngredientsWhenNotSearching",
       "value": "key.mouse.right:CONTROL",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.toggleOverlay",
       "value": "key.keyboard.o:CONTROL",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.toggleWildcardHideIngredient",
       "value": "key.mouse.right:CONTROL",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.transferRecipeBookmark",
       "value": "key.mouse.left:SHIFT",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jei.transferRecipeGui",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.create_waypoint",
       "value": "key.keyboard.b",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen.disable_buttons",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen.east",
       "value": "key.keyboard.right",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen.north",
       "value": "key.keyboard.up",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen.south",
       "value": "key.keyboard.down",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen.west",
       "value": "key.keyboard.left",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen_chat_position",
       "value": "key.keyboard.c",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen_create_waypoint",
       "value": "key.keyboard.b",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen_follow_player",
       "value": "key.keyboard.f",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen_options",
       "value": "key.keyboard.o",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.fullscreen_waypoints",
       "value": "key.keyboard.n",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.hold_entity_names",
       "value": "key.keyboard.tab",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.map_toggle_alt",
       "value": "key.keyboard.j",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.minimap_preset",
       "value": "key.keyboard.backslash",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.minimap_toggle_alt",
       "value": "key.keyboard.j:CONTROL",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.minimap_type",
       "value": "key.keyboard.left.bracket",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.toggle_entity_names",
       "value": "key.keyboard.g",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.toggle_render_waypoints",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.toggle_render_waypoints_map",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.toggle_render_waypoints_world",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.toggle_waypoints",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.zoom_in",
       "value": "key.keyboard.equal",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.journeymap.zoom_out",
       "value": "key.keyboard.minus",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.jump",
       "value": "key.keyboard.space",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.left",
       "value": "key.keyboard.a",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.libtooltips.expand",
       "value": "key.keyboard.left.shift",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.loadToolbarActivator",
       "value": "key.keyboard.x",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.malstone.r",
       "value": "key.keyboard.r",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.manaweave_and_runes.toggle_spell",
       "value": "key.keyboard.u",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.modernfix.config",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.mute_microphone",
       "value": "key.keyboard.m",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.pickItem",
       "value": "key.mouse.middle",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.playerlist",
       "value": "key.keyboard.tab",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.ponder.ponder",
       "value": "key.keyboard.w",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.pop_up_emotes.piemenu",
       "value": "key.keyboard.y",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.push_to_talk",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.quickskin.favourites_fan",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.quickskin.open_menu",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.right",
       "value": "key.keyboard.d",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.saveToolbarActivator",
       "value": "key.keyboard.c",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.screenshot",
       "value": "key.keyboard.f2",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.adjust_camera_down",
       "value": "key.keyboard.page.down",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.adjust_camera_in",
       "value": "key.keyboard.up",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.adjust_camera_left",
       "value": "key.keyboard.left",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.adjust_camera_out",
       "value": "key.keyboard.down",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.adjust_camera_right",
       "value": "key.keyboard.right",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.adjust_camera_up",
       "value": "key.keyboard.page.up",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.enter_first_person",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.enter_shoulder_surfing",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.enter_third_person_back",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.enter_third_person_front",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.free_look",
       "value": "key.keyboard.left.alt",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.swap_shoulder",
       "value": "key.keyboard.u",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.toggle_camera_coupling",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.toggle_first_person",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.toggle_third_person_back",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.toggle_third_person_front",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.toggle_x_offset_presets",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.toggle_y_offset_presets",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.shouldersurfing.toggle_z_offset_presets",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.smoothCamera",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.sneak",
       "value": "key.keyboard.left.shift",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.socialInteractions",
       "value": "key.keyboard.p",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spectatorOutlines",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spice_of_life_berry.candy_ability",
       "value": "key.keyboard.x",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spice_of_life_berry.climb",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spice_of_life_berry.dream",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spice_of_life_berry.ender",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spice_of_life_berry.head",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spice_of_life_berry.open_editor",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spice_of_life_berry.parry",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.spice_of_life_berry.slingshot",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.sprint",
       "value": "key.keyboard.left.control",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.starcatcher.expand_tournament",
       "value": "key.keyboard.tab",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.starcatcher.minigame_hit",
       "value": "key.keyboard.space",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.starcatcher.open_guide",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.swapOffhand",
       "value": "key.keyboard.f",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.thaumaturge.change_focus",
       "value": "key.keyboard.f",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.thaumaturge.misc_toggle",
       "value": "key.keyboard.g",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.thaumaturge.thaumonomicon",
       "value": "key.keyboard.n",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.thaumaturge.toggle_hover",
       "value": "key.keyboard.h",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.thaumaturge_research_helper.auto_research",
       "value": "key.keyboard.r",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.togglePerspective",
       "value": "key.keyboard.f5",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.touhou_little_maid.dismount.desc",
       "value": "key.keyboard.c",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.touhou_little_maid.stt_chat.desc",
       "value": "key.keyboard.x",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.use",
       "value": "key.mouse.right",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.voice_chat",
       "value": "key.keyboard.v",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.voice_chat_adjust_volumes",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.voice_chat_group",
       "value": "key.keyboard.g",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.voice_chat_settings",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.voice_chat_toggle_recording",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_key.whisper",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_lambdynlights.key.toggle_fps_dynamic_lighting",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_placebo.toggleTrails",
       "value": "key.keyboard.keypad.9",
-      "force": true
+      "force": false
     },
     {
       "key": "key_placebo.toggleWings",
       "value": "key.keyboard.keypad.8",
-      "force": true
+      "force": false
     },
     {
       "key": "key_simulated.keyinfo.rotate_mode",
       "value": "key.keyboard.tab",
-      "force": true
+      "force": false
     },
     {
       "key": "key_simulated.keyinfo.scroll_down",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_simulated.keyinfo.scroll_up",
       "value": "key.keyboard.unknown",
-      "force": true
+      "force": false
     },
     {
       "key": "key_ttinkerer.ttmisc.toggleArmor",
       "value": "key.keyboard.u",
-      "force": true
+      "force": false
     }
   ]
 }
