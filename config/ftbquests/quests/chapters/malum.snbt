@@ -1,0 +1,156 @@
+{
+	filename: "malum"
+	icon: { id: "malum:encyclopedia_arcana" }
+	id: "86DAF91596D67762"
+	quests: [
+		{
+			id: "B4BFB55C14067019"
+			rewards: [{ id: "B7B14A6B2CBECAAF", type: "xp", xp: 10 }]
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "66DA7CA4DFB1F8C9"
+					item: { count: 1, id: "malum:encyclopedia_arcana" }
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 0d
+		},
+		{
+			dependencies: ["B4BFB55C14067019"]
+			id: "69DA2E2823AB9F7F"
+			rewards: [{ id: "5D8B309C93A05CBD", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "7763A5BED34A41D5"
+					item: { count: 1, id: "malum:refined_soulstone" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0d
+		},
+		{
+			dependencies: ["69DA2E2823AB9F7F"]
+			id: "557A8749D6D20237"
+			rewards: [{ id: "7C319065FC81C515", type: "xp", xp: 15 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "A3D882271655640C"
+					item: { count: 1, id: "malum:spirit_altar" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0d
+		},
+		{
+			dependencies: ["557A8749D6D20237"]
+			id: "1C13DD451E43D0C5"
+			shape: "rsquare"
+			rewards: [{ id: "AD07AFDC4A2B0BA7", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "89FD049064CA3BE3"
+					item: { count: 1, id: "malum:spirit_jar" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 2.0d
+		},
+		{
+			dependencies: ["557A8749D6D20237"]
+			id: "9D4B1E07AC293F76"
+			shape: "rsquare"
+			rewards: [{ id: "91ED1FC8C8F5BD1A", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "2066EF66D57EA5FD"
+					item: { count: 1, id: "malum:hex_ash" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 2.0d
+		},
+		{
+			dependencies: ["9D4B1E07AC293F76"]
+			id: "04B6A1272CD1195C"
+			rewards: [{ id: "B67F7DDB55DD0A60", type: "xp", xp: 15 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "17FB4148DFFCD50F"
+					item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0d
+		},
+		{
+			dependencies: ["04B6A1272CD1195C"]
+			id: "1AABFFF762716F0D"
+			shape: "rsquare"
+			rewards: [{ id: "2BD5E351176EA424", type: "xp", xp: 15 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "21841AA0E65A0825"
+					item: { count: 1, id: "malum:weavers_workbench" }
+					type: "item"
+				}
+			]
+			x: 9.6d
+			y: 0d
+		},
+		{
+			dependencies: ["1AABFFF762716F0D"]
+			id: "05413BCEBE4B4A5D"
+			shape: "hexagon"
+			rewards: [{ id: "0C4DD384D6D81A37", type: "xp", xp: 30 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "46313264A79C6660"
+					item: { count: 1, id: "malum:runic_workbench" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0d
+		}
+		{
+			dependencies: [04B6A1272CD1195C]
+			id: "B1E3C0DE00000006"
+			icon: { id: "malum:soul_stained_steel_knife" }
+			rewards: [{ id: "B1E3C0DE00000026", type: "xp", xp: 15 }]
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "B1E3C0DE00000016"
+					item: { count: 1, id: "malum:soul_stained_steel_knife" }
+					type: "item"
+				}
+			]
+			x: 9.6d
+			y: 2.2d
+		}
+	]
+}

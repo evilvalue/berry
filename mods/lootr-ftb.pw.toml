@@ -1,0 +1,13 @@
+name = "Lootr & FTB Teams"
+filename = "lootr-ftb-neoforge-1.21.1-0.0.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fofEEB3J/versions/TqMUVppb/lootr-ftb-neoforge-1.21.1-0.0.0.1.jar"
+hash-format = "sha512"
+hash = "4089bd866af1b55852b8aba1515d92071fa848399d4dddece9d795a911cedd0a1f9319976c8c92b57e795cc08b1e1c86c6e20d9800d66a3384214ff953258f47"
+
+[update]
+[update.modrinth]
+mod-id = "fofEEB3J"
+version = "TqMUVppb"

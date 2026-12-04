@@ -1,0 +1,136 @@
+{
+	filename: "botania"
+	icon: { id: "botania:lexicon" }
+	id: "4F5660F36BEBD8DF"
+	quests: [
+		{
+			id: "4410D1392FDD97A0"
+			rewards: [{ id: "ABE150D9702DB65D", type: "xp", xp: 10 }]
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "E9BDB832B6BA8AEF"
+					item: { count: 1, id: "botania:lexicon" }
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 0d
+		},
+		{
+			dependencies: ["4410D1392FDD97A0"]
+			id: "DA9CD1235C8950DC"
+			rewards: [{ id: "2644BB92A6CEB45C", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "BC4104B7D5958C32"
+					item: { count: 1, id: "botania:apothecary_default" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0d
+		},
+		{
+			dependencies: ["DA9CD1235C8950DC"]
+			id: "4FFBEAFE2B311512"
+			rewards: [{ id: "134D6E2AB048845D", type: "xp", xp: 15 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "F7314F5A62A2BFF2"
+					item: { count: 1, id: "botania:mana_pool" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0d
+		},
+		{
+			dependencies: ["DA9CD1235C8950DC"]
+			id: "D9DE51D7FCD11FFE"
+			shape: "rsquare"
+			rewards: [{ id: "D359669F1BA5E0C2", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1D85D6E23DCEDDA4"
+					item: { count: 1, id: "botania:mana_spreader" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 2.0d
+		},
+		{
+			dependencies: ["4FFBEAFE2B311512"]
+			id: "911ECC4DE0B1B8B7"
+			rewards: [{ id: "46320152D5C89CFE", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "76EA80543A8B2B24"
+					item: { count: 1, id: "botania:mana_powder" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 2.0d
+		},
+		{
+			dependencies: ["4FFBEAFE2B311512"]
+			id: "E30333167928F7EF"
+			rewards: [{ id: "94CC152EDE1659A9", type: "xp", xp: 15 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "B42B438051E76238"
+					item: { count: 1, id: "botania:runic_altar" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0d
+		},
+		{
+			dependencies: ["E30333167928F7EF"]
+			id: "2644D178AA47B4B9"
+			rewards: [{ id: "5286D05A58C6FF51", type: "xp", xp: 15 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "E9977DFFBA49CE02"
+					item: { count: 1, id: "botania:rune_mana" }
+					type: "item"
+				}
+			]
+			x: 9.6d
+			y: 0d
+		},
+		{
+			dependencies: ["2644D178AA47B4B9"]
+			id: "BC8F4F3F20E31A89"
+			shape: "hexagon"
+			rewards: [{ id: "36F82AE3891EBEF4", type: "xp", xp: 35 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "4EBB2DBB4990299F"
+					item: { count: 1, id: "botania:terrasteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0d
+		}
+	]
+}

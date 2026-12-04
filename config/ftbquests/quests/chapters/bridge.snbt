@@ -1,0 +1,138 @@
+{
+	filename: "bridge"
+	icon: { id: "botania:mana_pearl" }
+	id: "FD0BDF462949DA1B"
+	quests: [
+		{
+			dependencies: ["4FFBEAFE2B311512", "4CD2A1ED53CFE809"]
+			id: "06367F430E1CD67E"
+			shape: "diamond"
+			rewards: [{ id: "F4A325C77EFD8D22", type: "xp", xp: 20 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "0EB17611DBBA3098"
+					item: { count: 1, id: "botania:mana_powder" }
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 0d
+		},
+		{
+			dependencies: ["69DA2E2823AB9F7F", "4FFBEAFE2B311512"]
+			id: "D22FF4F52802BE27"
+			shape: "diamond"
+			rewards: [{ id: "3C5E0C87221BB974", type: "xp", xp: 20 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "610464F62796EA18"
+					item: { count: 1, id: "thaumaturge:amber" }
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 2.4d
+		},
+		{
+			dependencies: ["E30333167928F7EF"]
+			id: "908FA7196C8FB318"
+			shape: "diamond"
+			rewards: [{ id: "32F85E9F7FDBE224", type: "xp", xp: 25 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "8273B6CF3E090259"
+					item: { count: 1, id: "thaumaturge:alumentum" }
+					type: "item"
+				}
+			]
+			x: 2.6d
+			y: -1.4d
+		},
+		{
+			dependencies: ["91045049FC744AA9", "911ECC4DE0B1B8B7"]
+			id: "90345FD0C9B11EF4"
+			shape: "diamond"
+			rewards: [{ id: "6CF8C41DF540B00C", type: "xp", xp: 25 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "372A4487C1953228"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.6d
+			y: 0.6d
+		},
+		{
+			dependencies: ["91045049FC744AA9", "4FFBEAFE2B311512"]
+			id: "FDB919410D65613F"
+			shape: "diamond"
+			rewards: [{ id: "662AB26FA8AA593E", type: "xp", xp: 25 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "45C6733354A4B643"
+					item: { count: 1, id: "botania:mana_pearl" }
+					type: "item"
+				}
+			]
+			x: 2.6d
+			y: 2.6d
+		},
+		{
+			dependencies: ["557A8749D6D20237", "1441D930D3188303"]
+			id: "A3FE74419E8797D8"
+			shape: "diamond"
+			rewards: [{ id: "238120CD4348673E", type: "xp", xp: 25 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "0EAD6A975FCB7F7D"
+					item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 5.2d
+			y: 1.6d
+		},
+		{
+			dependencies: ["A3FE74419E8797D8", "BC8F4F3F20E31A89", "05413BCEBE4B4A5D"]
+			id: "D78C88F816DA4B15"
+			shape: "hexagon"
+			rewards: [{ id: "36D1C91EF4A12BAC", type: "xp", xp: 150 }]
+			size: 1.75d
+			tasks: [
+				{
+					count: 1L
+					id: "8AF728BC4E45717F"
+					item: { count: 1, id: "botania:terrasteel_ingot" }
+					type: "item"
+				},
+				{
+					count: 1L
+					id: "7E0C3B12FD272425"
+					item: { count: 1, id: "malum:runic_workbench" }
+					type: "item"
+				},
+				{
+					count: 1L
+					id: "BF87F624582394A2"
+					item: { count: 1, id: "thaumaturge:infusion_matrix" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.4d
+		}
+	]
+}

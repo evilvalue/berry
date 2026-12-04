@@ -1,0 +1,13 @@
+name = "Lootr Bigger Chest"
+filename = "lootrbiggerchest-neoforge-1.21.1-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gqo4exdM/versions/jiUPv13x/lootrbiggerchest-neoforge-1.21.1-1.0.3.jar"
+hash-format = "sha512"
+hash = "40d1a720f442b0995a5012b02eeb9b6a301bde2e13486124665f77cb42ffb7034864b2f47363f49dcf03ede9dc03250f3148093e3c0ea8a986a332399223ba51"
+
+[update]
+[update.modrinth]
+mod-id = "gqo4exdM"
+version = "jiUPv13x"

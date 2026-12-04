@@ -838,26 +838,26 @@
 	enableFoodStackLimits = true
 	# Default: 16
 	# Range: 1 ~ 64
-	nutrition1To2MaxStackSize = 32
+	nutrition1To2MaxStackSize = 48
 	# Default: 12
 	# Range: 1 ~ 64
-	nutrition3To4MaxStackSize = 24
+	nutrition3To4MaxStackSize = 32
 	# Default: 8
 	# Range: 1 ~ 64
-	nutrition5To6MaxStackSize = 16
+	nutrition5To6MaxStackSize = 24
 	# Default: 4
 	# Range: 1 ~ 64
-	nutrition7To10MaxStackSize = 8
+	nutrition7To10MaxStackSize = 12
 	# Default: 2
 	# Range: 1 ~ 64
-	nutrition11To14MaxStackSize = 4
+	nutrition11To14MaxStackSize = 6
 	# Default: 1
 	# Range: 1 ~ 64
-	nutrition15PlusMaxStackSize = 2
+	nutrition15PlusMaxStackSize = 3
 	multiCategoryStackRule = "lowest"
 	# Default: 8
 	# Range: 1 ~ 64
-	defaultUncategorizedFoodMaxStackSize = 16
+	defaultUncategorizedFoodMaxStackSize = 24
 	foodStackSizeOverrides = ["minecraft:enchanted_golden_apple=1", "minecraft:golden_apple=4", "minecraft:mushroom_stew=4"]
 
 [food_eat_time]

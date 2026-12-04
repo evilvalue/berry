@@ -1,0 +1,166 @@
+{
+	filename: "first_steps"
+	icon: { id: "minecraft:sweet_berries" }
+	id: "5D145EF72236D4E4"
+	images: [
+		{
+			height: 2.0d
+			id: "B1E3C0DE000000FF"
+			image: "berrytrip:textures/gui/quest_banner.png"
+			order: 1
+			rotation: 0.0d
+			width: 6.0d
+			x: -8.8d
+			y: -3.8d
+		}
+	]
+	quests: [
+		{
+			id: "364C3A077E0E7C5A"
+			rewards: [{ id: "68DE70C6812C29E1", type: "xp", xp: 10 }]
+			size: 1.5d
+			tasks: [
+				{
+					count: 16L
+					id: "29E9091A4B9EDF52"
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 0d
+		},
+		{
+			dependencies: ["364C3A077E0E7C5A"]
+			id: "7C7718B13DF93AE6"
+			rewards: [{ id: "F74F910B45210AF1", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D17EF488DF07E403"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0d
+		},
+		{
+			dependencies: ["7C7718B13DF93AE6"]
+			id: "983FAA010DFE25C2"
+			rewards: [{ id: "3AAA39931D29D8C8", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "2F1A0FFA9ABB421E"
+					item: { count: 1, id: "minecraft:wooden_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0d
+		},
+		{
+			dependencies: ["983FAA010DFE25C2"]
+			id: "E8E3880C147AA43B"
+			rewards: [{ id: "2EF505AE9FC85822", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "EEB20D757B02B25F"
+					item: { count: 1, id: "minecraft:furnace" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 2.0d
+		},
+		{
+			dependencies: ["E8E3880C147AA43B"]
+			id: "A3110B33D3C2F199"
+			shape: "rsquare"
+			rewards: [{ id: "EADE8A5FB1D6F026", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 32L
+					id: "6AEEC6F1C2C38EE4"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: -2.0d
+		},
+		{
+			dependencies: ["E8E3880C147AA43B"]
+			id: "1E4940E8C91A6F51"
+			shape: "rsquare"
+			rewards: [{ id: "D0C4275ADD2078A1", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "A8D1343FA2A9449F"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0d
+		},
+		{
+			dependencies: ["983FAA010DFE25C2"]
+			id: "F6279BB4FF32F89E"
+			rewards: [{ id: "4382ADF4A91FA0ED", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "67A14D0A1D0054B1"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 2.0d
+		},
+		{
+			dependencies: ["F6279BB4FF32F89E"]
+			id: "49B8FA08F5163F49"
+			shape: "hexagon"
+			rewards: [{ id: "AD9F728D8C3306CD", type: "xp", xp: 25 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "40F03B15D6A0BEFA"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			x: 9.6d
+			y: 2.0d
+		}
+		{
+			id: "B1E3C0DE00000001"
+			icon: { id: "ftbquests:book" }
+			rewards: [{ id: "B1E3C0DE00000021", type: "xp", xp: 5 }]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "B1E3C0DE00000011"
+					item: { count: 1, id: "ftbquests:book" }
+					type: "item"
+				}
+			]
+			x: -2.4d
+			y: 0d
+		}
+	]
+}

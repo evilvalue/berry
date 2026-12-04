@@ -253,6 +253,38 @@ file = "config/friendsandfoes.json"
 hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/botania.snbt"
+hash = "3ab4d3f24231cecb728c924d2b433cb13a25623721cd6f226b7217b76ff3de87"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bridge.snbt"
+hash = "4316713ddaa2ff9a3361fe6c038c9d2aa4b03f216fb1f3bfe9b037c83262fe2f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/first_steps.snbt"
+hash = "d4c2a1111f515632f9ffc139e34b8e9f424b5419d6edf30372862f135e168abf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/malum.snbt"
+hash = "08cc9623d611a81a07b8475290a467adc120c7cd36cf70d267880c5341305ff8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
+hash = "27dd5b62f1a6864480d806bf0469763bfadd7664df9f1eb3bedc01286c153c73"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/world.snbt"
+hash = "81aba283afdee9feb3ac5edc25ddcb256fe36eddbf3ff4763ec0b13c2067eaac"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/ru_ru.snbt"
+hash = "e183e8821ea7e02aa680bb8f24a397a0957f59c29eb777c4122949416563614a"
+
+[[files]]
 file = "config/furniture-common.toml"
 hash = "d3c9ca9b402731c0a7d13f066bc6c2a893059989cccd2b3a4c3320d3a5297975"
 
@@ -698,7 +730,7 @@ hash = "ee63724984aef5cd41bfbf4fb3057f56b4a082a19e293f25ff2aa570cc462ab0"
 
 [[files]]
 file = "config/spice_of_life_berry/server.toml"
-hash = "bb4363092d342ee6ee45e6a6606d362069b83e0aef7c8c00c5254a516febaf7d"
+hash = "25280bf851bbe23f4945a05e37e83ba6f73fdc7be8313cf37ae6c38849708e2c"
 
 [[files]]
 file = "config/starcatcher-client.toml"
@@ -8313,6 +8345,14 @@ file = "emotes/well.json"
 hash = "a8b2ae42267d2a278aac23f28d98ca4c81fe6bd3878d3dad29e1d295d485a624"
 
 [[files]]
+file = "kubejs/server_scripts/berry_recipes.js"
+hash = "5b6867ec48eecd7655506a0aa462d5e3b2e438d594825a5843ee72005a66ee22"
+
+[[files]]
+file = "kubejs/server_scripts/berry_server.js"
+hash = "3885b845a6dca995c8c42c021e3ddf4a0130a62992b2e7ce09d7db4ad76935e0"
+
+[[files]]
 file = "mods/BadOptimizations-2.4.1-1.21.1.pw.toml"
 hash = "e8650a690b56921039a7f984c71ebffc8a4e47d0c74e836eee64d964d76538fd"
 metafile = true
@@ -8559,6 +8599,11 @@ hash = "e53392cab6393798f95c4ad012dcbd9a5a55d02ef2861ac0c23bee972686dddc"
 metafile = true
 
 [[files]]
+file = "mods/balm.pw.toml"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
+metafile = true
+
+[[files]]
 file = "mods/bbe-neoforge-1.3.4_mc1.21.1.pw.toml"
 hash = "7f3fc999c658657a48eeb29c679834f864fa96b97e908169ff48678039a68e5d"
 metafile = true
@@ -8571,6 +8616,11 @@ metafile = true
 [[files]]
 file = "mods/berryauth-1.3.5.jar"
 hash = "66de10309838e5264f62bb94f2c7890fb886cf154070b86e6ee018a8a94e8582"
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
+metafile = true
 
 [[files]]
 file = "mods/bf_blockpack-neoforge-1.21.1-1.1.2.pw.toml"
@@ -8590,6 +8640,11 @@ metafile = true
 [[files]]
 file = "mods/carryon-neoforge-1.21.1-2.2.6.13.pw.toml"
 hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
+metafile = true
+
+[[files]]
+file = "mods/centrifuge-tiers-reproduced.pw.toml"
+hash = "8a833c898851cab8b40c5d3417494372888d7d3eb8c880237460bfb1750eb569"
 metafile = true
 
 [[files]]
@@ -8623,6 +8678,11 @@ metafile = true
 [[files]]
 file = "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar"
 hash = "6328049755735159c55f5918ac301cff53a8d8790c3fe63e32e7d8a0e37f123f"
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
+metafile = true
 
 [[files]]
 file = "mods/crittersandcompanions-neoforge-1.21.1-2.7.0.pw.toml"
@@ -8659,6 +8719,11 @@ hash = "9d22fb789ea74ffbbde3ff170037e6dad14de3fd5acf100f9cef0db102fbeeae"
 [[files]]
 file = "mods/deeperdarker-neoforge-1.21.1-1.4.1.pw.toml"
 hash = "a9ecc4476d26e707189e9f988c19f22961c33dfd5e5b4db1dfd6f87c6a81c545"
+metafile = true
+
+[[files]]
+file = "mods/delight-lib.pw.toml"
+hash = "c4fb5bf78ad912a20ff50767f4e5cb64fd84f04d58db0c79bc728b643acc4038"
 metafile = true
 
 [[files]]
@@ -8727,6 +8792,18 @@ hash = "222486a7dc5c6f8443d1520f36d6da41e74bfa191263c5188c4db7a999043bc8"
 metafile = true
 
 [[files]]
+file = "mods/ftb-library-neoforge-2101.1.40.jar"
+hash = "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50"
+
+[[files]]
+file = "mods/ftb-quests-neoforge-2101.1.39.jar"
+hash = "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e"
+
+[[files]]
+file = "mods/ftb-teams-neoforge-2101.1.12.jar"
+hash = "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
+
+[[files]]
 file = "mods/fusion-1.3.16-neoforge-mc1.21.1.pw.toml"
 hash = "eab79e969e91d4ab8e262f70e36fc67cab78fd42ade3cb181c01d18b14412eb8"
 metafile = true
@@ -8739,6 +8816,11 @@ metafile = true
 [[files]]
 file = "mods/fzzy_config-0.7.7_fix1_1.21_neoforge.pw.toml"
 hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
+metafile = true
+
+[[files]]
+file = "mods/gaze-a-malum-addon.pw.toml"
+hash = "c367923085af785c1e969e992536e3e10a053003d1bd1cdb055ffe1f2ce9c362"
 metafile = true
 
 [[files]]
@@ -8777,10 +8859,6 @@ hash = "07a4d9588657fac6dc29dcff897ae484f90d1147859382053acd6d18eb662d65"
 metafile = true
 
 [[files]]
-file = "mods/ironchest-1.21-neoforge-16.0.7.jar"
-hash = "dae66a38a33c2adac6ca0b7a4fbf4b365ba37a6a1f7a10961028617965c1fcaf"
-
-[[files]]
 file = "mods/ironchest-1.21-neoforge-16.0.7.pw.toml"
 hash = "41c0ac6f8f0a97fdf4ef068a1de592889186c38c83daa6cdefa7aabeaceaf1e8"
 metafile = true
@@ -8811,8 +8889,18 @@ hash = "76b516dbbd798b74314c421a73144ea2b1f21bb52183602310dfc241da00b1ed"
 metafile = true
 
 [[files]]
+file = "mods/journeymap-integration.pw.toml"
+hash = "bb9fd09de77332694de434f2d38fd1dcad204c7d133fcc71013c8c7a5fbb7d2b"
+metafile = true
+
+[[files]]
 file = "mods/journeymap-neoforge-1.21.1-6.0.10.pw.toml"
 hash = "219c2fa793e3aaaa14825733d7ff84417f3acf4853135e9081394c51c897ccfa"
+metafile = true
+
+[[files]]
+file = "mods/journeymap-shared-maps.pw.toml"
+hash = "f65819cca906fab41a6bc8aa597eee402c8067899ab84aa05d5637f164a2a0b6"
 metafile = true
 
 [[files]]
@@ -8833,6 +8921,11 @@ metafile = true
 [[files]]
 file = "mods/kotlinforforge-5.13.0-all.pw.toml"
 hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
 metafile = true
 
 [[files]]
@@ -8945,17 +9038,9 @@ hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
 metafile = true
 
 [[files]]
-file = "mods/lootintegrations-1.21.1-4.9.jar"
-hash = "1414d44d0406c0b68861f76a7e4b36809bd1ee46643ca7d3e98b28170da01d89"
-
-[[files]]
 file = "mods/lootintegrations-1.21.1-4.9.pw.toml"
 hash = "7e29cc190be454407a841ffc2affd59dbd8eeee9202302d1e55da7a8658be0f1"
 metafile = true
-
-[[files]]
-file = "mods/lootintegrations_moog-2.2.jar"
-hash = "1f5f25a8deaafbd82896dc0cd9f0de2d0ddddce06b7cb3f4f017635922b17ce2"
 
 [[files]]
 file = "mods/lootintegrations_moog-2.2.pw.toml"
@@ -8963,12 +9048,18 @@ hash = "3b016dbd754f46123bf5db55fc3324ed3d9d8c1bed2049692ff15d73bfbbc205"
 metafile = true
 
 [[files]]
-file = "mods/lootr-neoforge-1.21.1-1.11.38.127.jar"
-hash = "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c"
+file = "mods/lootr-ftb.pw.toml"
+hash = "52011390ea84a29429753295bec1eb3228fd865b3eba85b195fd5b8eabc546bd"
+metafile = true
 
 [[files]]
 file = "mods/lootr-neoforge-1.21.1-1.11.38.127.pw.toml"
 hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
+metafile = true
+
+[[files]]
+file = "mods/lootrbiggerchest.pw.toml"
+hash = "5aabf261e7d93f20f23777b65fc5a04ab49a112ce06af7b26d4f66b7d4d6fda6"
 metafile = true
 
 [[files]]
@@ -8984,6 +9075,11 @@ metafile = true
 [[files]]
 file = "mods/malum-1.21.1-1.8.2.pw.toml"
 hash = "0213b6ecb4784b9f57bf3d66444c61ce357b365c8bef2d10363d0c7f20b86e58"
+metafile = true
+
+[[files]]
+file = "mods/malum-arma.pw.toml"
+hash = "129a38c3a02bcbe89e03e35dc86e6530fa8c2b146d00218f904d57eb1e1d3af0"
 metafile = true
 
 [[files]]
@@ -9019,6 +9115,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight-1.21.1-3.8.3-neoforge.pw.toml"
 hash = "b14b3d7f88512f23bccca8e2f133e52e84307679b6eba4e818ce13e8f87e503d"
+metafile = true
+
+[[files]]
+file = "mods/more-delight.pw.toml"
+hash = "7b00b0ef46a798a4a46fe541314c63cfd62017190cd554e855cc21ef44e32635"
 metafile = true
 
 [[files]]
@@ -9098,6 +9199,11 @@ metafile = true
 [[files]]
 file = "mods/resourcefullib-neoforge-1.21-3.0.12.pw.toml"
 hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
@@ -9231,6 +9337,11 @@ hash = "b9e007af8471a28b3fcf80bbd4d29f26294dc7f49f3fbccce488399f079145ac"
 metafile = true
 
 [[files]]
+file = "mods/veggies-delight.pw.toml"
+hash = "03787f92417875e7e43a959a9eb07c2c20edbddaa7cbda50205f2c388f8b8c81"
+metafile = true
+
+[[files]]
 file = "mods/voicechat-neoforge-1.21.1-2.6.27.pw.toml"
 hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
 metafile = true
@@ -9252,7 +9363,11 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "1b925e7617bf072ab0ff21d05591a9364d326e6fdfae9e631034396ca84ffb35"
+hash = "bf42ecbc680edea5cf029790cc767a910e1dee6a0083c4c0442171b26ebefa89"
+
+[[files]]
+file = "resourcepacks/BerryTrip-QuestBanner.zip"
+hash = "dd95c82e9308f5231ec14fac4b397512071efb8b11f52f725adb931636c95db9"
 
 [[files]]
 file = "resourcepacks/BerryTrip-RU.zip"
