@@ -310,11 +310,11 @@ hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7e71cfd63c6bdbcc993a7a37d713bdda062dfca14ea77a94891411293d18fa14"
+hash = "f64dae99c17ac5d679b5c1684a66f3b19a824b00654e80e92e2b2ad69cc82072"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "7e71cfd63c6bdbcc993a7a37d713bdda062dfca14ea77a94891411293d18fa14"
+hash = "f64dae99c17ac5d679b5c1684a66f3b19a824b00654e80e92e2b2ad69cc82072"
 
 [[files]]
 file = "config/furniture-common.toml"
