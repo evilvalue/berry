@@ -9375,15 +9375,19 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "bf42ecbc680edea5cf029790cc767a910e1dee6a0083c4c0442171b26ebefa89"
+hash = "2bdb8e35483e8181948c934c04d6756ac4e27a965a61a12c5a6e977b227b01f1"
 
 [[files]]
 file = "resourcepacks/BerryTrip-QuestBanner.zip"
 hash = "dd95c82e9308f5231ec14fac4b397512071efb8b11f52f725adb931636c95db9"
 
 [[files]]
+file = "resourcepacks/BerryTrip-QuestTheme.zip"
+hash = "5067b8ea91fe8d8a3b0b83b249ff71de3d170ccb54b1e99734d85e270d736c27"
+
+[[files]]
 file = "resourcepacks/BerryTrip-RU.zip"
-hash = "c7816771504e2a6331ccb90e7fe1673a7a6f5bef77214ffb515d4edbbd2124bb"
+hash = "e95f073a66cf5d7811718141eb5160ce31ad0302642678b4138829b9ab8fc86b"
 
 [[files]]
 file = "resourcepacks/Clarity-Tooltips.zip"
