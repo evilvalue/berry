@@ -633,10 +633,6 @@ file = "config/productivelib-server.toml"
 hash = "a7198e48aea06a8cfa320c25deb24bc32651763dee34418dbf82ff507a18f347"
 
 [[files]]
-file = "config/resonant_synthesis-common.toml"
-hash = "df41b22c65c7054b27d9604f55ae6f9b787d28dc1104488d9e13de47001d0728"
-
-[[files]]
 file = "config/resourceful-config-web.json"
 hash = "db43f7dd27cb782672bebb82230b31135cbf15bdf5a87a899b52f307b2acd560"
 
