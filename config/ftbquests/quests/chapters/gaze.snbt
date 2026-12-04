@@ -1,0 +1,64 @@
+{
+	filename: "gaze"
+	icon: { id: "gaze:rune_of_ymir" }
+	id: "B3E7C0DE0000C106"
+	order_index: 10
+	images: [
+		{
+			height: 4.0d
+			id: "B3E7C0DE0000A014"
+			image: "berrytrip:textures/gui/chapters/gaze.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			height: 7.0d
+			id: "B3E7C0DE0000A015"
+			image: "berrytrip:textures/gui/chapters/gaze_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["A7D752D2DFDE7768"]
+			id: "93E43A87BC56A7DE"
+			shape: "diamond"
+			rewards: [{ id: "3EFE7CD494546188", type: "xp", xp: 35 }, { id: "7FD0F5C6E2DCDF23", type: "item", item: { count: 1, id: "gaze:veil_dagger" }, count: 1 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "26CF860B7F9B7E6B"
+					item: { count: 1, id: "gaze:rune_of_ymir" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.2d
+		},
+		{
+			dependencies: ["A7D752D2DFDE7768"]
+			id: "36D68F694CFB93A5"
+			shape: "square"
+			rewards: [{ id: "58B1507D331211B9", type: "xp", xp: 35 }, { id: "4A108FB9254A0674", type: "item", item: { count: 1, id: "gaze:rune_of_ymir" }, count: 1 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C593BD8616BE0CC2"
+					item: { count: 1, id: "gaze:veil_dagger" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.2d
+		}
+	]
+}

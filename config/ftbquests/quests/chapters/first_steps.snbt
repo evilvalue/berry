@@ -2,22 +2,33 @@
 	filename: "first_steps"
 	icon: { id: "minecraft:sweet_berries" }
 	id: "5D145EF72236D4E4"
+	order_index: 0
 	images: [
 		{
-			height: 2.0d
-			id: "B1E3C0DE000000FF"
-			image: "berrytrip:textures/gui/quest_banner.png"
-			order: 1
+			height: 4.0d
+			id: "B3E7C0DE0000A000"
+			image: "berrytrip:textures/gui/chapters/first_steps.png"
+			order: 2
 			rotation: 0.0d
-			width: 6.0d
-			x: -8.8d
-			y: -3.8d
+			width: 12.0d
+			x: 4.8d
+			y: -7.2d
+		}
+		{
+			height: 7.0d
+			id: "B3E7C0DE0000A001"
+			image: "berrytrip:textures/gui/chapters/first_steps_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 4.8d
+			y: 0.0d
 		}
 	]
 	quests: [
 		{
 			id: "364C3A077E0E7C5A"
-			rewards: [{ id: "68DE70C6812C29E1", type: "xp", xp: 10 }]
+			rewards: [{ id: "68DE70C6812C29E1", type: "xp", xp: 10 }, { id: "6A04D706309098C7", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 4, random_bonus: 2 }]
 			size: 1.5d
 			tasks: [
 				{
@@ -27,13 +38,13 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 1.2d
 		},
 		{
 			dependencies: ["364C3A077E0E7C5A"]
 			id: "7C7718B13DF93AE6"
-			rewards: [{ id: "F74F910B45210AF1", type: "xp", xp: 10 }]
+			rewards: [{ id: "F74F910B45210AF1", type: "xp", xp: 10 }, { id: "77A20AEE552C1A36", type: "item", item: { count: 1, id: "minecraft:stick" }, count: 12, random_bonus: 6 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -44,12 +55,12 @@
 				}
 			]
 			x: 2.4d
-			y: 0d
+			y: 0.0d
 		},
 		{
 			dependencies: ["7C7718B13DF93AE6"]
 			id: "983FAA010DFE25C2"
-			rewards: [{ id: "3AAA39931D29D8C8", type: "xp", xp: 10 }]
+			rewards: [{ id: "3AAA39931D29D8C8", type: "xp", xp: 10 }, { id: "145187A81FCB39CB", type: "item", item: { count: 1, id: "minecraft:cobblestone" }, count: 16, random_bonus: 8 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -60,12 +71,12 @@
 				}
 			]
 			x: 4.8d
-			y: 0d
+			y: 0.0d
 		},
 		{
 			dependencies: ["983FAA010DFE25C2"]
 			id: "E8E3880C147AA43B"
-			rewards: [{ id: "2EF505AE9FC85822", type: "xp", xp: 10 }]
+			rewards: [{ id: "2EF505AE9FC85822", type: "xp", xp: 10 }, { id: "35E87554359FB838", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -75,14 +86,14 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 2.0d
+			x: 7.2d
+			y: -1.2d
 		},
 		{
 			dependencies: ["E8E3880C147AA43B"]
 			id: "A3110B33D3C2F199"
 			shape: "rsquare"
-			rewards: [{ id: "EADE8A5FB1D6F026", type: "xp", xp: 10 }]
+			rewards: [{ id: "EADE8A5FB1D6F026", type: "xp", xp: 10 }, { id: "696CAACAC9BF853A", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -92,14 +103,14 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: -2.0d
+			x: 9.6d
+			y: -2.4d
 		},
 		{
 			dependencies: ["E8E3880C147AA43B"]
 			id: "1E4940E8C91A6F51"
 			shape: "rsquare"
-			rewards: [{ id: "D0C4275ADD2078A1", type: "xp", xp: 10 }]
+			rewards: [{ id: "D0C4275ADD2078A1", type: "xp", xp: 10 }, { id: "5FD280CB965D5F44", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 6, random_bonus: 3 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -109,13 +120,13 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 0d
+			x: 9.6d
+			y: 0.0d
 		},
 		{
 			dependencies: ["983FAA010DFE25C2"]
 			id: "F6279BB4FF32F89E"
-			rewards: [{ id: "4382ADF4A91FA0ED", type: "xp", xp: 10 }]
+			rewards: [{ id: "4382ADF4A91FA0ED", type: "xp", xp: 10 }, { id: "0626D2A2503499EA", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 16, random_bonus: 8 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -126,13 +137,13 @@
 				}
 			]
 			x: 7.2d
-			y: 2.0d
+			y: 1.2d
 		},
 		{
 			dependencies: ["F6279BB4FF32F89E"]
 			id: "49B8FA08F5163F49"
 			shape: "hexagon"
-			rewards: [{ id: "AD9F728D8C3306CD", type: "xp", xp: 25 }]
+			rewards: [{ id: "AD9F728D8C3306CD", type: "xp", xp: 25 }, { id: "5765E4CC9B244912", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }, { id: "79B5C73532FF248F", type: "item", item: { count: 1, id: "minecraft:gold_ingot" }, count: 4 }]
 			size: 1.25d
 			tasks: [
 				{
@@ -143,12 +154,12 @@
 				}
 			]
 			x: 9.6d
-			y: 2.0d
-		}
+			y: 2.4d
+		},
 		{
 			id: "B1E3C0DE00000001"
 			icon: { id: "ftbquests:book" }
-			rewards: [{ id: "B1E3C0DE00000021", type: "xp", xp: 5 }]
+			rewards: [{ id: "B1E3C0DE00000021", type: "xp", xp: 5 }, { id: "36E9E59BD0886EC0", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 4, random_bonus: 2 }, { id: "1D15140A25402CAF", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 8 }]
 			shape: "gear"
 			size: 1.5d
 			tasks: [
@@ -159,8 +170,8 @@
 					type: "item"
 				}
 			]
-			x: -2.4d
-			y: 0d
+			x: 0.0d
+			y: -1.2d
 		}
 	]
 }

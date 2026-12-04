@@ -1,0 +1,161 @@
+{
+	filename: "kitchen"
+	icon: { id: "candlelight:cobblestone_stove" }
+	id: "B3E7C0DE0000C103"
+	order_index: 4
+	images: [
+		{
+			height: 4.0d
+			id: "B3E7C0DE0000A008"
+			image: "berrytrip:textures/gui/chapters/kitchen.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
+			x: 2.4d
+			y: -9.6d
+		}
+		{
+			height: 7.0d
+			id: "B3E7C0DE0000A009"
+			image: "berrytrip:textures/gui/chapters/kitchen_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 2.4d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			id: "6D0332DEF2B1BC36"
+			shape: "square"
+			rewards: [{ id: "B14743F9448C7075", type: "xp", xp: 10 }, { id: "60F0C6AC7CFB5B97", type: "item", item: { count: 1, id: "minecraft:coal" }, count: 8, random_bonus: 4 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "47E3D1692CB47A22"
+					item: { count: 1, id: "candlelight:cobblestone_stove" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.8d
+		},
+		{
+			dependencies: ["6D0332DEF2B1BC36"]
+			id: "09357D345647A5D6"
+			shape: "square"
+			rewards: [{ id: "0837F98FB619BF8C", type: "xp", xp: 10 }, { id: "5E1B7732B96BD20C", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 6, random_bonus: 3 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1D8E54ED3BCBD800"
+					item: { count: 1, id: "farm_and_charm:butter" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: -1.2d
+		},
+		{
+			dependencies: ["09357D345647A5D6"]
+			id: "DE09E712B72CEDC8"
+			shape: "diamond"
+			rewards: [{ id: "485C0B54535EDD82", type: "xp", xp: 15 }, { id: "04C886D9F9FD7577", type: "item", item: { count: 1, id: "minecraft:wheat" }, count: 16, random_bonus: 8 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C46236C06C0BE480"
+					item: { count: 1, id: "bakery:bread_knife" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0.0d
+		},
+		{
+			id: "B54C8566C72D928C"
+			shape: "square"
+			rewards: [{ id: "DCA02F076B4C5A5E", type: "xp", xp: 10 }, { id: "49A8DA3CB9EC6626", type: "item", item: { count: 1, id: "minecraft:sweet_berries" }, count: 16, random_bonus: 8 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A1BB33EE5965643D"
+					item: { count: 1, id: "vinery:red_grape" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.4d
+		},
+		{
+			dependencies: ["B54C8566C72D928C"]
+			id: "748A45A502D49E81"
+			shape: "hexagon"
+			rewards: [{ id: "177007FC9314A69F", type: "xp", xp: 20 }, { id: "278BBC7CD677A804", type: "item", item: { count: 1, id: "vinery:red_grape" }, count: 16, random_bonus: 8 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "0B36D9151FF19DBF"
+					item: { count: 1, id: "vinery:grapevine_pot" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 1.2d
+		},
+		{
+			id: "ACB7F2E5A65FEA27"
+			shape: "square"
+			rewards: [{ id: "24F0CFA9B92380DC", type: "xp", xp: 10 }, { id: "697DE12F713C026D", type: "item", item: { count: 1, id: "moredelight:toast_with_honey" }, count: 4, random_bonus: 2 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "8C7230A7AD093EFD"
+					item: { count: 1, id: "moredelight:toast_with_honey" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			id: "19FCA65E81EF8D70"
+			shape: "square"
+			rewards: [{ id: "61F4FB5A2CF8F032", type: "xp", xp: 10 }, { id: "62DA3DF1FD5355E7", type: "item", item: { count: 1, id: "veggiesdelight:garlic_bread" }, count: 4, random_bonus: 2 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "8F06B38D2A7B221C"
+					item: { count: 1, id: "veggiesdelight:garlic_bread" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.4d
+		},
+		{
+			id: "F4669BED6A03A851"
+			shape: "diamond"
+			rewards: [{ id: "AC7987CC7691ED5B", type: "xp", xp: 15 }, { id: "22290CD90CCA74EE", type: "item", item: { count: 1, id: "minecraft:honey_bottle" }, count: 4 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "84AD13B7E6248C46"
+					item: { count: 1, id: "sdvf:autumns_bounty" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.8d
+		}
+	]
+}

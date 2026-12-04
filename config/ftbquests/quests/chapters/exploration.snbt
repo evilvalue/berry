@@ -1,0 +1,149 @@
+{
+	filename: "exploration"
+	icon: { id: "minecraft:compass" }
+	id: "B3E7C0DE0000C100"
+	order_index: 1
+	images: [
+		{
+			height: 4.0d
+			id: "B3E7C0DE0000A002"
+			image: "berrytrip:textures/gui/chapters/exploration.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
+			x: 3.6d
+			y: -8.4d
+		}
+		{
+			height: 7.0d
+			id: "B3E7C0DE0000A003"
+			image: "berrytrip:textures/gui/chapters/exploration_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 3.6d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			id: "FAEB92B5CDBE0233"
+			rewards: [{ id: "96DA3356848F8DCA", type: "xp", xp: 10 }, { id: "2B48053682D04477", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 6, random_bonus: 3 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "E8E86A58428EFF28"
+					item: { count: 1, id: "minecraft:compass" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["FAEB92B5CDBE0233"]
+			id: "9500F8B3293CA57B"
+			shape: "rsquare"
+			rewards: [{ id: "3874CBA5F08CB6EF", type: "xp", xp: 10 }, { id: "54A5C08006DCD049", type: "item", item: { count: 1, id: "minecraft:ender_pearl" }, count: 2 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "204102E1F39E8AF1"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: -1.2d
+		},
+		{
+			dependencies: ["FAEB92B5CDBE0233"]
+			id: "73CCB57A28F689DF"
+			shape: "rsquare"
+			rewards: [{ id: "7C8A11D0F5707AC5", type: "xp", xp: 25 }, { id: "799899A3604E87C9", type: "item", item: { count: 1, id: "deeperdarker:warden_carapace" }, count: 1 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "30A5FDAFB11B24AB"
+					item: { count: 1, id: "deeperdarker:warden_carapace" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 1.2d
+		},
+		{
+			dependencies: ["9500F8B3293CA57B"]
+			id: "D803DC9AC11713F9"
+			shape: "rsquare"
+			rewards: [{ id: "C30EEC047E521927", type: "xp", xp: 10 }, { id: "2E2A7FE1D5684EC1", type: "item", item: { count: 1, id: "minecraft:iron_ingot" }, count: 8 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "2697F720D8602923"
+					item: { count: 1, id: "minecraft:anvil" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0.0d
+		},
+		{
+			dependencies: ["D803DC9AC11713F9"]
+			id: "345EB86C19F74892"
+			shape: "hexagon"
+			rewards: [{ id: "10D5F0410AF29D5A", type: "xp", xp: 25 }, { id: "38A71941717AFFF1", type: "item", item: { count: 1, id: "minecraft:lapis_lazuli" }, count: 16, random_bonus: 8 }, { id: "4C7D37AAEA086E21", type: "item", item: { count: 1, id: "minecraft:experience_bottle" }, count: 8 }]
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "DCEE9B68B7EA9A2F"
+					item: { count: 1, id: "minecraft:enchanting_table" }
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0.0d
+		},
+		{
+			dependencies: [FAEB92B5CDBE0233]
+			id: "B1E3C0DE00000002"
+			icon: { id: "minecraft:filled_map" }
+			rewards: [{ id: "B1E3C0DE00000022", type: "xp", xp: 10 }, { id: "7F4D6BC1BF79BBC2", type: "item", item: { count: 1, id: "minecraft:torch" }, count: 16, random_bonus: 8 }]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "B1E3C0DE00000012"
+					item: { count: 1, id: "minecraft:filled_map" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: -3.6d
+		},
+		{
+			dependencies: [FAEB92B5CDBE0233]
+			id: "B1E3C0DE00000003"
+			icon: { id: "lootr:lootr_chest" }
+			rewards: [{ id: "B1E3C0DE00000023", type: "xp", xp: 10 }, { id: "458BEAC122F4D5BE", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 8, random_bonus: 4 }]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "B1E3C0DE00000013"
+					item: { count: 1, id: "lootr:lootr_chest" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 3.6d
+		}
+	]
+}

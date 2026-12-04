@@ -1,4 +1,16 @@
 {
+	chapter.5D145EF72236D4E4.title: "Начало"
+	chapter.B3E7C0DE0000C100.title: "Исследование"
+	chapter.B3E7C0DE0000C101.title: "Сад и урожай"
+	chapter.B3E7C0DE0000C102.title: "Пчёлы"
+	chapter.B3E7C0DE0000C103.title: "Кухня"
+	chapter.B3E7C0DE0000C104.title: "Dawn of Time"
+	chapter.B3E7C0DE0000C105.title: "Горничные"
+	chapter.4F5660F36BEBD8DF.title: "Ботаника"
+	chapter.D6191CF18AA13B11.title: "Тауматургия"
+	chapter.86DAF91596D67762.title: "Малум"
+	chapter.B3E7C0DE0000C106.title: "Gaze"
+	chapter.B3E7C0DE0000C107.title: "Кросс-мод"
 	quest.364C3A077E0E7C5A.title: "Заготовка"
 	quest.364C3A077E0E7C5A.quest_desc: ["Срубите первое дерево: без досок не начинается ни одна школа."]
 	quest.7C7718B13DF93AE6.title: "Верстак"
@@ -15,7 +27,6 @@
 	quest.F6279BB4FF32F89E.quest_desc: ["Восемь слитков — порог для щита, ведра и инструментов."]
 	quest.49B8FA08F5163F49.title: "Первый алмаз"
 	quest.49B8FA08F5163F49.quest_desc: ["Алмаз открывает зачарования и вход в большинство модов."]
-	chapter.5D145EF72236D4E4.title: "Первые шаги"
 	chapter.5D145EF72236D4E4.chapter_subtitle: ["Выжить, обустроиться и добыть первый алмаз."]
 	quest.4CD2A1ED53CFE809.title: "Соль мира"
 	quest.4CD2A1ED53CFE809.quest_desc: ["Salis Mundus — основа почти всех тауматургических рецептов."]
@@ -33,7 +44,6 @@
 	quest.F6328C61EC8024D2.quest_desc: ["Кристаллы концентрируют аспекты для инфузии."]
 	quest.6B38226C5DBD7622.title: "Матрица инфузии"
 	quest.6B38226C5DBD7622.quest_desc: ["Финальный шаг главы: инфузионная матрица."]
-	chapter.D6191CF18AA13B11.title: "Тауматургия"
 	chapter.D6191CF18AA13B11.chapter_subtitle: ["Соль мира, таумий и первая инфузия."]
 	quest.4410D1392FDD97A0.title: "Лексикон"
 	quest.4410D1392FDD97A0.quest_desc: ["Настольная книга ботаника — начните с неё."]
@@ -51,7 +61,6 @@
 	quest.2644D178AA47B4B9.quest_desc: ["Первая руна — базовая для большинства рецептов."]
 	quest.BC8F4F3F20E31A89.title: "Террасталь"
 	quest.BC8F4F3F20E31A89.quest_desc: ["Вершина главы: сплав маны, алмаза и жемчуга."]
-	chapter.4F5660F36BEBD8DF.title: "Ботаника"
 	chapter.4F5660F36BEBD8DF.chapter_subtitle: ["Мана, руны и террасталь."]
 	quest.B4BFB55C14067019.title: "Энциклопедия тайн"
 	quest.B4BFB55C14067019.quest_desc: ["Книга Malum: духи, руны и ритуалы."]
@@ -69,7 +78,6 @@
 	quest.1AABFFF762716F0D.quest_desc: ["Ткацкий верстак для рунвудных предметов."]
 	quest.05413BCEBE4B4A5D.title: "Рунный верстак"
 	quest.05413BCEBE4B4A5D.quest_desc: ["Финальный станок: рунные инструменты и броня."]
-	chapter.86DAF91596D67762.title: "Малум"
 	chapter.86DAF91596D67762.chapter_subtitle: ["Души, рунный лес и душесталь."]
 	quest.06367F430E1CD67E.title: "Мана из янтаря"
 	quest.06367F430E1CD67E.quest_desc: ["Янтарь тауматурга в мана-бассейне даёт мана-порошок — ботанику не нужно искать пыль."]
@@ -85,8 +93,6 @@
 	quest.A3FE74419E8797D8.quest_desc: ["Таумиевый слиток и три очищенных душных камня на алтаре духов — вход тауматурга в Malum."]
 	quest.D78C88F816DA4B15.title: "Мастер трёх школ"
 	quest.D78C88F816DA4B15.quest_desc: ["Соберите вершину каждой школы: террасталь, рунный верстак и матрицу инфузии. Дальше — только ваш путь."]
-	chapter.FD0BDF462949DA1B.title: "Мост школ"
-	chapter.FD0BDF462949DA1B.chapter_subtitle: ["Кросс-рецепты BerryTrip: материалы одной школы открывают другую."]
 	quest.FAEB92B5CDBE0233.title: "Компас"
 	quest.FAEB92B5CDBE0233.quest_desc: ["Терралит меняет карту — компас не помешает."]
 	quest.9500F8B3293CA57B.title: "Жемчуг"
@@ -101,8 +107,6 @@
 	quest.D803DC9AC11713F9.quest_desc: ["Починка и переименование предметов."]
 	quest.345EB86C19F74892.title: "Стол зачарований"
 	quest.345EB86C19F74892.quest_desc: ["Алмазы и обсидиан — и база готова к зачарованиям."]
-	chapter.5025015541C0FB38.title: "Мир и быт"
-	chapter.5025015541C0FB38.chapter_subtitle: ["Исследование, еда и обустройство базы."]
 	quest.B1E3C0DE00000001.title: "Книга квестов"
 	quest.B1E3C0DE00000001.quest_desc: "Книга уже лежит в инвентаре: она выдаётся при первом входе. Внутри — шесть глав, от первого дерева до вершин трёх магических школ."
 	quest.B1E3C0DE00000002.title: "Карта BerryTrip"
@@ -115,8 +119,6 @@
 	quest.B1E3C0DE00000005.quest_desc: "Productive Bees превращает пчёл в производство: ульи, рамки, центрифуги. Centrifuge Tiers добавляет улучшения центрифуг — сота перестаёт быть рутиной."
 	quest.B1E3C0DE00000006.title: "Клинок из душестали"
 	quest.B1E3C0DE00000006.quest_desc: "Malum Arma расширяет оружейную ветку школы: нож, топор и меч из душестали требуют тот же слиток, который вы уже варите на алтаре духов."
-	chapter.B756F4A5F01F4AF0.title: "Стол и кров"
-	chapter.B756F4A5F01F4AF0.chapter_subtitle: ["Готовка, вино и уют: [Let's Do] без спешки."]
 	quest.844D4EB42E1FB46A.title: "Воздушный слиток"
 	quest.844D4EB42E1FB46A.quest_desc: "Aerialite плавят на терра-плитке: бутылка воздуха Края, драконье стекло и мембрана фантома, 500 000 маны. Терра-плитка требует террастали, так что раньше не выйдет."
 	quest.3D32FEAECC788A6A.title: "Альфсталь"

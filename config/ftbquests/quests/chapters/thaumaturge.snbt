@@ -2,10 +2,33 @@
 	filename: "thaumaturge"
 	icon: { id: "thaumaturge:thaumonomicon" }
 	id: "D6191CF18AA13B11"
+	order_index: 8
+	images: [
+		{
+			height: 4.0d
+			id: "B3E7C0DE0000A010"
+			image: "berrytrip:textures/gui/chapters/thaumaturge.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
+			x: 7.2d
+			y: -7.2d
+		}
+		{
+			height: 7.0d
+			id: "B3E7C0DE0000A011"
+			image: "berrytrip:textures/gui/chapters/thaumaturge_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 7.2d
+			y: 0.0d
+		}
+	]
 	quests: [
 		{
 			id: "4CD2A1ED53CFE809"
-			rewards: [{ id: "29942ED003BFB0AF", type: "xp", xp: 10 }]
+			rewards: [{ id: "29942ED003BFB0AF", type: "xp", xp: 10 }, { id: "482D1A407C983255", type: "item", item: { count: 1, id: "thaumaturge:salis_mundus" }, count: 8, random_bonus: 4 }]
 			size: 1.5d
 			tasks: [
 				{
@@ -15,13 +38,13 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 0d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
 			dependencies: ["4CD2A1ED53CFE809"]
 			id: "FB7562004658BB2E"
-			rewards: [{ id: "52664255CF7941EB", type: "xp", xp: 15 }]
+			rewards: [{ id: "52664255CF7941EB", type: "xp", xp: 15 }, { id: "4B9E0C3DD6CF7214", type: "item", item: { count: 1, id: "thaumaturge:amber" }, count: 8, random_bonus: 4 }]
 			size: 1.25d
 			tasks: [
 				{
@@ -32,12 +55,12 @@
 				}
 			]
 			x: 2.4d
-			y: 0d
+			y: 0.0d
 		},
 		{
 			dependencies: ["FB7562004658BB2E"]
 			id: "91045049FC744AA9"
-			rewards: [{ id: "60EBED2B69CD1C32", type: "xp", xp: 15 }]
+			rewards: [{ id: "60EBED2B69CD1C32", type: "xp", xp: 15 }, { id: "17B360E4AD65B63F", type: "item", item: { count: 1, id: "thaumaturge:amber" }, count: 16, random_bonus: 8 }]
 			size: 1.25d
 			tasks: [
 				{
@@ -48,12 +71,12 @@
 				}
 			]
 			x: 4.8d
-			y: 0d
+			y: 0.0d
 		},
 		{
 			dependencies: ["91045049FC744AA9"]
 			id: "4DF9C7D2A2C64D3C"
-			rewards: [{ id: "BF20B833C5E007F3", type: "xp", xp: 10 }]
+			rewards: [{ id: "BF20B833C5E007F3", type: "xp", xp: 10 }, { id: "070926DDA4912568", type: "item", item: { count: 1, id: "thaumaturge:salis_mundus" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -63,14 +86,14 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 2.0d
+			x: 7.2d
+			y: 2.4d
 		},
 		{
 			dependencies: ["91045049FC744AA9"]
 			id: "1441D930D3188303"
 			shape: "rsquare"
-			rewards: [{ id: "E98E5AF1B137C3FA", type: "xp", xp: 15 }]
+			rewards: [{ id: "E98E5AF1B137C3FA", type: "xp", xp: 15 }, { id: "521C52A67C18111C", type: "item", item: { count: 1, id: "thaumaturge:ingot_thaumium" }, count: 4 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -81,13 +104,13 @@
 				}
 			]
 			x: 7.2d
-			y: 0d
+			y: 0.0d
 		},
 		{
 			dependencies: ["91045049FC744AA9"]
 			id: "BE01ED943BB7C7B5"
 			shape: "rsquare"
-			rewards: [{ id: "AE8056AD83579F67", type: "xp", xp: 10 }]
+			rewards: [{ id: "AE8056AD83579F67", type: "xp", xp: 10 }, { id: "7BF8BA2D029FC7A7", type: "item", item: { count: 1, id: "thaumaturge:jar_normal" }, count: 4, random_bonus: 2 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -98,12 +121,12 @@
 				}
 			]
 			x: 7.2d
-			y: -1.8d
+			y: -2.4d
 		},
 		{
 			dependencies: ["BE01ED943BB7C7B5"]
 			id: "F6328C61EC8024D2"
-			rewards: [{ id: "944A540F70A7F41B", type: "xp", xp: 15 }]
+			rewards: [{ id: "944A540F70A7F41B", type: "xp", xp: 15 }, { id: "7DCAF2FD60FFF098", type: "item", item: { count: 1, id: "thaumaturge:essentia_crystal" }, count: 4, random_bonus: 2 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -114,13 +137,13 @@
 				}
 			]
 			x: 9.6d
-			y: -1.8d
+			y: 0.0d
 		},
 		{
 			dependencies: ["F6328C61EC8024D2"]
 			id: "6B38226C5DBD7622"
 			shape: "hexagon"
-			rewards: [{ id: "9C22AE5C3A5E33B1", type: "xp", xp: 30 }]
+			rewards: [{ id: "9C22AE5C3A5E33B1", type: "xp", xp: 30 }, { id: "7D34D18C8E9A26E2", type: "item", item: { count: 1, id: "thaumaturge:ingot_thaumium" }, count: 8 }]
 			size: 1.25d
 			tasks: [
 				{
@@ -130,14 +153,14 @@
 					type: "item"
 				}
 			]
-			x: 9.6d
-			y: 0d
+			x: 12.0d
+			y: -2.4d
 		},
 		{
 			dependencies: ["F6328C61EC8024D2"]
 			id: "54FB94537E5A258E"
 			shape: "diamond"
-			rewards: [{ id: "FB9DE6C2D8EC3A9A", type: "xp", xp: 30 }]
+			rewards: [{ id: "FB9DE6C2D8EC3A9A", type: "xp", xp: 30 }, { id: "786C2A84A23031CE", type: "item", item: { count: 1, id: "thaumaturge:essentia_crystal" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -148,13 +171,13 @@
 				}
 			]
 			x: 12.0d
-			y: 0d
+			y: 0.0d
 		},
 		{
 			dependencies: ["54FB94537E5A258E"]
 			id: "C272D6D14C6A7E52"
 			shape: "hexagon"
-			rewards: [{ id: "2F3569BD9CD6C501", type: "xp", xp: 30 }]
+			rewards: [{ id: "2F3569BD9CD6C501", type: "xp", xp: 30 }, { id: "53E37488A6929486", type: "item", item: { count: 1, id: "thaumaturge:essentia_crystal" }, count: 8 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -165,13 +188,13 @@
 				}
 			]
 			x: 14.4d
-			y: 0d
+			y: 0.0d
 		},
 		{
 			dependencies: ["F6328C61EC8024D2"]
 			id: "815D2C6D0E0219BE"
 			shape: "square"
-			rewards: [{ id: "30B368FE8D2F7871", type: "xp", xp: 30 }]
+			rewards: [{ id: "30B368FE8D2F7871", type: "xp", xp: 30 }, { id: "6A1FCE6F352AB374", type: "item", item: { count: 1, id: "thaumictinkerer:ichorium_ingot" }, count: 2 }]
 			size: 1.0d
 			tasks: [
 				{
@@ -182,7 +205,7 @@
 				}
 			]
 			x: 12.0d
-			y: 2.0d
+			y: 2.4d
 		}
 	]
 }

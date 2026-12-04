@@ -1,0 +1,61 @@
+{
+	filename: "maid"
+	icon: { id: "touhou_little_maid:chair" }
+	id: "B3E7C0DE0000C105"
+	order_index: 6
+	images: [
+		{
+			height: 4.0d
+			id: "B3E7C0DE0000A00C"
+			image: "berrytrip:textures/gui/chapters/maid.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
+			x: 1.2d
+			y: -4.8d
+		}
+		{
+			height: 7.0d
+			id: "B3E7C0DE0000A00D"
+			image: "berrytrip:textures/gui/chapters/maid_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 1.2d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			id: "4B96FD3329191207"
+			shape: "square"
+			rewards: [{ id: "E13F4051B77BA001", type: "xp", xp: 15 }, { id: "766DF336C73E18B5", type: "item", item: { count: 1, id: "touhou_little_maid:chair" }, count: 1 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5B08BD2101B6B681"
+					item: { count: 1, id: "touhou_little_maid:chair" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["4B96FD3329191207"]
+			id: "A56FE57347B2E1BA"
+			shape: "gear"
+			rewards: [{ id: "0ED11328B1A64723", type: "xp", xp: 25 }, { id: "01072317851E4F7C", type: "item", item: { count: 1, id: "minecraft:cake" }, count: 1 }]
+			size: 1.0d
+			tasks: [
+				{
+					id: "84D82C9BF538BC4F"
+					type: "checkmark"
+				}
+			]
+			x: 2.4d
+			y: 0.0d
+		}
+	]
+}
