@@ -9095,6 +9095,11 @@ file = "mods/lazycat-1.4.2-NeoForge-1.21.1.jar"
 hash = "9bf6c4780ce821531264decb0e65903e49a2eb61a7df768d5e747a6dc06e2cb0"
 
 [[files]]
+file = "mods/lets-do-addon-compat.pw.toml"
+hash = "50fcf316da46ab40812b30013f8427614c41e5778509ed117dcb304c31fc9169"
+metafile = true
+
+[[files]]
 file = "mods/letsdo-alpinewhispers-neoforge-1.0.4.pw.toml"
 hash = "1e4078278d88d4d8113b2df2689e700673b71c08a1c14fb1c28c59cb01ae7e56"
 metafile = true
@@ -9187,6 +9192,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched-1.8.1-neoforge-21.1.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+metafile = true
+
+[[files]]
+file = "mods/lmft.pw.toml"
+hash = "a4d7441baff28af7378f625ffcde857a27b8e2beba10d8b248eb6d7faa131a9b"
 metafile = true
 
 [[files]]
