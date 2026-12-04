@@ -1,0 +1,90 @@
+{
+	filename: "table"
+	icon: { id: "bakery:apple_pie" }
+	id: "B756F4A5F01F4AF0"
+	quests: [
+		{
+			id: "6D0332DEF2B1BC36"
+			shape: "square"
+			rewards: [{ id: "B14743F9448C7075", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "47E3D1692CB47A22"
+					item: { count: 1, id: "candlelight:cobblestone_stove" }
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 0d
+		},
+		{
+			dependencies: ["6D0332DEF2B1BC36"]
+			id: "09357D345647A5D6"
+			shape: "square"
+			rewards: [{ id: "0837F98FB619BF8C", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1D8E54ED3BCBD800"
+					item: { count: 1, id: "farm_and_charm:butter" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0d
+		},
+		{
+			dependencies: ["09357D345647A5D6"]
+			id: "DE09E712B72CEDC8"
+			shape: "diamond"
+			rewards: [{ id: "485C0B54535EDD82", type: "xp", xp: 15 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C46236C06C0BE480"
+					item: { count: 1, id: "bakery:apple_pie" }
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0d
+		},
+		{
+			id: "B54C8566C72D928C"
+			shape: "square"
+			rewards: [{ id: "DCA02F076B4C5A5E", type: "xp", xp: 10 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A1BB33EE5965643D"
+					item: { count: 1, id: "vinery:red_grape" }
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 2.4d
+		},
+		{
+			dependencies: ["B54C8566C72D928C"]
+			id: "748A45A502D49E81"
+			shape: "hexagon"
+			rewards: [{ id: "177007FC9314A69F", type: "xp", xp: 20 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "0B36D9151FF19DBF"
+					item: { count: 1, id: "vinery:grapevine_pot" }
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 2.4d
+		}
+	]
+}

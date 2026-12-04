@@ -131,6 +131,57 @@
 			]
 			x: 12.0d
 			y: 0d
+		},
+		{
+			dependencies: ["BC8F4F3F20E31A89"]
+			id: "844D4EB42E1FB46A"
+			shape: "diamond"
+			rewards: [{ id: "2D3CB0748C51968F", type: "xp", xp: 25 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "DAD163868BA23ED9"
+					item: { count: 1, id: "extrabotany:aerialite_ingot" }
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 0d
+		},
+		{
+			dependencies: ["844D4EB42E1FB46A"]
+			id: "3D32FEAECC788A6A"
+			shape: "hexagon"
+			rewards: [{ id: "D600B8A68A13D560", type: "xp", xp: 40 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D465597C84BB1B07"
+					item: { count: 1, id: "masterfulbotany:alfsteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 16.8d
+			y: 0d
+		},
+		{
+			dependencies: ["3D32FEAECC788A6A"]
+			id: "EE760783B603D703"
+			shape: "gear"
+			rewards: [{ id: "2B7BB5F95B173CC8", type: "xp", xp: 40 }]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "6BA64F234CC9A86C"
+					item: { count: 1, id: "masterfulbotany:alfsteel_pylon" }
+					type: "item"
+				}
+			]
+			x: 19.2d
+			y: 0d
 		}
 	]
 }
