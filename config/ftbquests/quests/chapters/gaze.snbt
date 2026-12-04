@@ -1,6 +1,8 @@
 {
 	filename: "gaze"
-	icon: { id: "gaze:rune_of_ymir" }
+	icon: {
+		id: "gaze:rune_of_ymir"
+	}
 	id: "19CBA39628868CCE"
 	title: "Gaze"
 	order_index: 10
@@ -30,35 +32,181 @@
 		{
 			id: "93E43A87BC56A7DE"
 			shape: "diamond"
-			rewards: [{ id: "3EFE7CD494546188", type: "xp", xp: 35 }, { id: "7FD0F5C6E2DCDF23", type: "item", item: { count: 1, id: "gaze:veil_dagger" }, count: 1 }]
+			rewards: [
+				{
+					id: "3EFE7CD494546188"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "7FD0F5C6E2DCDF23"
+					type: "item"
+					item: {
+						count: 1
+						id: "gaze:veil_dagger"
+					}
+					count: 1
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
 					count: 1L
 					id: "26CF860B7F9B7E6B"
-					item: { count: 1, id: "gaze:rune_of_ymir" }
+					item: {
+						count: 1
+						id: "gaze:rune_of_ymir"
+					}
 					type: "item"
 				}
 			]
 			x: 0.0d
-			y: -1.2d
-		},
+			y: 0.0d
+		}
 		{
 			id: "36D68F694CFB93A5"
-			dependencies: ["93E43A87BC56A7DE"]
+			dependencies: [
+				"93E43A87BC56A7DE"
+			]
 			shape: "square"
-			rewards: [{ id: "58B1507D331211B9", type: "xp", xp: 35 }, { id: "4A108FB9254A0674", type: "item", item: { count: 1, id: "gaze:rune_of_ymir" }, count: 1 }]
+			rewards: [
+				{
+					id: "58B1507D331211B9"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "4A108FB9254A0674"
+					type: "item"
+					item: {
+						count: 1
+						id: "gaze:rune_of_ymir"
+					}
+					count: 1
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
 					count: 1L
 					id: "C593BD8616BE0CC2"
-					item: { count: 1, id: "gaze:veil_dagger" }
+					item: {
+						count: 1
+						id: "gaze:veil_dagger"
+					}
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.2d
+			x: 2.4d
+			y: -0.8d
+		}
+		{
+			id: "719098D9E756A052"
+			dependencies: [
+				"93E43A87BC56A7DE"
+			]
+			rewards: [
+				{
+					id: "3BB682DBE173BC3E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "CBC94F62FE53CC83"
+					item: {
+						count: 1
+						id: "gaze:encyclopedia_unveiled"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0.8d
+		}
+		{
+			id: "5F64DB7F9116F202"
+			dependencies: [
+				"719098D9E756A052"
+			]
+			rewards: [
+				{
+					id: "8DD4C72917987216"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D045C9D708617DD7"
+					item: {
+						count: 1
+						id: "gaze:rune_of_eir"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: -0.8d
+		}
+		{
+			id: "B0F1F9CF17959B9D"
+			dependencies: [
+				"36D68F694CFB93A5"
+			]
+			rewards: [
+				{
+					id: "9FEE0754795C4200"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "EFE1E5C5FB77EB7F"
+					item: {
+						count: 1
+						id: "gaze:soul_rapier"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0.8d
+		}
+		{
+			id: "3196FC45B1EB61F5"
+			dependencies: [
+				"5F64DB7F9116F202"
+			]
+			rewards: [
+				{
+					id: "015AAAD4A77C65A7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "76C3D7D8C448D644"
+					item: {
+						count: 1
+						id: "gaze:rune_of_beyond_the_veil"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0.0d
 		}
 	]
 }

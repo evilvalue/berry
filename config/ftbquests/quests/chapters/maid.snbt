@@ -1,6 +1,8 @@
 {
 	filename: "maid"
-	icon: { id: "touhou_little_maid:chair" }
+	icon: {
+		id: "touhou_little_maid:chair"
+	}
 	id: "7C901C2AB87EEDDF"
 	title: "Горничные"
 	order_index: 6
@@ -30,24 +32,59 @@
 		{
 			id: "4B96FD3329191207"
 			shape: "square"
-			rewards: [{ id: "E13F4051B77BA001", type: "xp", xp: 15 }, { id: "766DF336C73E18B5", type: "item", item: { count: 1, id: "touhou_little_maid:chair" }, count: 1 }]
+			rewards: [
+				{
+					id: "E13F4051B77BA001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "766DF336C73E18B5"
+					type: "item"
+					item: {
+						count: 1
+						id: "touhou_little_maid:chair"
+					}
+					count: 1
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
 					count: 1L
 					id: "5B08BD2101B6B681"
-					item: { count: 1, id: "touhou_little_maid:chair" }
+					item: {
+						count: 1
+						id: "touhou_little_maid:chair"
+					}
 					type: "item"
 				}
 			]
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			id: "A56FE57347B2E1BA"
-			dependencies: ["4B96FD3329191207"]
+			dependencies: [
+				"4B96FD3329191207"
+			]
 			shape: "gear"
-			rewards: [{ id: "0ED11328B1A64723", type: "xp", xp: 25 }, { id: "01072317851E4F7C", type: "item", item: { count: 1, id: "minecraft:cake" }, count: 1 }]
+			rewards: [
+				{
+					id: "0ED11328B1A64723"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "01072317851E4F7C"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					count: 1
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
@@ -57,6 +94,168 @@
 			]
 			x: 2.4d
 			y: 0.0d
+		}
+		{
+			id: "7F4E153B7B635815"
+			dependencies: [
+				"A56FE57347B2E1BA"
+			]
+			rewards: [
+				{
+					id: "294F72BA9E1E4061"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "B5F4DF34630B8E08"
+					item: {
+						count: 1
+						id: "touhou_little_maid:maid_backpack_small"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: -2.2d
+		}
+		{
+			id: "7F66E1D71604A0C2"
+			dependencies: [
+				"7F4E153B7B635815"
+			]
+			rewards: [
+				{
+					id: "94620EC585048554"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "88486D15A7C09246"
+					item: {
+						count: 1
+						id: "touhou_little_maid:maid_backpack_middle"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: -0.8d
+		}
+		{
+			id: "EB806B3DAD4BC524"
+			dependencies: [
+				"A56FE57347B2E1BA"
+			]
+			rewards: [
+				{
+					id: "E7264A994B89426E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "248D59E4C3A656C3"
+					item: {
+						count: 1
+						id: "touhou_little_maid:snack_cabinet"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: -0.8d
+		}
+		{
+			id: "7371EA996A6F0FE6"
+			dependencies: [
+				"A56FE57347B2E1BA"
+			]
+			rewards: [
+				{
+					id: "B48870886F73ACD5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "CBDDC75671A86E6C"
+					item: {
+						count: 1
+						id: "touhou_little_maid:gomoku"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0.8d
+		}
+		{
+			id: "F48849664DBF4EB1"
+			dependencies: [
+				"A56FE57347B2E1BA"
+			]
+			rewards: [
+				{
+					id: "805A8BE11D62CA75"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "EE21FADD53A79BBE"
+					item: {
+						count: 1
+						id: "touhou_little_maid:bookshelf"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 2.2d
+		}
+		{
+			id: "6922035345AF3B80"
+			dependencies: [
+				"EB806B3DAD4BC524"
+			]
+			rewards: [
+				{
+					id: "2387DFAAC47AC3A7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "BBFD24DC81D1CEC4"
+					item: {
+						count: 1
+						id: "touhou_little_maid:model_switcher"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0.8d
 		}
 	]
 }

@@ -1,0 +1,279 @@
+{
+	filename: "fishing"
+	icon: {
+		id: "starcatcher:humble_rod"
+	}
+	id: "02D5430D1DDBF3DD"
+	order_index: 12
+	quests: [
+		{
+			id: "E92D8072B3C36BFE"
+			dependencies: [ ]
+			rewards: [
+				{
+					id: "9173A64BFCECF0E7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "9666436A8B703FEF"
+					item: {
+						count: 1
+						id: "starcatcher:humble_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "8971ADE562902B60"
+			dependencies: [
+				"E92D8072B3C36BFE"
+			]
+			rewards: [
+				{
+					id: "09E9590DA1415257"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "19A2B959FD28A301"
+					item: {
+						count: 1
+						id: "starcatcher:bobber"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0.0d
+		}
+		{
+			id: "3B9D50E42DA4EC5F"
+			dependencies: [
+				"8971ADE562902B60"
+			]
+			rewards: [
+				{
+					id: "C68E87CE3F0694F8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "94175450BD092DE8"
+					item: {
+						count: 1
+						id: "starcatcher:hook"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0.0d
+		}
+		{
+			id: "9CAC0AB42161B052"
+			dependencies: [
+				"3B9D50E42DA4EC5F"
+			]
+			rewards: [
+				{
+					id: "9619BD4269CA1238"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "C62CD9DDAAD2E30C"
+					item: {
+						count: 1
+						id: "starcatcher:almighty_worm"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0.0d
+		}
+		{
+			id: "3E602671E6E6EF7A"
+			dependencies: [
+				"9CAC0AB42161B052"
+			]
+			rewards: [
+				{
+					id: "1B401CCD5C76185C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "7BD56849280E99A9"
+					item: {
+						count: 1
+						id: "starcatcher:lush_bait"
+					}
+					type: "item"
+				}
+			]
+			x: 9.6d
+			y: 0.0d
+		}
+		{
+			id: "2441CC56F277EF12"
+			dependencies: [
+				"3E602671E6E6EF7A"
+			]
+			rewards: [
+				{
+					id: "BE5B327137591B33"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "EACDD55ADA0DB88A"
+					item: {
+						count: 1
+						id: "starcatcher:aquarium"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "56B95AF5A64349E7"
+			dependencies: [
+				"2441CC56F277EF12"
+			]
+			rewards: [
+				{
+					id: "CBEC1EC07E34F496"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5A97C582A32D8998"
+					item: {
+						count: 1
+						id: "starcatcher:oak_fish_plaque"
+					}
+					type: "item"
+				}
+			]
+			x: 14.4d
+			y: 0.0d
+		}
+		{
+			id: "C1EECA04ADD4DC57"
+			dependencies: [
+				"56B95AF5A64349E7"
+			]
+			rewards: [
+				{
+					id: "CF9B2539A24AF6A8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "91BB7FC0B58A09B9"
+					item: {
+						count: 1
+						id: "starcatcher:oak_tackle_box_boat"
+					}
+					type: "item"
+				}
+			]
+			x: 16.8d
+			y: 0.0d
+		}
+		{
+			id: "111C874E5713776E"
+			dependencies: [
+				"C1EECA04ADD4DC57"
+			]
+			rewards: [
+				{
+					id: "8FC0CAF758704EF8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "651EDDF9BF9AE543"
+					item: {
+						count: 1
+						id: "starcatcher:glowing_bobber"
+					}
+					type: "item"
+				}
+			]
+			x: 19.2d
+			y: 0.0d
+		}
+		{
+			id: "D975A502F07BDD1E"
+			dependencies: [
+				"111C874E5713776E"
+			]
+			rewards: [
+				{
+					id: "495EEF3D69B9831C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1AC93A3734B1E040"
+					item: {
+						count: 1
+						id: "starcatcher:aurora"
+					}
+					type: "item"
+				}
+			]
+			x: 21.6d
+			y: 0.0d
+		}
+	]
+	title: "Рыбалка"
+}

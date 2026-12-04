@@ -1,6 +1,8 @@
 {
 	filename: "dawnoftime"
-	icon: { id: "dawnoftimebuilder:candlestick" }
+	icon: {
+		id: "dawnoftimebuilder:candlestick"
+	}
 	id: "1DDA71FFEDA3D49A"
 	title: "Dawn of Time"
 	order_index: 5
@@ -30,52 +32,275 @@
 		{
 			id: "A73D544FD05F02E3"
 			shape: "square"
-			rewards: [{ id: "7FBF23C104A123C6", type: "xp", xp: 10 }, { id: "7BAD0DC0676C78FB", type: "item", item: { count: 1, id: "dawnoftimebuilder:cobbled_limestone" }, count: 16, random_bonus: 8 }]
+			rewards: [
+				{
+					id: "7FBF23C104A123C6"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7BAD0DC0676C78FB"
+					type: "item"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:cobbled_limestone"
+					}
+					count: 16
+					random_bonus: 8
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
 					count: 4L
 					id: "DEE994B193560015"
-					item: { count: 1, id: "dawnoftimebuilder:cobbled_limestone" }
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: -2.4d
-		},
-		{
-			id: "C4876333193D69A5"
-			dependencies: ["A73D544FD05F02E3"]
-			shape: "rsquare"
-			rewards: [{ id: "1CEA72AF3371ED6B", type: "xp", xp: 15 }, { id: "2D8B20DA8F77B517", type: "item", item: { count: 1, id: "dawnoftimebuilder:flat_roof_tiles" }, count: 16, random_bonus: 8 }]
-			size: 1.0d
-			tasks: [
-				{
-					count: 8L
-					id: "17F42E63FFEE51F3"
-					item: { count: 1, id: "dawnoftimebuilder:flat_roof_tiles" }
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:cobbled_limestone"
+					}
 					type: "item"
 				}
 			]
 			x: 0.0d
 			y: 0.0d
-		},
+		}
+		{
+			id: "C4876333193D69A5"
+			dependencies: [
+				"A73D544FD05F02E3"
+			]
+			shape: "rsquare"
+			rewards: [
+				{
+					id: "1CEA72AF3371ED6B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2D8B20DA8F77B517"
+					type: "item"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:flat_roof_tiles"
+					}
+					count: 16
+					random_bonus: 8
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "17F42E63FFEE51F3"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:flat_roof_tiles"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: -0.8d
+		}
 		{
 			id: "2158F935BB6C1B27"
-			dependencies: ["C4876333193D69A5"]
+			dependencies: [
+				"C4876333193D69A5"
+			]
 			shape: "square"
-			rewards: [{ id: "A34F6138E3D9A19C", type: "xp", xp: 10 }, { id: "44BC4CE45BF8299E", type: "item", item: { count: 1, id: "dawnoftimebuilder:candlestick" }, count: 2, random_bonus: 1 }]
+			rewards: [
+				{
+					id: "A34F6138E3D9A19C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "44BC4CE45BF8299E"
+					type: "item"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:candlestick"
+					}
+					count: 2
+					random_bonus: 1
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
 					count: 2L
 					id: "9AD76A9501DE0400"
-					item: { count: 1, id: "dawnoftimebuilder:candlestick" }
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:candlestick"
+					}
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.4d
+			x: 4.8d
+			y: -3.0d
+		}
+		{
+			id: "722B872C864DB4B0"
+			dependencies: [
+				"A73D544FD05F02E3"
+			]
+			rewards: [
+				{
+					id: "8FEA21A6C600F378"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "F242F382B7DC4C3F"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:charred_spruce_timber_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0.8d
+		}
+		{
+			id: "3753092D64543F87"
+			dependencies: [
+				"722B872C864DB4B0"
+			]
+			rewards: [
+				{
+					id: "284A8D5C32A21BB1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "0DA79EE54151E4AE"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:charred_spruce_roof_support"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: -1.5d
+		}
+		{
+			id: "C031323037F58C2A"
+			dependencies: [
+				"722B872C864DB4B0"
+			]
+			rewards: [
+				{
+					id: "DDFF5B6D9D1170D3"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "3CBC5FF4B134148B"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:charred_spruce_door"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 0.0d
+		}
+		{
+			id: "E00081E83A1DC4BC"
+			dependencies: [
+				"C4876333193D69A5"
+			]
+			rewards: [
+				{
+					id: "85FEE0AEB725A3D9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "30ED0EC96E6E5D8A"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:copper_roof_tiles"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 1.5d
+		}
+		{
+			id: "147D6B850791A399"
+			dependencies: [
+				"722B872C864DB4B0"
+			]
+			rewards: [
+				{
+					id: "F1F908A9454234FE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "5F80D5DD5A192677"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:blue_painted_lattice"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 3.0d
+		}
+		{
+			id: "FFFDB78B23525332"
+			dependencies: [
+				"147D6B850791A399"
+			]
+			rewards: [
+				{
+					id: "FF48F47EB913A70A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "204299F6C012B14C"
+					item: {
+						count: 1
+						id: "dawnoftimebuilder:blue_painted_stone"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0.0d
 		}
 	]
 }

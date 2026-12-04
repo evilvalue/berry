@@ -1,6 +1,8 @@
 {
 	filename: "bees"
-	icon: { id: "productivebees:advanced_oak_beehive" }
+	icon: {
+		id: "productivebees:advanced_oak_beehive"
+	}
 	id: "2D199FCC366459F9"
 	title: "Пчёлы"
 	order_index: 3
@@ -29,71 +31,341 @@
 	quests: [
 		{
 			id: "B1E3C0DE00000005"
-			icon: { id: "minecraft:honeycomb" }
-			rewards: [{ id: "B1E3C0DE00000025", type: "xp", xp: 15 }, { id: "7089A6D169D970DF", type: "item", item: { count: 1, id: "minecraft:honey_bottle" }, count: 4 }]
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			rewards: [
+				{
+					id: "B1E3C0DE00000025"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "7089A6D169D970DF"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+			]
 			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
 					count: 8L
 					id: "B1E3C0DE00000015"
-					item: { count: 1, id: "minecraft:honeycomb" }
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
 					type: "item"
 				}
 			]
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			id: "BEE47558C969B710"
-			dependencies: ["B1E3C0DE00000005"]
+			dependencies: [
+				"B1E3C0DE00000005"
+			]
 			shape: "gear"
-			rewards: [{ id: "938385E6984B51C3", type: "xp", xp: 20 }, { id: "4A2AB089575E249E", type: "item", item: { count: 1, id: "minecraft:honeycomb" }, count: 16, random_bonus: 8 }]
+			rewards: [
+				{
+					id: "938385E6984B51C3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4A2AB089575E249E"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honeycomb"
+					}
+					count: 16
+					random_bonus: 8
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
 					count: 1L
 					id: "3DE0D454CCE69283"
-					item: { count: 1, id: "productivebees:advanced_oak_beehive" }
+					item: {
+						count: 1
+						id: "productivebees:advanced_oak_beehive"
+					}
 					type: "item"
 				}
 			]
 			x: 2.4d
-			y: 0.0d
-		},
+			y: -1.5d
+		}
 		{
 			id: "5E5D7688FA3D22FD"
-			dependencies: ["BEE47558C969B710"]
+			dependencies: [
+				"BEE47558C969B710"
+			]
 			shape: "hexagon"
-			rewards: [{ id: "7A435998D8785CC7", type: "xp", xp: 25 }, { id: "2FE38B79A25BB3DE", type: "item", item: { count: 1, id: "productivebees:bee_cage" }, count: 2 }]
+			rewards: [
+				{
+					id: "7A435998D8785CC7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2FE38B79A25BB3DE"
+					type: "item"
+					item: {
+						count: 1
+						id: "productivebees:bee_cage"
+					}
+					count: 2
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
 					count: 1L
 					id: "C34D180BDE2619D8"
-					item: { count: 1, id: "productivebees:centrifuge" }
+					item: {
+						count: 1
+						id: "productivebees:centrifuge"
+					}
 					type: "item"
 				}
 			]
 			x: 4.8d
-			y: -1.2d
-		},
+			y: -1.5d
+		}
 		{
 			id: "DCE0A29261CC7A02"
-			dependencies: ["BEE47558C969B710"]
+			dependencies: [
+				"BEE47558C969B710"
+			]
 			shape: "square"
-			rewards: [{ id: "21ECF5971AFD9A6B", type: "xp", xp: 15 }, { id: "2AB56E23AF131BF9", type: "item", item: { count: 1, id: "minecraft:honey_bottle" }, count: 4 }]
+			rewards: [
+				{
+					id: "21ECF5971AFD9A6B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2AB56E23AF131BF9"
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					count: 4
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
 					count: 1L
 					id: "6FAFED82719E7FA3"
-					item: { count: 1, id: "productivebees:bee_cage" }
+					item: {
+						count: 1
+						id: "productivebees:bee_cage"
+					}
 					type: "item"
 				}
 			]
 			x: 4.8d
-			y: 1.2d
+			y: 0.0d
+		}
+		{
+			id: "37728B79FB1A161C"
+			dependencies: [
+				"B1E3C0DE00000005"
+			]
+			rewards: [
+				{
+					id: "0524A9F0FEF1403D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 3L
+					id: "8686BED7ECAAF99E"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 0.0d
+		}
+		{
+			id: "5750D993519B1E8B"
+			dependencies: [
+				"B1E3C0DE00000005"
+			]
+			rewards: [
+				{
+					id: "D6B11EA49F97A00A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "AE00DD364ED5B42D"
+					item: {
+						count: 1
+						id: "minecraft:beehive"
+					}
+					type: "item"
+				}
+			]
+			x: 2.4d
+			y: 1.5d
+		}
+		{
+			id: "FE927E2B6303C9FB"
+			dependencies: [
+				"5E5D7688FA3D22FD"
+			]
+			rewards: [
+				{
+					id: "04BC1137B3726F06"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "8B98B64CF4A694E7"
+					item: {
+						count: 1
+						id: "productivebees:bottler"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: -2.2d
+		}
+		{
+			id: "1B3413413F289D1F"
+			dependencies: [
+				"DCE0A29261CC7A02"
+			]
+			rewards: [
+				{
+					id: "30A6218E4E537EB7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C1F539D967D1C6F1"
+					item: {
+						count: 1
+						id: "productivebees:catcher"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: -0.8d
+		}
+		{
+			id: "93058108061AB6CA"
+			dependencies: [
+				"BEE47558C969B710"
+			]
+			rewards: [
+				{
+					id: "22BF48087000A235"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "762B0B127C9467CC"
+					item: {
+						count: 1
+						id: "productivebees:expansion_box_oak"
+					}
+					type: "item"
+				}
+			]
+			x: 4.8d
+			y: 1.5d
+		}
+		{
+			id: "33256456146CE222"
+			dependencies: [
+				"5E5D7688FA3D22FD"
+			]
+			rewards: [
+				{
+					id: "AE19DBD3C138E00A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "74EA5EAB9649478E"
+					item: {
+						count: 1
+						id: "productivebees:black_petrified_honey"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 0.8d
+		}
+		{
+			id: "5A059C975615E811"
+			dependencies: [
+				"5E5D7688FA3D22FD"
+			]
+			rewards: [
+				{
+					id: "9852277B2181E3FD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "2768D4BDAB6881D3"
+					item: {
+						count: 1
+						id: "productivebees:comb_configurable"
+					}
+					type: "item"
+				}
+			]
+			x: 7.2d
+			y: 2.2d
 		}
 	]
 }
