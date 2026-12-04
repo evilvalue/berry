@@ -1,7 +1,7 @@
 {
 	filename: "farming"
 	icon: { id: "croptopia:tomato" }
-	id: "B3E7C0DE0000C101"
+	id: "6B2A87EC56D911C8"
 	title: "Сад и урожай"
 	order_index: 2
 	images: [

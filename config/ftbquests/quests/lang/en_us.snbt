@@ -1,16 +1,16 @@
 {
 	chapter.5D145EF72236D4E4.title: "Начало"
-	chapter.B3E7C0DE0000C100.title: "Исследование"
-	chapter.B3E7C0DE0000C101.title: "Сад и урожай"
-	chapter.B3E7C0DE0000C102.title: "Пчёлы"
-	chapter.B3E7C0DE0000C103.title: "Кухня"
-	chapter.B3E7C0DE0000C104.title: "Dawn of Time"
-	chapter.B3E7C0DE0000C105.title: "Горничные"
+	chapter.33B94415A694B259.title: "Исследование"
+	chapter.6B2A87EC56D911C8.title: "Сад и урожай"
+	chapter.2D199FCC366459F9.title: "Пчёлы"
+	chapter.7FCC78DB976BC3BD.title: "Кухня"
+	chapter.1DDA71FFEDA3D49A.title: "Dawn of Time"
+	chapter.7C901C2AB87EEDDF.title: "Горничные"
 	chapter.4F5660F36BEBD8DF.title: "Ботаника"
-	chapter.D6191CF18AA13B11.title: "Тауматургия"
-	chapter.86DAF91596D67762.title: "Малум"
-	chapter.B3E7C0DE0000C106.title: "Gaze"
-	chapter.B3E7C0DE0000C107.title: "Кросс-мод"
+	chapter.6CF4A3A84B8BD521.title: "Тауматургия"
+	chapter.6D525B596C9DC1E1.title: "Малум"
+	chapter.19CBA39628868CCE.title: "Gaze"
+	chapter.718DA6CF4BB19B0B.title: "Кросс-мод"
 	quest.364C3A077E0E7C5A.title: "Заготовка"
 	quest.364C3A077E0E7C5A.quest_desc: ["Срубите первое дерево: без досок не начинается ни одна школа."]
 	quest.7C7718B13DF93AE6.title: "Верстак"
@@ -44,7 +44,7 @@
 	quest.F6328C61EC8024D2.quest_desc: ["Кристаллы концентрируют аспекты для инфузии."]
 	quest.6B38226C5DBD7622.title: "Матрица инфузии"
 	quest.6B38226C5DBD7622.quest_desc: ["Финальный шаг главы: инфузионная матрица."]
-	chapter.D6191CF18AA13B11.chapter_subtitle: ["Соль мира, таумий и первая инфузия."]
+	chapter.6CF4A3A84B8BD521.chapter_subtitle: ["Соль мира, таумий и первая инфузия."]
 	quest.4410D1392FDD97A0.title: "Лексикон"
 	quest.4410D1392FDD97A0.quest_desc: ["Настольная книга ботаника — начните с неё."]
 	quest.DA9CD1235C8950DC.title: "Цветочный котёл"
@@ -78,7 +78,7 @@
 	quest.1AABFFF762716F0D.quest_desc: ["Ткацкий верстак для рунвудных предметов."]
 	quest.05413BCEBE4B4A5D.title: "Рунный верстак"
 	quest.05413BCEBE4B4A5D.quest_desc: ["Финальный станок: рунные инструменты и броня."]
-	chapter.86DAF91596D67762.chapter_subtitle: ["Души, рунный лес и душесталь."]
+	chapter.6D525B596C9DC1E1.chapter_subtitle: ["Души, рунный лес и душесталь."]
 	quest.06367F430E1CD67E.title: "Мана из янтаря"
 	quest.06367F430E1CD67E.quest_desc: ["Янтарь тауматурга в мана-бассейне даёт мана-порошок — ботанику не нужно искать пыль."]
 	quest.D22FF4F52802BE27.title: "Янтарь из душ"

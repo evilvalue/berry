@@ -1,7 +1,7 @@
 {
 	filename: "crossover"
 	icon: { id: "botania:mana_pearl" }
-	id: "B3E7C0DE0000C107"
+	id: "718DA6CF4BB19B0B"
 	title: "Кросс-мод"
 	order_index: 11
 	images: [

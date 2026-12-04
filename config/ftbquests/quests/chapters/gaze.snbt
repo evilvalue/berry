@@ -1,7 +1,7 @@
 {
 	filename: "gaze"
 	icon: { id: "gaze:rune_of_ymir" }
-	id: "B3E7C0DE0000C106"
+	id: "19CBA39628868CCE"
 	title: "Gaze"
 	order_index: 10
 	images: [

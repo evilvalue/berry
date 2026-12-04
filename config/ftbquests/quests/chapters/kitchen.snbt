@@ -1,7 +1,7 @@
 {
 	filename: "kitchen"
 	icon: { id: "candlelight:cobblestone_stove" }
-	id: "B3E7C0DE0000C103"
+	id: "7FCC78DB976BC3BD"
 	title: "Кухня"
 	order_index: 4
 	images: [

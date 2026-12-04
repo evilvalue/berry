@@ -1,7 +1,7 @@
 {
 	filename: "bees"
 	icon: { id: "productivebees:advanced_oak_beehive" }
-	id: "B3E7C0DE0000C102"
+	id: "2D199FCC366459F9"
 	title: "Пчёлы"
 	order_index: 3
 	images: [

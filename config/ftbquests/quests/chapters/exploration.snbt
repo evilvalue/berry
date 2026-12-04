@@ -1,7 +1,7 @@
 {
 	filename: "exploration"
 	icon: { id: "minecraft:compass" }
-	id: "B3E7C0DE0000C100"
+	id: "33B94415A694B259"
 	title: "Исследование"
 	order_index: 1
 	images: [

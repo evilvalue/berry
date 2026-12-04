@@ -1,7 +1,7 @@
 {
 	filename: "maid"
 	icon: { id: "touhou_little_maid:chair" }
-	id: "B3E7C0DE0000C105"
+	id: "7C901C2AB87EEDDF"
 	title: "Горничные"
 	order_index: 6
 	images: [

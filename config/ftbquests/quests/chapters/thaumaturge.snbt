@@ -1,7 +1,7 @@
 {
 	filename: "thaumaturge"
 	icon: { id: "thaumaturge:thaumonomicon" }
-	id: "D6191CF18AA13B11"
+	id: "6CF4A3A84B8BD521"
 	title: "Тауматургия"
 	order_index: 8
 	images: [
