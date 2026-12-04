@@ -64,12 +64,14 @@ ServerEvents.recipes(event => {
   // Thaumaturge: арканный верстак (рецепты открываются исследованием)
   // =========================================================================
 
-  // Манасталь: железо + два мана-порошка + соль мира, кристалл металла,
+  // Манасталь: железо + два мана-порошка + соль мира, кристалл порядка,
   // 40 вис. Базовый путь Botania — железо + 3000 маны в бассейне, так что
   // скидка есть, но небольшая: вис дороже маны, а соль мира нужно варить.
+  // В crystals допустимы только первичные аспекты (metallum — составной,
+  // с ним рецепт не грузится: "is not a primal aspect").
   event.custom({
     type: 'thaumaturge:arcane_workbench_shapeless',
-    crystals: [{ aspect: 'thaumaturge:metallum' }],
+    crystals: [{ aspect: 'thaumaturge:ordo' }],
     ingredients: [
       { item: 'minecraft:iron_ingot' },
       { item: 'botania:mana_powder' },

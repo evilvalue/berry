@@ -2,6 +2,7 @@
 	filename: "gaze"
 	icon: { id: "gaze:rune_of_ymir" }
 	id: "B3E7C0DE0000C106"
+	title: "Gaze"
 	order_index: 10
 	images: [
 		{
@@ -27,7 +28,6 @@
 	]
 	quests: [
 		{
-			dependencies: ["A7D752D2DFDE7768"]
 			id: "93E43A87BC56A7DE"
 			shape: "diamond"
 			rewards: [{ id: "3EFE7CD494546188", type: "xp", xp: 35 }, { id: "7FD0F5C6E2DCDF23", type: "item", item: { count: 1, id: "gaze:veil_dagger" }, count: 1 }]
@@ -44,8 +44,8 @@
 			y: -1.2d
 		},
 		{
-			dependencies: ["A7D752D2DFDE7768"]
 			id: "36D68F694CFB93A5"
+			dependencies: ["93E43A87BC56A7DE"]
 			shape: "square"
 			rewards: [{ id: "58B1507D331211B9", type: "xp", xp: 35 }, { id: "4A108FB9254A0674", type: "item", item: { count: 1, id: "gaze:rune_of_ymir" }, count: 1 }]
 			size: 1.0d

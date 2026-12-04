@@ -2,6 +2,7 @@
 	filename: "maid"
 	icon: { id: "touhou_little_maid:chair" }
 	id: "B3E7C0DE0000C105"
+	title: "Горничные"
 	order_index: 6
 	images: [
 		{
@@ -43,8 +44,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["4B96FD3329191207"]
 			id: "A56FE57347B2E1BA"
+			dependencies: ["4B96FD3329191207"]
 			shape: "gear"
 			rewards: [{ id: "0ED11328B1A64723", type: "xp", xp: 25 }, { id: "01072317851E4F7C", type: "item", item: { count: 1, id: "minecraft:cake" }, count: 1 }]
 			size: 1.0d

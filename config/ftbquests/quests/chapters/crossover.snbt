@@ -2,6 +2,7 @@
 	filename: "crossover"
 	icon: { id: "botania:mana_pearl" }
 	id: "B3E7C0DE0000C107"
+	title: "Кросс-мод"
 	order_index: 11
 	images: [
 		{
@@ -27,8 +28,8 @@
 	]
 	quests: [
 		{
-			dependencies: ["4FFBEAFE2B311512", "4CD2A1ED53CFE809"]
 			id: "06367F430E1CD67E"
+			dependencies: ["D22FF4F52802BE27"]
 			shape: "diamond"
 			rewards: [{ id: "F4A325C77EFD8D22", type: "xp", xp: 20 }, { id: "05EED0787908851C", type: "item", item: { count: 1, id: "botania:manasteel_ingot" }, count: 8 }]
 			size: 1.25d
@@ -44,7 +45,6 @@
 			y: -3.6d
 		},
 		{
-			dependencies: ["69DA2E2823AB9F7F", "4FFBEAFE2B311512"]
 			id: "D22FF4F52802BE27"
 			shape: "diamond"
 			rewards: [{ id: "3C5E0C87221BB974", type: "xp", xp: 20 }, { id: "23B7259C5FD02B92", type: "item", item: { count: 1, id: "thaumaturge:amber" }, count: 8, random_bonus: 4 }, { id: "2A3237F0609F8A53", type: "item", item: { count: 1, id: "thaumaturge:salis_mundus" }, count: 4 }]
@@ -61,8 +61,8 @@
 			y: 3.6d
 		},
 		{
-			dependencies: ["E30333167928F7EF"]
 			id: "908FA7196C8FB318"
+			dependencies: ["06367F430E1CD67E"]
 			shape: "diamond"
 			rewards: [{ id: "32F85E9F7FDBE224", type: "xp", xp: 25 }, { id: "557137B201204871", type: "item", item: { count: 1, id: "thaumaturge:alumentum" }, count: 8, random_bonus: 4 }]
 			size: 1.25d
@@ -78,8 +78,8 @@
 			y: -6.0d
 		},
 		{
-			dependencies: ["91045049FC744AA9", "911ECC4DE0B1B8B7"]
 			id: "90345FD0C9B11EF4"
+			dependencies: ["06367F430E1CD67E"]
 			shape: "diamond"
 			rewards: [{ id: "6CF8C41DF540B00C", type: "xp", xp: 25 }, { id: "4E588453DE75439D", type: "item", item: { count: 1, id: "botania:mana_pearl" }, count: 2 }]
 			size: 1.25d
@@ -95,8 +95,8 @@
 			y: -1.2d
 		},
 		{
-			dependencies: ["91045049FC744AA9", "4FFBEAFE2B311512"]
 			id: "FDB919410D65613F"
+			dependencies: ["06367F430E1CD67E"]
 			shape: "diamond"
 			rewards: [{ id: "662AB26FA8AA593E", type: "xp", xp: 25 }, { id: "19F72C7F1553414E", type: "item", item: { count: 1, id: "botania:terrasteel_ingot" }, count: 1 }]
 			size: 1.25d
@@ -112,7 +112,6 @@
 			y: 6.0d
 		},
 		{
-			dependencies: ["557A8749D6D20237", "1441D930D3188303"]
 			id: "A3FE74419E8797D8"
 			shape: "diamond"
 			rewards: [{ id: "238120CD4348673E", type: "xp", xp: 25 }, { id: "141ACC476DEF146F", type: "item", item: { count: 1, id: "malum:hex_ash" }, count: 16, random_bonus: 8 }]
@@ -129,8 +128,8 @@
 			y: 1.2d
 		},
 		{
-			dependencies: ["A3FE74419E8797D8", "BC8F4F3F20E31A89", "05413BCEBE4B4A5D"]
 			id: "D78C88F816DA4B15"
+			dependencies: ["A3FE74419E8797D8", "90345FD0C9B11EF4", "FDB919410D65613F"]
 			shape: "hexagon"
 			rewards: [{ id: "36D1C91EF4A12BAC", type: "xp", xp: 150 }, { id: "17D84F8D67307E0F", type: "item", item: { count: 1, id: "botania:terrasteel_ingot" }, count: 2 }, { id: "101963A4E8624875", type: "item", item: { count: 1, id: "malum:soul_stained_steel_ingot" }, count: 4 }, { id: "32A687AABF61956F", type: "item", item: { count: 1, id: "thaumaturge:ingot_thaumium" }, count: 4 }]
 			size: 1.75d

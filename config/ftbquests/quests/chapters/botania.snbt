@@ -2,6 +2,7 @@
 	filename: "botania"
 	icon: { id: "botania:lexicon" }
 	id: "4F5660F36BEBD8DF"
+	title: "Ботаника"
 	order_index: 7
 	images: [
 		{
@@ -42,8 +43,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["4410D1392FDD97A0"]
 			id: "DA9CD1235C8950DC"
+			dependencies: ["4410D1392FDD97A0"]
 			rewards: [{ id: "2644BB92A6CEB45C", type: "xp", xp: 10 }, { id: "051A12BF86F87E06", type: "item", item: { count: 1, id: "botania:mana_powder" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
 			tasks: [
@@ -58,8 +59,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["DA9CD1235C8950DC"]
 			id: "4FFBEAFE2B311512"
+			dependencies: ["DA9CD1235C8950DC"]
 			rewards: [{ id: "134D6E2AB048845D", type: "xp", xp: 15 }, { id: "583D020B703059CB", type: "item", item: { count: 1, id: "botania:mana_powder" }, count: 16, random_bonus: 8 }]
 			size: 1.25d
 			tasks: [
@@ -74,8 +75,8 @@
 			y: -1.2d
 		},
 		{
-			dependencies: ["DA9CD1235C8950DC"]
 			id: "D9DE51D7FCD11FFE"
+			dependencies: ["DA9CD1235C8950DC"]
 			shape: "rsquare"
 			rewards: [{ id: "D359669F1BA5E0C2", type: "xp", xp: 10 }, { id: "0FA734F9FB730189", type: "item", item: { count: 1, id: "botania:mana_powder" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
@@ -91,8 +92,8 @@
 			y: 1.2d
 		},
 		{
-			dependencies: ["4FFBEAFE2B311512"]
 			id: "911ECC4DE0B1B8B7"
+			dependencies: ["4FFBEAFE2B311512"]
 			rewards: [{ id: "46320152D5C89CFE", type: "xp", xp: 10 }, { id: "2458A95F53743986", type: "item", item: { count: 1, id: "botania:manasteel_ingot" }, count: 4 }]
 			size: 1.0d
 			tasks: [
@@ -107,8 +108,8 @@
 			y: 1.2d
 		},
 		{
-			dependencies: ["4FFBEAFE2B311512"]
 			id: "E30333167928F7EF"
+			dependencies: ["4FFBEAFE2B311512"]
 			rewards: [{ id: "94CC152EDE1659A9", type: "xp", xp: 15 }, { id: "29C370AEC553471F", type: "item", item: { count: 1, id: "botania:manasteel_ingot" }, count: 4 }, { id: "3B6D03832BE7F7DB", type: "item", item: { count: 1, id: "botania:mana_powder" }, count: 8 }]
 			size: 1.25d
 			tasks: [
@@ -123,8 +124,8 @@
 			y: -1.2d
 		},
 		{
-			dependencies: ["E30333167928F7EF"]
 			id: "2644D178AA47B4B9"
+			dependencies: ["E30333167928F7EF"]
 			rewards: [{ id: "5286D05A58C6FF51", type: "xp", xp: 15 }, { id: "7124C60A3EADC405", type: "item", item: { count: 1, id: "botania:manasteel_ingot" }, count: 8 }]
 			size: 1.0d
 			tasks: [
@@ -139,8 +140,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["2644D178AA47B4B9"]
 			id: "BC8F4F3F20E31A89"
+			dependencies: ["2644D178AA47B4B9"]
 			shape: "hexagon"
 			rewards: [{ id: "36F82AE3891EBEF4", type: "xp", xp: 35 }, { id: "51A83A4FCE0BDD1C", type: "item", item: { count: 1, id: "botania:terrasteel_ingot" }, count: 1 }, { id: "68BA51823E741FAC", type: "item", item: { count: 1, id: "botania:mana_powder" }, count: 16 }]
 			size: 1.25d
@@ -156,8 +157,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["BC8F4F3F20E31A89"]
 			id: "844D4EB42E1FB46A"
+			dependencies: ["BC8F4F3F20E31A89"]
 			shape: "diamond"
 			rewards: [{ id: "2D3CB0748C51968F", type: "xp", xp: 25 }, { id: "085F158BD6736A4B", type: "item", item: { count: 1, id: "botania:terrasteel_ingot" }, count: 2 }]
 			size: 1.0d
@@ -173,8 +174,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["844D4EB42E1FB46A"]
 			id: "3D32FEAECC788A6A"
+			dependencies: ["844D4EB42E1FB46A"]
 			shape: "hexagon"
 			rewards: [{ id: "D600B8A68A13D560", type: "xp", xp: 40 }, { id: "4F512847763A8D7A", type: "item", item: { count: 1, id: "botania:terrasteel_ingot" }, count: 4 }]
 			size: 1.0d
@@ -190,8 +191,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["3D32FEAECC788A6A"]
 			id: "EE760783B603D703"
+			dependencies: ["3D32FEAECC788A6A"]
 			shape: "gear"
 			rewards: [{ id: "2B7BB5F95B173CC8", type: "xp", xp: 40 }, { id: "48C8E2640C0A2BC7", type: "item", item: { count: 1, id: "masterfulbotany:alfsteel_ingot" }, count: 2 }]
 			size: 1.0d

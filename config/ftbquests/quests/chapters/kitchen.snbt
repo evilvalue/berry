@@ -2,6 +2,7 @@
 	filename: "kitchen"
 	icon: { id: "candlelight:cobblestone_stove" }
 	id: "B3E7C0DE0000C103"
+	title: "Кухня"
 	order_index: 4
 	images: [
 		{
@@ -43,8 +44,8 @@
 			y: -4.8d
 		},
 		{
-			dependencies: ["6D0332DEF2B1BC36"]
 			id: "09357D345647A5D6"
+			dependencies: ["6D0332DEF2B1BC36"]
 			shape: "square"
 			rewards: [{ id: "0837F98FB619BF8C", type: "xp", xp: 10 }, { id: "5E1B7732B96BD20C", type: "item", item: { count: 1, id: "minecraft:bread" }, count: 6, random_bonus: 3 }]
 			size: 1.0d
@@ -60,8 +61,8 @@
 			y: -1.2d
 		},
 		{
-			dependencies: ["09357D345647A5D6"]
 			id: "DE09E712B72CEDC8"
+			dependencies: ["09357D345647A5D6"]
 			shape: "diamond"
 			rewards: [{ id: "485C0B54535EDD82", type: "xp", xp: 15 }, { id: "04C886D9F9FD7577", type: "item", item: { count: 1, id: "minecraft:wheat" }, count: 16, random_bonus: 8 }]
 			size: 1.0d
@@ -93,8 +94,8 @@
 			y: -2.4d
 		},
 		{
-			dependencies: ["B54C8566C72D928C"]
 			id: "748A45A502D49E81"
+			dependencies: ["B54C8566C72D928C"]
 			shape: "hexagon"
 			rewards: [{ id: "177007FC9314A69F", type: "xp", xp: 20 }, { id: "278BBC7CD677A804", type: "item", item: { count: 1, id: "vinery:red_grape" }, count: 16, random_bonus: 8 }]
 			size: 1.0d
@@ -111,6 +112,7 @@
 		},
 		{
 			id: "ACB7F2E5A65FEA27"
+			dependencies: ["DE09E712B72CEDC8"]
 			shape: "square"
 			rewards: [{ id: "24F0CFA9B92380DC", type: "xp", xp: 10 }, { id: "697DE12F713C026D", type: "item", item: { count: 1, id: "moredelight:toast_with_honey" }, count: 4, random_bonus: 2 }]
 			size: 1.0d
@@ -127,6 +129,7 @@
 		},
 		{
 			id: "19FCA65E81EF8D70"
+			dependencies: ["DE09E712B72CEDC8"]
 			shape: "square"
 			rewards: [{ id: "61F4FB5A2CF8F032", type: "xp", xp: 10 }, { id: "62DA3DF1FD5355E7", type: "item", item: { count: 1, id: "veggiesdelight:garlic_bread" }, count: 4, random_bonus: 2 }]
 			size: 1.0d
@@ -143,6 +146,7 @@
 		},
 		{
 			id: "F4669BED6A03A851"
+			dependencies: ["ACB7F2E5A65FEA27"]
 			shape: "diamond"
 			rewards: [{ id: "AC7987CC7691ED5B", type: "xp", xp: 15 }, { id: "22290CD90CCA74EE", type: "item", item: { count: 1, id: "minecraft:honey_bottle" }, count: 4 }]
 			size: 1.0d

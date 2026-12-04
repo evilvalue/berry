@@ -254,55 +254,59 @@ hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "660fd8718fc0dd35b936c6c9536774fb2c60d694392cfe6074dbe8fab6fb2bda"
+hash = "fddd2a1f128e399dd2f787bf4296f193372e1ed282febc5a463c88a18afc9269"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
-hash = "1702ceb323a2d7f29f09daa90eed77418f30a211d8ee99b72a9b8762acaef2f5"
+hash = "3c4f3f038bebadbb11b2cfb2d5b1a0e9a2f3d1b7ca513f688d8bf369931e3636"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "1c993000e580c1bbab9be3ede8e89693a5f8aeb0312fe99d4e2e85e440f50bc8"
+hash = "35d8e82a7970cc0be0b28ec6b0cc5a3b8b33beca57cc703076fbaa80f404d711"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dawnoftime.snbt"
-hash = "dbe7dc260d3ed33f4ee13910803919ae1fddf4825ab81fb7db590932dffa2bfc"
+hash = "55b64338f4b3d67d851233a1d46c8ece480e18a500c4e38eb933e1ac9080e646"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "46cc1e5a53fc310f182a86017c3848edeba53a13e8ceec80fd686062abc602e5"
+hash = "362951e21783a16ab267d95aa38f95dea4857648e50b79e9ea6a15f09387611a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farming.snbt"
-hash = "254da2d8617d015b50f57be996562eb0e20669520143e79e776971427aa72b38"
+hash = "f49c471d08aa528254c6fb0866e6c27143793003c3f49566dca9fa32040be336"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "acb6c9b53f6c9627ee17e4377ea3f5e385e26b7272dbd2ce6d821a1b8f49ef15"
+hash = "a07a6305edfb792120987a38a280c5804e4b7c65579d79560c1e8fa434158688"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gaze.snbt"
-hash = "bd7d3dddc08ea8bcee8a4d8393415b48db4bd20985599669c9855ecaf1f6a8bf"
+hash = "363219985b5563872285fb65dcb9ec5f6a3457202b0ed5f6013108d67b2c3b8e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "d8d51c9f2b8862c239ac6b44585d8a3acbc1dc23b6fcdbaab9a323377720beb8"
+hash = "8ec6077dbd1eea91a4a52b512c91ab6dcd9dc13499a8f95b9a202077d2205fe1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "0b859e9eee1afb6721fa66b85e976c1faa196bde32d5142db27087872f8ed4c4"
+hash = "6e3924f1d8b2ebc2e410dfe2a3357f4e8a9f247622f4745f235d080a0c46ddcb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "fbceb85bc5a62b1e392677cb6b249ed6a48d9a68f44f3517dcc295ad14b370ec"
+hash = "986cd7eb96dd81eee40b731b30509c387df27331ef7a8d68484c5f5af737dd35"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "86a2ea10697a9661743cbaff86b2643ed528f0cce84b3d14489923beadea6636"
+hash = "15a533ac426476008cb3df26bee0809402dead9b1086accb011488725a6ae1d5"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "d01e3b490ed0f8f40620370e49c5718528dd8ac8a052ecf23f9e610fbfb8616f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
@@ -8377,8 +8381,120 @@ file = "emotes/well.json"
 hash = "a8b2ae42267d2a278aac23f28d98ca4c81fe6bd3878d3dad29e1d295d485a624"
 
 [[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/bees.png"
+hash = "65f95b064d0fa3b0d0a148cbda822fd34060514850f096312476ff4b21ad413a"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/bees_mark.png"
+hash = "e6509e56440c89dcc8c5f17329e3364f8ecf0afb44247f55038e0f83c366f6b8"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/botania.png"
+hash = "e9776cd69955c9ad310202c18bcdb39c18dd6241e774e3ab368e9b30003244a1"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/botania_mark.png"
+hash = "028793a349ae22a5d85ec6d40e2965c28e2b972029ab2890c1fa2fdf4ad4fb1b"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/crossover.png"
+hash = "21db10a82d077f67c5aa94a438a007535552154301f2f9713585803fcd07888a"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/crossover_mark.png"
+hash = "76429a6390c10f3831744052f9cefe904ef364cb5c39792e3fd0ca3ec570e6ee"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/dawnoftime.png"
+hash = "23b4cb0199ea11ecea482fb67ee241d92b0e5471e715bc06b846a42932e67da2"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/dawnoftime_mark.png"
+hash = "762304e346985d64d86a7fe936e708f68476b167b3d418d2c6dd1ddc24d6fb0c"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/exploration.png"
+hash = "01193b503d33e89d40e2191d27c6cba8905f45c52e66f1e979c073d9201a39e5"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/exploration_mark.png"
+hash = "df16a48750683e580a90df05435d01654d3c905b1f3aeee4bc3d6d569dcb04d2"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/farming.png"
+hash = "1e8f935b8ddb131e1d9bfdeff46cc20dd346e235b1f9036327912e6eae8ee233"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/farming_mark.png"
+hash = "9db7d31d0233c50c203e12e8f4bf1521c5f957a8c891ebfd83922dcef377aae0"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/first_steps.png"
+hash = "c2d6041b976a7b7bda29fabd0f20c25850ebdc717ae823d50a30a5fc279e8940"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/first_steps_mark.png"
+hash = "538574180d7ca61a48506caa6fff195a78c0d959804ccc58658dd2f398676b6c"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/gaze.png"
+hash = "bccbcaafb67d440a9aec7d2e70d3adaafe2ca3b09f789deeaf56fd44cb191039"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/gaze_mark.png"
+hash = "6f1e0870582528554c2c9aa8565318267cb2e55a6d9d86ef30701ca3b37a23dd"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/kitchen.png"
+hash = "42cd6e5c54ecbd94be51d15713e2d08b745564710586bde1e48a85a3a5aac842"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/kitchen_mark.png"
+hash = "814c23d4c805f679730f7dbcb298c8ce7c730fed1cd5baff04ad2ee97ca1d991"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/maid.png"
+hash = "d1eddd0ab813a7f8c46b69a8a9693ed18f2239854ba18b62e43b4c89efad21a8"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/maid_mark.png"
+hash = "33651efd4f6ac13b0ebe0b6bf02656b528ba7c055c1d0de521500e0e3603e457"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/malum.png"
+hash = "d045cd8184a27b7ef0b3b81a2f96ede9edac37b171fe6a785a4d264487e8fcd5"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/malum_mark.png"
+hash = "dc63eb92b3fa3c747df4a0d4f0e46d3ab6b7e814a2b4c7f7ee351ada894d7293"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/thaumaturge.png"
+hash = "d8a2fcdb8c6c5cd4aa995948bc1d1a6deb60c090e8fe116f6bd32cab8079f94e"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/thaumaturge_mark.png"
+hash = "37898a7e014a05a8708b70516a3991d8472ea82923c5b47734a466714df3d701"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/questbook_bg.png"
+hash = "47b6cf0b2e144f14c21f10e0842942c0699276ff639b952395da84bc6b3e02b1"
+
+[[files]]
+file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
+hash = "3a42ec601855412078b0bdd36db8817a7a5dd596551db1002b8e38694a3691a5"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/item/book.png"
+hash = "3f0e1ee0093b5af1a8761da0cd46fd2213cf307b067fb8c07c3dc6eace67af1f"
+
+[[files]]
+file = "kubejs/server_scripts/berry_recipe_fixes.js"
+hash = "b152ddd46d9b21ca96400a6a64c2a0f54df6b6303df6ba12bfc1640ae40d6bfa"
+
+[[files]]
 file = "kubejs/server_scripts/berry_recipes.js"
-hash = "5b6867ec48eecd7655506a0aa462d5e3b2e438d594825a5843ee72005a66ee22"
+hash = "b60b9a438bd39f8748c3d9a73b5b6618795d0395fd5a23a474b3dcf9214f5588"
 
 [[files]]
 file = "kubejs/server_scripts/berry_server.js"
@@ -9228,11 +9344,6 @@ hash = "e01829e4b2a1ff9f8dc54a5e818d570ea3420b2992aff3af6ca8c57d9ea0b57a"
 metafile = true
 
 [[files]]
-file = "mods/resonant_synthesis-0.3.1.pw.toml"
-hash = "a6c4be822aabb27a8050fd1a8210ae5a853f993ceff9b161b74d9390a0dcb6dc"
-metafile = true
-
-[[files]]
 file = "mods/resourcefulconfig-neoforge-1.21-3.0.11.pw.toml"
 hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
 metafile = true
@@ -9319,11 +9430,6 @@ metafile = true
 [[files]]
 file = "mods/structure_layout_optimizer-neoforge-1.0.13.pw.toml"
 hash = "a84f7b320926970b11a158f1eb734d9b4127188883d20945ed4d33ffe13da7a1"
-metafile = true
-
-[[files]]
-file = "mods/struts-1.3.1.pw.toml"
-hash = "aa89e067824ca42d818a81a6d02ce5296ce662d834c35dd2ff0d81189d3bc3f9"
 metafile = true
 
 [[files]]

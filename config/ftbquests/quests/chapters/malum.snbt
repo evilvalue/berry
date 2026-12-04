@@ -2,6 +2,7 @@
 	filename: "malum"
 	icon: { id: "malum:encyclopedia_arcana" }
 	id: "86DAF91596D67762"
+	title: "Малум"
 	order_index: 9
 	images: [
 		{
@@ -42,8 +43,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["B4BFB55C14067019"]
 			id: "69DA2E2823AB9F7F"
+			dependencies: ["B4BFB55C14067019"]
 			rewards: [{ id: "5D8B309C93A05CBD", type: "xp", xp: 10 }, { id: "105A142245C4AAD0", type: "item", item: { count: 1, id: "malum:hex_ash" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
 			tasks: [
@@ -58,8 +59,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["69DA2E2823AB9F7F"]
 			id: "557A8749D6D20237"
+			dependencies: ["69DA2E2823AB9F7F"]
 			rewards: [{ id: "7C319065FC81C515", type: "xp", xp: 15 }, { id: "4DBF05E2805FA02B", type: "item", item: { count: 1, id: "malum:refined_soulstone" }, count: 8, random_bonus: 4 }]
 			size: 1.25d
 			tasks: [
@@ -74,8 +75,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["557A8749D6D20237"]
 			id: "1C13DD451E43D0C5"
+			dependencies: ["557A8749D6D20237"]
 			shape: "rsquare"
 			rewards: [{ id: "AD07AFDC4A2B0BA7", type: "xp", xp: 10 }, { id: "2AD16934F01B647C", type: "item", item: { count: 1, id: "malum:hex_ash" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
@@ -91,8 +92,8 @@
 			y: -1.2d
 		},
 		{
-			dependencies: ["557A8749D6D20237"]
 			id: "9D4B1E07AC293F76"
+			dependencies: ["557A8749D6D20237"]
 			shape: "rsquare"
 			rewards: [{ id: "91ED1FC8C8F5BD1A", type: "xp", xp: 10 }, { id: "03E7C392C617C200", type: "item", item: { count: 1, id: "malum:refined_soulstone" }, count: 8, random_bonus: 4 }]
 			size: 1.0d
@@ -108,8 +109,8 @@
 			y: 1.2d
 		},
 		{
-			dependencies: ["9D4B1E07AC293F76"]
 			id: "04B6A1272CD1195C"
+			dependencies: ["9D4B1E07AC293F76"]
 			rewards: [{ id: "B67F7DDB55DD0A60", type: "xp", xp: 15 }, { id: "38A27951098D6FA4", type: "item", item: { count: 1, id: "malum:hex_ash" }, count: 16, random_bonus: 8 }]
 			size: 1.0d
 			tasks: [
@@ -124,8 +125,8 @@
 			y: 0.0d
 		},
 		{
-			dependencies: ["04B6A1272CD1195C"]
 			id: "1AABFFF762716F0D"
+			dependencies: ["04B6A1272CD1195C"]
 			shape: "rsquare"
 			rewards: [{ id: "2BD5E351176EA424", type: "xp", xp: 15 }, { id: "41ACEA7AAC55BDC5", type: "item", item: { count: 1, id: "malum:soul_stained_steel_ingot" }, count: 4 }]
 			size: 1.0d
@@ -141,8 +142,8 @@
 			y: -1.2d
 		},
 		{
-			dependencies: ["1AABFFF762716F0D"]
 			id: "05413BCEBE4B4A5D"
+			dependencies: ["1AABFFF762716F0D"]
 			shape: "hexagon"
 			rewards: [{ id: "0C4DD384D6D81A37", type: "xp", xp: 30 }, { id: "1067168DE13B9755", type: "item", item: { count: 1, id: "malum:soul_stained_steel_ingot" }, count: 8 }]
 			size: 1.25d
@@ -158,8 +159,8 @@
 			y: -1.2d
 		},
 		{
-			dependencies: [04B6A1272CD1195C]
 			id: "B1E3C0DE00000006"
+			dependencies: ["04B6A1272CD1195C"]
 			icon: { id: "malum:soul_stained_steel_knife" }
 			rewards: [{ id: "B1E3C0DE00000026", type: "xp", xp: 15 }, { id: "72F7C93A722B8859", type: "item", item: { count: 1, id: "malum:hex_ash" }, count: 16, random_bonus: 8 }]
 			shape: "square"
@@ -176,8 +177,8 @@
 			y: 1.2d
 		},
 		{
-			dependencies: ["B1E3C0DE00000006"]
 			id: "4C00A732B1196537"
+			dependencies: ["B1E3C0DE00000006"]
 			shape: "diamond"
 			rewards: [{ id: "CD125846004E6B00", type: "xp", xp: 25 }, { id: "576E3EF226E4166C", type: "item", item: { count: 1, id: "gaze:rune_of_ymir" }, count: 1 }]
 			size: 1.0d
@@ -193,8 +194,8 @@
 			y: 1.2d
 		},
 		{
-			dependencies: ["4C00A732B1196537"]
 			id: "A7D752D2DFDE7768"
+			dependencies: ["4C00A732B1196537"]
 			shape: "hexagon"
 			rewards: [{ id: "C0AC3B57202686C6", type: "xp", xp: 40 }, { id: "70EBEDAABCEB0D6A", type: "item", item: { count: 1, id: "malum:soul_stained_steel_ingot" }, count: 8 }]
 			size: 1.0d
