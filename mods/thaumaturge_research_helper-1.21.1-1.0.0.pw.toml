@@ -1,0 +1,13 @@
+name = "Thaumaturge Research Helper"
+filename = "thaumaturge_research_helper-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9646/627/thaumaturge_research_helper-1.21.1-1.0.0.jar"
+hash-format = "sha1"
+hash = "49d903575a1a5969eb7ce7ae52185c67dc1650fc"
+
+[update]
+[update.curseforge]
+file-id = 9646627
+project-id = 1809905

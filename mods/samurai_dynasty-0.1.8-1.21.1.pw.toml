@@ -1,0 +1,13 @@
+name = "Samurai Dynasty"
+filename = "samurai_dynasty-0.1.8-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8156/710/samurai_dynasty-0.1.8-1.21.1.jar"
+hash-format = "sha1"
+hash = "8454dcd6602ee4482a8961c0b0a616cf0a586577"
+
+[update]
+[update.curseforge]
+file-id = 8156710
+project-id = 848381

@@ -1,0 +1,13 @@
+name = "Masterful Botany"
+filename = "MasterfulBotany-1.21.1-1.0.3-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9595/523/MasterfulBotany-1.21.1-1.0.3-NeoForge.jar"
+hash-format = "sha1"
+hash = "c61f78e90e2ccda031dbbbc412efa3a0b7f0872d"
+
+[update]
+[update.curseforge]
+file-id = 9595523
+project-id = 1764701

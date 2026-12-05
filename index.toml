@@ -849,14 +849,6 @@ file = "config/serilum/treeharvester.json"
 hash = "4e2f107c82525ff20826afb1a835b1a88c8ed2fbeacaf5b6665cf03976cb9cc1"
 
 [[files]]
-file = "config/servercore/config.yml"
-hash = "aebae0e7f2404b55b7b743eb0431da3bd195fe36ee66c3a6eea2d0c162fcc402"
-
-[[files]]
-file = "config/servercore/optimizations.yml"
-hash = "63ba7034fdf1f45f1b40798d3212f8d838f7c299fbe5795075fbafe1e2265192"
-
-[[files]]
 file = "config/shouldersurfing-client.toml"
 hash = "0da97b63fc674a54d15153278f1f017ee47b10055d7d58a877ba8d137aea34a1"
 
@@ -8691,8 +8683,9 @@ hash = "aa05a81b41c29762009cfe71c0c74890baade495333b9b32b97a6c27314ddf80"
 metafile = true
 
 [[files]]
-file = "mods/Botania-Revived-1.21.1-2.0.4-NeoForge.jar"
-hash = "c9d5a827cbffdbd0c0f9d4ce375ee530f631a68982efdc7dc2a80e034db803b2"
+file = "mods/Botania-Revived-1.21.1-2.0.4-NeoForge.pw.toml"
+hash = "f142bf789b8bd2cd95a72b7b900cfa4479b9f508c358d7f79cf0c889d20a103c"
+metafile = true
 
 [[files]]
 file = "mods/Chunky-NeoForge-1.4.23.pw.toml"
@@ -8725,12 +8718,14 @@ hash = "63d125990233b5268300d9ef5caf88cbea69886be4a777c412f70cbb8966ba26"
 metafile = true
 
 [[files]]
-file = "mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar"
-hash = "875647ca276c2cfc9418ee2d62398c61380eac8d79ab0e555aefa09ac3b07d18"
+file = "mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.pw.toml"
+hash = "31eed8a105f8ed4d050739be18a3d04c1e9df81ae126a5c11d1493699b6dbd2e"
+metafile = true
 
 [[files]]
-file = "mods/ExtraBotany-1.21.1-1.0.4-NeoForge.jar"
-hash = "d0554b57149b46beaefe38f11d20ded9b93dbbc954d4deb2939fd2f58cb19dad"
+file = "mods/ExtraBotany-1.21.1-1.0.4-NeoForge.pw.toml"
+hash = "08f008f5d291c47526079f8648cb85db54d2b3a248d2d39c65d8cb9870b3dcd7"
+metafile = true
 
 [[files]]
 file = "mods/FarmersDelight-1.21.1-1.3.4.pw.toml"
@@ -8798,8 +8793,9 @@ hash = "e2ec65c2771dcb0fdff8d6c79273bc450e98b995b69d343cd42bf842ffb9937a"
 metafile = true
 
 [[files]]
-file = "mods/MasterfulBotany-1.21.1-1.0.3-NeoForge.jar"
-hash = "149f31cb429cba84226411b287ec9403df8dbff365feedb0e0cf2f34e1755c5c"
+file = "mods/MasterfulBotany-1.21.1-1.0.3-NeoForge.pw.toml"
+hash = "4e98c90fd2a8f09e33dd2ca40d93b30b306ca45a6c0bdf8f5c5b6be7e840411a"
+metafile = true
 
 [[files]]
 file = "mods/MoogsStructureLib-neoforge-1.21.1-3.4.2.pw.toml"
@@ -8981,8 +8977,9 @@ hash = "8a833c898851cab8b40c5d3417494372888d7d3eb8c880237460bfb1750eb569"
 metafile = true
 
 [[files]]
-file = "mods/chunksending-1.21-4.1.jar"
-hash = "1cd802922b942891cefc651dc42b2de46cda45158d1ade772323e3538b9ed3ee"
+file = "mods/chunksending-1.21-4.1.pw.toml"
+hash = "a02427e012bf6734b4a2c30ee898cb094605a502fa3506a1763ba7609382f222"
+metafile = true
 
 [[files]]
 file = "mods/cloth-config-15.0.140-neoforge.pw.toml"
@@ -9000,8 +8997,9 @@ hash = "3e331904b85935623be0af57b1bd308778a6568e7a0556ef6f8c644b4380d864"
 metafile = true
 
 [[files]]
-file = "mods/configured-neoforge-1.21.1-2.6.3.jar"
-hash = "421ffd2604b5487cbdb284d1eb5d1cb8a7d28f3ff84d5b4bda25e0a579282a15"
+file = "mods/configured-neoforge-1.21.1-2.6.3.pw.toml"
+hash = "61889142c1c9951348cc9ce0e8a338b1b03f5533ed0d140640ba86b8d5de04ae"
+metafile = true
 
 [[files]]
 file = "mods/cornexpansion-neoforge-1.3.1.pw.toml"
@@ -9009,8 +9007,9 @@ hash = "fd9fd33d297db4611c9279ab8c63f38aa2f18ea1e4d02e5378678e8365a6fff4"
 metafile = true
 
 [[files]]
-file = "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar"
-hash = "6328049755735159c55f5918ac301cff53a8d8790c3fe63e32e7d8a0e37f123f"
+file = "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.pw.toml"
+hash = "fd32121323d21796de00b5ee6383452e2665dd843df41163b9620b9af4fa2ce4"
+metafile = true
 
 [[files]]
 file = "mods/crafting-tweaks.pw.toml"
@@ -9023,12 +9022,14 @@ hash = "b065a8cb99a887abb2c434b84e3fa84f1e62cf500b1b9f50c86a4b48e4bdcc4f"
 metafile = true
 
 [[files]]
-file = "mods/croptopia-neoforge-1.21.1-4.2.4.jar"
-hash = "6bbca7da92548a727abd29bc04fbd659dff87718ae24a1558d8ae83f654c6574"
+file = "mods/croptopia-neoforge-1.21.1-4.2.4.pw.toml"
+hash = "681a3a345b930715a2b724d1c4eff70b020839b886140a990ddd5f8906fcfe44"
+metafile = true
 
 [[files]]
-file = "mods/cupboard-1.21.1-4.2.jar"
-hash = "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a"
+file = "mods/cupboard-1.21.1-4.2.pw.toml"
+hash = "78274346abaa216b3a4d7119147e58fcac36e077941702d55b326894f554f4ae"
+metafile = true
 
 [[files]]
 file = "mods/curios-neoforge-9.6.0-1.21.1.pw.toml"
@@ -9046,8 +9047,9 @@ hash = "6c599a94d0c1111c1fdfc2ed466d1d535684b1e578ea7628e8c9b81a1994ce2c"
 metafile = true
 
 [[files]]
-file = "mods/deeper_additional_structures_1.0.2.jar"
-hash = "9d22fb789ea74ffbbde3ff170037e6dad14de3fd5acf100f9cef0db102fbeeae"
+file = "mods/deeper_additional_structures_1.0.2.pw.toml"
+hash = "ebb6e100858817310a2e0a8c48b0c3688049336c4df8c5bec4b75fc94c73f94a"
+metafile = true
 
 [[files]]
 file = "mods/deeperdarker-neoforge-1.21.1-1.4.1.pw.toml"
@@ -9125,16 +9127,19 @@ hash = "222486a7dc5c6f8443d1520f36d6da41e74bfa191263c5188c4db7a999043bc8"
 metafile = true
 
 [[files]]
-file = "mods/ftb-library-neoforge-2101.1.40.jar"
-hash = "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50"
+file = "mods/ftb-library-neoforge-2101.1.40.pw.toml"
+hash = "49847655b50edda62e3cf2e262783d0bd327f48a55cd89c8804d7e9a765eb43f"
+metafile = true
 
 [[files]]
-file = "mods/ftb-quests-neoforge-2101.1.39.jar"
-hash = "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e"
+file = "mods/ftb-quests-neoforge-2101.1.39.pw.toml"
+hash = "44c19d64689b05841ddd800c4711ba7d59897438c5b92d5c3b6824460fe6a01e"
+metafile = true
 
 [[files]]
-file = "mods/ftb-teams-neoforge-2101.1.12.jar"
-hash = "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
+file = "mods/ftb-teams-neoforge-2101.1.12.pw.toml"
+hash = "7095852f855f42b7890b97419044e0b5049bb7961914be77d94f926c03822ec7"
+metafile = true
 
 [[files]]
 file = "mods/ftb-xmod-compat-neoforge-21.1.14.jar.pw.toml"
@@ -9272,8 +9277,9 @@ hash = "092b5edc3c6f1cdbf31b9320c5ef27c6968d2bb56697542ed897bc696d64fbc3"
 metafile = true
 
 [[files]]
-file = "mods/lazycat-1.4.2-NeoForge-1.21.1.jar"
-hash = "9bf6c4780ce821531264decb0e65903e49a2eb61a7df768d5e747a6dc06e2cb0"
+file = "mods/lazycat-1.4.2-NeoForge-1.21.1.pw.toml"
+hash = "4e2e4e1ce75f7bc6bc0a06dfed9935bf41c946d53ccdb3bfc410ca331d946a9a"
+metafile = true
 
 [[files]]
 file = "mods/lets-do-addon-compat.pw.toml"
@@ -9521,8 +9527,9 @@ hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
 
 [[files]]
-file = "mods/productivebees-1.21.1-13.14.0.jar"
-hash = "2a7ecbcebb8bb91eca141261addfcdbc112f0be160b618ed47960c3b20ff0bf4"
+file = "mods/productivebees-1.21.1-13.14.0.pw.toml"
+hash = "a3a218ab10295d0da961780952f296e968264692c291ca87645914dce063ac6a"
+metafile = true
 
 [[files]]
 file = "mods/puzzleslib-v21.1.66-mc1.21.1_neoforge.pw.toml"
@@ -9560,8 +9567,9 @@ hash = "ac9db8b319aa7a53d06c5209998dcf8a2d9a6bd17fbd14c3f6dd859727d434a7"
 metafile = true
 
 [[files]]
-file = "mods/samurai_dynasty-0.1.8-1.21.1.jar"
-hash = "d6a1eda897fcc1e120467e577d04086d947d81661dfe5e3cb243faa617dd8e01"
+file = "mods/samurai_dynasty-0.1.8-1.21.1.pw.toml"
+hash = "b0c487536512980970894710111e6c3297966c4c2f74d58b674eeba3dec191f5"
+metafile = true
 
 [[files]]
 file = "mods/saturn.pw.toml"
@@ -9639,20 +9647,24 @@ hash = "a84f7b320926970b11a158f1eb734d9b4127188883d20945ed4d33ffe13da7a1"
 metafile = true
 
 [[files]]
-file = "mods/thaumaturge-1.21.1-NeoForge-1.1.0.jar"
-hash = "2671390136fad5ac9abd36797cb0a5a938967a5c32399442589bb7720d463900"
+file = "mods/thaumaturge-1.21.1-NeoForge-1.1.0.pw.toml"
+hash = "411df30a6396ed5d39eb0ad192f8f724f79996d958c725cab2a8d047b4e07cc8"
+metafile = true
 
 [[files]]
-file = "mods/thaumaturge-tinkerer-2.7-1.21.1.jar"
-hash = "3104fd3074fbdcd1b4dfc780e6b838c0df3907247a045c7241e8e59e0e9251a8"
+file = "mods/thaumaturge-tinkerer-2.7-1.21.1.pw.toml"
+hash = "6c9878a2a559255fc57295eb2523f585aeef7fdb778a67b6eb98edee00798768"
+metafile = true
 
 [[files]]
-file = "mods/thaumaturge_research_helper-1.21.1-1.0.0.jar"
-hash = "5c5cec3b0ff083555fcee3687f20a87edd9848c59f616baca8f55d9ec1d0539d"
+file = "mods/thaumaturge_research_helper-1.21.1-1.0.0.pw.toml"
+hash = "d15982986a88c44ecdbbd176fa437c59b2c8814f61f21114e4f7f5958f33cfbb"
+metafile = true
 
 [[files]]
-file = "mods/thaumaturgeadditions-1.2.2-NeoForge-1.21.1.jar"
-hash = "36e212324b0a70a3a617a9698110730f7ebddd025f466ae698cf530339e2cd93"
+file = "mods/thaumaturgeadditions-1.2.2-NeoForge-1.21.1.pw.toml"
+hash = "2065cbaa9421d6df55b2fbaf5f5dab2d0d86a83be078c751d9ac9c5452d81877"
+metafile = true
 
 [[files]]
 file = "mods/thaumic_decoration-1.21.1-0.3.0.pw.toml"
@@ -9716,7 +9728,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "2bdb8e35483e8181948c934c04d6756ac4e27a965a61a12c5a6e977b227b01f1"
+hash = "77a5d01e212a7d6d39f8aa5dfe983e2de30ebf37ad175f296766a607f02031a5"
 
 [[files]]
 file = "resourcepacks/BerryTrip-QuestBanner.zip"
