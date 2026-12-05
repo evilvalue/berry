@@ -1,0 +1,87 @@
+{
+	id: "75532B3C300E36CF"
+	title: "Малум — начало"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{
+			id: "14084B2AB05153FC"
+			item: {
+				count: 1
+				id: "malum:blazing_quartz"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "8D3FFDE813372E03"
+			item: {
+				count: 1
+				id: "malum:encyclopedia_arcana"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2A2F56CF08CCEEB7"
+			item: {
+				count: 1
+				id: "malum:natural_quartz"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "F658B4211D21308C"
+			item: {
+				count: 1
+				id: "malum:crude_scythe"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "ADEE69AF8D02415E"
+			item: {
+				count: 1
+				id: "malum:runewood_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "E7D3F3CA2D837708"
+			item: {
+				count: 1
+				id: "malum:raw_brilliance"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "427B6F53A5E8EFA1"
+			item: {
+				count: 1
+				id: "malum:raw_soulstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "9EEE974EED5354F5"
+			item: {
+				count: 1
+				id: "malum:spirit_altar"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

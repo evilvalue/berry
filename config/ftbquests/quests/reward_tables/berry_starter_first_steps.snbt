@@ -1,0 +1,77 @@
+{
+	id: "A042BBEF25366B01"
+	title: "Начало — стартовый пул"
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{
+			id: "85E334F787DAE254"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "A4A395DE392E76CE"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "E113115D26B2B333"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "EFB36710F1AC62D7"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 1
+			weight: 1.0f
+			random_bonus: 1
+		}
+		{
+			id: "A1DA99CD81582194"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0AAD96CBD08AED73"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "F730FDF140CD47A0"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

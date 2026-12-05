@@ -23,6 +23,9 @@ mods/kawaiidishes-1.13.jar sha512:8f16b9ab944e56aea40c495d0052e31ebf6f4d325ffb3d
 mods/pop_up_emotes-1.5.6.jar sha512:414463f7b00fcf1fb89fd57ec8953ba2ae045fa616520987bf18013af597ba95e16c1bb1055a7e735f39737cf49d9b97c7fc20558278b476d87c9034dc5b9e8a
 mods/upgraded-iron-chests-1.5.1.jar sha512:0ba0f11397a0db8269ab6576cc1e43a5c877367a0adc9152bd25c7c5a634bd4d148a0a18391626bc27732b32483ba23ee8a086a9c00bed34d6ae2cbceed1d6fe
 
+# ServerCore остаётся на сервере, но клиенту больше не нужен.
+mods/servercore-neoforge-1.5.19+1.21.1.jar
+
 # Эмоции переведены в бинарный формат .emotecraft: старые JSON больше не нужны.
 emotes/SPE_A blow with a heavy sword1.json
 emotes/SPE_A blow with a heavy sword2.json

@@ -1,0 +1,126 @@
+{
+	id: "AC3923156ECC7374"
+	title: "Кухня народов — стартовый пул"
+	loot_size: 1
+	order_index: 37
+	rewards: [
+		{
+			id: "DE6E90EF5C4EE4F6"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "355D9659740B606B"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 8
+			weight: 1.0f
+			random_bonus: 8
+		}
+		{
+			id: "BE17F11F936DF4F1"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "77C9837E5AF8BDD4"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2F4605FD96798807"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			count: 1
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "877906C159A7589E"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "74F26A296894E73D"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "9D2517173D90FDC1"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 1
+			weight: 1.0f
+			random_bonus: 1
+		}
+		{
+			id: "ED5F7B6617C56068"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7C061D639D977287"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3BED78751678B7C1"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0F27D203F5A9217B"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 1.2d
-			y: -10.8d
+			x: 0.00d
+			y: 8.62d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 1.2d
-			y: 0.0d
+			x: 13.00d
+			y: 10.12d
 		}
 	]
 	quests: [
@@ -42,13 +42,10 @@
 					xp: 20
 				}
 				{
-					id: "05EED0787908851C"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:manasteel_ingot"
-					}
-					count: 8
+					exclude_from_claim_all: true
+					id: "F56517B23EDBFC03"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -63,8 +60,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: -1.5d
+			x: 4.20d
+			y: 0.00d
 		}
 		{
 			id: "D22FF4F52802BE27"
@@ -76,23 +73,10 @@
 					xp: 20
 				}
 				{
-					id: "23B7259C5FD02B92"
-					type: "item"
-					item: {
-						count: 1
-						id: "thaumaturge:amber"
-					}
-					count: 8
-					random_bonus: 4
-				}
-				{
-					id: "2A3237F0609F8A53"
-					type: "item"
-					item: {
-						count: 1
-						id: "thaumaturge:salis_mundus"
-					}
-					count: 4
+					exclude_from_claim_all: true
+					id: "0E81F112A8A8782F"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -107,8 +91,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -0.8d
+			x: 0.00d
+			y: 1.50d
 		}
 		{
 			id: "908FA7196C8FB318"
@@ -123,14 +107,10 @@
 					xp: 25
 				}
 				{
-					id: "557137B201204871"
-					type: "item"
-					item: {
-						count: 1
-						id: "thaumaturge:alumentum"
-					}
-					count: 8
-					random_bonus: 4
+					exclude_from_claim_all: true
+					id: "87FFC935C6C16CF0"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -145,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: -1.5d
+			x: 8.40d
+			y: 3.00d
 		}
 		{
 			id: "90345FD0C9B11EF4"
@@ -161,13 +141,10 @@
 					xp: 25
 				}
 				{
-					id: "4E588453DE75439D"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:mana_pearl"
-					}
-					count: 2
+					exclude_from_claim_all: true
+					id: "03EAFFA671E248ED"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -182,8 +159,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 0.0d
+			x: 8.40d
+			y: 0.00d
 		}
 		{
 			id: "FDB919410D65613F"
@@ -198,13 +175,10 @@
 					xp: 25
 				}
 				{
-					id: "19F72C7F1553414E"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:terrasteel_ingot"
-					}
-					count: 1
+					exclude_from_claim_all: true
+					id: "F844F2040BF74F26"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -219,8 +193,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 1.5d
+			x: 8.40d
+			y: -3.00d
 		}
 		{
 			id: "A3FE74419E8797D8"
@@ -232,14 +206,10 @@
 					xp: 25
 				}
 				{
-					id: "141ACC476DEF146F"
-					type: "item"
-					item: {
-						count: 1
-						id: "malum:hex_ash"
-					}
-					count: 16
-					random_bonus: 8
+					exclude_from_claim_all: true
+					id: "1B61391A412EB5E8"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -254,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.8d
+			x: 0.00d
+			y: -1.50d
 		}
 		{
 			id: "D78C88F816DA4B15"
@@ -272,31 +242,10 @@
 					xp: 150
 				}
 				{
-					id: "17D84F8D67307E0F"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:terrasteel_ingot"
-					}
-					count: 2
-				}
-				{
-					id: "101963A4E8624875"
-					type: "item"
-					item: {
-						count: 1
-						id: "malum:soul_stained_steel_ingot"
-					}
-					count: 4
-				}
-				{
-					id: "32A687AABF61956F"
-					type: "item"
-					item: {
-						count: 1
-						id: "thaumaturge:ingot_thaumium"
-					}
-					count: 4
+					exclude_from_claim_all: true
+					id: "2ACA9BFD79DCDCCE"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.75d
@@ -329,8 +278,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: -0.8d
+			x: 12.60d
+			y: -1.50d
 		}
 		{
 			id: "366E97505BE1C63D"
@@ -342,6 +291,12 @@
 					id: "CE23FB9010285771"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03C60A8CD18F3F46"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -356,8 +311,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 0.8d
+			x: 12.60d
+			y: 1.50d
 		}
 		{
 			id: "4B7E55F1D9728301"
@@ -369,6 +324,12 @@
 					id: "CE93CA1B450803B5"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "69A1A3BE9C9D06AF"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -383,8 +344,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 0.0d
+			x: 4.20d
+			y: 3.00d
 		}
 		{
 			id: "F884B6BFE65CFC18"
@@ -396,6 +357,12 @@
 					id: "C13C3E9EEAC85463"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D3015AC50706A4CD"
+					table_id: -7737784628401983989L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -410,8 +377,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 1.5d
+			x: 4.20d
+			y: -3.00d
 		}
 	]
 }

@@ -1,0 +1,157 @@
+{
+	id: "2C728C2E85DBFDCF"
+	title: "Кухня — начало"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{
+			id: "18D7722D0BE655B4"
+			item: {
+				count: 1
+				id: "candlelight:tomato_soup"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "FF45BA4548643221"
+			item: {
+				count: 1
+				id: "vinery:grapevine_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "6BD5D536F489DB3B"
+			item: {
+				count: 1
+				id: "farm_and_charm:butter"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "35F6F0A607A14F61"
+			item: {
+				count: 1
+				id: "candlelight:cooking_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "CE69A0BDC712C1EC"
+			item: {
+				count: 1
+				id: "coffee_delight:cap_black_coffee"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "013757CA80FB1C9F"
+			item: {
+				count: 1
+				id: "brewery:hops"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "F7B63B23CB93DCBD"
+			item: {
+				count: 1
+				id: "coffee_delight:coffee_beans"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7DAC9C37D62AFBBB"
+			item: {
+				count: 1
+				id: "bakery:apple_pie"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "918017F04C2237E4"
+			item: {
+				count: 1
+				id: "vinery:red_grape"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "F61B9A5C5767758F"
+			item: {
+				count: 1
+				id: "candlelight:cobblestone_stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "69B8B96A8546ABBB"
+			item: {
+				count: 1
+				id: "brewery:barrel_main"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "9421D89535666D5B"
+			item: {
+				count: 1
+				id: "brewery:beer_wheat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "D8B9A045EAA766C3"
+			item: {
+				count: 1
+				id: "bakery:bread_knife"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "223F1A44C73E2F04"
+			item: {
+				count: 1
+				id: "farm_and_charm:dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "70A27AF9DBED2DD4"
+			item: {
+				count: 1
+				id: "candlelight:cooking_pan"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+	]
+}

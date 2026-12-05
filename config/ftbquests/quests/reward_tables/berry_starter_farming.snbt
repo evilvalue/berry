@@ -1,0 +1,126 @@
+{
+	id: "075BC301479F12D1"
+	title: "Сад и урожай — стартовый пул"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{
+			id: "01A535D31D4EA4AB"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "637F2E97B1904928"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 8
+			weight: 1.0f
+			random_bonus: 8
+		}
+		{
+			id: "84C1A77A9C45DFC9"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "DA7B3A52F38B4AAE"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "A5A1A07E98773EC7"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			count: 1
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "8BD2F96A7B17E005"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "FD29007797377387"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "39E54112E2D8AA9A"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 1
+			weight: 1.0f
+			random_bonus: 1
+		}
+		{
+			id: "39C827897396C288"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "E1757D387CA15889"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "47CF01330CB0531A"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3CB972D2926AB5ED"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

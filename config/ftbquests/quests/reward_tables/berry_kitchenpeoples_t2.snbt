@@ -1,0 +1,206 @@
+{
+	id: "097AD9D937C15E19"
+	title: "Кухня народов — глубина"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			id: "E16A5F85E35E8841"
+			item: {
+				count: 1
+				id: "croptopia:cheese"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1F3C53E9EBC52835"
+			item: {
+				count: 1
+				id: "croptopia:onion"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "167F72A1B5366121"
+			item: {
+				count: 1
+				id: "candlelight:omelet"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "93F3DA6BB2B18AC5"
+			item: {
+				count: 1
+				id: "vinery:fermentation_barrel"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "E80DC3D95B7E08BF"
+			item: {
+				count: 1
+				id: "croptopia:food_press"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "A0A423C5A7F03EE7"
+			item: {
+				count: 1
+				id: "farmersdelight:skillet"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "EBE9A523D6FD89F2"
+			item: {
+				count: 1
+				id: "croptopia:flour"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "62C282DEE77D187E"
+			item: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1A7B4AA86AB3305A"
+			item: {
+				count: 1
+				id: "brewery:beer_oat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "AD17809783E6C157"
+			item: {
+				count: 1
+				id: "bakery:cake_dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "CA522C860035456D"
+			item: {
+				count: 1
+				id: "farmersdelight:stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "0B99D45B4DAB71B1"
+			item: {
+				count: 1
+				id: "farmersdelight:cutting_board"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "B962539A5406EC8E"
+			item: {
+				count: 1
+				id: "candlelight:cobblestone_stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "603232144B4E3946"
+			item: {
+				count: 1
+				id: "croptopia:tomato"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "EA7AE59A33411FB8"
+			item: {
+				count: 1
+				id: "croptopia:bellpepper"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "B39AC588959E7D6F"
+			item: {
+				count: 1
+				id: "croptopia:coffee"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "F8699F2F46D902E7"
+			item: {
+				count: 1
+				id: "brewery:dried_wheat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "EF60A37D7A5D3758"
+			item: {
+				count: 1
+				id: "brewery:wooden_brewingstation"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5EA50618D0797744"
+			item: {
+				count: 1
+				id: "croptopia:mortar_and_pestle"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "98DE5B1702679598"
+			item: {
+				count: 1
+				id: "croptopia:tea"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+	]
+}

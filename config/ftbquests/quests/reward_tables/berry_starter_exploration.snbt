@@ -1,0 +1,116 @@
+{
+	id: "1B3AAF598BA66860"
+	title: "Исследование — стартовый пул"
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{
+			id: "DB6E87DA2CB8105C"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "CCD8DA6FDA4D47D8"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 8
+			weight: 1.0f
+			random_bonus: 8
+		}
+		{
+			id: "5E57D76A6318677D"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "8B061F2DD91958F1"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5C89A68E4C42B620"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			count: 1
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "A11B7FCF773C6584"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "16CE64DCD467B927"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "1BABC3430D314D6D"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "B92F184D75B2CA6C"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "8237BF706EBB75BF"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "A24FA6691A11269E"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

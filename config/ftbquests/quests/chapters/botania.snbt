@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 9.6d
-			y: -6.0d
+			x: 0.00d
+			y: 25.00d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 9.6d
-			y: 0.0d
+			x: 13.00d
+			y: 26.50d
 		}
 	]
 	quests: [
@@ -38,14 +38,10 @@
 					xp: 10
 				}
 				{
-					id: "451986938DA37300"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:mana_powder"
-					}
-					count: 8
-					random_bonus: 4
+					exclude_from_claim_all: true
+					id: "BA1E661D318AFA68"
+					table_id: 7508266776662316324L
+					type: "random"
 				}
 			]
 			size: 1.5d
@@ -60,8 +56,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 0.00d
+			y: 0.00d
 		}
 		{
 			id: "DA9CD1235C8950DC"
@@ -75,14 +71,10 @@
 					xp: 10
 				}
 				{
-					id: "051A12BF86F87E06"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:mana_powder"
-					}
-					count: 8
-					random_bonus: 4
+					exclude_from_claim_all: true
+					id: "3EB70A008A3A4FA7"
+					table_id: 7508266776662316324L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -97,8 +89,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 0.0d
+			x: 4.20d
+			y: 0.00d
 		}
 		{
 			id: "4FFBEAFE2B311512"
@@ -112,14 +104,10 @@
 					xp: 15
 				}
 				{
-					id: "583D020B703059CB"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:mana_powder"
-					}
-					count: 16
-					random_bonus: 8
+					exclude_from_claim_all: true
+					id: "B29C299387DAC6CF"
+					table_id: 7508266776662316324L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -134,8 +122,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: -1.5d
+			x: 8.40d
+			y: 3.00d
 		}
 		{
 			id: "D9DE51D7FCD11FFE"
@@ -150,14 +138,10 @@
 					xp: 10
 				}
 				{
-					id: "0FA734F9FB730189"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:mana_powder"
-					}
-					count: 8
-					random_bonus: 4
+					exclude_from_claim_all: true
+					id: "EDB684478ED2602B"
+					table_id: 7508266776662316324L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -172,8 +156,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 0.0d
+			x: 8.40d
+			y: -3.00d
 		}
 		{
 			id: "911ECC4DE0B1B8B7"
@@ -187,13 +171,10 @@
 					xp: 10
 				}
 				{
-					id: "2458A95F53743986"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:manasteel_ingot"
-					}
-					count: 4
+					exclude_from_claim_all: true
+					id: "CAD1EC75239DC932"
+					table_id: 7508266776662316324L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -208,8 +189,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: -1.5d
+			x: 12.60d
+			y: 12.00d
 		}
 		{
 			id: "E30333167928F7EF"
@@ -223,22 +204,10 @@
 					xp: 15
 				}
 				{
-					id: "29C370AEC553471F"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:manasteel_ingot"
-					}
-					count: 4
-				}
-				{
-					id: "3B6D03832BE7F7DB"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:mana_powder"
-					}
-					count: 8
+					exclude_from_claim_all: true
+					id: "76E375C7A9586BD7"
+					table_id: 7508266776662316324L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -253,8 +222,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 0.0d
+			x: 12.60d
+			y: 3.00d
 		}
 		{
 			id: "2644D178AA47B4B9"
@@ -268,13 +237,10 @@
 					xp: 15
 				}
 				{
-					id: "7124C60A3EADC405"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:manasteel_ingot"
-					}
-					count: 8
+					exclude_from_claim_all: true
+					id: "632057C2DD6DD2CF"
+					table_id: -2565550590476259491L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -289,8 +255,8 @@
 					type: "item"
 				}
 			]
-			x: 9.6d
-			y: -2.2d
+			x: 16.80d
+			y: -6.00d
 		}
 		{
 			id: "BC8F4F3F20E31A89"
@@ -305,22 +271,10 @@
 					xp: 35
 				}
 				{
-					id: "51A83A4FCE0BDD1C"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:terrasteel_ingot"
-					}
-					count: 1
-				}
-				{
-					id: "68BA51823E741FAC"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:mana_powder"
-					}
-					count: 16
+					exclude_from_claim_all: true
+					id: "44930711C34EF244"
+					table_id: -2565550590476259491L
+					type: "random"
 				}
 			]
 			size: 1.25d
@@ -335,8 +289,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -0.8d
+			x: 21.00d
+			y: -1.50d
 		}
 		{
 			id: "844D4EB42E1FB46A"
@@ -351,13 +305,10 @@
 					xp: 25
 				}
 				{
-					id: "085F158BD6736A4B"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:terrasteel_ingot"
-					}
-					count: 2
+					exclude_from_claim_all: true
+					id: "FE42709A99903A77"
+					table_id: -2565550590476259491L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -372,8 +323,8 @@
 					type: "item"
 				}
 			]
-			x: 14.4d
-			y: 0.0d
+			x: 25.20d
+			y: -1.50d
 		}
 		{
 			id: "3D32FEAECC788A6A"
@@ -388,13 +339,10 @@
 					xp: 40
 				}
 				{
-					id: "4F512847763A8D7A"
-					type: "item"
-					item: {
-						count: 1
-						id: "botania:terrasteel_ingot"
-					}
-					count: 4
+					exclude_from_claim_all: true
+					id: "682FC7563E306A13"
+					table_id: -6503282772737289151L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -409,8 +357,8 @@
 					type: "item"
 				}
 			]
-			x: 16.8d
-			y: 0.0d
+			x: 29.40d
+			y: 6.00d
 		}
 		{
 			id: "EE760783B603D703"
@@ -425,13 +373,10 @@
 					xp: 40
 				}
 				{
-					id: "48C8E2640C0A2BC7"
-					type: "item"
-					item: {
-						count: 1
-						id: "masterfulbotany:alfsteel_ingot"
-					}
-					count: 2
+					exclude_from_claim_all: true
+					id: "0D735F53DF527998"
+					table_id: -6503282772737289151L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -446,8 +391,8 @@
 					type: "item"
 				}
 			]
-			x: 19.2d
-			y: -0.8d
+			x: 33.60d
+			y: 4.50d
 		}
 		{
 			id: "9A7B1E3C659E8CDA"
@@ -459,6 +404,12 @@
 					id: "43092989084EEF3E"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "FA49E1374BF03F31"
+					table_id: 7508266776662316324L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -473,8 +424,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 1.5d
+			x: 8.40d
+			y: 0.00d
 		}
 		{
 			id: "3CDA38F4189AEC5E"
@@ -486,6 +437,12 @@
 					id: "72E0BDDBFB32E8C3"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "413E318545CA2B56"
+					table_id: 7508266776662316324L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -500,8 +457,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 1.5d
+			x: 12.60d
+			y: -9.00d
 		}
 		{
 			id: "AD992778B356E83D"
@@ -513,6 +470,12 @@
 					id: "6E0EFA071FCDAA45"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C51E3502AB99C1E7"
+					table_id: -2565550590476259491L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -527,8 +490,8 @@
 					type: "item"
 				}
 			]
-			x: 9.6d
-			y: -0.8d
+			x: 16.80d
+			y: 12.00d
 		}
 		{
 			id: "B9D326115CF3685D"
@@ -540,6 +503,12 @@
 					id: "C34E3561C488AFB7"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "628C169333A37C3B"
+					table_id: -2565550590476259491L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -554,8 +523,8 @@
 					type: "item"
 				}
 			]
-			x: 9.6d
-			y: 0.8d
+			x: 16.80d
+			y: 15.00d
 		}
 		{
 			id: "D8A3B3D500AC22CF"
@@ -567,6 +536,12 @@
 					id: "568D8918248D7BFF"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3392D8DD2FC934B1"
+					table_id: -2565550590476259491L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -581,8 +556,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.8d
+			x: 21.00d
+			y: 4.50d
 		}
 		{
 			id: "6F989C6D76D83ED7"
@@ -594,6 +569,12 @@
 					id: "62D50D778589B88E"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E962E1DD54E1A0AD"
+					table_id: -2565550590476259491L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -608,8 +589,8 @@
 					type: "item"
 				}
 			]
-			x: 9.6d
-			y: 2.2d
+			x: 16.80d
+			y: 3.00d
 		}
 		{
 			id: "060D61B1E05AE28D"
@@ -621,6 +602,12 @@
 					id: "3646D61BEEEE82C6"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27637564782A8C67"
+					table_id: -6503282772737289151L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -635,8 +622,2087 @@
 					type: "item"
 				}
 			]
-			x: 19.2d
-			y: 0.8d
+			x: 33.60d
+			y: 10.50d
+		}
+		{
+			id: "EFEEA76F7231FB50"
+			dependencies: [
+				"4FFBEAFE2B311512"
+			]
+			rewards: [
+				{
+					id: "9C1564CED7C3ED83"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C30542ED8C05EB9D"
+					table_id: 7508266776662316324L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "66AE92CDD69F9E79"
+					item: {
+						count: 1
+						id: "botania:endoflame"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 6.00d
+		}
+		{
+			id: "292684D3119F1729"
+			dependencies: [
+				"EFEEA76F7231FB50"
+			]
+			rewards: [
+				{
+					id: "466EC74396B95185"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "894DDE75EE202038"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D00322BA221CCF1F"
+					item: {
+						count: 1
+						id: "botania:hydroangeas"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 6.00d
+		}
+		{
+			id: "AD4DC88F763F4D7E"
+			dependencies: [
+				"292684D3119F1729"
+			]
+			rewards: [
+				{
+					id: "07BBA6C365432403"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31018F66064F46DF"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "BDFA4A7C3CD729B1"
+					item: {
+						count: 1
+						id: "botania:gourmaryllis"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 10.50d
+		}
+		{
+			id: "FC2B0403AA2A9ED0"
+			dependencies: [
+				"AD4DC88F763F4D7E"
+			]
+			rewards: [
+				{
+					id: "86ED7AA673D90F12"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B39751B0E9CF71A"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "76C8BF19324B82C2"
+					item: {
+						count: 1
+						id: "botania:thermalily"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 16.50d
+		}
+		{
+			id: "172320B5437A82C0"
+			dependencies: [
+				"FC2B0403AA2A9ED0"
+			]
+			rewards: [
+				{
+					id: "9F3F46B2C21DD087"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0765AFC1C04013D5"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5A8B66CF62455200"
+					item: {
+						count: 1
+						id: "botania:entropinnyum"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 12.00d
+		}
+		{
+			id: "B3651A5114B72EB7"
+			dependencies: [
+				"172320B5437A82C0"
+			]
+			rewards: [
+				{
+					id: "E0CCE8D7D85C9790"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42D0456AD317606A"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D30627365C3F55EB"
+					item: {
+						count: 1
+						id: "botania:kekimurus"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 16.50d
+		}
+		{
+			id: "29AD761FD3F0C549"
+			dependencies: [
+				"4FFBEAFE2B311512"
+			]
+			rewards: [
+				{
+					id: "32035F19F66503DB"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F8964D840BF8733"
+					table_id: 7508266776662316324L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D7603138336C98A8"
+					item: {
+						count: 1
+						id: "botania:munchdew"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 0.00d
+		}
+		{
+			id: "8F773527923A2271"
+			dependencies: [
+				"29AD761FD3F0C549"
+			]
+			rewards: [
+				{
+					id: "81F540EACF8E3714"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "EF8FFD3E97D57FEE"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "6800C0B28F79C3C4"
+					item: {
+						count: 1
+						id: "botania:narslimmus"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -3.00d
+		}
+		{
+			id: "1054E559F480DF17"
+			dependencies: [
+				"8F773527923A2271"
+			]
+			rewards: [
+				{
+					id: "9B6114C1A96C951B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71AA7A4D7DA993FA"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "53BF7FA74C3210E4"
+					item: {
+						count: 1
+						id: "botania:rosa_arcana"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 1.50d
+		}
+		{
+			id: "FBC8B8569F5676D4"
+			dependencies: [
+				"1054E559F480DF17"
+			]
+			rewards: [
+				{
+					id: "90608AC77572DDC4"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "81BA4FA8BE47134E"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "BA9B574D76C55AC9"
+					item: {
+						count: 1
+						id: "botania:dandelifeon"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 4.50d
+		}
+		{
+			id: "C4EA96432B9B1254"
+			dependencies: [
+				"FBC8B8569F5676D4"
+			]
+			rewards: [
+				{
+					id: "D45F875F6366F246"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E7C2CB496FCB991"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "E5611B9B081016DB"
+					item: {
+						count: 1
+						id: "botania:shulk_me_not"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 9.00d
+		}
+		{
+			id: "9EB9EB63DDBFC453"
+			dependencies: [
+				"C4EA96432B9B1254"
+			]
+			rewards: [
+				{
+					id: "F332D5864644ECBA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F72D93579D891C59"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "401A6762460AEBF6"
+					item: {
+						count: 1
+						id: "botania:spectrolus"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 13.50d
+		}
+		{
+			id: "F56DC312275713B0"
+			dependencies: [
+				"9A7B1E3C659E8CDA"
+			]
+			rewards: [
+				{
+					id: "44B62797E2863E87"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E486DD4C2E686D39"
+					table_id: 7508266776662316324L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4A69A137D932E570"
+					item: {
+						count: 1
+						id: "botania:clayconia"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: -12.00d
+		}
+		{
+			id: "FA020337D974FC37"
+			dependencies: [
+				"F56DC312275713B0"
+			]
+			rewards: [
+				{
+					id: "FC63E748CD56E0B0"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A16A77FBDE638782"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "CCC29A3856EF3E70"
+					item: {
+						count: 1
+						id: "botania:agricarnation"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -15.00d
+		}
+		{
+			id: "EDA764E406BA4903"
+			dependencies: [
+				"FA020337D974FC37"
+			]
+			rewards: [
+				{
+					id: "26D6AA9C055E79E9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E2FF774E2244DFD7"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "29755D39D0B6188D"
+					item: {
+						count: 1
+						id: "botania:hopperhock"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -13.50d
+		}
+		{
+			id: "3EA3F3B8A871B40F"
+			dependencies: [
+				"EDA764E406BA4903"
+			]
+			rewards: [
+				{
+					id: "34D25F00518A0218"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "614111FD4D98457A"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "12CADD94C681B73F"
+					item: {
+						count: 1
+						id: "botania:rannuncarpus"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -19.50d
+		}
+		{
+			id: "CC46ED8142D1D95C"
+			dependencies: [
+				"3EA3F3B8A871B40F"
+			]
+			rewards: [
+				{
+					id: "5434C8D4A466E4C2"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70713C6586B87D12"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D6CF80A381710DC4"
+					item: {
+						count: 1
+						id: "botania:orechid"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -15.00d
+		}
+		{
+			id: "3D0C3E626D11977A"
+			dependencies: [
+				"CC46ED8142D1D95C"
+			]
+			rewards: [
+				{
+					id: "B559363C81479480"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3133DCF3D78A5FC7"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D85EB8EE5B1E8286"
+					item: {
+						count: 1
+						id: "botania:orechid_ignem"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -16.50d
+		}
+		{
+			id: "352F84AA45A2F504"
+			dependencies: [
+				"4FFBEAFE2B311512"
+			]
+			rewards: [
+				{
+					id: "92F2CB3D77F038AA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "315D50D6668CDC58"
+					table_id: 7508266776662316324L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A5A922E042EB9436"
+					item: {
+						count: 1
+						id: "botania:fallen_kanade"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 9.00d
+		}
+		{
+			id: "72E0E5F8B30DC7AB"
+			dependencies: [
+				"352F84AA45A2F504"
+			]
+			rewards: [
+				{
+					id: "362F90CCC645E094"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "BBF4EF6E4B84CF31"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "0256CEF4DEE48EDF"
+					item: {
+						count: 1
+						id: "botania:bellethorn"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 9.00d
+		}
+		{
+			id: "3C8A635BB2BC52ED"
+			dependencies: [
+				"72E0E5F8B30DC7AB"
+			]
+			rewards: [
+				{
+					id: "D3CC5AF74F48F0F0"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "93052ACB4A163BD5"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "F43F75BEA89494F8"
+					item: {
+						count: 1
+						id: "botania:dreadthorn"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 13.50d
+		}
+		{
+			id: "DBA5F02B73F4A802"
+			dependencies: [
+				"3C8A635BB2BC52ED"
+			]
+			rewards: [
+				{
+					id: "8C94BAC42F7B0CEC"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "BE593B17A23ED236"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "AF635844EDF2CF6B"
+					item: {
+						count: 1
+						id: "botania:loonium"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 19.50d
+		}
+		{
+			id: "1925AFEF4C58DD52"
+			dependencies: [
+				"DBA5F02B73F4A802"
+			]
+			rewards: [
+				{
+					id: "101B7B5707B8222A"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "EE5BDA1E7E501E25"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5261C5E10C01D378"
+					item: {
+						count: 1
+						id: "botania:jaded_amaranthus"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 15.00d
+		}
+		{
+			id: "F3CC0BC9B1B4BB7A"
+			dependencies: [
+				"4FFBEAFE2B311512"
+			]
+			rewards: [
+				{
+					id: "29FFA9903BE0244D"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4CCA847BC71F1D21"
+					table_id: 7508266776662316324L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "BAFE25E89068E42A"
+					item: {
+						count: 1
+						id: "botania:exoflame"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: -6.00d
+		}
+		{
+			id: "9B7ABF5B008EC2AD"
+			dependencies: [
+				"F3CC0BC9B1B4BB7A"
+			]
+			rewards: [
+				{
+					id: "A6ECD7EE51A702BD"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4DBFE61B92DD9164"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "3427A80B4942C65F"
+					item: {
+						count: 1
+						id: "botania:pollidisiac"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -12.00d
+		}
+		{
+			id: "B283B20C086221D9"
+			dependencies: [
+				"9B7ABF5B008EC2AD"
+			]
+			rewards: [
+				{
+					id: "46C5AB0F1A45D421"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1AA988CEFC963E5A"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "3030362A4E5E699E"
+					item: {
+						count: 1
+						id: "botania:bubbell"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -10.50d
+		}
+		{
+			id: "51A72EC4ECFF9BF2"
+			dependencies: [
+				"B283B20C086221D9"
+			]
+			rewards: [
+				{
+					id: "6580F256B4FF75CA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "CF40D6FF3ED2FC99"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "792EE1090B5D9F13"
+					item: {
+						count: 1
+						id: "botania:daffomill"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -16.50d
+		}
+		{
+			id: "5D93A5564D0B34BF"
+			dependencies: [
+				"4FFBEAFE2B311512"
+			]
+			rewards: [
+				{
+					id: "2CD4BD20139522F0"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E029CFB76D752F89"
+					table_id: 7508266776662316324L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "E2FEF21510086A74"
+					item: {
+						count: 1
+						id: "botania:mana_distributor"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: -3.00d
+		}
+		{
+			id: "AA236925A3A7F9A5"
+			dependencies: [
+				"5D93A5564D0B34BF"
+			]
+			rewards: [
+				{
+					id: "0443CEA06B64F3F3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F31EEAEA88DA3682"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "BF17D0FAEC1620F1"
+					item: {
+						count: 1
+						id: "botania:spark"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -9.00d
+		}
+		{
+			id: "3A9C64373FF374BA"
+			dependencies: [
+				"AA236925A3A7F9A5"
+			]
+			rewards: [
+				{
+					id: "EE3F94AF7401E950"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A7FC51C8986F9BD0"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5C4332556D778641"
+					item: {
+						count: 1
+						id: "botania:mana_pylon"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -7.50d
+		}
+		{
+			id: "13AF621FB05FFDDC"
+			dependencies: [
+				"3A9C64373FF374BA"
+			]
+			rewards: [
+				{
+					id: "A82965F1D93222DE"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4DC8E3A64473E550"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "48C559D658FB6CE7"
+					item: {
+						count: 1
+						id: "botania:mana_tablet"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -13.50d
+		}
+		{
+			id: "4DDF76AA2DDFF482"
+			dependencies: [
+				"13AF621FB05FFDDC"
+			]
+			rewards: [
+				{
+					id: "453837C658111CCE"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "FC2718EE1270F5EB"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "0F68E7FA68CA128B"
+					item: {
+						count: 1
+						id: "botania:mana_diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -12.00d
+		}
+		{
+			id: "843B7CFC3A6A76DB"
+			dependencies: [
+				"4DDF76AA2DDFF482"
+			]
+			rewards: [
+				{
+					id: "787E9C753F7079EB"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F1E1ABB0AE343649"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "430A2709265AF1B5"
+					item: {
+						count: 1
+						id: "botania:mana_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -13.50d
+		}
+		{
+			id: "88F241ED70F7C269"
+			dependencies: [
+				"D8A3B3D500AC22CF"
+			]
+			rewards: [
+				{
+					id: "7968DE52CE1792E5"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "91622A0D8137FB85"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C8AD631B5738BA28"
+					item: {
+						count: 1
+						id: "botania:mana_ring_greater"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 10.50d
+		}
+		{
+			id: "00BA1CF257084143"
+			dependencies: [
+				"D8A3B3D500AC22CF"
+			]
+			rewards: [
+				{
+					id: "E1F754655EDCE4C3"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0BF63612F0334374"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "BBF5DDCDA38D9B88"
+					item: {
+						count: 1
+						id: "botania:travel_belt"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 7.50d
+		}
+		{
+			id: "77C339C00E4315DC"
+			dependencies: [
+				"2644D178AA47B4B9"
+			]
+			rewards: [
+				{
+					id: "F6804B9BBE053176"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9B812F7E0F4054E9"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "74C447668268762D"
+					item: {
+						count: 1
+						id: "botania:rune_air"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -4.50d
+		}
+		{
+			id: "430C849EBD92FD8B"
+			dependencies: [
+				"77C339C00E4315DC"
+			]
+			rewards: [
+				{
+					id: "F50C1503C836D3A0"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "DDC6B97E16FC79AA"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "86AE7CD409FF2FFC"
+					item: {
+						count: 1
+						id: "botania:rune_earth"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -10.50d
+		}
+		{
+			id: "CB358474C8D5771E"
+			dependencies: [
+				"430C849EBD92FD8B"
+			]
+			rewards: [
+				{
+					id: "17D029B54113AE17"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D264B817D4E6FF9"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "2057285A789A54EE"
+					item: {
+						count: 1
+						id: "botania:rune_water"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -9.00d
+		}
+		{
+			id: "8603AC434D1B8F58"
+			dependencies: [
+				"CB358474C8D5771E"
+			]
+			rewards: [
+				{
+					id: "B29F16D3DE94CECD"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8EEC88B00D94C1B6"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5E1E112357F78820"
+					item: {
+						count: 1
+						id: "botania:rune_fire"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -10.50d
+		}
+		{
+			id: "AEFF7B09E2E754BE"
+			dependencies: [
+				"8603AC434D1B8F58"
+			]
+			rewards: [
+				{
+					id: "824092DF5D0388BF"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A973FF8A4C0BD987"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "097C0C1AD7E692CE"
+					item: {
+						count: 1
+						id: "botania:rune_spring"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: -6.00d
+		}
+		{
+			id: "02C9072430EDCB1B"
+			dependencies: [
+				"AEFF7B09E2E754BE"
+			]
+			rewards: [
+				{
+					id: "053D67AC49D39CFF"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "B167B2DCA15BFF48"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "EFF3D78398E029D8"
+					item: {
+						count: 1
+						id: "botania:rune_summer"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: -1.50d
+		}
+		{
+			id: "4156B7D401D9E5DC"
+			dependencies: [
+				"02C9072430EDCB1B"
+			]
+			rewards: [
+				{
+					id: "F0C82AE171271AF9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F588DFAA20BF27AF"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "492A308C0E6828AA"
+					item: {
+						count: 1
+						id: "botania:rune_autumn"
+					}
+					type: "item"
+				}
+			]
+			x: 46.20d
+			y: 0.00d
+		}
+		{
+			id: "C1710FA6567255DC"
+			dependencies: [
+				"4156B7D401D9E5DC"
+			]
+			rewards: [
+				{
+					id: "3302375A01EEE0AC"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "402DEE2E1CBCA266"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "FA4D4EE7A4D0E1FF"
+					item: {
+						count: 1
+						id: "botania:rune_winter"
+					}
+					type: "item"
+				}
+			]
+			x: 50.40d
+			y: 0.00d
+		}
+		{
+			id: "8678323C81AE6FE4"
+			dependencies: [
+				"E30333167928F7EF"
+			]
+			rewards: [
+				{
+					id: "C10F2F954A07C248"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EEFBE53163A109B"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "DBCD2EA4EBDF39E8"
+					item: {
+						count: 1
+						id: "botania:manasteel_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 0.00d
+		}
+		{
+			id: "6F484B397A58E3BC"
+			dependencies: [
+				"8678323C81AE6FE4"
+			]
+			rewards: [
+				{
+					id: "9FE143FF96B092D7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B4D95D51B68B84C"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "17B9CE8C7C22878F"
+					item: {
+						count: 1
+						id: "botania:elementium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 7.50d
+		}
+		{
+			id: "A40EA21D7FCC6537"
+			dependencies: [
+				"6F484B397A58E3BC"
+			]
+			rewards: [
+				{
+					id: "F28B0465573092B5"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17735934848764A1"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4FD2BF84CAD1B835"
+					item: {
+						count: 1
+						id: "botania:elementium_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 13.50d
+		}
+		{
+			id: "979CFD6A60AB13CF"
+			dependencies: [
+				"BC8F4F3F20E31A89"
+			]
+			rewards: [
+				{
+					id: "CCAFEFB4A0A7ECBC"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "854EFC8A4120898C"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "B7DF855DE1613148"
+					item: {
+						count: 1
+						id: "botania:terra_pick"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -7.50d
+		}
+		{
+			id: "2C5118160C1F5ED2"
+			dependencies: [
+				"979CFD6A60AB13CF"
+			]
+			rewards: [
+				{
+					id: "BEFBFFD307305031"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "29307131706063EA"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "764A145F9BC07C62"
+					item: {
+						count: 1
+						id: "botania:terra_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -6.00d
+		}
+		{
+			id: "5D0894E34CCD296D"
+			dependencies: [
+				"2C5118160C1F5ED2"
+			]
+			rewards: [
+				{
+					id: "90DBD8EB7E44F824"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9D1F637DB2AA4BFD"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "20662B90F605AA71"
+					item: {
+						count: 1
+						id: "botania:terra_axe"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -7.50d
+		}
+		{
+			id: "DD369C4617F40746"
+			dependencies: [
+				"5D0894E34CCD296D"
+			]
+			rewards: [
+				{
+					id: "BBE8DB0FF72672D3"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F3F1ADD47BABE362"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "7FB495CB91EA9871"
+					item: {
+						count: 1
+						id: "botania:terraform_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: -3.00d
+		}
+		{
+			id: "86A27C0E95711ACF"
+			dependencies: [
+				"BC8F4F3F20E31A89"
+			]
+			rewards: [
+				{
+					id: "A94DCF7BA298231F"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57283EB4E7CFBDE5"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "EFB06D4DCF1E7150"
+					item: {
+						count: 1
+						id: "botania:alfheim_portal"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 1.50d
+		}
+		{
+			id: "D89F1493E06CF181"
+			dependencies: [
+				"86A27C0E95711ACF"
+			]
+			rewards: [
+				{
+					id: "DB0E00BA1D7BFDFD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A4602FF4D0AFFB69"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 8L
+					id: "FFAC915B16072E27"
+					item: {
+						count: 1
+						id: "botania:dreamwood_log"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 3.00d
+		}
+		{
+			id: "D8C3670D6D503CA5"
+			dependencies: [
+				"D89F1493E06CF181"
+			]
+			rewards: [
+				{
+					id: "29135FF17B3D19DE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D08627D19122F00"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "26C9514CAF50B535"
+					item: {
+						count: 1
+						id: "botania:dragonstone"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 1.50d
+		}
+		{
+			id: "8F867C800722698E"
+			dependencies: [
+				"D8C3670D6D503CA5"
+			]
+			rewards: [
+				{
+					id: "418D804795270E58"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E5C469C07601709"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "C4FB663C14591DDE"
+					item: {
+						count: 1
+						id: "botania:pixie_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: 0.00d
+		}
+		{
+			id: "34C7063EB1BBB9F2"
+			dependencies: [
+				"BC8F4F3F20E31A89"
+			]
+			rewards: [
+				{
+					id: "2F0FE75F7AB7A620"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E0F158D70F33D3A"
+					table_id: -2565550590476259491L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "528764F07FDDAD86"
+					item: {
+						count: 1
+						id: "botania:gaia_pylon"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -4.50d
+		}
+		{
+			id: "29B770DB89923559"
+			dependencies: [
+				"34C7063EB1BBB9F2"
+			]
+			rewards: [
+				{
+					id: "086EC6ADEA4FF391"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10F5C46E16BC00FC"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 2L
+					id: "A944E91442360C89"
+					item: {
+						count: 1
+						id: "botania:gaia_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -3.00d
+		}
+		{
+			id: "CE15CBFFD861740C"
+			dependencies: [
+				"29B770DB89923559"
+			]
+			rewards: [
+				{
+					id: "4A0557848D0BA971"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C356DA1AD889B574"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D3AFB1B94F90A501"
+					item: {
+						count: 1
+						id: "botania:gaia_spreader"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -4.50d
+		}
+		{
+			id: "2AE8CAB764AD3F8D"
+			dependencies: [
+				"844D4EB42E1FB46A"
+			]
+			rewards: [
+				{
+					id: "733B4B66783AFB54"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7EE35D46B67E438E"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "0B151F3705CDB590"
+					item: {
+						count: 1
+						id: "extrabotany:elementium_hammer"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 0.00d
+		}
+		{
+			id: "5D4A9DAF62DA03EE"
+			dependencies: [
+				"2AE8CAB764AD3F8D"
+			]
+			rewards: [
+				{
+					id: "B062C193F74C896D"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6990CA3D32C70AF7"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D843EC18089FE6AB"
+					item: {
+						count: 1
+						id: "extrabotany:challenge_ticket"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -1.50d
+		}
+		{
+			id: "4558BCB45370DD8F"
+			dependencies: [
+				"3D32FEAECC788A6A"
+			]
+			rewards: [
+				{
+					id: "01CF7A605B608ACE"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0135767B6322E10C"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "0889C5622338C01E"
+					item: {
+						count: 1
+						id: "masterfulbotany:alfsteel_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 7.50d
+		}
+		{
+			id: "DD3B6D92E368CE4D"
+			dependencies: [
+				"4558BCB45370DD8F"
+			]
+			rewards: [
+				{
+					id: "9BDC8BB4F8E9F326"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B9F889A384828D3"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "8836DCB1BB1B885D"
+					item: {
+						count: 1
+						id: "masterfulbotany:alfsteel_pick"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: 3.00d
+		}
+		{
+			id: "E078B265EC2E3C03"
+			dependencies: [
+				"DD3B6D92E368CE4D"
+			]
+			rewards: [
+				{
+					id: "8013AF5E88B3D638"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42E1B1150F326FEA"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "66FA5BBD42B3EC8E"
+					item: {
+						count: 1
+						id: "masterfulbotany:mana_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: 1.50d
+		}
+		{
+			id: "5D903155F564E6C0"
+			dependencies: [
+				"060D61B1E05AE28D"
+			]
+			rewards: [
+				{
+					id: "92650F8B1ED3B457"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "CF3CA2B06CE8F2B2"
+					table_id: -6503282772737289151L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "45419BD052EB3503"
+					item: {
+						count: 1
+						id: "masterfulbotany:kvasir_mead"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: 6.00d
 		}
 	]
 }

@@ -1,0 +1,86 @@
+{
+	id: "99E1CD52DB3A3E8D"
+	title: "Тауматургия — начало"
+	loot_size: 1
+	order_index: 41
+	rewards: [
+		{
+			id: "916DE7D06A34A4EA"
+			item: {
+				count: 1
+				id: "thaumictinkerer:soul_mould"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "E7495246CE784238"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_crystal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "8FF2ABB3A7D2DA90"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumonomicon"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5CFC08D10053A30E"
+			item: {
+				count: 1
+				id: "thaumaturge:table_wood"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "C5769F5823CA7431"
+			item: {
+				count: 1
+				id: "thaumictinkerer:protoclay"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "BC1F9A92B80F3D16"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "FC485A8C34ECA734"
+			item: {
+				count: 1
+				id: "thaumictinkerer:spellbinding_cloth"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "842A0096BE85C262"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_workbench"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

@@ -1,0 +1,78 @@
+{
+	id: "B8ACBAAB5B25C242"
+	title: "Рыбалка — глубина"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{
+			id: "A1B4F96ACB8EE381"
+			item: {
+				count: 1
+				id: "starcatcher:bobber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "671107B7CC1FBE0F"
+			item: {
+				count: 1
+				id: "starcatcher:lush_bait"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "A2027592F14697CD"
+			item: {
+				count: 1
+				id: "starcatcher:almighty_worm"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "68282BA942A53EEF"
+			item: {
+				count: 1
+				id: "starcatcher:aquarium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "8588354FB47D2240"
+			item: {
+				count: 1
+				id: "starcatcher:hook"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3529DC4618FFC2E1"
+			item: {
+				count: 1
+				id: "starcatcher:oak_fish_plaque"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7BD55BAE9B8BA90B"
+			item: {
+				count: 1
+				id: "starcatcher:humble_rod"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

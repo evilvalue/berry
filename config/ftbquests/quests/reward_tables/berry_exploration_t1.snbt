@@ -1,0 +1,144 @@
+{
+	id: "8639F3287776230A"
+	title: "Исследование — начало"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			id: "B5D0BC5B7263CC0F"
+			item: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "72E8557ED22588ED"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_carapace"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7DDA074649EFE3A1"
+			item: {
+				count: 1
+				id: "minecraft:oak_boat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "104CFCEAE335F248"
+			item: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3441093CC994ECED"
+			item: {
+				count: 1
+				id: "deeperdarker:resonarium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "37D66A4C5275508B"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_compass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "ECCBA50C459195F4"
+			item: {
+				count: 1
+				id: "minecraft:chest"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "B3D00E13B2BB58A6"
+			item: {
+				count: 1
+				id: "minecraft:sculk"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "A6D462BDADEE994C"
+			item: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "250F4CC5789E436F"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "E5E8103BC14FBC0F"
+			item: {
+				count: 1
+				id: "minecraft:anvil"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6232F172D9997146"
+			item: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "23859E1853A6765C"
+			item: {
+				count: 1
+				id: "minecraft:enchanting_table"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "526A4BDF2877C318"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_bone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

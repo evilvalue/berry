@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 2.4d
-			y: -6.0d
+			x: 0.00d
+			y: 10.00d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 2.4d
-			y: 0.0d
+			x: 13.00d
+			y: 11.50d
 		}
 	]
 	quests: [
@@ -41,13 +41,10 @@
 					xp: 15
 				}
 				{
-					id: "7089A6D169D970DF"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:honey_bottle"
-					}
-					count: 4
+					exclude_from_claim_all: true
+					id: "340EA445F55674FB"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			shape: "square"
@@ -63,8 +60,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 0.00d
+			y: 0.00d
 		}
 		{
 			id: "BEE47558C969B710"
@@ -79,14 +76,10 @@
 					xp: 20
 				}
 				{
-					id: "4A2AB089575E249E"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:honeycomb"
-					}
-					count: 16
-					random_bonus: 8
+					exclude_from_claim_all: true
+					id: "53B5118806304999"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -101,8 +94,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: -1.5d
+			x: 4.20d
+			y: 0.00d
 		}
 		{
 			id: "5E5D7688FA3D22FD"
@@ -117,13 +110,10 @@
 					xp: 25
 				}
 				{
-					id: "2FE38B79A25BB3DE"
-					type: "item"
-					item: {
-						count: 1
-						id: "productivebees:bee_cage"
-					}
-					count: 2
+					exclude_from_claim_all: true
+					id: "1E1820F9A96FF164"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -138,8 +128,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: -1.5d
+			x: 8.40d
+			y: 0.00d
 		}
 		{
 			id: "DCE0A29261CC7A02"
@@ -154,13 +144,10 @@
 					xp: 15
 				}
 				{
-					id: "2AB56E23AF131BF9"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:honey_bottle"
-					}
-					count: 4
+					exclude_from_claim_all: true
+					id: "9408348160697D54"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -175,8 +162,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 0.0d
+			x: 8.40d
+			y: -3.00d
 		}
 		{
 			id: "37728B79FB1A161C"
@@ -188,6 +175,12 @@
 					id: "0524A9F0FEF1403D"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3AF537A555365DD4"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -202,8 +195,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 0.0d
+			x: 4.20d
+			y: 3.00d
 		}
 		{
 			id: "5750D993519B1E8B"
@@ -215,6 +208,12 @@
 					id: "D6B11EA49F97A00A"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A1E44062E22F477C"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -229,8 +228,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 1.5d
+			x: 4.20d
+			y: -3.00d
 		}
 		{
 			id: "FE927E2B6303C9FB"
@@ -242,6 +241,12 @@
 					id: "04BC1137B3726F06"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CB208290A51EBE4"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -256,8 +261,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: -2.2d
+			x: 12.60d
+			y: 4.50d
 		}
 		{
 			id: "1B3413413F289D1F"
@@ -269,6 +274,12 @@
 					id: "30A6218E4E537EB7"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8D077160BE7E06BD"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -283,8 +294,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: -0.8d
+			x: 12.60d
+			y: -4.50d
 		}
 		{
 			id: "93058108061AB6CA"
@@ -296,6 +307,12 @@
 					id: "22BF48087000A235"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E316DAFA1B6AF432"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -310,8 +327,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 1.5d
+			x: 8.40d
+			y: 3.00d
 		}
 		{
 			id: "33256456146CE222"
@@ -323,6 +340,12 @@
 					id: "AE19DBD3C138E00A"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9F06FE6DF4E9EE21"
+					table_id: -2640023524086556836L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -337,8 +360,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 0.8d
+			x: 12.60d
+			y: 1.50d
 		}
 		{
 			id: "5A059C975615E811"
@@ -351,6 +374,12 @@
 					type: "xp"
 					xp: 10
 				}
+				{
+					exclude_from_claim_all: true
+					id: "81B50E43BFC493B4"
+					table_id: -2640023524086556836L
+					type: "random"
+				}
 			]
 			size: 1.0d
 			tasks: [
@@ -359,13 +388,13 @@
 					id: "2768D4BDAB6881D3"
 					item: {
 						count: 1
-						id: "productivebees:comb_configurable"
+						id: "productivebees:configurable_honeycomb"
 					}
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 2.2d
+			x: 12.60d
+			y: -1.50d
 		}
 	]
 }

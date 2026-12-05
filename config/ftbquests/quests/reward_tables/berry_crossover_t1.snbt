@@ -1,0 +1,127 @@
+{
+	id: "72E9ACBD313062E5"
+	title: "Кросс-мод — начало"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			id: "12C8C14A405BF279"
+			item: {
+				count: 1
+				id: "thaumaturge:wand"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "99A00AACBC1FE3AB"
+			item: {
+				count: 1
+				id: "malum:runic_workbench"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "EF58295C2EF720D9"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "E8858CF536A886D2"
+			item: {
+				count: 1
+				id: "botania:mana_pearl"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4327A478CFB62510"
+			item: {
+				count: 1
+				id: "masterfulbotany:kvasir_mead"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "B361490C3764F409"
+			item: {
+				count: 1
+				id: "thaumaturge:infusion_matrix"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "8FA6B2E6C92E7E38"
+			item: {
+				count: 1
+				id: "botania:manasteel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "B970ACA2852F722A"
+			item: {
+				count: 1
+				id: "botania:mana_powder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "92D252562B2D6527"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0E4A965ECE2EE689"
+			item: {
+				count: 1
+				id: "botania:terrasteel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7477142F15E2BB36"
+			item: {
+				count: 1
+				id: "malum:refined_soulstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6F6A8BA564EF1433"
+			item: {
+				count: 1
+				id: "thaumaturge:amber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

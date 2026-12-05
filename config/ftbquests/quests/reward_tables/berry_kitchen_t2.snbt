@@ -1,0 +1,167 @@
+{
+	id: "57DFCAE028470885"
+	title: "Кухня — глубина"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{
+			id: "3D3385F7C8D52EC3"
+			item: {
+				count: 1
+				id: "sdvf:autumns_bounty"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "07175416054437FB"
+			item: {
+				count: 1
+				id: "brewery:hops"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "AABC02ED3A4B045E"
+			item: {
+				count: 1
+				id: "brewery:beer_wheat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1872325B09E2570F"
+			item: {
+				count: 1
+				id: "farm_and_charm:dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "CC52162108AF4B04"
+			item: {
+				count: 1
+				id: "bakery:bread_knife"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "E9CFCFB4D6148EA1"
+			item: {
+				count: 1
+				id: "vinery:grapevine_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "101923BC65F51777"
+			item: {
+				count: 1
+				id: "bakery:apple_pie"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "C13FD68D1EE7E6D1"
+			item: {
+				count: 1
+				id: "farm_and_charm:butter"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "084A289B58DFADB1"
+			item: {
+				count: 1
+				id: "candlelight:tomato_soup"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "90014D9CB25560D5"
+			item: {
+				count: 1
+				id: "coffee_delight:coffee_beans"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "35C499EBE073A13F"
+			item: {
+				count: 1
+				id: "coffee_delight:cap_black_coffee"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "BA0E6B8CC5132093"
+			item: {
+				count: 1
+				id: "candlelight:cooking_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "8E0FE6AF40BBDC40"
+			item: {
+				count: 1
+				id: "vinery:red_grape"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "38B84C9C2E1421CE"
+			item: {
+				count: 1
+				id: "candlelight:cobblestone_stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4D76CF3192BBDFF0"
+			item: {
+				count: 1
+				id: "candlelight:cooking_pan"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "D1CCDBC7B4B9C78E"
+			item: {
+				count: 1
+				id: "brewery:barrel_main"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

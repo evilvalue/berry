@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 8.4d
-			y: -6.0d
+			x: 0.00d
+			y: 52.12d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 8.4d
-			y: 0.0d
+			x: 13.00d
+			y: 53.62d
 		}
 	]
 	quests: [
@@ -38,8 +38,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "81A3B79DF0EC3138"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 2.0d
 			tasks: [
 				{
@@ -52,8 +58,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -28.6875d
+			x: 0.00d
+			y: 0.00d
 		}
 		{
 			id: "AED16EFF2D93649B"
@@ -66,12 +72,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A7E5EF3D68AA81B5"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(8L)
+					count: 8L
 					id: "59C98EE9FE7C425F"
 					item: {
 						count: 1
@@ -80,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4375d
-			y: -26.1875d
+			x: 4.20d
+			y: -6.00d
 		}
 		{
 			id: "7F91A8E47F423FA7"
@@ -94,12 +106,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7C015F5CFB9A2B7C"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "44FC4019E9860529"
 					item: {
 						count: 1
@@ -108,8 +126,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4375d
-			y: -26.1875d
+			x: 4.20d
+			y: 0.00d
 		}
 		{
 			id: "B727D602CE588CE0"
@@ -122,12 +140,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4B13B817E62FE1AF"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "066EBB0A5E3D6BF6"
 					item: {
 						count: 1
@@ -136,7 +160,7 @@
 					type: "item"
 				}
 				{
-					count: Num(4L)
+					count: 4L
 					id: "69106405E3D10FD8"
 					item: {
 						count: 1
@@ -145,8 +169,8 @@
 					type: "item"
 				}
 			]
-			x: -1.4375d
-			y: -31.1875d
+			x: 4.20d
+			y: 3.00d
 		}
 		{
 			id: "5386120830CD20D8"
@@ -159,12 +183,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "31641709AE0D40E4"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(8L)
+					count: 8L
 					id: "CB19A9FB7FAD96A9"
 					item: {
 						count: 1
@@ -173,8 +203,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4375d
-			y: -31.1875d
+			x: 4.20d
+			y: -3.00d
 		}
 		{
 			id: "CD9335894C686747"
@@ -187,8 +217,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2190215B50FA7134"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base2"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -201,8 +237,8 @@
 					type: "item"
 				}
 			]
-			x: 3.1875d
-			y: -28.6875d
+			x: 4.20d
+			y: 6.00d
 		}
 		{
 			id: "F909E77BBA212DD4"
@@ -215,12 +251,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "08593BE4C2F8C322"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
-					count: Num(8L)
+					count: 8L
 					id: "1CBA452969934B36"
 					item: {
 						count: 1
@@ -229,8 +271,8 @@
 					type: "item"
 				}
 			]
-			x: 5.9375d
-			y: -28.6875d
+			x: 8.40d
+			y: 0.00d
 		}
 		{
 			id: "9C334CCBFA9BE17F"
@@ -243,12 +285,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5C0D1E9AC1603167"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "314D8FB9490E6BB0"
 					item: {
 						count: 1
@@ -257,8 +305,8 @@
 					type: "item"
 				}
 			]
-			x: 4.125d
-			y: -27.3125d
+			x: 12.60d
+			y: 1.50d
 		}
 		{
 			id: "E69DDB14E2F76302"
@@ -271,12 +319,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "29BF7F1923869E7F"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "4D07D85F12525A52"
 					item: {
 						count: 1
@@ -285,8 +339,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: -30.875d
+			x: 12.60d
+			y: -1.50d
 		}
 		{
 			id: "FDB933350F2C535E"
@@ -299,12 +353,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "85F9E8BDE08988AA"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "6E192ED9092C60B7"
 					item: {
 						count: 1
@@ -313,8 +373,8 @@
 					type: "item"
 				}
 			]
-			x: 5.9375d
-			y: -25.75d
+			x: 12.60d
+			y: -4.50d
 		}
 		{
 			id: "0437EA7D1A58576D"
@@ -327,12 +387,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "579FCCD6EC947E82"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "47A9C68FDD1F4A55"
 					item: {
 						count: 1
@@ -341,8 +407,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0625d
-			y: -24.5d
+			x: 16.80d
+			y: -9.00d
 		}
 		{
 			id: "E61AE6707607540E"
@@ -355,12 +421,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "DFB34244929EE11D"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "E30458E11B4CFCE7"
 					item: {
 						count: 1
@@ -369,8 +441,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: -26.1875d
+			x: 16.80d
+			y: -12.00d
 		}
 		{
 			id: "D867C9F8771E1BC6"
@@ -383,12 +455,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "EED75594982A4171"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "E257FED41A819CB2"
 					item: {
 						count: 1
@@ -397,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: 7.25d
-			y: -26.375d
+			x: 16.80d
+			y: -15.00d
 		}
 		{
 			id: "0C1985DAA99A6748"
@@ -411,12 +489,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "54EFC20D2057E2B9"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base2"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "27D6EFF50429B15F"
 					item: {
 						count: 1
@@ -425,8 +509,8 @@
 					type: "item"
 				}
 			]
-			x: 6.875d
-			y: -24.5625d
+			x: 16.80d
+			y: -18.00d
 		}
 		{
 			id: "E4DDD99E41C3CD94"
@@ -439,8 +523,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "136D3F3B93F16A51"
+					table_id: -3441457003032291998L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 2.0d
 			tasks: [
 				{
@@ -453,8 +543,8 @@
 					type: "item"
 				}
 			]
-			x: 17.3125d
-			y: -28.6875d
+			x: 12.60d
+			y: 4.50d
 		}
 		{
 			id: "A0FF8AEAABEA1B2D"
@@ -467,12 +557,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D4178BE4921ADE6F"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "02908A9A224F2FE7"
 					item: {
 						count: 1
@@ -481,8 +577,8 @@
 					type: "item"
 				}
 			]
-			x: 19.125d
-			y: -26.4375d
+			x: 16.80d
+			y: 12.00d
 		}
 		{
 			id: "07BB189A8F380158"
@@ -495,12 +591,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9C290CAEF12BF2E1"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "ABA9F1AAFAE48389"
 					item: {
 						count: 1
@@ -509,8 +611,8 @@
 					type: "item"
 				}
 			]
-			x: 15.125d
-			y: -23.5625d
+			x: 16.80d
+			y: 15.00d
 		}
 		{
 			id: "2D1D801ACA9428EC"
@@ -523,12 +625,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "25F9379D84B3703B"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "43CC6455F6C9D389"
 					item: {
 						count: 1
@@ -537,8 +645,8 @@
 					type: "item"
 				}
 			]
-			x: 29.875d
-			y: -28.6875d
+			x: 16.80d
+			y: 6.00d
 		}
 		{
 			id: "4C9798C48DA325DD"
@@ -551,8 +659,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7A10B2E8F237BEAF"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -565,8 +679,8 @@
 					type: "item"
 				}
 			]
-			x: 31.5625d
-			y: -30.8125d
+			x: 21.00d
+			y: 9.00d
 		}
 		{
 			id: "A9DED0CEEA10D6D4"
@@ -579,8 +693,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8E9AD357DD966BDD"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -593,8 +713,8 @@
 					type: "item"
 				}
 			]
-			x: 29.0625d
-			y: -32.625d
+			x: 21.00d
+			y: -6.00d
 		}
 		{
 			id: "AF937972BF2DD124"
@@ -607,8 +727,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1E11844906A4032E"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -621,8 +747,8 @@
 					type: "item"
 				}
 			]
-			x: 30.0d
-			y: -33.625d
+			x: 25.20d
+			y: -10.50d
 		}
 		{
 			id: "33963AC3C2798BE9"
@@ -635,8 +761,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A3FA4BEE7F8CFAD0"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -649,8 +781,8 @@
 					type: "item"
 				}
 			]
-			x: 29.8125d
-			y: -31.5d
+			x: 25.20d
+			y: -13.50d
 		}
 		{
 			id: "AACF482157B93E1A"
@@ -663,8 +795,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "3A214AB83295BC0B"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -677,8 +815,8 @@
 					type: "item"
 				}
 			]
-			x: 28.0d
-			y: -33.5d
+			x: 25.20d
+			y: -16.50d
 		}
 		{
 			id: "D1BE2819D79684DD"
@@ -691,8 +829,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8AE7579250A73EA9"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -705,8 +849,8 @@
 					type: "item"
 				}
 			]
-			x: 31.125d
-			y: -26.3125d
+			x: 21.00d
+			y: 3.00d
 		}
 		{
 			id: "D3396487A708201A"
@@ -719,8 +863,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "497DA652ADA0964A"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -733,8 +883,8 @@
 					type: "item"
 				}
 			]
-			x: 29.875d
-			y: -25.875d
+			x: 25.20d
+			y: 4.50d
 		}
 		{
 			id: "B63088D1F4190A33"
@@ -747,8 +897,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "129AA29EBFC96907"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -761,8 +917,8 @@
 					type: "item"
 				}
 			]
-			x: 32.4375d
-			y: -25.875d
+			x: 25.20d
+			y: 7.50d
 		}
 		{
 			id: "36C4775249271D29"
@@ -776,8 +932,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "24CAA09E18919F41"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -790,8 +952,8 @@
 					type: "item"
 				}
 			]
-			x: 28.375d
-			y: -25.8125d
+			x: 21.00d
+			y: 0.00d
 		}
 		{
 			id: "BBD2E0F4153FA1C1"
@@ -804,8 +966,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F1B584118827C593"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -818,8 +986,8 @@
 					type: "item"
 				}
 			]
-			x: 27.375d
-			y: -24.875d
+			x: 25.20d
+			y: -4.50d
 		}
 		{
 			id: "2D5711C838D5ECE2"
@@ -832,8 +1000,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8D3ED9694DADE421"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -846,8 +1020,8 @@
 					type: "item"
 				}
 			]
-			x: 27.5625d
-			y: -26.9375d
+			x: 25.20d
+			y: -7.50d
 		}
 		{
 			id: "FA9E89F4A0E4F883"
@@ -860,8 +1034,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0BCF96063A315936"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -874,8 +1054,8 @@
 					type: "item"
 				}
 			]
-			x: 29.375d
-			y: -24.875d
+			x: 25.20d
+			y: -1.50d
 		}
 		{
 			id: "B486D5BA9CFFF7F8"
@@ -888,12 +1068,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B18EC3851DAA14AB"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "D10A710DDBBC02E1"
 					item: {
 						count: 1
@@ -902,8 +1088,8 @@
 					type: "item"
 				}
 			]
-			x: 23.75d
-			y: -25.1875d
+			x: 16.80d
+			y: 3.00d
 		}
 		{
 			id: "2A7408F37629ABB8"
@@ -916,8 +1102,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1EE269CBD03842A8"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -930,8 +1122,8 @@
 					type: "item"
 				}
 			]
-			x: 16.9375d
-			y: -23.5625d
+			x: 21.00d
+			y: 15.00d
 		}
 		{
 			id: "E032F5C2B62101BA"
@@ -944,8 +1136,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C4D9D77FBC6EFDAB"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -958,8 +1156,8 @@
 					type: "item"
 				}
 			]
-			x: 23.75d
-			y: -23.375d
+			x: 21.00d
+			y: -3.00d
 		}
 		{
 			id: "1FB91B4ED1591F02"
@@ -972,8 +1170,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "67D3BC3CAB44BFAE"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -986,8 +1190,8 @@
 					type: "item"
 				}
 			]
-			x: 14.8813d
-			y: -30.1263d
+			x: 16.80d
+			y: 9.00d
 		}
 		{
 			id: "908D1CB4980E2881"
@@ -1000,12 +1204,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F38D5598B26D2CA0"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "500A4B928EBF3479"
 					item: {
 						count: 1
@@ -1014,8 +1224,8 @@
 					type: "item"
 				}
 			]
-			x: 19.125d
-			y: -30.875d
+			x: 16.80d
+			y: 18.00d
 		}
 		{
 			id: "3C5E07C937D60EF0"
@@ -1028,12 +1238,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "266B5ADEEF2D24A4"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "0207A10201B1A1A1"
 					item: {
 						count: 1
@@ -1042,8 +1258,8 @@
 					type: "item"
 				}
 			]
-			x: 20.375d
-			y: -25.4375d
+			x: 16.80d
+			y: 0.00d
 		}
 		{
 			id: "1304E68D018C88EF"
@@ -1056,12 +1272,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4E6F3364B2881348"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "B67456E879E1BD5D"
 					item: {
 						count: 1
@@ -1070,8 +1292,8 @@
 					type: "item"
 				}
 			]
-			x: 19.125d
-			y: -24.9375d
+			x: 21.00d
+			y: -12.00d
 		}
 		{
 			id: "D7ECD3E9BBEF628D"
@@ -1084,12 +1306,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A87DF7402E0562E9"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "748CF5680EA13EB4"
 					item: {
 						count: 1
@@ -1098,8 +1326,8 @@
 					type: "item"
 				}
 			]
-			x: 21.75d
-			y: -25.0625d
+			x: 21.00d
+			y: -9.00d
 		}
 		{
 			id: "7E87BDD7D46BE97D"
@@ -1113,8 +1341,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "3E61251204AFBBFF"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
@@ -1127,8 +1361,8 @@
 					type: "item"
 				}
 			]
-			x: 15.125d
-			y: -18.875d
+			x: 21.00d
+			y: 12.00d
 		}
 		{
 			id: "EDAE43182CF0704E"
@@ -1141,8 +1375,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "12336C30699971BF"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1155,8 +1395,8 @@
 					type: "item"
 				}
 			]
-			x: 13.875d
-			y: -17.8125d
+			x: 25.20d
+			y: 34.50d
 		}
 		{
 			id: "43669C69DCA553B9"
@@ -1169,8 +1409,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "3A7A6DBCE54319E2"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1183,8 +1429,8 @@
 					type: "item"
 				}
 			]
-			x: 16.125d
-			y: -20.25d
+			x: 25.20d
+			y: 37.50d
 		}
 		{
 			id: "F9C9A15A13E97A62"
@@ -1197,8 +1443,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A2212668C6DB46A3"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1211,8 +1463,8 @@
 					type: "item"
 				}
 			]
-			x: 16.4375d
-			y: -17.8125d
+			x: 25.20d
+			y: 28.50d
 		}
 		{
 			id: "A857ACB9F3B7ECA6"
@@ -1225,8 +1477,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "563B8C1162666EA6"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1248,8 +1506,8 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
-			y: -16.8125d
+			x: 25.20d
+			y: 19.50d
 		}
 		{
 			id: "76EFC354F6BF0481"
@@ -1263,8 +1521,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E79B2BA657F9A4F5"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -1277,8 +1541,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: -19.75d
+			x: 25.20d
+			y: 1.50d
 		}
 		{
 			id: "8A1A66E15EA48674"
@@ -1291,8 +1555,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "788719333360F8E8"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1305,8 +1575,8 @@
 					type: "item"
 				}
 			]
-			x: 9.375d
-			y: -20.5d
+			x: 29.40d
+			y: -1.50d
 		}
 		{
 			id: "595BEC936753ABB3"
@@ -1319,8 +1589,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C645B3182B9FB5D0"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1333,8 +1609,8 @@
 					type: "item"
 				}
 			]
-			x: 11.0d
-			y: -21.0625d
+			x: 29.40d
+			y: -10.50d
 		}
 		{
 			id: "92FDC2B5864EA97B"
@@ -1347,8 +1623,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9E88BDE358C29935"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1361,8 +1643,8 @@
 					type: "item"
 				}
 			]
-			x: 11.125d
-			y: -18.5d
+			x: 29.40d
+			y: 1.50d
 		}
 		{
 			id: "84A1817E78D16A9A"
@@ -1375,8 +1657,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "32EC8BC354324BE8"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1389,8 +1677,8 @@
 					type: "item"
 				}
 			]
-			x: 9.5d
-			y: -18.875d
+			x: 29.40d
+			y: -7.50d
 		}
 		{
 			id: "F126DE0AAA11299E"
@@ -1403,8 +1691,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "306B5219784D985B"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1417,8 +1711,8 @@
 					type: "item"
 				}
 			]
-			x: 15.125d
-			y: -16.375d
+			x: 25.20d
+			y: 40.50d
 		}
 		{
 			id: "6AEC70FA1E1A1199"
@@ -1431,8 +1725,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D8E1B242165A78CB"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1445,8 +1745,8 @@
 					type: "item"
 				}
 			]
-			x: 13.75d
-			y: -16.375d
+			x: 29.40d
+			y: 31.50d
 		}
 		{
 			id: "28BF3D5B7ADB8DF2"
@@ -1459,8 +1759,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1E64AAC6465F759B"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1473,8 +1779,8 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
-			y: -16.375d
+			x: 29.40d
+			y: 37.50d
 		}
 		{
 			id: "48C8B7733A7CDD5A"
@@ -1487,8 +1793,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "AF3BDA98332492C6"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1501,8 +1813,8 @@
 					type: "item"
 				}
 			]
-			x: 18.5625d
-			y: -19.5d
+			x: 25.20d
+			y: 16.50d
 		}
 		{
 			id: "473ACEC455D9CE74"
@@ -1515,8 +1827,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "99B2A9EA08E16D1F"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1529,8 +1847,8 @@
 					type: "item"
 				}
 			]
-			x: 19.0d
-			y: -18.25d
+			x: 29.40d
+			y: 7.50d
 		}
 		{
 			id: "368AEC8E49A6BF08"
@@ -1543,8 +1861,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "88D1730E620E63C4"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1557,8 +1881,8 @@
 					type: "item"
 				}
 			]
-			x: 18.875d
-			y: -20.875d
+			x: 29.40d
+			y: 10.50d
 		}
 		{
 			id: "71DF74960B2DC664"
@@ -1571,8 +1895,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4123090E812D3160"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1594,8 +1924,8 @@
 					type: "item"
 				}
 			]
-			x: 11.75d
-			y: -16.8125d
+			x: 25.20d
+			y: 43.50d
 		}
 		{
 			id: "988ED5DA2B03B3C9"
@@ -1609,8 +1939,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "65F8FB5282329F0E"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1623,8 +1959,8 @@
 					type: "item"
 				}
 			]
-			x: 9.9375d
-			y: -16.8125d
+			x: 29.40d
+			y: 34.50d
 		}
 		{
 			id: "0B2B071F951690E6"
@@ -1638,8 +1974,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "BFCE9E55A2F7BED7"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -1661,8 +2003,8 @@
 					type: "item"
 				}
 			]
-			x: 20.3125d
-			y: -16.8125d
+			x: 29.40d
+			y: -31.50d
 		}
 		{
 			id: "09D3C2D7A7014A8E"
@@ -1676,8 +2018,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5001F7B82878E7C5"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -1690,8 +2038,8 @@
 					type: "item"
 				}
 			]
-			x: 15.125d
-			y: -14.5625d
+			x: 29.40d
+			y: 28.50d
 		}
 		{
 			id: "4E549A88EBE38158"
@@ -1704,8 +2052,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2755BB4A2836C529"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1718,8 +2072,8 @@
 					type: "item"
 				}
 			]
-			x: 13.875d
-			y: -14.0625d
+			x: 33.60d
+			y: 27.00d
 		}
 		{
 			id: "F995371892267F96"
@@ -1732,8 +2086,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "27C506962BD11A89"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1746,8 +2106,8 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
-			y: -14.1875d
+			x: 33.60d
+			y: 30.00d
 		}
 		{
 			id: "B234D21D4C3A0B0D"
@@ -1760,8 +2120,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "373ED33CADD64F4B"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
@@ -1774,8 +2140,8 @@
 					type: "item"
 				}
 			]
-			x: 12.4375d
-			y: -23.5625d
+			x: 21.00d
+			y: 18.00d
 		}
 		{
 			id: "F42463D78B39121A"
@@ -1788,8 +2154,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "FE17B8C55A23DB28"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -1802,8 +2174,8 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
-			y: -26.25d
+			x: 25.20d
+			y: 46.50d
 		}
 		{
 			id: "8DECB3C191CD00C3"
@@ -1816,12 +2188,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8B5B678A85520EC1"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base2"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(8L)
+					count: 8L
 					id: "7FCDB06D209F735E"
 					item: {
 						count: 1
@@ -1830,8 +2208,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: -23.5625d
+			x: 25.20d
+			y: 31.50d
 		}
 		{
 			id: "A28E13FF66FB72F7"
@@ -1844,8 +2222,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6D5BFE30B201675E"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -1858,8 +2242,8 @@
 					type: "item"
 				}
 			]
-			x: 7.9375d
-			y: -23.5625d
+			x: 29.40d
+			y: 25.50d
 		}
 		{
 			id: "DB1EA9C6DDB50316"
@@ -1872,8 +2256,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "745192C1C986EFDC"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 2.0d
 			tasks: [
 				{
@@ -1886,8 +2276,8 @@
 					type: "item"
 				}
 			]
-			x: 36.75d
-			y: -28.6875d
+			x: 21.00d
+			y: 6.00d
 		}
 		{
 			id: "69293E0255BC278F"
@@ -1900,8 +2290,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6DF610007E43AEA8"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1914,8 +2310,8 @@
 					type: "item"
 				}
 			]
-			x: 36.75d
-			y: -31.875d
+			x: 25.20d
+			y: 22.50d
 		}
 		{
 			id: "9DAF705471EF5243"
@@ -1928,12 +2324,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C12C1FA5F30EA1F6"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "C328B527373FBC69"
 					item: {
 						count: 1
@@ -1942,7 +2344,7 @@
 					type: "item"
 				}
 				{
-					count: Num(2L)
+					count: 2L
 					id: "9C5A35E919E32E24"
 					item: {
 						count: 1
@@ -1951,8 +2353,8 @@
 					type: "item"
 				}
 			]
-			x: 36.75d
-			y: -33.6875d
+			x: 29.40d
+			y: 13.50d
 		}
 		{
 			id: "C3BA6F050FECA647"
@@ -1965,8 +2367,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2783E8361F53C436"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1979,8 +2387,8 @@
 					type: "item"
 				}
 			]
-			x: 38.4375d
-			y: -31.875d
+			x: 25.20d
+			y: 10.50d
 		}
 		{
 			id: "AB9E62D158A5A7AE"
@@ -1994,8 +2402,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7C11049AB15D51D8"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2008,8 +2422,8 @@
 					type: "item"
 				}
 			]
-			x: 35.0625d
-			y: -31.875d
+			x: 25.20d
+			y: 13.50d
 		}
 		{
 			id: "4EAEE5038B40AA1B"
@@ -2023,8 +2437,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D3291F26BB715432"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2037,8 +2457,8 @@
 					type: "item"
 				}
 			]
-			x: 36.75d
-			y: -25.4375d
+			x: 25.20d
+			y: -19.50d
 		}
 		{
 			id: "283EEE123E738CDC"
@@ -2051,8 +2471,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "DDB13EC5177DC25E"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2065,8 +2491,8 @@
 					type: "item"
 				}
 			]
-			x: 35.5625d
-			y: -26.25d
+			x: 29.40d
+			y: -13.50d
 		}
 		{
 			id: "B900E050E2A2DA3B"
@@ -2079,8 +2505,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F980E514C5F97201"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2093,8 +2525,8 @@
 					type: "item"
 				}
 			]
-			x: 38.0d
-			y: -26.0625d
+			x: 29.40d
+			y: -16.50d
 		}
 		{
 			id: "113F3667355EA673"
@@ -2107,8 +2539,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D217CAFCBBE3ED0D"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2121,8 +2559,8 @@
 					type: "item"
 				}
 			]
-			x: 37.9375d
-			y: -24.75d
+			x: 29.40d
+			y: -22.50d
 		}
 		{
 			id: "EAF2221AED6963E9"
@@ -2135,8 +2573,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7FAEE554ECA0C0DE"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2149,8 +2593,8 @@
 					type: "item"
 				}
 			]
-			x: 36.75d
-			y: -23.375d
+			x: 29.40d
+			y: -19.50d
 		}
 		{
 			id: "D5AD32639FA98336"
@@ -2163,8 +2607,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4527BCA7C2577F7C"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2177,8 +2627,8 @@
 					type: "item"
 				}
 			]
-			x: 36.0625d
-			y: -21.9375d
+			x: 33.60d
+			y: -21.00d
 		}
 		{
 			id: "8323349B431F1185"
@@ -2191,8 +2641,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F96D6E5D70ED93A5"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2205,8 +2661,8 @@
 					type: "item"
 				}
 			]
-			x: 35.1875d
-			y: -23.1875d
+			x: 33.60d
+			y: -12.00d
 		}
 		{
 			id: "456684A676227E85"
@@ -2219,8 +2675,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C143040AA21DB9C9"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2233,8 +2695,8 @@
 					type: "item"
 				}
 			]
-			x: 35.8125d
-			y: -24.5625d
+			x: 33.60d
+			y: -18.00d
 		}
 		{
 			id: "7A4383CC21BF3FD6"
@@ -2247,8 +2709,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "833E61566ADCF8F6"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2261,8 +2729,8 @@
 					type: "item"
 				}
 			]
-			x: 38.3125d
-			y: -23.375d
+			x: 33.60d
+			y: -15.00d
 		}
 		{
 			id: "2F83A9779FC707C0"
@@ -2275,8 +2743,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9D49A9B4E59A946F"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -2289,8 +2763,8 @@
 					type: "item"
 				}
 			]
-			x: 33.6875d
-			y: -25.4375d
+			x: 29.40d
+			y: -25.50d
 		}
 		{
 			id: "5C09C38BC7ADFAA6"
@@ -2303,8 +2777,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "22AC985070F0B01D"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2317,8 +2797,8 @@
 					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -26.8125d
+			x: 33.60d
+			y: -24.00d
 		}
 		{
 			id: "FFFFE0A74288966C"
@@ -2331,8 +2811,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "37BC9D28F9976002"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2345,8 +2831,8 @@
 					type: "item"
 				}
 			]
-			x: 33.3125d
-			y: -24.125d
+			x: 33.60d
+			y: -30.00d
 		}
 		{
 			id: "9A3F473A9E807F84"
@@ -2359,8 +2845,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "63A705C2869E8D7F"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -2373,8 +2865,8 @@
 					type: "item"
 				}
 			]
-			x: 35.0625d
-			y: -33.6875d
+			x: 29.40d
+			y: 4.50d
 		}
 		{
 			id: "76318460B12CE3B0"
@@ -2387,8 +2879,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0851D3FDFA48C0F3"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -2401,8 +2899,8 @@
 					type: "item"
 				}
 			]
-			x: 25.375d
-			y: -25.0d
+			x: 16.80d
+			y: -3.00d
 		}
 		{
 			id: "D5C56E9762896000"
@@ -2415,8 +2913,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "81CA9398B221756F"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -2429,8 +2933,8 @@
 					type: "item"
 				}
 			]
-			x: 25.375d
-			y: -23.1875d
+			x: 21.00d
+			y: -15.00d
 		}
 		{
 			id: "10522D9C96BC64BF"
@@ -2443,8 +2947,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B619B720BEF39166"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2457,8 +2967,8 @@
 					type: "item"
 				}
 			]
-			x: 17.3125d
-			y: -31.875d
+			x: 16.80d
+			y: -6.00d
 		}
 		{
 			id: "2EA61A7B43E01D67"
@@ -2471,8 +2981,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "3604BCD4A34F9575"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2485,8 +3001,8 @@
 					type: "item"
 				}
 			]
-			x: 17.3125d
-			y: -33.6875d
+			x: 21.00d
+			y: -18.00d
 		}
 		{
 			id: "D7147927CE7A81C1"
@@ -2499,8 +3015,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D90C559BC80293FF"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2513,8 +3035,8 @@
 					type: "item"
 				}
 			]
-			x: 18.2838d
-			y: -34.84d
+			x: 25.20d
+			y: -40.50d
 		}
 		{
 			id: "77F27EA537ECD67A"
@@ -2527,8 +3049,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "ADB0CDD9D490A51F"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2541,8 +3069,8 @@
 					type: "item"
 				}
 			]
-			x: 16.9363d
-			y: -35.4525d
+			x: 25.20d
+			y: -28.50d
 		}
 		{
 			id: "E7DB0342AA50197D"
@@ -2555,8 +3083,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5F1EC02CDDE05470"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2569,8 +3103,8 @@
 					type: "item"
 				}
 			]
-			x: 15.9363d
-			y: -34.2475d
+			x: 25.20d
+			y: -25.50d
 		}
 		{
 			id: "7E9F1813EB832CB5"
@@ -2583,8 +3117,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CC50777FFA9B408A"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2597,8 +3137,8 @@
 					type: "item"
 				}
 			]
-			x: 14.085d
-			y: -34.11d
+			x: 25.20d
+			y: -22.50d
 		}
 		{
 			id: "EFCC48E6593797FE"
@@ -2611,8 +3151,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F40B7183806F37A3"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2625,8 +3171,8 @@
 					type: "item"
 				}
 			]
-			x: 17.7525d
-			y: -35.4525d
+			x: 25.20d
+			y: -34.50d
 		}
 		{
 			id: "CE5EBE9928DD8F9B"
@@ -2639,8 +3185,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E788EC67BAE228F9"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2653,8 +3205,8 @@
 					type: "item"
 				}
 			]
-			x: 18.6913d
-			y: -34.1663d
+			x: 25.20d
+			y: -43.50d
 		}
 		{
 			id: "F41E5E133CF79D4C"
@@ -2667,8 +3219,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "97AB5EEB31AF43DE"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2681,8 +3239,8 @@
 					type: "item"
 				}
 			]
-			x: 16.4063d
-			y: -34.86d
+			x: 25.20d
+			y: -46.50d
 		}
 		{
 			id: "FEA824D0F9381C94"
@@ -2695,8 +3253,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5ACE9BE7F7AF1D46"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2709,8 +3273,8 @@
 					type: "item"
 				}
 			]
-			x: 15.0938d
-			y: -33.4263d
+			x: 25.20d
+			y: -37.50d
 		}
 		{
 			id: "3C4288F2D7761B5A"
@@ -2723,8 +3287,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "66551C1CD2004067"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2737,8 +3307,8 @@
 					type: "item"
 				}
 			]
-			x: 13.4188d
-			y: -34.965d
+			x: 29.40d
+			y: -37.50d
 		}
 		{
 			id: "90B27FC1291B0AF9"
@@ -2751,8 +3321,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "AE1B05ADA8CF7DFC"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2765,8 +3341,8 @@
 					type: "item"
 				}
 			]
-			x: 12.8725d
-			y: -32.625d
+			x: 29.40d
+			y: -34.50d
 		}
 		{
 			id: "6BD8BC37985500B9"
@@ -2779,8 +3355,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CFE2A5D036FD6159"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2793,8 +3375,8 @@
 					type: "item"
 				}
 			]
-			x: 13.965d
-			y: -32.625d
+			x: 29.40d
+			y: -28.50d
 		}
 		{
 			id: "3699D6EC1BAA0644"
@@ -2808,8 +3390,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "785AEC0603540BFC"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2822,8 +3410,8 @@
 					type: "item"
 				}
 			]
-			x: 19.9563d
-			y: -33.615d
+			x: 29.40d
+			y: -4.50d
 		}
 		{
 			id: "5477AA890FC139CB"
@@ -2836,8 +3424,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D19BF5B5F6166951"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2850,8 +3444,8 @@
 					type: "item"
 				}
 			]
-			x: 20.8125d
-			y: -32.6875d
+			x: 33.60d
+			y: -6.00d
 		}
 		{
 			id: "6DC5AE93CC0935D9"
@@ -2864,8 +3458,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2EC23FE6F2D2683E"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2878,8 +3478,8 @@
 					type: "item"
 				}
 			]
-			x: 18.75d
-			y: -32.875d
+			x: 33.60d
+			y: -9.00d
 		}
 		{
 			id: "00EFAB6E0A6FAE5F"
@@ -2892,8 +3492,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9DE501AD36CBD50B"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -2906,8 +3512,8 @@
 					type: "item"
 				}
 			]
-			x: 20.75d
-			y: -34.75d
+			x: 33.60d
+			y: -3.00d
 		}
 		{
 			id: "F92FCE591A52D7A4"
@@ -2920,8 +3526,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1B83F7AF990B3F14"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -2934,8 +3546,8 @@
 					type: "item"
 				}
 			]
-			x: 15.2688d
-			y: -31.4113d
+			x: 25.20d
+			y: -31.50d
 		}
 		{
 			id: "4FF37A733DEA8981"
@@ -2948,17 +3560,28 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "523BB44361B1A02D"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
+					count: 1L
 					id: "E1A166FF99BF297A"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "malum:ring_of_the_endless_well"
+					}
+					type: "item"
 				}
 			]
-			x: 45.125d
-			y: -28.6875d
+			x: 25.20d
+			y: 25.50d
 		}
 		{
 			id: "9FB1B8A406AA08CD"
@@ -2971,12 +3594,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "58EB3C36FEBCDC04"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base2"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "D96C645FE155E9D5"
 					item: {
 						count: 1
@@ -2985,8 +3614,8 @@
 					type: "item"
 				}
 			]
-			x: 44.9513d
-			y: -24.9013d
+			x: 29.40d
+			y: 16.50d
 		}
 		{
 			id: "13F6C8A1B7FF6B86"
@@ -2999,12 +3628,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1B02594492D252A4"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "6B7250DA4C6EAB8F"
 					item: {
 						count: 1
@@ -3013,8 +3648,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0625d
-			y: -24.0625d
+			x: 33.60d
+			y: 15.00d
 		}
 		{
 			id: "FCB4DEEDBBC9CA7E"
@@ -3027,12 +3662,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E89706798D854972"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "C5CA643737C8CA7B"
 					item: {
 						count: 1
@@ -3041,8 +3682,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0625d
-			y: -26.1875d
+			x: 33.60d
+			y: 9.00d
 		}
 		{
 			id: "0627B372ABF088EC"
@@ -3055,8 +3696,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C391CED0C0B54C72"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base2"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3069,8 +3716,8 @@
 					type: "item"
 				}
 			]
-			x: 51.375d
-			y: -28.6875d
+			x: 29.40d
+			y: 22.50d
 		}
 		{
 			id: "F1154BF8333DF5AA"
@@ -3083,12 +3730,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D628B87110182C0B"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base2"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "004778455C756BBD"
 					item: {
 						count: 1
@@ -3097,8 +3750,8 @@
 					type: "item"
 				}
 			]
-			x: 45.7738d
-			y: -25.9613d
+			x: 33.60d
+			y: 18.00d
 		}
 		{
 			id: "89457A5696927761"
@@ -3111,12 +3764,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "95B5FF9491385043"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "A3AC24C08527A5A4"
 					item: {
 						count: 1
@@ -3125,8 +3784,8 @@
 					type: "item"
 				}
 			]
-			x: 45.125d
-			y: -21.6875d
+			x: 33.60d
+			y: 21.00d
 		}
 		{
 			id: "2B2BF123F436DF14"
@@ -3139,8 +3798,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "62EDC10E8498658C"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -3153,8 +3818,8 @@
 					type: "item"
 				}
 			]
-			x: 45.125d
-			y: -17.75d
+			x: 37.80d
+			y: 22.50d
 		}
 		{
 			id: "8C6C0D1F02F16414"
@@ -3167,8 +3832,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "BC88BB1087030CBC"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3181,8 +3852,8 @@
 					type: "item"
 				}
 			]
-			x: 44.125d
-			y: -16.8125d
+			x: 42.00d
+			y: 18.00d
 		}
 		{
 			id: "F90B71FF4F78CE48"
@@ -3195,8 +3866,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8F70E4FA9E9587CE"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3209,8 +3886,8 @@
 					type: "item"
 				}
 			]
-			x: 44.3125d
-			y: -18.875d
+			x: 42.00d
+			y: 21.00d
 		}
 		{
 			id: "DE57BF44E9D4A9E3"
@@ -3223,8 +3900,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9F24B133CD72BCFD"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3237,8 +3920,8 @@
 					type: "item"
 				}
 			]
-			x: 46.125d
-			y: -16.875d
+			x: 42.00d
+			y: 15.00d
 		}
 		{
 			id: "D54D2805EEEB3909"
@@ -3251,8 +3934,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5982670591DBB570"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base2"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3265,8 +3954,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8125d
-			y: -21.6875d
+			x: 37.80d
+			y: 16.50d
 		}
 		{
 			id: "57D734106A832B2B"
@@ -3279,8 +3968,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C25009A58559CF5F"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -3302,8 +3997,8 @@
 					type: "item"
 				}
 			]
-			x: 42.375d
-			y: -21.6875d
+			x: 37.80d
+			y: 25.50d
 		}
 		{
 			id: "672F0085AD0285E8"
@@ -3316,8 +4011,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D83B9CB9995B219B"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -3330,8 +4031,8 @@
 					type: "item"
 				}
 			]
-			x: 45.7125d
-			y: -23.6d
+			x: 33.60d
+			y: 3.00d
 		}
 		{
 			id: "327789AA2F6A8DCC"
@@ -3344,12 +4045,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8C5C7C2D1A9CC1FB"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "3FBF485334E92322"
 					item: {
 						count: 1
@@ -3358,8 +4065,8 @@
 					type: "item"
 				}
 			]
-			x: 46.725d
-			y: -24.6375d
+			x: 33.60d
+			y: 0.00d
 		}
 		{
 			id: "41DAD969E86F1D5F"
@@ -3373,8 +4080,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "41375DF22067C5E7"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3396,8 +4109,8 @@
 					type: "item"
 				}
 			]
-			x: 49.1875d
-			y: -23.6875d
+			x: 37.80d
+			y: -10.50d
 		}
 		{
 			id: "C4B72407F138C206"
@@ -3412,8 +4125,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E5B8BE73619A0369"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -3426,8 +4145,8 @@
 					type: "item"
 				}
 			]
-			x: 49.6875d
-			y: -26.0d
+			x: 33.60d
+			y: 6.00d
 		}
 		{
 			id: "0B12131B01CEB9B6"
@@ -3440,8 +4159,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6068C0E6EC06725A"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3454,8 +4179,8 @@
 					type: "item"
 				}
 			]
-			x: 50.625d
-			y: -25.0d
+			x: 37.80d
+			y: 1.50d
 		}
 		{
 			id: "FC8256E2E8952186"
@@ -3468,8 +4193,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6FCCE0ECE70A9277"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3482,8 +4213,8 @@
 					type: "item"
 				}
 			]
-			x: 48.5625d
-			y: -25.1875d
+			x: 37.80d
+			y: 7.50d
 		}
 		{
 			id: "A863ABE9B228A0B4"
@@ -3496,8 +4227,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "116C5E05B9CD2E3C"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3510,8 +4247,8 @@
 					type: "item"
 				}
 			]
-			x: 50.5625d
-			y: -27.0d
+			x: 37.80d
+			y: 4.50d
 		}
 		{
 			id: "F16890B70E4D222A"
@@ -3524,8 +4261,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "272FE6069642290F"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
@@ -3538,8 +4281,8 @@
 					type: "item"
 				}
 			]
-			x: 42.75d
-			y: -25.125d
+			x: 33.60d
+			y: 24.00d
 		}
 		{
 			id: "AEB4CC6EE0236BE1"
@@ -3552,8 +4295,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B8F256A34ADC783F"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3566,8 +4315,8 @@
 					type: "item"
 				}
 			]
-			x: 42.75d
-			y: -26.8125d
+			x: 37.80d
+			y: 28.50d
 		}
 		{
 			id: "E778E147689F2013"
@@ -3580,8 +4329,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2A3EAE8D88417945"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3594,8 +4349,8 @@
 					type: "item"
 				}
 			]
-			x: 42.75d
-			y: -23.4375d
+			x: 37.80d
+			y: 31.50d
 		}
 		{
 			id: "BBADB747AAC3DC9E"
@@ -3609,8 +4364,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A4E9BD6804A56755"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
@@ -3623,8 +4384,8 @@
 					type: "item"
 				}
 			]
-			x: 40.3125d
-			y: -25.125d
+			x: 37.80d
+			y: 34.50d
 		}
 		{
 			id: "F0F786086A3B8EDC"
@@ -3638,8 +4399,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "EED7D10E974566CE"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base3"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3652,8 +4419,8 @@
 					type: "item"
 				}
 			]
-			x: 37.5d
-			y: -22.0d
+			x: 37.80d
+			y: -7.50d
 		}
 		{
 			id: "AB29AAAD4422C03C"
@@ -3667,8 +4434,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "EB5AC44E63309FC6"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -3681,8 +4454,8 @@
 					type: "item"
 				}
 			]
-			x: 17.125d
-			y: -39.4375d
+			x: 33.60d
+			y: -27.00d
 		}
 		{
 			id: "35BB3A62DFBDAB27"
@@ -3695,8 +4468,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "492AE52D6C5C8053"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3709,8 +4488,8 @@
 					type: "item"
 				}
 			]
-			x: 17.6875d
-			y: -41.0625d
+			x: 37.80d
+			y: -34.50d
 		}
 		{
 			id: "854254D10C670EC8"
@@ -3723,8 +4502,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "82AE39FE98A9D67F"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3737,8 +4522,8 @@
 					type: "item"
 				}
 			]
-			x: 18.625d
-			y: -40.3125d
+			x: 37.80d
+			y: -19.50d
 		}
 		{
 			id: "E4933CA46776D585"
@@ -3751,8 +4536,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4AFF863A6344FDB0"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3765,8 +4556,8 @@
 					type: "item"
 				}
 			]
-			x: 18.75d
-			y: -38.9375d
+			x: 37.80d
+			y: -28.50d
 		}
 		{
 			id: "569782BC920B8F1B"
@@ -3779,8 +4570,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F0DEC159B242AFCE"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3793,8 +4590,8 @@
 					type: "item"
 				}
 			]
-			x: 18.125d
-			y: -38.0d
+			x: 37.80d
+			y: -25.50d
 		}
 		{
 			id: "A343F40F6A953BBD"
@@ -3807,8 +4604,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "999792F4D3E64399"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3821,8 +4624,8 @@
 					type: "item"
 				}
 			]
-			x: 15.5d
-			y: -38.8125d
+			x: 37.80d
+			y: -31.50d
 		}
 		{
 			id: "6BD294BE386F6B4F"
@@ -3835,8 +4638,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E01EF24E19AFD332"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3849,8 +4658,8 @@
 					type: "item"
 				}
 			]
-			x: 15.5d
-			y: -40.125d
+			x: 37.80d
+			y: -16.50d
 		}
 		{
 			id: "2621B2E3A1A84B4A"
@@ -3863,8 +4672,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "12127F45F968E7F0"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -3877,8 +4692,8 @@
 					type: "item"
 				}
 			]
-			x: 16.375d
-			y: -41.0d
+			x: 37.80d
+			y: -22.50d
 		}
 		{
 			id: "853E5F25E34D440F"
@@ -3891,8 +4706,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E0BB4F7B29DEF416"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -3905,8 +4726,8 @@
 					type: "item"
 				}
 			]
-			x: 45.125d
-			y: -31.375d
+			x: 29.40d
+			y: 19.50d
 		}
 		{
 			id: "7A91C956EB9835A1"
@@ -3919,8 +4740,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A52E41646E63EF97"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
@@ -3933,8 +4760,8 @@
 					type: "item"
 				}
 			]
-			x: 53.9375d
-			y: -28.6875d
+			x: 33.60d
+			y: 12.00d
 		}
 		{
 			id: "E7CAF721CBFB8411"
@@ -3948,8 +4775,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "83366505AFC20C32"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -3962,8 +4795,8 @@
 					type: "item"
 				}
 			]
-			x: 55.0625d
-			y: -27.3125d
+			x: 37.80d
+			y: -13.50d
 		}
 		{
 			id: "CFED632731AA02F6"
@@ -3977,8 +4810,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C6444683D2564911"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -3991,8 +4830,8 @@
 					type: "item"
 				}
 			]
-			x: 57.875d
-			y: -28.6875d
+			x: 37.80d
+			y: -1.50d
 		}
 		{
 			id: "47A4268489E90F2A"
@@ -4005,8 +4844,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "BB12F1C30744106E"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4019,8 +4864,8 @@
 					type: "item"
 				}
 			]
-			x: 59.5d
-			y: -28.0625d
+			x: 42.00d
+			y: -3.00d
 		}
 		{
 			id: "364AE8F967087FCB"
@@ -4033,8 +4878,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "864C6DC9B83E010B"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4047,8 +4898,8 @@
 					type: "item"
 				}
 			]
-			x: 58.75d
-			y: -27.1875d
+			x: 42.00d
+			y: 3.00d
 		}
 		{
 			id: "BBB1FEA3E235A9B5"
@@ -4061,8 +4912,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A73D3F728538F5AB"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4075,8 +4932,8 @@
 					type: "item"
 				}
 			]
-			x: 57.4375d
-			y: -27.0d
+			x: 42.00d
+			y: -12.00d
 		}
 		{
 			id: "338C4289E15F87FE"
@@ -4089,8 +4946,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "913C32739A51EA5F"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4103,8 +4966,8 @@
 					type: "item"
 				}
 			]
-			x: 56.5d
-			y: -27.6875d
+			x: 42.00d
+			y: 6.00d
 		}
 		{
 			id: "41A34DEC6511F32C"
@@ -4117,8 +4980,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B756E10BE0264F18"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4131,8 +5000,8 @@
 					type: "item"
 				}
 			]
-			x: 57.3125d
-			y: -30.3125d
+			x: 42.00d
+			y: 0.00d
 		}
 		{
 			id: "0C499E05524D38FE"
@@ -4145,8 +5014,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E0B1D1437582D62F"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4159,8 +5034,8 @@
 					type: "item"
 				}
 			]
-			x: 58.625d
-			y: -30.25d
+			x: 42.00d
+			y: -9.00d
 		}
 		{
 			id: "8B362F90D7CAE2CB"
@@ -4173,8 +5048,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "BFA42AB8108E1786"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4187,8 +5068,8 @@
 					type: "item"
 				}
 			]
-			x: 59.5d
-			y: -29.375d
+			x: 42.00d
+			y: -6.00d
 		}
 		{
 			id: "8F0CE54C0336F464"
@@ -4202,8 +5083,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B4C8154DC1FFF01B"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -4216,8 +5103,8 @@
 					type: "item"
 				}
 			]
-			x: 52.4375d
-			y: -29.6875d
+			x: 37.80d
+			y: 10.50d
 		}
 		{
 			id: "20F1BFF6B9B9BF3C"
@@ -4232,8 +5119,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "3D002C7733084EB5"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4246,8 +5139,8 @@
 					type: "item"
 				}
 			]
-			x: 53.9375d
-			y: -32.5625d
+			x: 37.80d
+			y: -4.50d
 		}
 		{
 			id: "28E311089424A492"
@@ -4260,8 +5153,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "73ECDFF233187212"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4274,8 +5173,8 @@
 					type: "item"
 				}
 			]
-			x: 55.0d
-			y: -33.625d
+			x: 42.00d
+			y: -18.00d
 		}
 		{
 			id: "3499B863CE740C75"
@@ -4288,8 +5187,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6AC535F04FFFEC6F"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4302,8 +5207,8 @@
 					type: "item"
 				}
 			]
-			x: 54.75d
-			y: -31.3125d
+			x: 42.00d
+			y: -21.00d
 		}
 		{
 			id: "B97769651CF260A1"
@@ -4317,8 +5222,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "290F3871B4202749"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4331,8 +5242,8 @@
 					type: "item"
 				}
 			]
-			x: 55.0625d
-			y: -30.0625d
+			x: 37.80d
+			y: 13.50d
 		}
 		{
 			id: "2F4DCB9B3EED221A"
@@ -4347,8 +5258,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CFE65B764DC0F13D"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.875d
 			tasks: [
 				{
@@ -4361,8 +5278,8 @@
 					type: "item"
 				}
 			]
-			x: 53.9375d
-			y: -26.0d
+			x: 37.80d
+			y: 19.50d
 		}
 		{
 			id: "CC718261D12EC1F8"
@@ -4377,8 +5294,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "170514E17105B200"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_hub"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -4391,8 +5314,8 @@
 					type: "item"
 				}
 			]
-			x: 53.9375d
-			y: -22.625d
+			x: 42.00d
+			y: 9.00d
 		}
 		{
 			id: "8DD04EBF61DDD76F"
@@ -4405,8 +5328,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "DF587CA56CD92CB1"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4419,8 +5348,8 @@
 					type: "item"
 				}
 			]
-			x: 52.9375d
-			y: -21.625d
+			x: 46.20d
+			y: 3.00d
 		}
 		{
 			id: "7FFAAEBF6D3E9063"
@@ -4433,8 +5362,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D0E3036F4094EF82"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4447,8 +5382,8 @@
 					type: "item"
 				}
 			]
-			x: 53.125d
-			y: -23.75d
+			x: 46.20d
+			y: -3.00d
 		}
 		{
 			id: "6DC3CD8967A2E36D"
@@ -4461,8 +5396,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "71909B56CE8D191D"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -4475,8 +5416,8 @@
 					type: "item"
 				}
 			]
-			x: 54.9375d
-			y: -21.75d
+			x: 46.20d
+			y: 0.00d
 		}
 		{
 			id: "6CBE56564A7AFEE8"
@@ -4489,8 +5430,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0D3470DE13803415"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -4503,8 +5450,8 @@
 					type: "item"
 				}
 			]
-			x: 51.8125d
-			y: -26.0d
+			x: 42.00d
+			y: 12.00d
 		}
 		{
 			id: "B7FEF99FF1CA7B1C"
@@ -4517,8 +5464,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "EB3026084C705D62"
+					table_id: 7704334315937970366L
+					type: "random"
+				}
 			]
-			shape: "trq_malum_opt"
+			shape: "diamond"
 			size: 1.25d
 			tasks: [
 				{
@@ -4531,8 +5484,8 @@
 					type: "item"
 				}
 			]
-			x: 52.75d
-			y: -33.5d
+			x: 42.00d
+			y: -15.00d
 		}
 	]
 }

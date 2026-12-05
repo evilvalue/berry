@@ -1,0 +1,98 @@
+{
+	id: "A9794E159DE24CA1"
+	title: "Сад и урожай — начало"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{
+			id: "B2754E8A60674A22"
+			item: {
+				count: 1
+				id: "minecraft:wheat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "F4B293FCF8563828"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "26574EA0686E20C2"
+			item: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "94E8E44694F8EA68"
+			item: {
+				count: 1
+				id: "minecraft:composter"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "51915684F930DF55"
+			item: {
+				count: 1
+				id: "farmersdelight:stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "9CBB4E12C6B572F2"
+			item: {
+				count: 1
+				id: "croptopia:tomato_seed"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "BF4303F5E0D1D8FB"
+			item: {
+				count: 1
+				id: "farmersdelight:cutting_board"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7E5E2703F011AB36"
+			item: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "430DE3BFD911846B"
+			item: {
+				count: 1
+				id: "croptopia:tomato"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+	]
+}

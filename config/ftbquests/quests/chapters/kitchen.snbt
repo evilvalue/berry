@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 2.4d
-			y: -9.6d
+			x: 0.00d
+			y: 11.50d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 2.4d
-			y: 0.0d
+			x: 13.00d
+			y: 13.00d
 		}
 	]
 	quests: [
@@ -39,14 +39,10 @@
 					xp: 10
 				}
 				{
-					id: "60F0C6AC7CFB5B97"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:coal"
-					}
-					count: 8
-					random_bonus: 4
+					exclude_from_claim_all: true
+					id: "8DC9C14299F89FC0"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -61,8 +57,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -0.8d
+			x: 0.00d
+			y: 1.50d
 		}
 		{
 			id: "09357D345647A5D6"
@@ -77,14 +73,10 @@
 					xp: 10
 				}
 				{
-					id: "5E1B7732B96BD20C"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:bread"
-					}
-					count: 6
-					random_bonus: 3
+					exclude_from_claim_all: true
+					id: "D9F37EDDAE50703D"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -99,8 +91,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: -3.0d
+			x: 4.20d
+			y: 3.00d
 		}
 		{
 			id: "DE09E712B72CEDC8"
@@ -115,14 +107,10 @@
 					xp: 15
 				}
 				{
-					id: "04C886D9F9FD7577"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:wheat"
-					}
-					count: 16
-					random_bonus: 8
+					exclude_from_claim_all: true
+					id: "AD62E59CB55B545A"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -137,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: -3.0d
+			x: 8.40d
+			y: 0.00d
 		}
 		{
 			id: "B54C8566C72D928C"
@@ -150,14 +138,10 @@
 					xp: 10
 				}
 				{
-					id: "49A8DA3CB9EC6626"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:sweet_berries"
-					}
-					count: 16
-					random_bonus: 8
+					exclude_from_claim_all: true
+					id: "E0D985908F6B9F7A"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -172,8 +156,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.8d
+			x: 0.00d
+			y: -1.50d
 		}
 		{
 			id: "748A45A502D49E81"
@@ -188,14 +172,10 @@
 					xp: 20
 				}
 				{
-					id: "278BBC7CD677A804"
-					type: "item"
-					item: {
-						count: 1
-						id: "vinery:red_grape"
-					}
-					count: 16
-					random_bonus: 8
+					exclude_from_claim_all: true
+					id: "879686253F0EBF24"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -210,8 +190,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: -1.5d
+			x: 4.20d
+			y: -6.00d
 		}
 		{
 			id: "ACB7F2E5A65FEA27"
@@ -226,14 +206,10 @@
 					xp: 10
 				}
 				{
-					id: "697DE12F713C026D"
-					type: "item"
-					item: {
-						count: 1
-						id: "moredelight:toast_with_honey"
-					}
-					count: 4
-					random_bonus: 2
+					exclude_from_claim_all: true
+					id: "4A65763DB6132931"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -248,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: -3.0d
+			x: 12.60d
+			y: 0.00d
 		}
 		{
 			id: "19FCA65E81EF8D70"
@@ -264,14 +240,10 @@
 					xp: 10
 				}
 				{
-					id: "62DA3DF1FD5355E7"
-					type: "item"
-					item: {
-						count: 1
-						id: "veggiesdelight:garlic_bread"
-					}
-					count: 4
-					random_bonus: 2
+					exclude_from_claim_all: true
+					id: "283646B195676C87"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -286,8 +258,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: -1.5d
+			x: 12.60d
+			y: 3.00d
 		}
 		{
 			id: "F4669BED6A03A851"
@@ -302,13 +274,10 @@
 					xp: 15
 				}
 				{
-					id: "22290CD90CCA74EE"
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:honey_bottle"
-					}
-					count: 4
+					exclude_from_claim_all: true
+					id: "7896D8D01CD1DBC7"
+					table_id: 3202776416456015311L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -323,8 +292,8 @@
 					type: "item"
 				}
 			]
-			x: 9.6d
-			y: 0.0d
+			x: 16.80d
+			y: 0.00d
 		}
 		{
 			id: "3E20C29078D75A90"
@@ -336,6 +305,12 @@
 					id: "D71499BF85E740FA"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E9CBF84702343B54"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -350,8 +325,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 0.0d
+			x: 4.20d
+			y: 0.00d
 		}
 		{
 			id: "E7A43562012000AA"
@@ -363,6 +338,12 @@
 					id: "FEB427ED78806041"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A3BF7F1A24E34BA8"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -377,8 +358,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: -1.5d
+			x: 8.40d
+			y: -3.00d
 		}
 		{
 			id: "759F2954E37E0753"
@@ -390,6 +371,12 @@
 					id: "B957FEE5DE9E765A"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "251A02CFEE0F704A"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -404,8 +391,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 0.0d
+			x: 12.60d
+			y: -3.00d
 		}
 		{
 			id: "ADEA96A1A26838EB"
@@ -418,6 +405,12 @@
 					type: "xp"
 					xp: 10
 				}
+				{
+					exclude_from_claim_all: true
+					id: "69F89D3C0AB2EBC4"
+					table_id: -3347830736832131595L
+					type: "random"
+				}
 			]
 			size: 1.0d
 			tasks: [
@@ -426,13 +419,13 @@
 					id: "B78938744D0AB26C"
 					item: {
 						count: 1
-						id: "bakery:dough"
+						id: "farm_and_charm:dough"
 					}
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 0.0d
+			x: 8.40d
+			y: 3.00d
 		}
 		{
 			id: "90E7341B59B541CA"
@@ -444,6 +437,12 @@
 					id: "288750CF97F6F16B"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "EAE5D4226221580F"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -458,8 +457,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 1.5d
+			x: 12.60d
+			y: 6.00d
 		}
 		{
 			id: "253382C90C83C6EE"
@@ -471,6 +470,12 @@
 					id: "93FE2070FE47A564"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "65020AAFBCCAF0FD"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -485,8 +490,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 1.5d
+			x: 4.20d
+			y: -3.00d
 		}
 		{
 			id: "E571CB440D4E02F5"
@@ -498,6 +503,12 @@
 					id: "36C22EFAA848CC2C"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4CC339D218139950"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -512,8 +523,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 1.5d
+			x: 8.40d
+			y: -6.00d
 		}
 		{
 			id: "3D074F6FFC551F9D"
@@ -525,6 +536,12 @@
 					id: "2E2474E5EA7F95FC"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70673C9C2BB5DF82"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -539,8 +556,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 3.0d
+			x: 12.60d
+			y: -6.00d
 		}
 		{
 			id: "163381687CF52CCE"
@@ -552,6 +569,12 @@
 					id: "4D2F18EC188A83F0"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "CBCC67A53CB35936"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -566,8 +589,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 3.0d
+			x: 4.20d
+			y: 6.00d
 		}
 		{
 			id: "F7B4D6A9105C0B80"
@@ -579,6 +602,12 @@
 					id: "908BD99DED4754AF"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A885228E6E285703"
+					table_id: -3347830736832131595L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -593,8 +622,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 3.0d
+			x: 8.40d
+			y: 6.00d
 		}
 	]
 }

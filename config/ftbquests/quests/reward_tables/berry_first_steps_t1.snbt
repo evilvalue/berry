@@ -1,0 +1,75 @@
+{
+	id: "5AAE318842534AD7"
+	title: "Начало — начало"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			id: "B9BF8676ECF13F46"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "8C924AEE132D6053"
+			item: {
+				count: 1
+				id: "minecraft:white_bed"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "9EBF95C6DE298265"
+			item: {
+				count: 1
+				id: "minecraft:wheat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "C9378529806BBB5B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5BB5D4BD93E90332"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "917C81E2B044192F"
+			item: {
+				count: 1
+				id: "minecraft:wooden_pickaxe"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "A8EA0C1F2673EC79"
+			item: {
+				count: 1
+				id: "minecraft:crafting_table"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

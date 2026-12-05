@@ -1,0 +1,127 @@
+{
+	id: "C71BDEAD862E5892"
+	title: "Кросс-мод — глубина"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			id: "5FBF417D970513E0"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4E305744C9E5347F"
+			item: {
+				count: 1
+				id: "masterfulbotany:kvasir_mead"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "214C9A989CDD0224"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "8272B9408DA976BF"
+			item: {
+				count: 1
+				id: "malum:runic_workbench"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "54605870C95A3D01"
+			item: {
+				count: 1
+				id: "thaumaturge:infusion_matrix"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "043FEBC5BF839552"
+			item: {
+				count: 1
+				id: "botania:mana_powder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "FFB5EC3253969057"
+			item: {
+				count: 1
+				id: "botania:manasteel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "E3B7279269655837"
+			item: {
+				count: 1
+				id: "thaumaturge:amber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "AD42E3433B18C64D"
+			item: {
+				count: 1
+				id: "botania:mana_pearl"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "839FBA471FA28B72"
+			item: {
+				count: 1
+				id: "botania:terrasteel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7ADA6D95E2E0B96B"
+			item: {
+				count: 1
+				id: "malum:refined_soulstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3B3F4EAD073E0CC9"
+			item: {
+				count: 1
+				id: "thaumaturge:wand"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

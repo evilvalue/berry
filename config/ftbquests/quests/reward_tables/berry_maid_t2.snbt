@@ -1,0 +1,87 @@
+{
+	id: "DD7E70F66EBDE528"
+	title: "Горничные — глубина"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{
+			id: "CC37B4CE636611F9"
+			item: {
+				count: 1
+				id: "touhou_little_maid:gomoku"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7058AC9A056378D3"
+			item: {
+				count: 1
+				id: "touhou_little_maid:model_switcher"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "306D8CBC7CAED7CD"
+			item: {
+				count: 1
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "FE73F8F25F41BACB"
+			item: {
+				count: 1
+				id: "touhou_little_maid:chair"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "F91AFBA6416BED44"
+			item: {
+				count: 1
+				id: "touhou_little_maid:maid_backpack_small"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3B1521225E44DC00"
+			item: {
+				count: 1
+				id: "touhou_little_maid:snack_cabinet"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2F5EFD4AECBD6748"
+			item: {
+				count: 1
+				id: "touhou_little_maid:bookshelf"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "AB3933AF5BA8C7FB"
+			item: {
+				count: 1
+				id: "touhou_little_maid:maid_backpack_middle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

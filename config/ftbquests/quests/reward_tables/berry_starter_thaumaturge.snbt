@@ -1,0 +1,126 @@
+{
+	id: "089D9DEAE4A0FA2D"
+	title: "starter — глубина"
+	loot_size: 1
+	order_index: 40
+	rewards: [
+		{
+			id: "A42715ECB2F01C8D"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "28BD9481978DFE2B"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 8
+			weight: 1.0f
+			random_bonus: 8
+		}
+		{
+			id: "D9A6CF28E449D288"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "D4478E4CEC937E1A"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5384BE4DF8F4511D"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			count: 1
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4A6AE42BCC7E4156"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 4
+			weight: 1.0f
+			random_bonus: 4
+		}
+		{
+			id: "6CC0FD9AFBF43F32"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			count: 6
+			weight: 1.0f
+			random_bonus: 6
+		}
+		{
+			id: "7395BAECBBE92E8B"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 1
+			weight: 1.0f
+			random_bonus: 1
+		}
+		{
+			id: "AA9D23972AA75C01"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "C8C478A2910A8C21"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "E0F1940355808DEF"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "098F1ED42C5F61DB"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

@@ -1,0 +1,107 @@
+{
+	id: "CC235FD91AF24B87"
+	title: "Глубины — начало"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{
+			id: "2D7F72E78EC285F8"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_compass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "C55423B0AAF239C6"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_gleam"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3E8031288E30EACA"
+			item: {
+				count: 1
+				id: "deeperdarker:angler_fish"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "28DD4F414D0B6707"
+			item: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4AABD99F8BF81BAA"
+			item: {
+				count: 1
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "47510100323ECCFE"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_stone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "89940DA525894745"
+			item: {
+				count: 1
+				id: "deeperdarker:echo_sapling"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "F2465B13CC9ED984"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_carapace"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "01E2767488C85B8D"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_upgrade_smithing_template"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "E87FC2544D1E7E7E"
+			item: {
+				count: 1
+				id: "minecraft:echo_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 0.0d
-			y: -6.0d
+			x: 0.00d
+			y: 7.00d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 0.0d
-			y: 0.0d
+			x: 13.00d
+			y: 8.50d
 		}
 	]
 	quests: [
@@ -39,13 +39,10 @@
 					xp: 35
 				}
 				{
-					id: "7FD0F5C6E2DCDF23"
-					type: "item"
-					item: {
-						count: 1
-						id: "gaze:veil_dagger"
-					}
-					count: 1
+					exclude_from_claim_all: true
+					id: "6E7752F0F6B9D001"
+					table_id: 151961456615674422L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -60,8 +57,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 0.00d
+			y: 0.00d
 		}
 		{
 			id: "36D68F694CFB93A5"
@@ -76,13 +73,10 @@
 					xp: 35
 				}
 				{
-					id: "4A108FB9254A0674"
-					type: "item"
-					item: {
-						count: 1
-						id: "gaze:rune_of_ymir"
-					}
-					count: 1
+					exclude_from_claim_all: true
+					id: "29DAA47A455147EF"
+					table_id: 151961456615674422L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -97,8 +91,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: -0.8d
+			x: 4.20d
+			y: 1.50d
 		}
 		{
 			id: "719098D9E756A052"
@@ -110,6 +104,12 @@
 					id: "3BB682DBE173BC3E"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "EF7517269922E6BC"
+					table_id: 151961456615674422L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -124,8 +124,8 @@
 					type: "item"
 				}
 			]
-			x: 2.4d
-			y: 0.8d
+			x: 4.20d
+			y: -1.50d
 		}
 		{
 			id: "5F64DB7F9116F202"
@@ -137,6 +137,12 @@
 					id: "8DD4C72917987216"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "326D31D3701EE572"
+					table_id: 151961456615674422L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -151,8 +157,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: -0.8d
+			x: 8.40d
+			y: -1.50d
 		}
 		{
 			id: "B0F1F9CF17959B9D"
@@ -164,6 +170,12 @@
 					id: "9FEE0754795C4200"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44FDB09685ADACF4"
+					table_id: 151961456615674422L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -178,8 +190,8 @@
 					type: "item"
 				}
 			]
-			x: 4.8d
-			y: 0.8d
+			x: 8.40d
+			y: 1.50d
 		}
 		{
 			id: "3196FC45B1EB61F5"
@@ -191,6 +203,12 @@
 					id: "015AAAD4A77C65A7"
 					type: "xp"
 					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9EFA931291F2BFD5"
+					table_id: 151961456615674422L
+					type: "random"
 				}
 			]
 			size: 1.0d
@@ -205,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: 0.0d
+			x: 12.60d
+			y: 0.00d
 		}
 	]
 }

@@ -1,0 +1,187 @@
+{
+	id: "62C4ECF687B35F42"
+	title: "Начало — глубина"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{
+			id: "1CD4DBF1D4BC741E"
+			item: {
+				count: 1
+				id: "minecraft:barrel"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "E719D7523CEDDAD9"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "8B920EEFD896AC45"
+			item: {
+				count: 1
+				id: "minecraft:crafting_table"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "C48788B546E04A56"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2D9EB8B95840884B"
+			item: {
+				count: 1
+				id: "minecraft:stone_pickaxe"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "C6FBF5921495384D"
+			item: {
+				count: 1
+				id: "minecraft:iron_sword"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3520D93FBBCB28E6"
+			item: {
+				count: 1
+				id: "minecraft:white_bed"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "F6521E7899EC062C"
+			item: {
+				count: 1
+				id: "minecraft:wooden_pickaxe"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "32B62BC983B2D25A"
+			item: {
+				count: 1
+				id: "minecraft:shield"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "B9C4751E57D56C25"
+			item: {
+				count: 1
+				id: "minecraft:iron_pickaxe"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2DD87C773AB28FB1"
+			item: {
+				count: 1
+				id: "minecraft:furnace"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "EE97204370529AB7"
+			item: {
+				count: 1
+				id: "minecraft:wheat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2FB0DF4EFC9DF616"
+			item: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "CA97E43B388E27B2"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "F05DD52EFB867C1E"
+			item: {
+				count: 1
+				id: "minecraft:iron_helmet"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0BD91522352AB46F"
+			item: {
+				count: 1
+				id: "minecraft:bucket"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "E3A7CA3FA5482368"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "9A3CCF2EF9B2D31E"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "34D30A7E282AC148"
+			item: {
+				count: 1
+				id: "minecraft:bundle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

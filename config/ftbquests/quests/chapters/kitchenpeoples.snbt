@@ -1,0 +1,3903 @@
+{
+	filename: "kitchenpeoples"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "C4E9A17D3B62F085"
+	title: "Кухня народов"
+	order_index: 15
+	quests: [
+		{
+			id: "0EBF8865303F9330"
+			dependencies: [ ]
+			rewards: [
+				{
+					id: "537AB22F717E75F0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D5B16C5C283FA1B0"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					count: 1L
+					id: "E06022C62B77A63B"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 0.00d
+			y: 0.00d
+		}
+		{
+			id: "8FB592B8BD02C263"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "C74D04022DF8DF53"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B92769187D1D813"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "E7C44E62BA27A0C4"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: 12.00d
+		}
+		{
+			id: "8E5FC7E16D6FD228"
+			dependencies: [
+				"8FB592B8BD02C263"
+			]
+			rewards: [
+				{
+					id: "FDD6CE036F19F7CD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79F0A2A93357C3D6"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D7A9B8F20F48C7CA"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: 12.00d
+		}
+		{
+			id: "95E4401108BD9BA3"
+			dependencies: [
+				"8E5FC7E16D6FD228"
+			]
+			rewards: [
+				{
+					id: "B4EBCAFBD107A413"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66F13D4A056EDAD8"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "24869F88CF708B21"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 12.00d
+		}
+		{
+			id: "0A04B432994EABB4"
+			dependencies: [
+				"95E4401108BD9BA3"
+			]
+			rewards: [
+				{
+					id: "7C41D19C4AAE5729"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D5D6B1A547B65DD9"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D0F27E0573DD1EDB"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 12.00d
+		}
+		{
+			id: "DF565CAD2DF8C960"
+			dependencies: [
+				"0A04B432994EABB4"
+			]
+			rewards: [
+				{
+					id: "0350ABF97B679C0D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8DB1E7466E05B1FB"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A1F7E8CD671D38B1"
+					item: {
+						count: 1
+						id: "croptopia:mortar_and_pestle"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 12.00d
+		}
+		{
+			id: "5D0590726BB43835"
+			dependencies: [
+				"DF565CAD2DF8C960"
+			]
+			rewards: [
+				{
+					id: "138DFE1D1F1C21C1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D4E3DF73BE196D2"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D2D516C0261E606C"
+					item: {
+						count: 1
+						id: "croptopia:food_press"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 12.00d
+		}
+		{
+			id: "0C090716CD200545"
+			dependencies: [
+				"5D0590726BB43835"
+			]
+			rewards: [
+				{
+					id: "07CDD5A8E8C66AAF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E57D2EFFE6E4B508"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "710D07B345D36FCF"
+					item: {
+						count: 1
+						id: "bakery:bread_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 12.00d
+		}
+		{
+			id: "CB399F83AF0EB209"
+			dependencies: [
+				"0C090716CD200545"
+			]
+			rewards: [
+				{
+					id: "FB26F9376C7B77C0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "FB886B06E2749A10"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5D1172AE155DF9FC"
+					item: {
+						count: 1
+						id: "bakery:rolling_pin"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 12.00d
+		}
+		{
+			id: "6FBE51F5C75B42A5"
+			dependencies: [
+				"CB399F83AF0EB209"
+			]
+			rewards: [
+				{
+					id: "7BB4ECA7A3E15F45"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "281D4F7CB042FB1A"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "81F3B31F467878CF"
+					item: {
+						count: 1
+						id: "bakery:baker_station"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: 12.00d
+		}
+		{
+			id: "304539827D05B457"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "FE48E061130E4FC3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "43382D7107D045D7"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "28560CA616EE8820"
+					item: {
+						count: 1
+						id: "croptopia:tomato"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: -12.00d
+		}
+		{
+			id: "90BEC5F691A88095"
+			dependencies: [
+				"304539827D05B457"
+			]
+			rewards: [
+				{
+					id: "1A01032D83728C5A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "487846C62CAF3DE0"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5CADB28175006E1D"
+					item: {
+						count: 1
+						id: "croptopia:cucumber"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: -12.00d
+		}
+		{
+			id: "44E717CEE610D7ED"
+			dependencies: [
+				"90BEC5F691A88095"
+			]
+			rewards: [
+				{
+					id: "2BA072DA689AEAF7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "343CD6079FBB35CB"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "E1F0347B46E4F015"
+					item: {
+						count: 1
+						id: "croptopia:onion"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: -12.00d
+		}
+		{
+			id: "3E3D5F78CC343055"
+			dependencies: [
+				"44E717CEE610D7ED"
+			]
+			rewards: [
+				{
+					id: "E14B386C3F59F92A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B08BA9D9BD2D469"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "EA4F3C51B78B90FC"
+					item: {
+						count: 1
+						id: "croptopia:garlic"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -12.00d
+		}
+		{
+			id: "338926E1EFD6C8AA"
+			dependencies: [
+				"3E3D5F78CC343055"
+			]
+			rewards: [
+				{
+					id: "206AAFA0D58DE293"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A9E9B7D6BA4DA96"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4E497BB399BCA198"
+					item: {
+						count: 1
+						id: "croptopia:bellpepper"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -12.00d
+		}
+		{
+			id: "CB0C2A47B11E01D4"
+			dependencies: [
+				"338926E1EFD6C8AA"
+			]
+			rewards: [
+				{
+					id: "C9D32F8C09D9B1E3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F46B642E47849687"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "F1198DCC388147BC"
+					item: {
+						count: 1
+						id: "croptopia:chile_pepper"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -12.00d
+		}
+		{
+			id: "C78705F031275DFE"
+			dependencies: [
+				"CB0C2A47B11E01D4"
+			]
+			rewards: [
+				{
+					id: "02D4BDFEE85DDEE3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "68338DA3243B1A85"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "694630A7C77FE7D8"
+					item: {
+						count: 1
+						id: "croptopia:eggplant"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -12.00d
+		}
+		{
+			id: "517A616A6EB5E6A7"
+			dependencies: [
+				"C78705F031275DFE"
+			]
+			rewards: [
+				{
+					id: "DA71CA840CBD9EE0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "83941C4D3C955EA1"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C6DA6C4039C9C444"
+					item: {
+						count: 1
+						id: "croptopia:zucchini"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -12.00d
+		}
+		{
+			id: "CD10BC4FC07F5A43"
+			dependencies: [
+				"517A616A6EB5E6A7"
+			]
+			rewards: [
+				{
+					id: "DBB77D388A715179"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "98D8DD8F6B5AA9B3"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D59C07DA379E11A9"
+					item: {
+						count: 1
+						id: "croptopia:broccoli"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: -12.00d
+		}
+		{
+			id: "DD41A0BF6CD40A74"
+			dependencies: [
+				"CD10BC4FC07F5A43"
+			]
+			rewards: [
+				{
+					id: "0D1494A22410F119"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2FC86AECC29CECD4"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "77CDF6C279D640C1"
+					item: {
+						count: 1
+						id: "croptopia:cauliflower"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: -10.50d
+		}
+		{
+			id: "58CADC840E6A5907"
+			dependencies: [
+				"DD41A0BF6CD40A74"
+			]
+			rewards: [
+				{
+					id: "E8881C1AA486BAFD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B59F76034ADCE34"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "7D33477B22152CD5"
+					item: {
+						count: 1
+						id: "croptopia:spinach"
+					}
+					type: "item"
+				}
+			]
+			x: 46.20d
+			y: -7.50d
+		}
+		{
+			id: "50A9C36BF6EC96E6"
+			dependencies: [
+				"58CADC840E6A5907"
+			]
+			rewards: [
+				{
+					id: "57C4ABEECE6FBFE1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "727871C3A91EF42F"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C830C6FD06BC261A"
+					item: {
+						count: 1
+						id: "croptopia:kale"
+					}
+					type: "item"
+				}
+			]
+			x: 50.40d
+			y: -6.00d
+		}
+		{
+			id: "6D53BB247332F6C6"
+			dependencies: [
+				"50A9C36BF6EC96E6"
+			]
+			rewards: [
+				{
+					id: "C8483406471BD945"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31330324A9D45E0B"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "241C604C335080AF"
+					item: {
+						count: 1
+						id: "croptopia:celery"
+					}
+					type: "item"
+				}
+			]
+			x: 54.60d
+			y: -4.50d
+		}
+		{
+			id: "62508738F496EEAC"
+			dependencies: [
+				"6D53BB247332F6C6"
+			]
+			rewards: [
+				{
+					id: "66F03EE68B2898DD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1EC82BC1C6165122"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "159E7762DAF57886"
+					item: {
+						count: 1
+						id: "croptopia:asparagus"
+					}
+					type: "item"
+				}
+			]
+			x: 58.80d
+			y: -3.00d
+		}
+		{
+			id: "3AA264A4AF6CC0E4"
+			dependencies: [
+				"62508738F496EEAC"
+			]
+			rewards: [
+				{
+					id: "C3F08CEB40EECDB4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "53E8C2D19E6F2410"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "70DAD5FB5D79C618"
+					item: {
+						count: 1
+						id: "croptopia:radish"
+					}
+					type: "item"
+				}
+			]
+			x: 63.00d
+			y: -1.50d
+		}
+		{
+			id: "7D5352FEAFCF54D4"
+			dependencies: [
+				"3AA264A4AF6CC0E4"
+			]
+			rewards: [
+				{
+					id: "67309133F27979E3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9C920774BA10A9FF"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "B3850DD9C3E0180E"
+					item: {
+						count: 1
+						id: "croptopia:turnip"
+					}
+					type: "item"
+				}
+			]
+			x: 67.20d
+			y: -1.50d
+		}
+		{
+			id: "363AED7BC119A3CF"
+			dependencies: [
+				"7D5352FEAFCF54D4"
+			]
+			rewards: [
+				{
+					id: "06902DCF10AB6EB7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "817044E315A89583"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "06B3F0B2FF7E0F36"
+					item: {
+						count: 1
+						id: "croptopia:leek"
+					}
+					type: "item"
+				}
+			]
+			x: 71.40d
+			y: -1.50d
+		}
+		{
+			id: "FFF54459CA930791"
+			dependencies: [
+				"363AED7BC119A3CF"
+			]
+			rewards: [
+				{
+					id: "C13FD57409773A27"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "542400E53A62E9E8"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "6E4F721CFDDA7A0D"
+					item: {
+						count: 1
+						id: "croptopia:corn"
+					}
+					type: "item"
+				}
+			]
+			x: 75.60d
+			y: -1.50d
+		}
+		{
+			id: "D95F93F54A0CD66F"
+			dependencies: [
+				"FFF54459CA930791"
+			]
+			rewards: [
+				{
+					id: "9EA7A388A801719D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EDD2A39B44FD51F"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C4BDD6540656DF5A"
+					item: {
+						count: 1
+						id: "croptopia:soybean"
+					}
+					type: "item"
+				}
+			]
+			x: 79.80d
+			y: 0.00d
+		}
+		{
+			id: "4E555644AC00610B"
+			dependencies: [
+				"D95F93F54A0CD66F"
+			]
+			rewards: [
+				{
+					id: "AD0D8D2390B31D81"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E4093558E5EBD068"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5D53F49A86CE9A10"
+					item: {
+						count: 1
+						id: "croptopia:peanut"
+					}
+					type: "item"
+				}
+			]
+			x: 84.00d
+			y: 0.00d
+		}
+		{
+			id: "1E2F296DFB469C97"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "1ECA444AB48C8C25"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0269B248ED0A40F4"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "193C1691EE3A944B"
+					item: {
+						count: 1
+						id: "croptopia:flour"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: -6.00d
+		}
+		{
+			id: "B761228B0B726162"
+			dependencies: [
+				"1E2F296DFB469C97"
+			]
+			rewards: [
+				{
+					id: "63B7D6F480941F5F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F07049E2D2223AD1"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "8C588B9C111489EC"
+					item: {
+						count: 1
+						id: "croptopia:dough"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: -6.00d
+		}
+		{
+			id: "02B82543B96DA932"
+			dependencies: [
+				"B761228B0B726162"
+			]
+			rewards: [
+				{
+					id: "1D49A2413E857B13"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FF1AED68DC985F0"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "967FB4F03CEFDACC"
+					item: {
+						count: 1
+						id: "croptopia:butter"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: -6.00d
+		}
+		{
+			id: "C37811AF86DC3E41"
+			dependencies: [
+				"02B82543B96DA932"
+			]
+			rewards: [
+				{
+					id: "490ACD3B32F1BBE1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "EBE78C3ED1EC0BE5"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D97C9F415AABAC88"
+					item: {
+						count: 1
+						id: "croptopia:cheese"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -6.00d
+		}
+		{
+			id: "8F717A090A2156B8"
+			dependencies: [
+				"C37811AF86DC3E41"
+			]
+			rewards: [
+				{
+					id: "B296724D3FC648FA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8BE857FACE1C8735"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4BF96966FCB79F08"
+					item: {
+						count: 1
+						id: "croptopia:salt"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -6.00d
+		}
+		{
+			id: "ED377CDFBEA22794"
+			dependencies: [
+				"8F717A090A2156B8"
+			]
+			rewards: [
+				{
+					id: "BC902AA4A8B202C1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "FAFA663D60209AC1"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "513D051356030D59"
+					item: {
+						count: 1
+						id: "croptopia:olive_oil"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -6.00d
+		}
+		{
+			id: "A6A73EE2CA9E291F"
+			dependencies: [
+				"ED377CDFBEA22794"
+			]
+			rewards: [
+				{
+					id: "921CF22213764522"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E7B4745E7F0078FE"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "353755AEFBB611C0"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -6.00d
+		}
+		{
+			id: "5A850ACFA189A6C3"
+			dependencies: [
+				"A6A73EE2CA9E291F"
+			]
+			rewards: [
+				{
+					id: "FE7F2F18306AEDFC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "29D10F4DB794E299"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "EBB3D4F6B2068BFB"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_sauce"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -6.00d
+		}
+		{
+			id: "963CA796830D2221"
+			dependencies: [
+				"5A850ACFA189A6C3"
+			]
+			rewards: [
+				{
+					id: "B7C7350AD75E57DE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44DCF89098CEDBB6"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "0D9B62DE9001BEDE"
+					item: {
+						count: 1
+						id: "croptopia:peanut_butter"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: -6.00d
+		}
+		{
+			id: "8FB0C31DFFF92C17"
+			dependencies: [
+				"963CA796830D2221"
+			]
+			rewards: [
+				{
+					id: "4A2AAAD75A14DAF4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8344A39C1A6D5F56"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "57AC7421032C3AEB"
+					item: {
+						count: 1
+						id: "croptopia:chocolate"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: -4.50d
+		}
+		{
+			id: "62B31626CF77F913"
+			dependencies: [
+				"8FB0C31DFFF92C17"
+			]
+			rewards: [
+				{
+					id: "D6628B84613CAB83"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C8DFC60FFB710636"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "31C12914A7D19329"
+					item: {
+						count: 1
+						id: "croptopia:caramel"
+					}
+					type: "item"
+				}
+			]
+			x: 46.20d
+			y: -1.50d
+		}
+		{
+			id: "D6E117634AD56776"
+			dependencies: [
+				"62B31626CF77F913"
+			]
+			rewards: [
+				{
+					id: "DC728FC759CB6FE9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D1F29B3048F594C"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "467377CF77D36B97"
+					item: {
+						count: 1
+						id: "croptopia:yoghurt"
+					}
+					type: "item"
+				}
+			]
+			x: 50.40d
+			y: 0.00d
+		}
+		{
+			id: "5DC03C55EC481CC9"
+			dependencies: [
+				"D6E117634AD56776"
+			]
+			rewards: [
+				{
+					id: "14EED0CD53763AFB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "92D8632C1A64414E"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "314BE36673F40AFD"
+					item: {
+						count: 1
+						id: "croptopia:tofu"
+					}
+					type: "item"
+				}
+			]
+			x: 54.60d
+			y: 1.50d
+		}
+		{
+			id: "2E996FBE96ADF6B7"
+			dependencies: [
+				"5DC03C55EC481CC9"
+			]
+			rewards: [
+				{
+					id: "F15E1B9D40C040BE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42D7446D84928823"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1A1D2CBF8FE0479C"
+					item: {
+						count: 1
+						id: "croptopia:noodle"
+					}
+					type: "item"
+				}
+			]
+			x: 58.80d
+			y: 3.00d
+		}
+		{
+			id: "0A750C9A9DE049F6"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "F4640A053F27D07D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A9295C09F2D7DC89"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "95FE393331900058"
+					item: {
+						count: 1
+						id: "croptopia:borscht"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: -9.00d
+		}
+		{
+			id: "F59203C1DAB50047"
+			dependencies: [
+				"0A750C9A9DE049F6"
+			]
+			rewards: [
+				{
+					id: "4B59A8A2B7A5E6F9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "69B18122B210FD80"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "72C522210B04B47F"
+					item: {
+						count: 1
+						id: "croptopia:goulash"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: -9.00d
+		}
+		{
+			id: "725EBF2F96EFEE2B"
+			dependencies: [
+				"F59203C1DAB50047"
+			]
+			rewards: [
+				{
+					id: "CEAD850A89248F46"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "178956C98BC0B0BF"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "C89A1F8B300BB99A"
+					item: {
+						count: 1
+						id: "croptopia:pizza"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: -9.00d
+		}
+		{
+			id: "8284998E8B3BD891"
+			dependencies: [
+				"725EBF2F96EFEE2B"
+			]
+			rewards: [
+				{
+					id: "16D9625A4028EE50"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "303314EF56755659"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4368A1A8832483D7"
+					item: {
+						count: 1
+						id: "croptopia:cheeseburger"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -9.00d
+		}
+		{
+			id: "F119FFD344D88551"
+			dependencies: [
+				"8284998E8B3BD891"
+			]
+			rewards: [
+				{
+					id: "B762697EAC9CD1A2"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C97F817D3D7FAEBE"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "00A44C84C6DCCE90"
+					item: {
+						count: 1
+						id: "croptopia:sushi"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -9.00d
+		}
+		{
+			id: "D92F98C8C58B399F"
+			dependencies: [
+				"F119FFD344D88551"
+			]
+			rewards: [
+				{
+					id: "66B10B28A11D84EF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B88024B5B00DBA7"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "16C03EF94CF02328"
+					item: {
+						count: 1
+						id: "croptopia:fried_chicken"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -9.00d
+		}
+		{
+			id: "0BD05C30BC541A61"
+			dependencies: [
+				"D92F98C8C58B399F"
+			]
+			rewards: [
+				{
+					id: "7B528EBFCE530BE1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C1A00C9A0DF6EA05"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "F49D885E172B59AF"
+					item: {
+						count: 1
+						id: "croptopia:fish_and_chips"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -9.00d
+		}
+		{
+			id: "E0954549A70E00E6"
+			dependencies: [
+				"0BD05C30BC541A61"
+			]
+			rewards: [
+				{
+					id: "0FDC22198F6E1E39"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "715AF5BA12055178"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "9DDC7406A57C26BF"
+					item: {
+						count: 1
+						id: "croptopia:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -9.00d
+		}
+		{
+			id: "753B1CFCF5EB314B"
+			dependencies: [
+				"E0954549A70E00E6"
+			]
+			rewards: [
+				{
+					id: "94E557EAC8081BE4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D4BA454C5F2A4930"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "6632455635D82AE8"
+					item: {
+						count: 1
+						id: "croptopia:ratatouille"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: -9.00d
+		}
+		{
+			id: "44C9E26AD2935882"
+			dependencies: [
+				"753B1CFCF5EB314B"
+			]
+			rewards: [
+				{
+					id: "68BEBF08FE488A6A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "234B3D28A30D17EB"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "3C46F573E780613D"
+					item: {
+						count: 1
+						id: "croptopia:taco"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: -7.50d
+		}
+		{
+			id: "3642AED781208EFA"
+			dependencies: [
+				"44C9E26AD2935882"
+			]
+			rewards: [
+				{
+					id: "C20F4D2182F15A89"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "82CF842F1E10B2AE"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A10C706C2A2D4F18"
+					item: {
+						count: 1
+						id: "croptopia:burrito"
+					}
+					type: "item"
+				}
+			]
+			x: 46.20d
+			y: -4.50d
+		}
+		{
+			id: "EA0884E96D61ECE3"
+			dependencies: [
+				"3642AED781208EFA"
+			]
+			rewards: [
+				{
+					id: "4E85EE383A7CB935"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A651B5B1BF0E6701"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "9605D0F0F6FFC16B"
+					item: {
+						count: 1
+						id: "farmersdelight:vegetable_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 50.40d
+			y: -3.00d
+		}
+		{
+			id: "147B25EEB636B16B"
+			dependencies: [
+				"EA0884E96D61ECE3"
+			]
+			rewards: [
+				{
+					id: "0B14BCE5CB601EA6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "81583540DEA76143"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4B51EC292ABAD1F5"
+					item: {
+						count: 1
+						id: "farmersdelight:dumplings"
+					}
+					type: "item"
+				}
+			]
+			x: 54.60d
+			y: -1.50d
+		}
+		{
+			id: "A39A6286A4E6E3C0"
+			dependencies: [
+				"147B25EEB636B16B"
+			]
+			rewards: [
+				{
+					id: "EC5EFF2708AA51C7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3CA4460AC84646F9"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "6A48B927D5B63880"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					type: "item"
+				}
+			]
+			x: 58.80d
+			y: 0.00d
+		}
+		{
+			id: "BDBAE514A74D236B"
+			dependencies: [
+				"A39A6286A4E6E3C0"
+			]
+			rewards: [
+				{
+					id: "66C39F643AC8A052"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D4AA647C5FA34FAE"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "7519C034E87B54CD"
+					item: {
+						count: 1
+						id: "farmersdelight:shepherds_pie_block"
+					}
+					type: "item"
+				}
+			]
+			x: 63.00d
+			y: 1.50d
+		}
+		{
+			id: "B400CA34E3468871"
+			dependencies: [
+				"BDBAE514A74D236B"
+			]
+			rewards: [
+				{
+					id: "EB864F32C49CE64B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "FA7A9C45A2174A89"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "F793AE70F7E2D774"
+					item: {
+						count: 1
+						id: "farmersdelight:roast_chicken_block"
+					}
+					type: "item"
+				}
+			]
+			x: 67.20d
+			y: 1.50d
+		}
+		{
+			id: "7C68AD590AFDDE10"
+			dependencies: [
+				"B400CA34E3468871"
+			]
+			rewards: [
+				{
+					id: "886D54A93A44B398"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B67436F6711977C"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "F4AB91BE2DAAF320"
+					item: {
+						count: 1
+						id: "candlelight:lasagne"
+					}
+					type: "item"
+				}
+			]
+			x: 71.40d
+			y: 1.50d
+		}
+		{
+			id: "385D843CFCA89CE1"
+			dependencies: [
+				"7C68AD590AFDDE10"
+			]
+			rewards: [
+				{
+					id: "4F14399986398180"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8437E41ABDB43863"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "32DF6ADAE41E7948"
+					item: {
+						count: 1
+						id: "candlelight:bolognese"
+					}
+					type: "item"
+				}
+			]
+			x: 75.60d
+			y: 1.50d
+		}
+		{
+			id: "EC52E6BD0B2F623F"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "1B0F61C205494543"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "84140EB00D000177"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A584D59B0F6BF07D"
+					item: {
+						count: 1
+						id: "croptopia:apple_juice"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: 0.00d
+		}
+		{
+			id: "2511FE44607FC863"
+			dependencies: [
+				"EC52E6BD0B2F623F"
+			]
+			rewards: [
+				{
+					id: "8E065BAB1E184A13"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "BD5FBB020FD2CA05"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "DE12790FA5D30F00"
+					item: {
+						count: 1
+						id: "croptopia:orange_juice"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: 0.00d
+		}
+		{
+			id: "DA886E08998B7F9E"
+			dependencies: [
+				"2511FE44607FC863"
+			]
+			rewards: [
+				{
+					id: "68BC7D204834A624"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C80E56989681F44"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "2C67EA0BBE833B6D"
+					item: {
+						count: 1
+						id: "croptopia:lemonade"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 0.00d
+		}
+		{
+			id: "C1F0C4C55A6F458F"
+			dependencies: [
+				"DA886E08998B7F9E"
+			]
+			rewards: [
+				{
+					id: "78A50D15C3D8A140"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "120D01D28670C0AC"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "F64A0AE534A9D204"
+					item: {
+						count: 1
+						id: "croptopia:tea"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 0.00d
+		}
+		{
+			id: "2E9B80D197C630D9"
+			dependencies: [
+				"C1F0C4C55A6F458F"
+			]
+			rewards: [
+				{
+					id: "863ADEB4517C75B1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2F416B2AC8A06CA5"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "B98B28712256D2F6"
+					item: {
+						count: 1
+						id: "croptopia:coffee"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 0.00d
+		}
+		{
+			id: "2AB00CC24410528D"
+			dependencies: [
+				"2E9B80D197C630D9"
+			]
+			rewards: [
+				{
+					id: "FD96F6FA482872CE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C0F7264979765DB"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "20C26223589DD387"
+					item: {
+						count: 1
+						id: "farmersdelight:hot_cocoa"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 0.00d
+		}
+		{
+			id: "16E558301F93BBAD"
+			dependencies: [
+				"2AB00CC24410528D"
+			]
+			rewards: [
+				{
+					id: "8DC2D1344AFF28E5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06CB19E87F368CA3"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "486284D695E5C8AA"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_cider"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 0.00d
+		}
+		{
+			id: "DFC85CA48D108ED3"
+			dependencies: [
+				"16E558301F93BBAD"
+			]
+			rewards: [
+				{
+					id: "A4B61DD04CE52291"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "74E6E79BD8772EBC"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "D63BE08873D51398"
+					item: {
+						count: 1
+						id: "croptopia:mead"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 0.00d
+		}
+		{
+			id: "A06F4BD523974D3B"
+			dependencies: [
+				"DFC85CA48D108ED3"
+			]
+			rewards: [
+				{
+					id: "07D1BCA4F9F6C130"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D58EF40FECC1E3B"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "69BFA108FCC027F4"
+					item: {
+						count: 1
+						id: "croptopia:wine"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: 0.00d
+		}
+		{
+			id: "4902C0A162774F51"
+			dependencies: [
+				"A06F4BD523974D3B"
+			]
+			rewards: [
+				{
+					id: "C04AA2A5785EF615"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66872A6511224DF4"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5523DE592ED80772"
+					item: {
+						count: 1
+						id: "croptopia:beer"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: 1.50d
+		}
+		{
+			id: "642BECC91868D246"
+			dependencies: [
+				"4902C0A162774F51"
+			]
+			rewards: [
+				{
+					id: "F2C6AA011B8F1FBB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "792E302F993A3D96"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "49202E14FBCC3DA7"
+					item: {
+						count: 1
+						id: "croptopia:rum"
+					}
+					type: "item"
+				}
+			]
+			x: 46.20d
+			y: 4.50d
+		}
+		{
+			id: "12C2A37E64ECB793"
+			dependencies: [
+				"642BECC91868D246"
+			]
+			rewards: [
+				{
+					id: "260CA31B0131D1F0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4EE032517C4F11A1"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "8F841D465EBFE787"
+					item: {
+						count: 1
+						id: "farmersdelight:milk_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 50.40d
+			y: 6.00d
+		}
+		{
+			id: "FD8277FE6EB71B78"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "F45B30827B704CE4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79528722EB8DEA19"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "04906D69645F25B8"
+					item: {
+						count: 1
+						id: "farm_and_charm:dough"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: -3.00d
+		}
+		{
+			id: "E76E86D015F2A20C"
+			dependencies: [
+				"FD8277FE6EB71B78"
+			]
+			rewards: [
+				{
+					id: "E1A7A86D25B617FF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "18AC9EF083D80C86"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "B7E042931CD32700"
+					item: {
+						count: 1
+						id: "bakery:sweet_dough"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: -3.00d
+		}
+		{
+			id: "95E8ECCD10F48D35"
+			dependencies: [
+				"E76E86D015F2A20C"
+			]
+			rewards: [
+				{
+					id: "56D92FB368E12131"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "708C9F66ECEBE08E"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A243B8D2E030DD8D"
+					item: {
+						count: 1
+						id: "bakery:cake_dough"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: -3.00d
+		}
+		{
+			id: "071455D20D86029D"
+			dependencies: [
+				"95E8ECCD10F48D35"
+			]
+			rewards: [
+				{
+					id: "C6F8460BE5B5BCEA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8F5F01A9493A1B53"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1E78F472675892FC"
+					item: {
+						count: 1
+						id: "bakery:bread"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -3.00d
+		}
+		{
+			id: "73EF0B3E0E0445E9"
+			dependencies: [
+				"071455D20D86029D"
+			]
+			rewards: [
+				{
+					id: "DAC3D2A50D89D58A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "482C7E59340D2FB3"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "471A13C68AB6ADBE"
+					item: {
+						count: 1
+						id: "bakery:baguette"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -3.00d
+		}
+		{
+			id: "4C7490350ECE251E"
+			dependencies: [
+				"73EF0B3E0E0445E9"
+			]
+			rewards: [
+				{
+					id: "F2FAACBC9CB3D1E0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EACC99CE527BAA9"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "FE9EAD23D0B1D830"
+					item: {
+						count: 1
+						id: "bakery:croissant"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -3.00d
+		}
+		{
+			id: "2222E90ADF31FF3E"
+			dependencies: [
+				"4C7490350ECE251E"
+			]
+			rewards: [
+				{
+					id: "2C7B80E27AEB90F6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "954D87D8B82B809D"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "9DD1BA0233207E5B"
+					item: {
+						count: 1
+						id: "bakery:bun"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -3.00d
+		}
+		{
+			id: "CD230100FD691C6B"
+			dependencies: [
+				"2222E90ADF31FF3E"
+			]
+			rewards: [
+				{
+					id: "FDE2D7304E1CDE43"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "83B4375EC7927E35"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4D93F6172AF6B2E0"
+					item: {
+						count: 1
+						id: "bakery:apple_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: -3.00d
+		}
+		{
+			id: "F18EC56F83B29168"
+			dependencies: [
+				"CD230100FD691C6B"
+			]
+			rewards: [
+				{
+					id: "421BE98634C16371"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "ED2DD1A04E967CEA"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "3532D08E3995FE31"
+					item: {
+						count: 1
+						id: "bakery:chocolate_tart"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: -3.00d
+		}
+		{
+			id: "3BBE8D9C403BBA0D"
+			dependencies: [
+				"F18EC56F83B29168"
+			]
+			rewards: [
+				{
+					id: "CAF5AC73461EA60D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FB93D1DF1A5A589"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "E8CEB6B7D9D2F0E9"
+					item: {
+						count: 1
+						id: "bakery:linzer_tart"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: -1.50d
+		}
+		{
+			id: "10ACD9BFFC7B6731"
+			dependencies: [
+				"3BBE8D9C403BBA0D"
+			]
+			rewards: [
+				{
+					id: "60F84CEAED5F8623"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "640538B1A4E89C94"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "00588F5D1228770F"
+					item: {
+						count: 1
+						id: "bakery:bundt_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 46.20d
+			y: 1.50d
+		}
+		{
+			id: "0E5D5A097C6542A0"
+			dependencies: [
+				"10ACD9BFFC7B6731"
+			]
+			rewards: [
+				{
+					id: "BB1572D975896639"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3DA4EDB105A86780"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A0928B7A8A06B924"
+					item: {
+						count: 1
+						id: "bakery:waffle"
+					}
+					type: "item"
+				}
+			]
+			x: 50.40d
+			y: 3.00d
+		}
+		{
+			id: "6073B22554C065B1"
+			dependencies: [
+				"0E5D5A097C6542A0"
+			]
+			rewards: [
+				{
+					id: "80F65592A1C7DC5F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "87BFD490F0464508"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1DF5D02E05378FA4"
+					item: {
+						count: 1
+						id: "bakery:pudding"
+					}
+					type: "item"
+				}
+			]
+			x: 54.60d
+			y: 4.50d
+		}
+		{
+			id: "326FCC641D0692BA"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "C59A636ED149F21D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C9C6345E78F0654"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4AAF19F40F0E1363"
+					item: {
+						count: 1
+						id: "vinery:red_grape"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: 3.00d
+		}
+		{
+			id: "EF56804758358D45"
+			dependencies: [
+				"326FCC641D0692BA"
+			]
+			rewards: [
+				{
+					id: "57788BE7655CE6F2"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B486E58F4A684FF"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1C1C7E0AA1D1EAC6"
+					item: {
+						count: 1
+						id: "vinery:white_grape"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: 3.00d
+		}
+		{
+			id: "3BA68535CFEA4B89"
+			dependencies: [
+				"EF56804758358D45"
+			]
+			rewards: [
+				{
+					id: "3080B1E841D994C0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "FB3B763C8462D1FA"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A098FCBA925AA3A4"
+					item: {
+						count: 1
+						id: "vinery:apple_mash"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 3.00d
+		}
+		{
+			id: "E1364C3F178F4FC9"
+			dependencies: [
+				"3BA68535CFEA4B89"
+			]
+			rewards: [
+				{
+					id: "228A9EC8EAA272C5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D79A676C3D8C1D16"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "3669796AC6F6DD2C"
+					item: {
+						count: 1
+						id: "vinery:apple_cider"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 3.00d
+		}
+		{
+			id: "9FA376F50902AE7A"
+			dependencies: [
+				"E1364C3F178F4FC9"
+			]
+			rewards: [
+				{
+					id: "9925779053D8FA00"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "614ACD6A9A81C213"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "94E54798A251C56C"
+					item: {
+						count: 1
+						id: "vinery:fermentation_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 3.00d
+		}
+		{
+			id: "EF4066D2ECC70E51"
+			dependencies: [
+				"9FA376F50902AE7A"
+			]
+			rewards: [
+				{
+					id: "C66F6D7F5BA0C3B9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "387D11C56DBBCEFD"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "ABA9B9D4952B93B8"
+					item: {
+						count: 1
+						id: "vinery:apple_press"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 3.00d
+		}
+		{
+			id: "63569533141D367C"
+			dependencies: [
+				"EF4066D2ECC70E51"
+			]
+			rewards: [
+				{
+					id: "651081F194645406"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E03C30546FC26F35"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "CF8C3AFAA337C6CA"
+					item: {
+						count: 1
+						id: "vinery:red_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 3.00d
+		}
+		{
+			id: "C3200392B03291E0"
+			dependencies: [
+				"63569533141D367C"
+			]
+			rewards: [
+				{
+					id: "75B4EE5F3EC99C2D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9B68DCF1DDA980A2"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "146A9B01472F1C69"
+					item: {
+						count: 1
+						id: "vinery:white_grape_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 3.00d
+		}
+		{
+			id: "147AE86B0AD5DF8C"
+			dependencies: [
+				"C3200392B03291E0"
+			]
+			rewards: [
+				{
+					id: "EA5C20761CB45F01"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "E8CA6E39149434B2"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "A0CF6CF6BB52F2AF"
+					item: {
+						count: 1
+						id: "vinery:wine_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: 3.00d
+		}
+		{
+			id: "FE7EC073E4C2554A"
+			dependencies: [
+				"147AE86B0AD5DF8C"
+			]
+			rewards: [
+				{
+					id: "531FB4DD86B0F1FE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A577D2FF44FBA004"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "40A5E01532907055"
+					item: {
+						count: 1
+						id: "vinery:grapevine_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: 4.50d
+		}
+		{
+			id: "12D2FEBE17EC17C2"
+			dependencies: [
+				"FE7EC073E4C2554A"
+			]
+			rewards: [
+				{
+					id: "3FB91E8A9C5EC6A0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "563328023C011780"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4F2754E3E80D49DF"
+					item: {
+						count: 1
+						id: "vinery:storage_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 46.20d
+			y: 7.50d
+		}
+		{
+			id: "241FD21136E75D2A"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "A5A29A786406E9DC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0485AB197FB196BA"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "889FB630BBA27ED1"
+					item: {
+						count: 1
+						id: "brewery:wooden_brewingstation"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: 9.00d
+		}
+		{
+			id: "3D29EA5057D85D96"
+			dependencies: [
+				"241FD21136E75D2A"
+			]
+			rewards: [
+				{
+					id: "30348E0A6414BDC7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "280CFD583BDC317C"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "F0C1E1B79A8101A0"
+					item: {
+						count: 1
+						id: "brewery:barrel_main"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: 9.00d
+		}
+		{
+			id: "8B8309D8090614FA"
+			dependencies: [
+				"3D29EA5057D85D96"
+			]
+			rewards: [
+				{
+					id: "A87B651C4C6AEA49"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C50AFCCD36D8945A"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "AC50C3092CCC6EC0"
+					item: {
+						count: 1
+						id: "brewery:dried_wheat"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 9.00d
+		}
+		{
+			id: "695C635BB84B04D6"
+			dependencies: [
+				"8B8309D8090614FA"
+			]
+			rewards: [
+				{
+					id: "4C2224A1C5B25E92"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51B3558E60BF6EAC"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "B18FC5EA8515EBF1"
+					item: {
+						count: 1
+						id: "brewery:beer_wheat"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 9.00d
+		}
+		{
+			id: "67538D145FA56DB7"
+			dependencies: [
+				"695C635BB84B04D6"
+			]
+			rewards: [
+				{
+					id: "6FA4F7868EC23CCD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1BBC093C8E51A2A8"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5EDDD2C656769E53"
+					item: {
+						count: 1
+						id: "brewery:beer_barley"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 9.00d
+		}
+		{
+			id: "F9A4CD9673F399FC"
+			dependencies: [
+				"67538D145FA56DB7"
+			]
+			rewards: [
+				{
+					id: "1057E253BF11B9FF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "306235BC51C932C4"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "28556041D74EA621"
+					item: {
+						count: 1
+						id: "brewery:beer_oat"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 9.00d
+		}
+		{
+			id: "5BC45F16F21A1BAA"
+			dependencies: [
+				"F9A4CD9673F399FC"
+			]
+			rewards: [
+				{
+					id: "54A330DD981232EE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2664111B037EBC01"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "7D7967BC8C7F123A"
+					item: {
+						count: 1
+						id: "brewery:beer_hops"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 9.00d
+		}
+		{
+			id: "AEF43C7E84F51F8E"
+			dependencies: [
+				"5BC45F16F21A1BAA"
+			]
+			rewards: [
+				{
+					id: "B25D75F5FACB5F7D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48A69A53F246B374"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "9B3070996D761F78"
+					item: {
+						count: 1
+						id: "brewery:beer_mug"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 9.00d
+		}
+		{
+			id: "915B1F1BF3BCBC36"
+			dependencies: [
+				"AEF43C7E84F51F8E"
+			]
+			rewards: [
+				{
+					id: "4A0C5524D25B5D5E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "BFACCD8C5D188EB8"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "7CF85DF12D672178"
+					item: {
+						count: 1
+						id: "brewery:pretzel"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: 9.00d
+		}
+		{
+			id: "1C91723CF8636564"
+			dependencies: [
+				"915B1F1BF3BCBC36"
+			]
+			rewards: [
+				{
+					id: "6A2B1458D23C2538"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "CC24D7ADAEA918CD"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1193F45B2E9F8A7A"
+					item: {
+						count: 1
+						id: "brewery:whiskey_highland_hearth"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: 10.50d
+		}
+		{
+			id: "19C36FF775004E54"
+			dependencies: [
+				"0EBF8865303F9330"
+			]
+			rewards: [
+				{
+					id: "7ECD1623AFDF01EB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "34A553018068B2FF"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "6FD8D09941A533C1"
+					item: {
+						count: 1
+						id: "candlelight:cobblestone_stove"
+					}
+					type: "item"
+				}
+			]
+			x: 4.20d
+			y: 6.00d
+		}
+		{
+			id: "BE12D80CB273228F"
+			dependencies: [
+				"19C36FF775004E54"
+			]
+			rewards: [
+				{
+					id: "6A0F247514A43180"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25454B47EE7C7A52"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "DEA01B9FFA0C4C69"
+					item: {
+						count: 1
+						id: "candlelight:cooking_pan"
+					}
+					type: "item"
+				}
+			]
+			x: 8.40d
+			y: 6.00d
+		}
+		{
+			id: "49D555C1E54B5E3E"
+			dependencies: [
+				"BE12D80CB273228F"
+			]
+			rewards: [
+				{
+					id: "8C4634FCF94DB63E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3939FFDAB4D9B29C"
+					table_id: -6036755250553261196L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "5929BC28A8FC6086"
+					item: {
+						count: 1
+						id: "candlelight:plate"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 6.00d
+		}
+		{
+			id: "497C85B0FF977B66"
+			dependencies: [
+				"49D555C1E54B5E3E"
+			]
+			rewards: [
+				{
+					id: "628DC624CBB0C6C1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1284E0E4F31F8021"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "BAF4A636606B08B0"
+					item: {
+						count: 1
+						id: "candlelight:cloche"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 6.00d
+		}
+		{
+			id: "8B45AB33D382575D"
+			dependencies: [
+				"497C85B0FF977B66"
+			]
+			rewards: [
+				{
+					id: "04B1CF6515A2DFCD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "68EE54C67A9D87C5"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "4767F60FCF3AA0CE"
+					item: {
+						count: 1
+						id: "candlelight:wine_glass"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 6.00d
+		}
+		{
+			id: "12C23A35A450E85C"
+			dependencies: [
+				"8B45AB33D382575D"
+			]
+			rewards: [
+				{
+					id: "50B6F1BC109ED0D6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "548C23390DF1623F"
+					table_id: -6415952253236479612L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "FC294221B7806B6A"
+					item: {
+						count: 1
+						id: "candlelight:omelet"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 6.00d
+		}
+		{
+			id: "31B26ABAE759D403"
+			dependencies: [
+				"12C23A35A450E85C"
+			]
+			rewards: [
+				{
+					id: "47DED65D69300B35"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "D05B063D0BF030BB"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "AE7E7664360CA190"
+					item: {
+						count: 1
+						id: "candlelight:mushroom_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: 6.00d
+		}
+		{
+			id: "1C39229DDEF955CB"
+			dependencies: [
+				"31B26ABAE759D403"
+			]
+			rewards: [
+				{
+					id: "EB88F2830270B785"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "84A30D7C95A3B447"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "430A8C85116FE4D9"
+					item: {
+						count: 1
+						id: "candlelight:tomato_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 33.60d
+			y: 6.00d
+		}
+		{
+			id: "0F41990A16FA69F6"
+			dependencies: [
+				"1C39229DDEF955CB"
+			]
+			rewards: [
+				{
+					id: "3A76EE491A3EF68E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13524E1774027FDB"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "FEA95E8619CA0EFF"
+					item: {
+						count: 1
+						id: "candlelight:chocolate_mousse"
+					}
+					type: "item"
+				}
+			]
+			x: 37.80d
+			y: 6.00d
+		}
+		{
+			id: "86AD74385620A4A2"
+			dependencies: [
+				"0F41990A16FA69F6"
+			]
+			rewards: [
+				{
+					id: "1CC117E5472A3033"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "23CAB8408D1FFCB3"
+					table_id: 683097820466601497L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "DCC119833221BF39"
+					item: {
+						count: 1
+						id: "candlelight:cooking_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 42.00d
+			y: 7.50d
+		}
+	]
+}

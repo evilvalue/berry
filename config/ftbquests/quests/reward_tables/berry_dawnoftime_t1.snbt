@@ -1,0 +1,97 @@
+{
+	id: "9017237EACD6AE3E"
+	title: "Dawn of Time — начало"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			id: "C1E08FB3BE0D1167"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:copper_roof_tiles"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "98949084669A0A13"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:blue_painted_stone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "67571EF6283B8E4B"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:candlestick"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "52906B2EE675E66C"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:charred_spruce_door"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2B69C961356C0ECF"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:cobbled_limestone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "EEC763A8953D83B6"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:blue_painted_lattice"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "9BBE0EE800130D9E"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:charred_spruce_timber_frame"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "146B6C9942475DB3"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:charred_spruce_roof_support"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "FE638F7EA5638E2D"
+			item: {
+				count: 1
+				id: "dawnoftimebuilder:flat_roof_tiles"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

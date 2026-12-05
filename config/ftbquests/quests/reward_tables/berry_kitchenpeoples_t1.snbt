@@ -1,0 +1,207 @@
+{
+	id: "A6F5F56B39F8F984"
+	title: "Кухня народов — начало"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			id: "4D1298722AF6FF6F"
+			item: {
+				count: 1
+				id: "brewery:dried_wheat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "9581ED9677EFD0DA"
+			item: {
+				count: 1
+				id: "croptopia:apple_juice"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7CF4FE18BB662024"
+			item: {
+				count: 1
+				id: "croptopia:tomato"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "607D13CAF2D07578"
+			item: {
+				count: 1
+				id: "farmersdelight:cutting_board"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2E09E0BDCB8C3DF3"
+			item: {
+				count: 1
+				id: "candlelight:cooking_pan"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1ECC7EF6190FD6EE"
+			item: {
+				count: 1
+				id: "vinery:apple_mash"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "0DDCE75F37EEC2C1"
+			item: {
+				count: 1
+				id: "bakery:sweet_dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "FA20D7372623CF21"
+			item: {
+				count: 1
+				id: "croptopia:lemonade"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2D591B4278FA5AF7"
+			item: {
+				count: 1
+				id: "croptopia:flour"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "33F92BBC94E9CCA0"
+			item: {
+				count: 1
+				id: "croptopia:cucumber"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1BEC0DACF55628AE"
+			item: {
+				count: 1
+				id: "croptopia:onion"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "D647225EB510ED53"
+			item: {
+				count: 1
+				id: "croptopia:dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "313053CE4466A658"
+			item: {
+				count: 1
+				id: "brewery:barrel_main"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "9CC09F1E773E826B"
+			item: {
+				count: 1
+				id: "croptopia:pizza"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "6318684AC861E2EF"
+			item: {
+				count: 1
+				id: "vinery:red_grape"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "F4C80F38C21BA63E"
+			item: {
+				count: 1
+				id: "farm_and_charm:dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "CA6D45D7DD6B8584"
+			item: {
+				count: 1
+				id: "bakery:cake_dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "94D23453802C280E"
+			item: {
+				count: 1
+				id: "croptopia:goulash"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "BF23AC4EA61A98DD"
+			item: {
+				count: 1
+				id: "croptopia:butter"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "12CEAA659735C9BC"
+			item: {
+				count: 1
+				id: "candlelight:cobblestone_stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+	]
+}

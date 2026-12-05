@@ -1,0 +1,202 @@
+{
+	id: "6AEB4B3DB455B8BE"
+	title: "Малум — глубина"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{
+			id: "72E211E6F56DC078"
+			item: {
+				count: 1
+				id: "malum:tuning_fork"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "DB0D001E0926F958"
+			item: {
+				count: 1
+				id: "malum:rune_of_dexterity"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "D2C463EC3EB74F9F"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_chestplate"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "FEC0C7E927D6BF4A"
+			item: {
+				count: 1
+				id: "malum:runewood_obelisk"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "FF58B3D02EFD40D9"
+			item: {
+				count: 1
+				id: "malum:totemic_staff"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "70483E0D230AD785"
+			item: {
+				count: 1
+				id: "malum:hex_ash"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1918E4D4FF238E7F"
+			item: {
+				count: 1
+				id: "malum:warping_engine"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "56FF3222B444AFC1"
+			item: {
+				count: 1
+				id: "malum:hallowed_gold_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1176D47D91333C3D"
+			item: {
+				count: 1
+				id: "malum:gilded_ring"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "B955F4968C11E637"
+			item: {
+				count: 1
+				id: "malum:repair_pylon"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "C8D7C6E97AA08E91"
+			item: {
+				count: 1
+				id: "malum:alchemical_calx"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3764111EA8ADE5C9"
+			item: {
+				count: 1
+				id: "malum:ring_of_the_hoarder"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "A303CDFD239ED359"
+			item: {
+				count: 1
+				id: "malum:rune_of_bolstering"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "DD52CD10122F38EE"
+			item: {
+				count: 1
+				id: "malum:rune_of_ailment_cleansing"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5B3AE7297D7C7286"
+			item: {
+				count: 1
+				id: "malum:ether"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "9A1E542601FD1E70"
+			item: {
+				count: 1
+				id: "malum:blazing_diode"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "D456BC32B3BE8C6F"
+			item: {
+				count: 1
+				id: "malum:spirit_catalyzer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6ED67A478399F624"
+			item: {
+				count: 1
+				id: "malum:soul_hunter_robe"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "353C476C63281BAF"
+			item: {
+				count: 1
+				id: "malum:ring_of_the_endless_well"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3737B1261DE8D576"
+			item: {
+				count: 1
+				id: "malum:rune_of_scorching"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

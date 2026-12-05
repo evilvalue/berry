@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 7.2d
-			y: -7.2d
+			x: 0.00d
+			y: 49.12d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 7.2d
-			y: 0.0d
+			x: 13.00d
+			y: 50.62d
 		}
 	]
 	quests: [
@@ -38,12 +38,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "EA4DD358740C2D86"
+					table_id: 620825955830659629L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
-					count: Num(3L)
+					count: 3L
 					id: "2ACF17616A2E4BBE"
 					item: {
 						count: 1
@@ -52,8 +58,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -23.3d
+			x: 0.00d
+			y: 0.00d
 		}
 		{
 			id: "997B2F49D30B7803"
@@ -66,12 +72,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7F594006179EC52A"
+					table_id: 620825955830659629L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "FACD7A01ABED5398"
 					item: {
 						count: 1
@@ -80,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 2.65d
-			y: -23.3d
+			x: 4.20d
+			y: 0.00d
 		}
 		{
 			id: "8313E593AE233239"
@@ -94,8 +106,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4BD821BE8EC3728D"
+					table_id: 620825955830659629L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 2.0d
 			tasks: [
 				{
@@ -108,8 +126,8 @@
 					type: "item"
 				}
 			]
-			x: 5.35d
-			y: -23.3d
+			x: 8.40d
+			y: 0.00d
 		}
 		{
 			id: "758E790906F7E786"
@@ -122,8 +140,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5CC620392CE59819"
+					table_id: 620825955830659629L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -136,8 +160,8 @@
 					type: "item"
 				}
 			]
-			x: 11.55d
-			y: -23.3d
+			x: 12.60d
+			y: 3.00d
 		}
 		{
 			id: "D7830A1BA62B8FDD"
@@ -150,8 +174,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F68FBAD8EDEBFAB4"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -164,8 +194,8 @@
 					type: "item"
 				}
 			]
-			x: 11.55d
-			y: -21.6d
+			x: 16.80d
+			y: 6.00d
 		}
 		{
 			id: "D34F601A7E9559FD"
@@ -178,8 +208,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CCAEF44145CECAC3"
+					table_id: 620825955830659629L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -192,8 +228,8 @@
 					type: "item"
 				}
 			]
-			x: 5.35d
-			y: -20.35d
+			x: 12.60d
+			y: -3.00d
 		}
 		{
 			id: "2CED852BD333CD6E"
@@ -206,8 +242,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CEC49F40F3AFF330"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -220,8 +262,8 @@
 					type: "item"
 				}
 			]
-			x: 4.45d
-			y: -21.2d
+			x: 16.80d
+			y: -9.00d
 		}
 		{
 			id: "476FFF40753E0E7A"
@@ -234,12 +276,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "92C4834C5FB6AA64"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
-					count: Num(8L)
+					count: 8L
 					id: "26AE6EB0488E8E00"
 					item: {
 						count: 1
@@ -248,8 +296,8 @@
 					type: "item"
 				}
 			]
-			x: 6.65d
-			y: -20.0d
+			x: 16.80d
+			y: -15.00d
 		}
 		{
 			id: "13049F49BAFDD0F2"
@@ -263,8 +311,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2EDEBA8F75C81CB8"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -277,8 +331,8 @@
 					type: "item"
 				}
 			]
-			x: 3.45d
-			y: -20.35d
+			x: 21.00d
+			y: -6.00d
 		}
 		{
 			id: "F7B209F2D93B4D48"
@@ -292,8 +346,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "FD29DD7CDDAAB6C5"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -306,8 +366,8 @@
 					type: "item"
 				}
 			]
-			x: 5.35d
-			y: -18.65d
+			x: 33.60d
+			y: -25.50d
 		}
 		{
 			id: "80F5D1E7A7CA7902"
@@ -320,12 +380,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "AB336D8C020E0A48"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(8L)
+					count: 8L
 					id: "08E9B0D8A384B416"
 					item: {
 						count: 1
@@ -334,8 +400,8 @@
 					type: "item"
 				}
 			]
-			x: 9.85d
-			y: -22.4d
+			x: 21.00d
+			y: 0.00d
 		}
 		{
 			id: "19B1357570494661"
@@ -348,12 +414,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B488E4F421C1F057"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "5AF169C75F65D883"
 					item: {
 						count: 1
@@ -362,8 +434,8 @@
 					type: "item"
 				}
 			]
-			x: 8.15d
-			y: -22.4d
+			x: 25.20d
+			y: -9.00d
 		}
 		{
 			id: "D2A6DFCE422161F5"
@@ -376,8 +448,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7467415EE0571F28"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -390,8 +468,8 @@
 					type: "item"
 				}
 			]
-			x: 11.55d
-			y: -20.0d
+			x: 21.00d
+			y: -3.00d
 		}
 		{
 			id: "E1D7FFB482A636F2"
@@ -404,8 +482,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C64C6B492C2B9A8D"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -418,8 +502,8 @@
 					type: "item"
 				}
 			]
-			x: 10.35d
-			y: -19.55d
+			x: 25.20d
+			y: -12.00d
 		}
 		{
 			id: "70621B1D41CE9F2E"
@@ -432,8 +516,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "045A920EAE968582"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -446,8 +536,8 @@
 					type: "item"
 				}
 			]
-			x: 12.85d
-			y: -19.65d
+			x: 25.20d
+			y: -15.00d
 		}
 		{
 			id: "D976D827671C73B1"
@@ -460,12 +550,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "3547CE1E84BA8F16"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "EC2E660DED60440B"
 					item: {
 						count: 1
@@ -474,7 +570,7 @@
 					type: "item"
 				}
 				{
-					count: Num(4L)
+					count: 4L
 					id: "3F866E0909D3D69E"
 					item: {
 						count: 1
@@ -483,31 +579,8 @@
 					type: "item"
 				}
 			]
-			x: 9.85d
-			y: -20.8d
-		}
-		{
-			id: "209EDE9F79A25554"
-			dependencies: [
-				"D7830A1BA62B8FDD"
-			]
-			rewards: [
-				{
-					id: "8C1744064674EDD8"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "trq_thaum_base2"
-			size: 1.25d
-			tasks: [
-				{
-					id: "E2EEF7A34ABC22FC"
-					type: "checkmark"
-				}
-			]
-			x: 13.25d
-			y: -21.6d
+			x: 21.00d
+			y: 3.00d
 		}
 		{
 			id: "DF7356535B6A9B9C"
@@ -520,8 +593,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7E8C747FAB14846C"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
@@ -534,8 +613,8 @@
 					type: "item"
 				}
 			]
-			x: 22.25d
-			y: -23.3d
+			x: 16.80d
+			y: 18.00d
 		}
 		{
 			id: "4EA7E1C874C8B6F4"
@@ -548,8 +627,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C80AAC91D6095C8F"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -562,8 +647,8 @@
 					type: "item"
 				}
 			]
-			x: 28.15d
-			y: -24.9d
+			x: 21.00d
+			y: 21.00d
 		}
 		{
 			id: "8554EBDB1AD62D71"
@@ -576,12 +661,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "10A3F4966B73AC40"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "0FA89C875710730C"
 					item: {
 						count: 1
@@ -590,8 +681,8 @@
 					type: "item"
 				}
 			]
-			x: 29.7d
-			y: -21.4d
+			x: 21.00d
+			y: 30.00d
 		}
 		{
 			id: "FEE974239927D3BF"
@@ -604,12 +695,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "28EC25450AB29791"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "22577041332FD609"
 					item: {
 						count: 1
@@ -618,8 +715,8 @@
 					type: "item"
 				}
 			]
-			x: 27.0d
-			y: -25.95d
+			x: 21.00d
+			y: 24.00d
 		}
 		{
 			id: "C33E369F8FD2AC37"
@@ -632,12 +729,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0BA98B48ADB7DA7F"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "7C076B27251FBBDF"
 					item: {
 						count: 1
@@ -646,8 +749,8 @@
 					type: "item"
 				}
 			]
-			x: 26.6d
-			y: -21.15d
+			x: 21.00d
+			y: 15.00d
 		}
 		{
 			id: "0E4B8ECE8C8DEDFF"
@@ -661,8 +764,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1E50B980025E4454"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -675,8 +784,8 @@
 					type: "item"
 				}
 			]
-			x: 24.9d
-			y: -20.35d
+			x: 25.20d
+			y: 6.00d
 		}
 		{
 			id: "18A81973E33601DE"
@@ -689,8 +798,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6C8586693BB97EA6"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -703,8 +818,8 @@
 					type: "item"
 				}
 			]
-			x: 28.3d
-			y: -21.15d
+			x: 25.20d
+			y: 9.00d
 		}
 		{
 			id: "36D579B308A15CFF"
@@ -717,8 +832,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "31C18533268195E2"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -740,8 +861,8 @@
 					type: "item"
 				}
 			]
-			x: 26.6d
-			y: -19.45d
+			x: 25.20d
+			y: 12.00d
 		}
 		{
 			id: "B835D608816F6345"
@@ -756,8 +877,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B3F84A2B8FD38FA0"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -770,8 +897,8 @@
 					type: "item"
 				}
 			]
-			x: 26.6d
-			y: -17.75d
+			x: 33.60d
+			y: 10.50d
 		}
 		{
 			id: "5C9B152816A119EC"
@@ -785,8 +912,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "76F450A4F00783A2"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -799,8 +932,8 @@
 					type: "item"
 				}
 			]
-			x: 24.9d
-			y: -21.95d
+			x: 33.60d
+			y: 16.50d
 		}
 		{
 			id: "501E275863754FED"
@@ -813,12 +946,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D85B0792FCEB13D7"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "30F835DC3BD769D3"
 					item: {
 						count: 1
@@ -827,8 +966,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: -19.45d
+			x: 21.00d
+			y: 27.00d
 		}
 		{
 			id: "CA9C8B86E6D8C6AD"
@@ -841,12 +980,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "379D6A6DF14664B7"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
-					count: Num(8L)
+					count: 8L
 					id: "D10EF0B4E2585F47"
 					item: {
 						count: 1
@@ -855,8 +1000,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -19.45d
+			x: 25.20d
+			y: 15.00d
 		}
 		{
 			id: "1FC5B7CB508130DA"
@@ -869,8 +1014,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "FC44842F69FC2616"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -883,8 +1034,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -22.1d
+			x: 29.40d
+			y: -6.00d
 		}
 		{
 			id: "2C3DB33C0E002CC9"
@@ -897,8 +1048,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B2C8CFB3026B01E0"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -911,8 +1068,8 @@
 					type: "item"
 				}
 			]
-			x: 19.7d
-			y: -22.55d
+			x: 33.60d
+			y: -19.50d
 		}
 		{
 			id: "328BD696439FD08D"
@@ -925,8 +1082,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D6F70A4802E9EE80"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -939,8 +1102,8 @@
 					type: "item"
 				}
 			]
-			x: 17.2d
-			y: -22.45d
+			x: 33.60d
+			y: -16.50d
 		}
 		{
 			id: "8929B268CD0A81F3"
@@ -953,12 +1116,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "55DD874B9E6B3716"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "54E025AB8A432CEE"
 					item: {
 						count: 1
@@ -967,8 +1136,8 @@
 					type: "item"
 				}
 			]
-			x: 17.65d
-			y: -16.85d
+			x: 29.40d
+			y: 3.00d
 		}
 		{
 			id: "948722C131F55CF1"
@@ -982,8 +1151,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E76CF406D7244AD0"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1005,8 +1180,8 @@
 					type: "item"
 				}
 			]
-			x: 27.0d
-			y: -27.65d
+			x: 25.20d
+			y: 21.00d
 		}
 		{
 			id: "FBD2513A0C79E8C5"
@@ -1019,12 +1194,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C31F93C8E7ABB279"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "35A27E3470A547DC"
 					item: {
 						count: 1
@@ -1042,8 +1223,8 @@
 					type: "item"
 				}
 			]
-			x: 27.0d
-			y: -29.35d
+			x: 29.40d
+			y: 15.00d
 		}
 		{
 			id: "D065E09C3C9B8840"
@@ -1056,8 +1237,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B63BF58D19AF86FF"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1070,8 +1257,8 @@
 					type: "item"
 				}
 			]
-			x: 28.7d
-			y: -29.35d
+			x: 33.60d
+			y: 7.50d
 		}
 		{
 			id: "013238B8D54A81AF"
@@ -1085,12 +1272,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "343F2A7F3A635F35"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(16L)
+					count: 16L
 					id: "D7AFDCDEE47C990B"
 					item: {
 						count: 1
@@ -1099,8 +1292,8 @@
 					type: "item"
 				}
 			]
-			x: 27.0d
-			y: -31.25d
+			x: 33.60d
+			y: 13.50d
 		}
 		{
 			id: "9D7275214B415850"
@@ -1113,8 +1306,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9450F9BEC4FF8D8C"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -1127,8 +1326,8 @@
 					type: "item"
 				}
 			]
-			x: 28.1d
-			y: -30.45d
+			x: 37.80d
+			y: 31.50d
 		}
 		{
 			id: "143CDEE22F8A013E"
@@ -1141,8 +1340,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D8F64D318CF4C0A3"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -1155,8 +1360,8 @@
 					type: "item"
 				}
 			]
-			x: 25.95d
-			y: -32.0d
+			x: 37.80d
+			y: 10.50d
 		}
 		{
 			id: "66A75DD07D01F7B9"
@@ -1169,8 +1374,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1FE80CB33A45B518"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1183,8 +1394,8 @@
 					type: "item"
 				}
 			]
-			x: 29.9d
-			y: -32.05d
+			x: 37.80d
+			y: 19.50d
 		}
 		{
 			id: "27331706220D63C0"
@@ -1199,8 +1410,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "401A5D4CDA3478E7"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1213,8 +1430,8 @@
 					type: "item"
 				}
 			]
-			x: 24.1d
-			y: -32.05d
+			x: 58.80d
+			y: -13.50d
 		}
 		{
 			id: "CE6E511A51531C98"
@@ -1227,8 +1444,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5AC1869FF619EE5B"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1241,8 +1464,8 @@
 					type: "item"
 				}
 			]
-			x: 25.3d
-			y: -27.65d
+			x: 29.40d
+			y: -24.00d
 		}
 		{
 			id: "6E0C5F2C22623751"
@@ -1256,8 +1479,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "EE6634D03A05D460"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1279,8 +1508,8 @@
 					type: "item"
 				}
 			]
-			x: 29.9d
-			y: -30.45d
+			x: 37.80d
+			y: -43.50d
 		}
 		{
 			id: "973FD2FFC9EBC13E"
@@ -1293,8 +1522,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CBB18FA25CCDD2F3"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1307,8 +1542,8 @@
 					type: "item"
 				}
 			]
-			x: 27.0d
-			y: -33.15d
+			x: 37.80d
+			y: 13.50d
 		}
 		{
 			id: "964A3FA88D221997"
@@ -1321,8 +1556,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F09E703C414504EE"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1335,8 +1576,8 @@
 					type: "item"
 				}
 			]
-			x: 24.1d
-			y: -30.45d
+			x: 37.80d
+			y: 25.50d
 		}
 		{
 			id: "7E17E4FA3C189272"
@@ -1351,8 +1592,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B21B2102A0D8A6C6"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
@@ -1374,8 +1621,8 @@
 					type: "item"
 				}
 			]
-			x: 27.0d
-			y: -35.75d
+			x: 42.00d
+			y: 18.00d
 		}
 		{
 			id: "8F992E6B64FFDAEA"
@@ -1388,8 +1635,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7DC6D884A2A76D43"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1411,8 +1664,8 @@
 					type: "item"
 				}
 			]
-			x: 27.0d
-			y: -38.4d
+			x: 46.20d
+			y: 15.00d
 		}
 		{
 			id: "77F9E32C9C5971CE"
@@ -1427,8 +1680,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "7ADC8DA1A4A66AF7"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1450,8 +1709,8 @@
 					type: "item"
 				}
 			]
-			x: 28.7d
-			y: -27.65d
+			x: 37.80d
+			y: 16.50d
 		}
 		{
 			id: "C5E415AC440FB74B"
@@ -1465,8 +1724,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A8D636AAF2AA4777"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1479,8 +1744,8 @@
 					type: "item"
 				}
 			]
-			x: 30.4d
-			y: -27.65d
+			x: 42.00d
+			y: 9.00d
 		}
 		{
 			id: "044F81DA4F7B8F71"
@@ -1494,8 +1759,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "ABD270B179A5E3E0"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
@@ -1508,8 +1779,8 @@
 					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -23.3d
+			x: 33.60d
+			y: 22.50d
 		}
 		{
 			id: "68637C19F74E9057"
@@ -1522,8 +1793,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "79B341906D568755"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 2.0d
 			tasks: [
 				{
@@ -1536,8 +1813,8 @@
 					type: "item"
 				}
 			]
-			x: 41.0d
-			y: -23.3d
+			x: 37.80d
+			y: 4.50d
 		}
 		{
 			id: "281F12917A82DFBB"
@@ -1550,8 +1827,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2E292991C197DDE4"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -1573,8 +1856,8 @@
 					type: "item"
 				}
 			]
-			x: 41.85d
-			y: -20.55d
+			x: 42.00d
+			y: -9.00d
 		}
 		{
 			id: "7BA2B666789DCE4D"
@@ -1588,8 +1871,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A2C53FB095C850F9"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1602,8 +1891,8 @@
 					type: "item"
 				}
 			]
-			x: 43.55d
-			y: -20.55d
+			x: 46.20d
+			y: -36.00d
 		}
 		{
 			id: "51899B56CDC2FAFF"
@@ -1616,8 +1905,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0D169A15D962B5FB"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1630,8 +1925,8 @@
 					type: "item"
 				}
 			]
-			x: 45.15d
-			y: -20.55d
+			x: 42.00d
+			y: 3.00d
 		}
 		{
 			id: "E0F56C1727F20045"
@@ -1644,8 +1939,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "EA7BE571A65CFC84"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -1658,8 +1959,8 @@
 					type: "item"
 				}
 			]
-			x: 43.5d
-			y: -26.05d
+			x: 42.00d
+			y: -21.00d
 		}
 		{
 			id: "F86FA312645D1974"
@@ -1672,8 +1973,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A0A4B07F1C335E3E"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -1686,8 +1993,8 @@
 					type: "item"
 				}
 			]
-			x: 41.8d
-			y: -26.05d
+			x: 46.20d
+			y: -27.00d
 		}
 		{
 			id: "744717740F13B403"
@@ -1700,8 +2007,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "33ACE174FF214EE8"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -1714,55 +2027,8 @@
 					type: "item"
 				}
 			]
-			x: 45.2d
-			y: -26.05d
-		}
-		{
-			id: "409DD30C059F383B"
-			dependencies: [
-				"3961220854F65DD9"
-			]
-			rewards: [
-				{
-					id: "F38DA5FB64AF23CC"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "trq_thaum_opt"
-			size: 1.25d
-			tasks: [
-				{
-					id: "4720E9CCCC4F064E"
-					type: "checkmark"
-				}
-			]
-			x: 40.15d
-			y: -18.85d
-		}
-		{
-			id: "B921FDCDC7A6E089"
-			dependencies: [
-				"F88D26E6895960E0"
-				"10869492E6F0BFFA"
-			]
-			rewards: [
-				{
-					id: "E8877E98F577CB08"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "trq_thaum_opt"
-			size: 1.25d
-			tasks: [
-				{
-					id: "8EDCA9F220C5C1DD"
-					type: "checkmark"
-				}
-			]
-			x: 54.75d
-			y: -21.6d
+			x: 46.20d
+			y: -33.00d
 		}
 		{
 			id: "75703B5229F6E742"
@@ -1775,12 +2041,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4DBBB2AB4142D693"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "CCDA45A38614FAA1"
 					item: {
 						count: 1
@@ -1789,8 +2061,8 @@
 					type: "item"
 				}
 			]
-			x: 38.5d
-			y: -26.85d
+			x: 42.00d
+			y: -3.00d
 		}
 		{
 			id: "D66E794925858434"
@@ -1803,12 +2075,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0D7B6072067EDEA5"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "850887AB1D1C1177"
 					item: {
 						count: 1
@@ -1817,8 +2095,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -27.65d
+			x: 46.20d
+			y: -9.00d
 		}
 		{
 			id: "FCC07126AF67F71A"
@@ -1832,12 +2110,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9C025701CEFF4E9A"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "CB7BAD7F145F74BA"
 					item: {
 						count: 1
@@ -1846,8 +2130,8 @@
 					type: "item"
 				}
 			]
-			x: 36.8d
-			y: -26.85d
+			x: 46.20d
+			y: -12.00d
 		}
 		{
 			id: "20E61B5B125E5983"
@@ -1861,12 +2145,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C4D73785B9DB41A9"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "196D6F64F74AF4A3"
 					item: {
 						count: 1
@@ -1875,8 +2165,8 @@
 					type: "item"
 				}
 			]
-			x: 38.5d
-			y: -28.55d
+			x: 46.20d
+			y: -24.00d
 		}
 		{
 			id: "C087902EDA5E8C0F"
@@ -1890,12 +2180,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "AB5A6BD52EC53C6D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "5B52370387A60FA5"
 					item: {
 						count: 1
@@ -1904,8 +2200,8 @@
 					type: "item"
 				}
 			]
-			x: 38.5d
-			y: -30.25d
+			x: 54.60d
+			y: -18.00d
 		}
 		{
 			id: "CAAA7DF023FD3B06"
@@ -1918,8 +2214,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9E97FE5DD8CCA925"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -1932,8 +2234,8 @@
 					type: "item"
 				}
 			]
-			x: 48.75d
-			y: -23.3d
+			x: 42.00d
+			y: 0.00d
 		}
 		{
 			id: "866DD97169A2524A"
@@ -1946,17 +2248,31 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "68BDF4696302294F"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
+					count: 1L
 					id: "7C11715C950C1C9D"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "thaumaturge:wand_cap_thaumium"
+					}
+					type: "item"
 				}
 			]
-			x: 50.05d
-			y: -22.2d
+			x: 46.20d
+			y: -3.00d
+			icon: {
+				id: "thaumaturge:wand_cap_thaumium"
+			}
 		}
 		{
 			id: "062FC5E4C9276C79"
@@ -1970,8 +2286,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "324C1AA38FAA267D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -1984,8 +2306,8 @@
 					type: "item"
 				}
 			]
-			x: 51.35d
-			y: -23.3d
+			x: 46.20d
+			y: 0.00d
 		}
 		{
 			id: "ACD545F507E59BC4"
@@ -1999,8 +2321,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A22F2716EEACC6E9"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2013,8 +2341,8 @@
 					type: "item"
 				}
 			]
-			x: 48.75d
-			y: -25.0d
+			x: 46.20d
+			y: 3.00d
 		}
 		{
 			id: "FC2A785C69883AEB"
@@ -2027,8 +2355,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6FE5A2AA27D92B9D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -2041,8 +2375,8 @@
 					type: "item"
 				}
 			]
-			x: 50.0d
-			y: -25.45d
+			x: 50.40d
+			y: 1.50d
 		}
 		{
 			id: "CFE76600F6D40EAB"
@@ -2055,8 +2389,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0FD72BB42769FFCC"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -2069,8 +2409,8 @@
 					type: "item"
 				}
 			]
-			x: 47.5d
-			y: -25.35d
+			x: 50.40d
+			y: -1.50d
 		}
 		{
 			id: "CD16047549C36E3D"
@@ -2084,8 +2424,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F9AEFF87A5FCB17D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2098,8 +2444,8 @@
 					type: "item"
 				}
 			]
-			x: 48.25d
-			y: -21.35d
+			x: 46.20d
+			y: -21.00d
 		}
 		{
 			id: "362B978862ACF541"
@@ -2112,8 +2458,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0AB738E185D1AD37"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -2126,8 +2478,8 @@
 					type: "item"
 				}
 			]
-			x: 47.0d
-			y: -20.9d
+			x: 50.40d
+			y: -19.50d
 		}
 		{
 			id: "DE8BFF458EB44C06"
@@ -2140,8 +2492,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "243645CB62C8FC63"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -2154,8 +2512,8 @@
 					type: "item"
 				}
 			]
-			x: 49.5d
-			y: -21.0d
+			x: 50.40d
+			y: -22.50d
 		}
 		{
 			id: "09972E74CBFCA556"
@@ -2168,8 +2526,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "42FE5D7047C98469"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -2182,8 +2546,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -26.05d
+			x: 46.20d
+			y: -6.00d
 		}
 		{
 			id: "0D8045DA37309EC7"
@@ -2197,8 +2561,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "1D2CF49D515D3CAC"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -2211,8 +2581,8 @@
 					type: "item"
 				}
 			]
-			x: 53.05d
-			y: -23.3d
+			x: 50.40d
+			y: -4.50d
 		}
 		{
 			id: "12657985BB2E0F7F"
@@ -2225,8 +2595,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9A5C411D78481D45"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2239,8 +2615,8 @@
 					type: "item"
 				}
 			]
-			x: 53.05d
-			y: -21.6d
+			x: 54.60d
+			y: -12.00d
 		}
 		{
 			id: "F88D26E6895960E0"
@@ -2253,8 +2629,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "996756F6C5B95C66"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -2267,8 +2649,8 @@
 					type: "item"
 				}
 			]
-			x: 54.75d
-			y: -23.3d
+			x: 54.60d
+			y: -9.00d
 		}
 		{
 			id: "2ED27157A4F28252"
@@ -2281,8 +2663,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "200DDA37A4E7358E"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
@@ -2295,31 +2683,8 @@
 					type: "item"
 				}
 			]
-			x: 57.4d
-			y: -23.3d
-		}
-		{
-			id: "DB1531D8BDD59763"
-			dependencies: [
-				"281F12917A82DFBB"
-			]
-			rewards: [
-				{
-					id: "4B436E299B7CFA53"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "trq_thaum_base3"
-			size: 1.25d
-			tasks: [
-				{
-					id: "34FB60607F1A9007"
-					type: "checkmark"
-				}
-			]
-			x: 40.15d
-			y: -20.55d
+			x: 58.80d
+			y: -7.50d
 		}
 		{
 			id: "3961220854F65DD9"
@@ -2333,8 +2698,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B4D0E76B0E5EAFB8"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2347,8 +2718,8 @@
 					type: "item"
 				}
 			]
-			x: 41.85d
-			y: -18.85d
+			x: 46.20d
+			y: -18.00d
 		}
 		{
 			id: "EBB00C918F54A504"
@@ -2362,8 +2733,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "36C691FD172AB189"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2376,36 +2753,13 @@
 					type: "item"
 				}
 			]
-			x: 41.85d
-			y: -17.15d
-		}
-		{
-			id: "10829491198E4DD8"
-			dependencies: [
-				"68637C19F74E9057"
-			]
-			rewards: [
-				{
-					id: "854CC125892EC8EC"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "trq_thaum_base3"
-			size: 1.25d
-			tasks: [
-				{
-					id: "BBF572785C9B8704"
-					type: "checkmark"
-				}
-			]
-			x: 38.55d
-			y: -20.55d
+			x: 58.80d
+			y: -16.50d
 		}
 		{
 			id: "4091E60FA3F47ADD"
 			dependencies: [
-				"10829491198E4DD8"
+				"68637C19F74E9057"
 			]
 			rewards: [
 				{
@@ -2413,8 +2767,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B2D368D2CFB92900"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2427,8 +2787,8 @@
 					type: "item"
 				}
 			]
-			x: 38.55d
-			y: -18.85d
+			x: 42.00d
+			y: 6.00d
 		}
 		{
 			id: "364E0DEF48F03A19"
@@ -2441,17 +2801,31 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E4BBD55A63ACCEF6"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
+					count: 1L
 					id: "FAD3C396026BBDF4"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "thaumaturge:jar_node"
+					}
+					type: "item"
 				}
 			]
-			x: 36.85d
-			y: -18.85d
+			x: 46.20d
+			y: 6.00d
+			icon: {
+				id: "thaumaturge:jar_node"
+			}
 		}
 		{
 			id: "5AC79DAEAFAEABC1"
@@ -2465,8 +2839,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "697B03A297EE011D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2479,8 +2859,8 @@
 					type: "item"
 				}
 			]
-			x: 38.55d
-			y: -17.15d
+			x: 46.20d
+			y: 9.00d
 		}
 		{
 			id: "10869492E6F0BFFA"
@@ -2493,8 +2873,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6102AA5EE860C0B9"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -2507,8 +2893,8 @@
 					type: "item"
 				}
 			]
-			x: 38.55d
-			y: -15.45d
+			x: 50.40d
+			y: 7.50d
 		}
 		{
 			id: "C2BFF080B11A4486"
@@ -2521,12 +2907,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "A1AE04C3132E8EC6"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "5580C07139AAA489"
 					item: {
 						count: 1
@@ -2535,8 +2927,8 @@
 					type: "item"
 				}
 			]
-			x: 38.55d
-			y: -13.75d
+			x: 54.60d
+			y: -15.00d
 		}
 		{
 			id: "D08D6B7CB08824F8"
@@ -2550,8 +2942,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "110BEB0F66F27F28"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
@@ -2564,8 +2962,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: -10.3d
+			x: 25.20d
+			y: 24.00d
 		}
 		{
 			id: "845D67BC1439B0A7"
@@ -2578,8 +2976,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5EB3295C9AC06010"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2592,8 +2996,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -5.35d
+			x: 29.40d
+			y: 27.00d
 		}
 		{
 			id: "DC71F69D97D0FFBA"
@@ -2606,8 +3010,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F8816DC728F381C7"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2620,8 +3030,8 @@
 					type: "item"
 				}
 			]
-			x: 23.75d
-			y: -6.15d
+			x: 29.40d
+			y: 24.00d
 		}
 		{
 			id: "ACDE6110BA8307B5"
@@ -2635,8 +3045,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "BE7FFC24578A90FC"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2649,8 +3065,8 @@
 					type: "item"
 				}
 			]
-			x: 15.45d
-			y: -19.45d
+			x: 46.20d
+			y: -15.00d
 		}
 		{
 			id: "297F34B8CE742080"
@@ -2663,8 +3079,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "FF50EA4D278C7CD5"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -2677,8 +3099,8 @@
 					type: "item"
 				}
 			]
-			x: 14.4d
-			y: -20.2d
+			x: 50.40d
+			y: -16.50d
 		}
 		{
 			id: "BFCA72A6182C84AA"
@@ -2691,8 +3113,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "386D063B11E57AD4"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -2705,8 +3133,8 @@
 					type: "item"
 				}
 			]
-			x: 15.9d
-			y: -20.7d
+			x: 50.40d
+			y: -7.50d
 		}
 		{
 			id: "B811129FAC220C0D"
@@ -2719,8 +3147,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "016D0147ECA85716"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -2733,8 +3167,8 @@
 					type: "item"
 				}
 			]
-			x: 16.05d
-			y: -18.25d
+			x: 50.40d
+			y: -10.50d
 		}
 		{
 			id: "8169F1F662222C17"
@@ -2747,8 +3181,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "856EC7944814E9BB"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -2761,8 +3201,8 @@
 					type: "item"
 				}
 			]
-			x: 14.45d
-			y: -18.6d
+			x: 50.40d
+			y: -13.50d
 		}
 		{
 			id: "77544C63747E28A7"
@@ -2775,8 +3215,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "04308698318625AE"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2789,8 +3235,8 @@
 					type: "item"
 				}
 			]
-			x: 19.25d
-			y: -16.85d
+			x: 29.40d
+			y: 12.00d
 		}
 		{
 			id: "AD059EE81BCC79DE"
@@ -2803,12 +3249,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "154C78B19A78BB36"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "9B22362F97516A38"
 					item: {
 						count: 1
@@ -2817,7 +3269,7 @@
 					type: "item"
 				}
 				{
-					count: Num(4L)
+					count: 4L
 					id: "3079A184DB74BA9B"
 					item: {
 						count: 1
@@ -2826,8 +3278,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -11.85d
+			x: 29.40d
+			y: 21.00d
 		}
 		{
 			id: "061BBAC782A58AAF"
@@ -2840,12 +3292,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E56372CF1EDBA762"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "635F443F7F5F63FF"
 					item: {
 						count: 1
@@ -2854,8 +3312,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -10.15d
+			x: 33.60d
+			y: 19.50d
 		}
 		{
 			id: "A66DF4E8CCE291D4"
@@ -2868,12 +3326,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8163C44557E22AD5"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "9E38C4905D29E2CD"
 					item: {
 						count: 1
@@ -2882,8 +3346,8 @@
 					type: "item"
 				}
 			]
-			x: 23.75d
-			y: -12.75d
+			x: 29.40d
+			y: -15.00d
 		}
 		{
 			id: "204058444E71B213"
@@ -2896,8 +3360,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "01B15EFA4749909C"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -2910,8 +3380,8 @@
 					type: "item"
 				}
 			]
-			x: 23.75d
-			y: -9.45d
+			x: 29.40d
+			y: 0.00d
 		}
 		{
 			id: "709BD1ADB0E1A440"
@@ -2925,8 +3395,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CC225EF9F4794AC4"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2939,8 +3415,8 @@
 					type: "item"
 				}
 			]
-			x: 23.75d
-			y: -7.75d
+			x: 33.60d
+			y: -10.50d
 		}
 		{
 			id: "C599D9D805437603"
@@ -2954,8 +3430,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F3353187E522A345"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2968,8 +3450,8 @@
 					type: "item"
 				}
 			]
-			x: 25.45d
-			y: -9.45d
+			x: 33.60d
+			y: -7.50d
 		}
 		{
 			id: "F923B6F4C7E7EF91"
@@ -2982,8 +3464,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "736A8ABD4AB5ADAE"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -2996,8 +3484,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -8.55d
+			x: 29.40d
+			y: 6.00d
 		}
 		{
 			id: "586E9C79344A98D4"
@@ -3010,8 +3498,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4C601F932719751C"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3024,8 +3518,8 @@
 					type: "item"
 				}
 			]
-			x: 16.75d
-			y: -8.55d
+			x: 33.60d
+			y: -4.50d
 		}
 		{
 			id: "061DB7F812F31DE1"
@@ -3038,8 +3532,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "66A495D17116263F"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -3052,8 +3552,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -6.95d
+			x: 29.40d
+			y: 18.00d
 		}
 		{
 			id: "680B3F58B777B963"
@@ -3066,8 +3566,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8ACF04E662CBFE68"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3080,8 +3586,8 @@
 					type: "item"
 				}
 			]
-			x: 16.75d
-			y: -11.85d
+			x: 33.60d
+			y: 28.50d
 		}
 		{
 			id: "0A7549ADCC855ADE"
@@ -3094,8 +3600,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "93DC06343D5B55D6"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3108,8 +3620,8 @@
 					type: "item"
 				}
 			]
-			x: 16.75d
-			y: -13.55d
+			x: 37.80d
+			y: 40.50d
 		}
 		{
 			id: "585C4AD2DB4FD1F1"
@@ -3122,8 +3634,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "313341B787DAD524"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3136,8 +3654,8 @@
 					type: "item"
 				}
 			]
-			x: 15.05d
-			y: -11.85d
+			x: 37.80d
+			y: 43.50d
 		}
 		{
 			id: "0B97EDEF4B84F76C"
@@ -3150,8 +3668,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "77D22AC9A27ACA3F"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -3164,8 +3688,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -13.55d
+			x: 33.60d
+			y: 25.50d
 		}
 		{
 			id: "836B8153244D7352"
@@ -3178,8 +3702,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "006958B38C6FB7B5"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3192,8 +3722,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -15.25d
+			x: 37.80d
+			y: 37.50d
 		}
 		{
 			id: "C48EB2056645341B"
@@ -3207,12 +3737,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B5086E61D07A880E"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "F2162776EAE8CA3D"
 					item: {
 						count: 1
@@ -3221,8 +3757,8 @@
 					type: "item"
 				}
 			]
-			x: 25.45d
-			y: -12.75d
+			x: 33.60d
+			y: -22.50d
 		}
 		{
 			id: "4BF09F6040719162"
@@ -3235,12 +3771,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "014A82B294875979"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(2L)
+					count: 2L
 					id: "9B890A96FE820C5F"
 					item: {
 						count: 1
@@ -3249,8 +3791,8 @@
 					type: "item"
 				}
 			]
-			x: 25.45d
-			y: -14.45d
+			x: 37.80d
+			y: -31.50d
 		}
 		{
 			id: "F63AA8FE4D3C22D1"
@@ -3263,8 +3805,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6D5A948014E4477C"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3277,8 +3825,8 @@
 					type: "item"
 				}
 			]
-			x: 25.45d
-			y: -11.05d
+			x: 37.80d
+			y: -25.50d
 		}
 		{
 			id: "A0FA7F44A2C0ED99"
@@ -3291,8 +3839,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "074F12794CAA3130"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3305,8 +3859,8 @@
 					type: "item"
 				}
 			]
-			x: 27.15d
-			y: -12.75d
+			x: 37.80d
+			y: -28.50d
 		}
 		{
 			id: "395F5F81D7B98C23"
@@ -3319,8 +3873,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "49928D3A1FB7E734"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3333,8 +3893,8 @@
 					type: "item"
 				}
 			]
-			x: 43.5d
-			y: -27.75d
+			x: 46.20d
+			y: -30.00d
 		}
 		{
 			id: "9597AC66C4386605"
@@ -3347,8 +3907,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9257B2EA59B7E374"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -3361,8 +3927,8 @@
 					type: "item"
 				}
 			]
-			x: 19.4d
-			y: -2.55d
+			x: 42.00d
+			y: 12.00d
 		}
 		{
 			id: "7A2CF7A3DB790439"
@@ -3376,8 +3942,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5E07E4C1ABBF285A"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3390,8 +3962,8 @@
 					type: "item"
 				}
 			]
-			x: 19.4d
-			y: -4.25d
+			x: 50.40d
+			y: 16.50d
 		}
 		{
 			id: "8C5892D25A546875"
@@ -3405,8 +3977,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5AE3D9905D05D8DC"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -3419,39 +3997,16 @@
 					type: "item"
 				}
 			]
-			x: 17.7d
-			y: -2.55d
-		}
-		{
-			id: "DF94E4EA39A816FC"
-			dependencies: [
-				"D08D6B7CB08824F8"
-				"044F81DA4F7B8F71"
-				"17D071A93890B64F"
-			]
-			rewards: [
-				{
-					id: "74B0DCDEE6B5CD89"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "trq_thaum_hub"
-			size: 1.875d
-			tasks: [
-				{
-					id: "69D0A856CB816966"
-					type: "checkmark"
-				}
-			]
-			x: 21.1d
-			y: -5.8d
+			x: 46.20d
+			y: 12.00d
 		}
 		{
 			id: "2FB2C3A5C575B69E"
 			dependencies: [
-				"DF94E4EA39A816FC"
 				"061BBAC782A58AAF"
+				"D08D6B7CB08824F8"
+				"044F81DA4F7B8F71"
+				"17D071A93890B64F"
 			]
 			rewards: [
 				{
@@ -3459,8 +4014,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C46502314799CE9F"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3482,8 +4043,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: -2.55d
+			x: 37.80d
+			y: 22.50d
 		}
 		{
 			id: "890799B0B636640B"
@@ -3496,8 +4057,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "63B83D19764DF972"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
@@ -3510,8 +4077,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: 0.05d
+			x: 42.00d
+			y: 24.00d
 		}
 		{
 			id: "5770AE4F421D562E"
@@ -3524,8 +4091,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "899D6295263F12C3"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3538,7 +4111,7 @@
 					type: "item"
 				}
 				{
-					count: Num(4L)
+					count: 4L
 					id: "71B6843100DF7B43"
 					item: {
 						count: 1
@@ -3547,8 +4120,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: 3.4d
+			x: 46.20d
+			y: 24.00d
 		}
 		{
 			id: "01CA720F5BA0BD45"
@@ -3561,8 +4134,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E9D91842E0BE1702"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3575,8 +4154,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: 5.1d
+			x: 50.40d
+			y: 13.50d
 		}
 		{
 			id: "EAFCB20119F50A98"
@@ -3589,8 +4168,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CDA1D212FF3182EF"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3603,8 +4188,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: 6.8d
+			x: 54.60d
+			y: 15.00d
 		}
 		{
 			id: "B97ECE6CD1D861EF"
@@ -3617,8 +4202,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D5F1A1FB25B4C400"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3631,8 +4222,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: 8.5d
+			x: 58.80d
+			y: 16.50d
 		}
 		{
 			id: "214122877D835DA1"
@@ -3645,8 +4236,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "EE6E25ACA59601D6"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3659,8 +4256,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: 10.2d
+			x: 63.00d
+			y: 3.00d
 		}
 		{
 			id: "015EA2966399EE47"
@@ -3673,8 +4270,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "DFA21F4FD6210DE5"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3687,8 +4290,8 @@
 					type: "item"
 				}
 			]
-			x: 21.1d
-			y: 11.9d
+			x: 67.20d
+			y: 0.00d
 		}
 		{
 			id: "310B8B02F2DD2D5E"
@@ -3701,8 +4304,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F7F3C331B3F1672C"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3724,8 +4333,8 @@
 					type: "item"
 				}
 			]
-			x: 19.4d
-			y: 4.2d
+			x: 50.40d
+			y: 22.50d
 		}
 		{
 			id: "521700521A339B22"
@@ -3738,8 +4347,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5D4B32CB02C4696D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3752,8 +4367,8 @@
 					type: "item"
 				}
 			]
-			x: 22.8d
-			y: 3.4d
+			x: 50.40d
+			y: 4.50d
 		}
 		{
 			id: "85A56BB080850C4F"
@@ -3766,8 +4381,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "24BF06777637D4F8"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -3780,8 +4401,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: 0.85d
+			x: 46.20d
+			y: 27.00d
 		}
 		{
 			id: "9F1E7728DBAF492E"
@@ -3794,8 +4415,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F89DA6CAACB97A57"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3808,8 +4435,8 @@
 					type: "item"
 				}
 			]
-			x: 22.8d
-			y: -2.55d
+			x: 42.00d
+			y: 15.00d
 		}
 		{
 			id: "61A7A36DE88D3540"
@@ -3822,8 +4449,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "0F836018C529DED9"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3836,8 +4469,8 @@
 					type: "item"
 				}
 			]
-			x: 17.7d
-			y: 2.6d
+			x: 54.60d
+			y: 18.00d
 		}
 		{
 			id: "29FD91AD02088C44"
@@ -3851,8 +4484,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "37EBF6DF20B9F82F"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3865,8 +4504,8 @@
 					type: "item"
 				}
 			]
-			x: 19.4d
-			y: 2.6d
+			x: 50.40d
+			y: 19.50d
 		}
 		{
 			id: "F2886611E7822E9C"
@@ -3880,8 +4519,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D2568B5E001482EA"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3894,8 +4539,8 @@
 					type: "item"
 				}
 			]
-			x: 24.5d
-			y: 3.4d
+			x: 54.60d
+			y: -6.00d
 		}
 		{
 			id: "B8DF12217DAE935C"
@@ -3909,8 +4554,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B4050C2B2778F8A1"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3923,8 +4574,8 @@
 					type: "item"
 				}
 			]
-			x: 17.7d
-			y: 4.2d
+			x: 54.60d
+			y: 21.00d
 		}
 		{
 			id: "003AA5CFEA4B60C1"
@@ -3937,8 +4588,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "18433032501D420F"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3951,8 +4608,8 @@
 					type: "item"
 				}
 			]
-			x: 23.75d
-			y: 0.85d
+			x: 46.20d
+			y: 30.00d
 		}
 		{
 			id: "416FDA0DF3F6F567"
@@ -3965,8 +4622,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B734D11E8F6B7032"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -3979,8 +4642,8 @@
 					type: "item"
 				}
 			]
-			x: 18.45d
-			y: -0.75d
+			x: 46.20d
+			y: 33.00d
 		}
 		{
 			id: "A0271BDDF349E6E0"
@@ -3994,8 +4657,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "16B91BA5E6E1BC5E"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4008,8 +4677,8 @@
 					type: "item"
 				}
 			]
-			x: 23.75d
-			y: -0.75d
+			x: 46.20d
+			y: 36.00d
 		}
 		{
 			id: "1AE3CF170E393F2F"
@@ -4022,12 +4691,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E72E516444001FBF"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "97EAF7E258141A16"
 					item: {
 						count: 1
@@ -4036,8 +4711,8 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: -27.15d
+			x: 21.00d
+			y: 6.00d
 		}
 		{
 			id: "447FD53D23D25162"
@@ -4050,8 +4725,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9A8DEDB5D015AA72"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4064,8 +4745,8 @@
 					type: "item"
 				}
 			]
-			x: 14.85d
-			y: -27.15d
+			x: 25.20d
+			y: -6.00d
 		}
 		{
 			id: "EA260A98A0368E87"
@@ -4078,8 +4759,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "8EF466661ED2EFF0"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4092,8 +4779,8 @@
 					type: "item"
 				}
 			]
-			x: 14.4d
-			y: -28.35d
+			x: 29.40d
+			y: -12.00d
 		}
 		{
 			id: "830DCB5CF2667CC6"
@@ -4106,8 +4793,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CD105075A81D96F7"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4120,8 +4813,8 @@
 					type: "item"
 				}
 			]
-			x: 14.5d
-			y: -25.85d
+			x: 29.40d
+			y: -18.00d
 		}
 		{
 			id: "662C7D87C5E22CD5"
@@ -4134,8 +4827,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "38FB6F0924458D4B"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -4148,8 +4847,8 @@
 					type: "item"
 				}
 			]
-			x: 20.1d
-			y: -27.15d
+			x: 25.20d
+			y: -21.00d
 		}
 		{
 			id: "759D36B620840566"
@@ -4162,8 +4861,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "6A29D8220B914EC8"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4176,8 +4881,8 @@
 					type: "item"
 				}
 			]
-			x: 20.55d
-			y: -25.9d
+			x: 29.40d
+			y: -27.00d
 		}
 		{
 			id: "F772357F7526A4E4"
@@ -4190,8 +4895,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CD57F53B0194DD15"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4204,8 +4915,8 @@
 					type: "item"
 				}
 			]
-			x: 20.45d
-			y: -28.4d
+			x: 29.40d
+			y: -21.00d
 		}
 		{
 			id: "17D071A93890B64F"
@@ -4219,8 +4930,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F9D69424BFBD367B"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 2.0d
 			tasks: [
 				{
@@ -4233,7 +4950,7 @@
 					type: "item"
 				}
 				{
-					count: Num(4L)
+					count: 4L
 					id: "2EC4BF772C772898"
 					item: {
 						count: 1
@@ -4242,8 +4959,8 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: -33.25d
+			x: 29.40d
+			y: 9.00d
 		}
 		{
 			id: "8FAD1342DF487A15"
@@ -4256,8 +4973,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E14C8F1D06C6A4F3"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
@@ -4279,8 +5002,8 @@
 					type: "item"
 				}
 			]
-			x: 20.1d
-			y: -36.1d
+			x: 33.60d
+			y: -13.50d
 		}
 		{
 			id: "55FF56EE33952F06"
@@ -4294,12 +5017,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "BF27AE035C075ED4"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "hexagon"
 			size: 1.25d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "5440E96C6F3A5F8F"
 					item: {
 						count: 1
@@ -4317,8 +5046,8 @@
 					type: "item"
 				}
 			]
-			x: 14.9d
-			y: -36.55d
+			x: 37.80d
+			y: 34.50d
 		}
 		{
 			id: "8FFA0A7866C82824"
@@ -4331,8 +5060,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "503109D973331F1D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4345,8 +5080,8 @@
 					type: "item"
 				}
 			]
-			x: 20.1d
-			y: -34.4d
+			x: 37.80d
+			y: -22.50d
 		}
 		{
 			id: "36A110C17280080C"
@@ -4359,8 +5094,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9FCC927DBF4468D0"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4373,8 +5114,8 @@
 					type: "item"
 				}
 			]
-			x: 21.8d
-			y: -36.1d
+			x: 37.80d
+			y: -16.50d
 		}
 		{
 			id: "BB2AEF331651FF59"
@@ -4387,8 +5128,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CC301D4F4172F7A9"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4401,8 +5148,8 @@
 					type: "item"
 				}
 			]
-			x: 21.3d
-			y: -31.6d
+			x: 33.60d
+			y: -1.50d
 		}
 		{
 			id: "7A35AC4D39D6D3AB"
@@ -4415,8 +5162,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "ABD6DB3C4EDF4E95"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4429,8 +5182,8 @@
 					type: "item"
 				}
 			]
-			x: 22.5d
-			y: -31.0d
+			x: 37.80d
+			y: -7.50d
 		}
 		{
 			id: "406606583E0063D3"
@@ -4443,8 +5196,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "523CF87BC760E37B"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4457,8 +5216,8 @@
 					type: "item"
 				}
 			]
-			x: 21.4d
-			y: -30.25d
+			x: 37.80d
+			y: 1.50d
 		}
 		{
 			id: "6D32AC2914D565CF"
@@ -4471,8 +5230,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2FD80A8A9B52B852"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4485,8 +5250,8 @@
 					type: "item"
 				}
 			]
-			x: 20.2d
-			y: -30.8d
+			x: 37.80d
+			y: -4.50d
 		}
 		{
 			id: "7648FFB1464CAA3C"
@@ -4499,8 +5264,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "E0DC41C481BC2F92"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4513,8 +5284,8 @@
 					type: "item"
 				}
 			]
-			x: 21.3d
-			y: -32.9d
+			x: 37.80d
+			y: -13.50d
 		}
 		{
 			id: "F9F716BD95727618"
@@ -4527,8 +5298,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C22B0E88D9ED3AFA"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4541,8 +5318,8 @@
 					type: "item"
 				}
 			]
-			x: 22.45d
-			y: -32.25d
+			x: 37.80d
+			y: -10.50d
 		}
 		{
 			id: "1ADD854C5E49EC42"
@@ -4555,8 +5332,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2ED93335CBE89F6E"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -4569,8 +5352,8 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: -39.05d
+			x: 33.60d
+			y: 4.50d
 		}
 		{
 			id: "7A27154B6B11AB03"
@@ -4583,8 +5366,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "25FC823428117A31"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
@@ -4597,8 +5386,8 @@
 					type: "item"
 				}
 			]
-			x: 14.85d
-			y: -39.05d
+			x: 37.80d
+			y: 7.50d
 		}
 		{
 			id: "55A7EBBA25BA65D6"
@@ -4612,8 +5401,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4BB0A06106106CDD"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -4626,8 +5421,8 @@
 					type: "item"
 				}
 			]
-			x: 14.9d
-			y: -31.65d
+			x: 33.60d
+			y: -28.50d
 		}
 		{
 			id: "38DC2C82A699E60D"
@@ -4640,8 +5435,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "3541A3EECE28DA2A"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4654,8 +5455,8 @@
 					type: "item"
 				}
 			]
-			x: 14.9d
-			y: -29.95d
+			x: 37.80d
+			y: -37.50d
 		}
 		{
 			id: "48689BD3DBD98FDB"
@@ -4668,8 +5469,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "50F507E3979CCCB1"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4682,8 +5489,8 @@
 					type: "item"
 				}
 			]
-			x: 14.9d
-			y: -33.35d
+			x: 37.80d
+			y: -40.50d
 		}
 		{
 			id: "1BD2A0C1B5A6B456"
@@ -4696,8 +5503,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F58E67FEA8E9C3C9"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4710,8 +5523,8 @@
 					type: "item"
 				}
 			]
-			x: 13.2d
-			y: -31.65d
+			x: 37.80d
+			y: -34.50d
 		}
 		{
 			id: "0372DBCF8209A12D"
@@ -4724,8 +5537,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F955B16511829810"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base1"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -4738,8 +5557,8 @@
 					type: "item"
 				}
 			]
-			x: 19.2d
-			y: -39.05d
+			x: 37.80d
+			y: -1.50d
 		}
 		{
 			id: "BD77B574363EBA6A"
@@ -4752,8 +5571,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "847F47C98084B94F"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4766,8 +5591,8 @@
 					type: "item"
 				}
 			]
-			x: 19.65d
-			y: -37.8d
+			x: 42.00d
+			y: -12.00d
 		}
 		{
 			id: "4084152CD8C8875E"
@@ -4780,8 +5605,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "9246A6585DBCBF40"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4794,8 +5625,8 @@
 					type: "item"
 				}
 			]
-			x: 19.55d
-			y: -40.35d
+			x: 42.00d
+			y: -6.00d
 		}
 		{
 			id: "77A85AF8E00AE549"
@@ -4808,8 +5639,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CF6A5DAD5ADF1188"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4822,8 +5659,8 @@
 					type: "item"
 				}
 			]
-			x: 17.5d
-			y: -42.05d
+			x: 37.80d
+			y: -19.50d
 		}
 		{
 			id: "BCFD60AF9349337F"
@@ -4836,8 +5673,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "85576E9853C60643"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4850,8 +5693,8 @@
 					type: "item"
 				}
 			]
-			x: 18.75d
-			y: -42.5d
+			x: 42.00d
+			y: -18.00d
 		}
 		{
 			id: "F8F6D43AAD977ED1"
@@ -4864,8 +5707,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "DEAA5D363EB043A3"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4878,8 +5727,8 @@
 					type: "item"
 				}
 			]
-			x: 16.75d
-			y: -40.95d
+			x: 42.00d
+			y: -15.00d
 		}
 		{
 			id: "376AABD9D7F5FD40"
@@ -4892,8 +5741,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "97D7D4064E781CE7"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -4906,31 +5761,8 @@
 					type: "item"
 				}
 			]
-			x: 16.25d
-			y: -42.5d
-		}
-		{
-			id: "F2CA142DE6979A1F"
-			dependencies: [
-				"77A85AF8E00AE549"
-			]
-			rewards: [
-				{
-					id: "9ADFDABA270CBDFF"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "trq_thaum_base1"
-			size: 1.25d
-			tasks: [
-				{
-					id: "0378C276E0A76702"
-					type: "checkmark"
-				}
-			]
-			x: 17.5d
-			y: -43.75d
+			x: 42.00d
+			y: -24.00d
 		}
 		{
 			id: "E7462E03E846C28B"
@@ -4943,8 +5775,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "CC0A0EAD081C8008"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -4966,8 +5804,8 @@
 					type: "item"
 				}
 			]
-			x: 14.9d
-			y: -34.95d
+			x: 33.60d
+			y: 1.50d
 		}
 		{
 			id: "7DEC11D469B6E7A2"
@@ -4980,17 +5818,31 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "66944DC71FE9E61C"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
+					count: 1L
 					id: "B1B9E5538D386346"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "thaumaturge:curio_rites"
+					}
+					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -19.7d
+			x: 37.80d
+			y: 28.50d
+			icon: {
+				id: "thaumaturge:curio_rites"
+			}
 		}
 		{
 			id: "CA426EF1199DA5E0"
@@ -5003,8 +5855,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "81632FE00D9BD525"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -5017,8 +5875,8 @@
 					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -17.1d
+			x: 42.00d
+			y: 21.00d
 		}
 		{
 			id: "6C37725AD9BD5059"
@@ -5031,17 +5889,31 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "581D53588E82A132"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
+					count: 1L
 					id: "938CA8CDC360E9AC"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "thaumaturge:loot_bag_rare"
+					}
+					type: "item"
 				}
 			]
-			x: 31.55d
-			y: -17.1d
+			x: 46.20d
+			y: 18.00d
+			icon: {
+				id: "thaumaturge:loot_bag_rare"
+			}
 		}
 		{
 			id: "7B1817A2041AB2DB"
@@ -5054,8 +5926,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2FC26199906C546C"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -5068,8 +5946,8 @@
 					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -15.4d
+			x: 46.20d
+			y: 21.00d
 		}
 		{
 			id: "882153A337B3184A"
@@ -5083,12 +5961,18 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C97D17C91EB132FB"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
-					count: Num(4L)
+					count: 4L
 					id: "2483DC8B9126002B"
 					item: {
 						count: 1
@@ -5097,8 +5981,8 @@
 					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -12.75d
+			x: 50.40d
+			y: 10.50d
 		}
 		{
 			id: "CB003CF5CAE126A9"
@@ -5111,8 +5995,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "02B649993E3A3CE6"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -5125,8 +6015,8 @@
 					type: "item"
 				}
 			]
-			x: 36.2d
-			y: -14.65d
+			x: 54.60d
+			y: 9.00d
 		}
 		{
 			id: "3BC3AA8DD454A487"
@@ -5139,8 +6029,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "4D4220BB53700FAF"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -5153,8 +6049,8 @@
 					type: "item"
 				}
 			]
-			x: 36.7d
-			y: -13.4d
+			x: 58.80d
+			y: 13.50d
 		}
 		{
 			id: "5B425F9698CABB65"
@@ -5167,8 +6063,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "F22B6AB0CC1E5328"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -5181,8 +6083,8 @@
 					type: "item"
 				}
 			]
-			x: 36.55d
-			y: -15.9d
+			x: 58.80d
+			y: 10.50d
 		}
 		{
 			id: "26A5AD5E45BB985B"
@@ -5196,8 +6098,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "FB44498F9B1A49E9"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -5210,8 +6118,8 @@
 					type: "item"
 				}
 			]
-			x: 29.4d
-			y: -15.15d
+			x: 54.60d
+			y: -3.00d
 		}
 		{
 			id: "E03B0207D7E31FDE"
@@ -5224,8 +6132,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "D46F0BF223400D5D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -5238,8 +6152,8 @@
 					type: "item"
 				}
 			]
-			x: 28.95d
-			y: -16.4d
+			x: 58.80d
+			y: 4.50d
 		}
 		{
 			id: "42C2D5C038240376"
@@ -5252,8 +6166,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "15B83ABF6B77270D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_sat"
+			shape: "diamond"
 			size: 1.0d
 			tasks: [
 				{
@@ -5266,8 +6186,8 @@
 					type: "item"
 				}
 			]
-			x: 29.05d
-			y: -13.9d
+			x: 58.80d
+			y: -4.50d
 		}
 		{
 			id: "918C1F1DBF986951"
@@ -5281,8 +6201,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "79FCEF0187F9FD84"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -5295,8 +6221,8 @@
 					type: "item"
 				}
 			]
-			x: 30.6d
-			y: -12.35d
+			x: 54.60d
+			y: 6.00d
 		}
 		{
 			id: "A501526AD54BF2E3"
@@ -5310,17 +6236,31 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "C0B2644311CD4911"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
+					count: 1L
 					id: "5ABDF52B38386FE9"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "thaumaturge:advanced_alchemical_furnace"
+					}
+					type: "item"
 				}
 			]
-			x: 28.9d
-			y: -12.35d
+			x: 58.80d
+			y: 1.50d
+			icon: {
+				id: "thaumaturge:advanced_alchemical_furnace"
+			}
 		}
 		{
 			id: "207FC9053D26E0F0"
@@ -5335,8 +6275,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "70B87344EFDEAE2D"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -5349,8 +6295,8 @@
 					type: "item"
 				}
 			]
-			x: 30.6d
-			y: -9.15d
+			x: 54.60d
+			y: 12.00d
 		}
 		{
 			id: "676C4ED1850F40E5"
@@ -5364,8 +6310,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B0F54BF38C16148B"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -5378,8 +6330,8 @@
 					type: "item"
 				}
 			]
-			x: 35.85d
-			y: -9.15d
+			x: 54.60d
+			y: 3.00d
 		}
 		{
 			id: "CBA8BA8883808571"
@@ -5393,8 +6345,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "172901808FE6DA99"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -5407,8 +6365,8 @@
 					type: "item"
 				}
 			]
-			x: 35.85d
-			y: -10.75d
+			x: 58.80d
+			y: -1.50d
 		}
 		{
 			id: "65B846737F9EC14E"
@@ -5422,8 +6380,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "358358A649C29EC1"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -5436,8 +6400,8 @@
 					type: "item"
 				}
 			]
-			x: 35.85d
-			y: -12.35d
+			x: 54.60d
+			y: -21.00d
 		}
 		{
 			id: "54A0DB2172B6D451"
@@ -5452,8 +6416,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "5C940416B50B2616"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
@@ -5466,8 +6436,8 @@
 					type: "item"
 				}
 			]
-			x: 30.6d
-			y: -10.75d
+			x: 58.80d
+			y: -10.50d
 		}
 		{
 			id: "DF15C2ED0EF44605"
@@ -5481,8 +6451,14 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "84A3ED9777D026CA"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
@@ -5495,36 +6471,13 @@
 					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -9.2d
-		}
-		{
-			id: "0A652EA158E87122"
-			dependencies: [
-				"DF15C2ED0EF44605"
-			]
-			rewards: [
-				{
-					id: "12607BCBF7480DDA"
-					type: "xp"
-					xp: 15
-				}
-			]
-			shape: "trq_thaum_hub"
-			size: 2.5d
-			tasks: [
-				{
-					id: "84200179E270FC8D"
-					type: "checkmark"
-				}
-			]
-			x: 33.25d
-			y: -5.4d
+			x: 54.60d
+			y: 0.00d
 		}
 		{
 			id: "BC084F6EE3C715C1"
 			dependencies: [
-				"0A652EA158E87122"
+				"DF15C2ED0EF44605"
 			]
 			rewards: [
 				{
@@ -5532,17 +6485,31 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "B14994B6053C5805"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_base2"
+			shape: "rsquare"
 			size: 1.25d
 			tasks: [
 				{
+					count: 1L
 					id: "74D7B1456BC1DD0C"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "thaumaturge:eldritch_eye"
+					}
+					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -2.55d
+			x: 58.80d
+			y: 7.50d
+			icon: {
+				id: "thaumaturge:eldritch_eye"
+			}
 		}
 		{
 			id: "6FA3871430EA6B2C"
@@ -5555,17 +6522,31 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "84751C3DD0F7DFA5"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_hub"
+			shape: "circle"
 			size: 1.875d
 			tasks: [
 				{
+					count: 1L
 					id: "2ED76472B48539AC"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "thaumaturge:primordial_pearl"
+					}
+					type: "item"
 				}
 			]
-			x: 31.25d
-			y: -2.55d
+			x: 63.00d
+			y: -3.00d
+			icon: {
+				id: "thaumaturge:primordial_pearl"
+			}
 		}
 		{
 			id: "584EB1CABF14EFEC"
@@ -5578,17 +6559,1665 @@
 					type: "xp"
 					xp: 15
 				}
+				{
+					exclude_from_claim_all: true
+					id: "213B8023493ECCE6"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
 			]
-			shape: "trq_thaum_opt"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
+					count: 1L
 					id: "1D1152EBB0FCF9EE"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "thaumaturge:loot_bag_rare"
+					}
+					type: "item"
 				}
 			]
-			x: 33.25d
-			y: -0.85d
+			x: 63.00d
+			y: 0.00d
+			icon: {
+				id: "thaumaturge:loot_bag_rare"
+			}
+		}
+		{
+			id: "19ABBE43DA319FA3"
+			dependencies: [
+				"8313E593AE233239"
+			]
+			rewards: [
+				{
+					id: "A534CC92BF783418"
+					type: "xp"
+					xp: 30
+				}
+				{
+					exclude_from_claim_all: true
+					id: "8653DF981B5A02F4"
+					table_id: 620825955830659629L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "FD8A81DE144E9467"
+					item: {
+						count: 1
+						id: "thaumictinkerer:protoclay"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "4CB7A255A5D9199C"
+					item: {
+						count: 1
+						id: "thaumictinkerer:soul_mould"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3FAAD421592F32E9"
+					item: {
+						count: 1
+						id: "thaumictinkerer:spellbinding_cloth"
+					}
+					type: "item"
+				}
+			]
+			x: 12.60d
+			y: 0.00d
+		}
+		{
+			id: "97B56161AF60D2B4"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "E1CF4F12659C1334"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B9484F1A9EDFC3F"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 4L
+					id: "6A4D1A04621E8B86"
+					item: {
+						count: 1
+						id: "thaumictinkerer:dark_quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -18.00d
+		}
+		{
+			id: "C0376493559C8C56"
+			dependencies: [
+				"97B56161AF60D2B4"
+			]
+			rewards: [
+				{
+					id: "0534E4975E2AFD7E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "B20456B53AC74A84"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 2L
+					id: "91B12FAC16C02674"
+					item: {
+						count: 1
+						id: "thaumictinkerer:dark_quartz_block"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "EAF9D49294310886"
+					item: {
+						count: 1
+						id: "thaumictinkerer:dark_quartz_pillar"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "C757AA98DC03C90B"
+					item: {
+						count: 1
+						id: "thaumictinkerer:dark_quartz_stairs"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "F6D6932A65506930"
+					item: {
+						count: 1
+						id: "thaumictinkerer:dark_quartz_slab"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "D758BD1D6315B8B0"
+					item: {
+						count: 1
+						id: "thaumictinkerer:chiseled_dark_quartz_block"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -30.00d
+		}
+		{
+			id: "C6AA8379C3349262"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "BD871F643C5A41A2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					exclude_from_claim_all: true
+					id: "F59A318E8AD2B956"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "8BF16A31E2718C40"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichor"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 12.00d
+		}
+		{
+			id: "43C388A0AEC63078"
+			dependencies: [
+				"C6AA8379C3349262"
+			]
+			rewards: [
+				{
+					id: "DB75C04AD447BD69"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A199B506294C2B4"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 2L
+					id: "9E28212D7981B29C"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichor_cloth"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "FC75F276F123D4A7"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorium_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "A3E13743732605A3"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorium_nugget"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "CDCC362AE129FABC"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorium_cap"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 12.00d
+		}
+		{
+			id: "074A8F96F3D9146B"
+			dependencies: [
+				"43C388A0AEC63078"
+			]
+			rewards: [
+				{
+					id: "BB39F97E2348B550"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6E71D308AE2B6A92"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "7B676EDD021E70C2"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorium_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "A0617847B254A248"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorium_axe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0324BF4BAEC9CED8"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorium_shovel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "217E6F45791727F9"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorium_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 3.00d
+		}
+		{
+			id: "9BD8CCCF4DF7A198"
+			dependencies: [
+				"074A8F96F3D9146B"
+			]
+			rewards: [
+				{
+					id: "12BB3495BC4300AA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7560B4EB313DF869"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "53DE86E2C69DD9E9"
+					item: {
+						count: 1
+						id: "thaumictinkerer:awakened_ichorium_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6446AF77EDED3059"
+					item: {
+						count: 1
+						id: "thaumictinkerer:awakened_ichorium_axe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "C37AE7599EDA4BAA"
+					item: {
+						count: 1
+						id: "thaumictinkerer:awakened_ichorium_shovel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "E33641E5BF1D543B"
+					item: {
+						count: 1
+						id: "thaumictinkerer:awakened_ichorium_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -3.00d
+		}
+		{
+			id: "AFE9D2576788E6C3"
+			dependencies: [
+				"43C388A0AEC63078"
+			]
+			rewards: [
+				{
+					id: "561DA358C6A7173E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "831DABF33C016A1A"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "4832B61861C0AA8D"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorcloth_robe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2D343493BB7077DC"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorcloth_leggings"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "BE9CC54671DFA836"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorcloth_boots"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "E03B13817FEB98A9"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorcloth_cowl"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 0.00d
+		}
+		{
+			id: "700B4D8BE92C73F1"
+			dependencies: [
+				"AFE9D2576788E6C3"
+			]
+			rewards: [
+				{
+					id: "B4D51E646939047E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "A88A540724039F6C"
+					table_id: -4005558702517983853L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "F47C2187DF1773B1"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichor_pouch"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "00073E013F9A92CA"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ichorcloth_rod"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7D16C171860321F5"
+					item: {
+						count: 1
+						id: "thaumictinkerer:revealing_helm"
+					}
+					type: "item"
+				}
+			]
+			x: 29.40d
+			y: -9.00d
+		}
+		{
+			id: "38F530DE688EE02B"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "878990FFDCC3557A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59F8988EDF8A3E3C"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "B64D348922D9A9DD"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_dislocation"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "53320E7AC94F3CBD"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_flight"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "468A8AE7FD7AAB51"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_recall"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -12.00d
+		}
+		{
+			id: "BAA2FAFC6E5AE4A3"
+			dependencies: [
+				"38F530DE688EE02B"
+			]
+			rewards: [
+				{
+					id: "BD1155329202F575"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "BDE4CB1ED1EA999F"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "03344A9FDF07147C"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_shadowbeam"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2F7615C82A4E87BD"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_smelt"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0CCA45A87CACDFE7"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_heal"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "B89C27FD3002D703"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_deflect"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -21.00d
+		}
+		{
+			id: "0B1035574BBB8775"
+			dependencies: [
+				"38F530DE688EE02B"
+			]
+			rewards: [
+				{
+					id: "C75BF2BC95C96988"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "B14B7CEE37A49F0E"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "C4900F61E29AE41A"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_telekinesis"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "573D7FD54068B80D"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_xp_drain"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "88B3979C16EFF43D"
+					item: {
+						count: 1
+						id: "thaumictinkerer:focus_ender_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -24.00d
+		}
+		{
+			id: "35E1B420C86F1782"
+			dependencies: [
+				"38F530DE688EE02B"
+			]
+			rewards: [
+				{
+					id: "5A379A407B8BFD5D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "750BA18E52F0B996"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "5CA122412FBA4E0A"
+					item: {
+						count: 1
+						id: "thaumictinkerer:transvector_binder"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7E534F7E829F2A74"
+					item: {
+						count: 1
+						id: "thaumictinkerer:transvector_dislocator"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "A582CA4C8878B3FD"
+					item: {
+						count: 1
+						id: "thaumictinkerer:transvector_interface"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -27.00d
+		}
+		{
+			id: "AF0871A022DA569E"
+			dependencies: [
+				"35E1B420C86F1782"
+			]
+			rewards: [
+				{
+					id: "B0AB0D51E6BE8FC3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "62713C1CE834669F"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "ED33A8E9B590AA61"
+					item: {
+						count: 1
+						id: "thaumictinkerer:warp_gate"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "DEC5B36592F023E0"
+					item: {
+						count: 1
+						id: "thaumictinkerer:placement_mirror"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -24.00d
+		}
+		{
+			id: "6702E91618A3D38D"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "B52BD48E57088D14"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "B370D290F0139793"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "688AA768712DF9EE"
+					item: {
+						count: 1
+						id: "thaumictinkerer:osmotic_enchanter"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "04A29A41CBD0941B"
+					item: {
+						count: 1
+						id: "thaumictinkerer:thaumic_restorer"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "FB58B304B4634260"
+					item: {
+						count: 1
+						id: "thaumictinkerer:dynamism_tablet"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -6.00d
+		}
+		{
+			id: "1A8AF076731BEFF0"
+			dependencies: [
+				"6702E91618A3D38D"
+			]
+			rewards: [
+				{
+					id: "5F646ACFE73F7A42"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "9F9A51490E008636"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "0A3CE645141C8E0F"
+					item: {
+						count: 1
+						id: "thaumictinkerer:corporeal_attractor"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "D0F7E3C1A99200D5"
+					item: {
+						count: 1
+						id: "thaumictinkerer:kinetic_attractor"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "D27DE246B2871A5A"
+					item: {
+						count: 1
+						id: "thaumictinkerer:necromancy_tablet"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -9.00d
+		}
+		{
+			id: "495A761FA7A5669B"
+			dependencies: [
+				"6702E91618A3D38D"
+			]
+			rewards: [
+				{
+					id: "B14DEAC0886CAFD2"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71E747754979557A"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "D0C8E91275267A7F"
+					item: {
+						count: 1
+						id: "thaumictinkerer:levitational_locomotive"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "D74C67C8A057C0E6"
+					item: {
+						count: 1
+						id: "thaumictinkerer:levitational_locomotive_relay"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -12.00d
+		}
+		{
+			id: "BDA5EE6D1D79934A"
+			dependencies: [
+				"6702E91618A3D38D"
+			]
+			rewards: [
+				{
+					id: "C9F17AFADAEC6852"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CF6CD6652E17093"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "8D6B6C31A1E8F38D"
+					item: {
+						count: 1
+						id: "thaumictinkerer:essentia_funnel"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "476D4779DA6FC91E"
+					item: {
+						count: 1
+						id: "thaumictinkerer:fume_dissipator"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -18.00d
+		}
+		{
+			id: "53BE6898991E92AD"
+			dependencies: [
+				"6702E91618A3D38D"
+			]
+			rewards: [
+				{
+					id: "3C37052C81A1BBAA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C00A92325316BAB6"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "D1D03D3B2FEF066E"
+					item: {
+						count: 1
+						id: "thaumictinkerer:share_tome"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: -15.00d
+		}
+		{
+			id: "2B73AEE70BDC42A1"
+			dependencies: [
+				"53BE6898991E92AD"
+			]
+			rewards: [
+				{
+					id: "687E63E0BC930668"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "BED08203E1A60DC5"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "221E187187A330A6"
+					item: {
+						count: 1
+						id: "thaumictinkerer:sky_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -18.00d
+		}
+		{
+			id: "F1EBDB05D94FF578"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "4E0E67BC6EC364B4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "800D8E7A2AE8B001"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "3D7429B5336B57CF"
+					item: {
+						count: 1
+						id: "thaumictinkerer:block_talisman"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "9579023F86615ED4"
+					item: {
+						count: 1
+						id: "thaumictinkerer:cleansing_talisman"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "8D903227D50EE8F9"
+					item: {
+						count: 1
+						id: "thaumictinkerer:xp_talisman"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "53113FB4F2411CBC"
+					item: {
+						count: 1
+						id: "thaumictinkerer:cat_amulet"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 0.00d
+		}
+		{
+			id: "BB64F4CFF8042A75"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "5BE0E4B064F82AFC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E834798C5A9C978"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 4L
+					id: "FA8B2B5525BB3B5F"
+					item: {
+						count: 1
+						id: "thaumictinkerer:bright_nitor"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "60D7356D7A53AEE6"
+					item: {
+						count: 1
+						id: "thaumictinkerer:gaseous_illuminae"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "18BC637402145E74"
+					item: {
+						count: 1
+						id: "thaumictinkerer:gaseous_tenebrae"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 15.00d
+		}
+		{
+			id: "9F1349EFEB52B742"
+			dependencies: [
+				"BB64F4CFF8042A75"
+			]
+			rewards: [
+				{
+					id: "B29F8D83F2DDB7D3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "976F6E9AB2CCF6E0"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "F4731190119275F2"
+					item: {
+						count: 1
+						id: "thaumictinkerer:aer_imbued_fire"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "B8ED117D1E07F01E"
+					item: {
+						count: 1
+						id: "thaumictinkerer:aqua_imbued_fire"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "E8398F0C1D26DC42"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ignis_imbued_fire"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0C39DDA7D9812DCD"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ordo_imbued_fire"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "1334536B5611D7E3"
+					item: {
+						count: 1
+						id: "thaumictinkerer:perditio_imbued_fire"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "77945F5D11138194"
+					item: {
+						count: 1
+						id: "thaumictinkerer:terra_imbued_fire"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 18.00d
+		}
+		{
+			id: "0FE03F373696E6FB"
+			dependencies: [
+				"9F1349EFEB52B742"
+			]
+			rewards: [
+				{
+					id: "6DA741EFBDC34384"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0567C2F3DFEA86C4"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "C97B1C41EAD6DBEC"
+					item: {
+						count: 1
+						id: "thaumictinkerer:aer_infused_potion"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "B85F21B8C2C092FA"
+					item: {
+						count: 1
+						id: "thaumictinkerer:aqua_infused_potion"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "FCAA53BB64F918BE"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ignis_infused_potion"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "481CB13D861F4C27"
+					item: {
+						count: 1
+						id: "thaumictinkerer:terra_infused_potion"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: 18.00d
+		}
+		{
+			id: "B433325F100D1558"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "8EDAC710F0FE0F21"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E3DA162339AAC01"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 4L
+					id: "E4B43582C40CAFC4"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ethereal_platform"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "75C50543A439D794"
+					item: {
+						count: 1
+						id: "thaumictinkerer:travel_slab"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "50927630FC929F99"
+					item: {
+						count: 1
+						id: "thaumictinkerer:travel_stairs"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "67B1D70DA156F0F6"
+					item: {
+						count: 1
+						id: "thaumictinkerer:ward_slab"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: -3.00d
+		}
+		{
+			id: "D95A0EC223B8AC39"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "EA17DCE78F75EACA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B9BC09A59107744"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 4L
+					id: "2B11941B780F3A82"
+					item: {
+						count: 1
+						id: "thaumictinkerer:infused_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5BA3B64DE894C7EB"
+					item: {
+						count: 1
+						id: "thaumictinkerer:infused_messis_soul_aspect"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 9.00d
+		}
+		{
+			id: "E7FE9404A539A9ED"
+			dependencies: [
+				"D95A0EC223B8AC39"
+			]
+			rewards: [
+				{
+					id: "4962313876F308CC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C14E197E8C8AF652"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "08AA8208FA52F59F"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_aer_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "9738B34F0280EEB7"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_aqua_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "A822CB1407FDC3E2"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_ignis_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5FE8ECAF2E833345"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_terra_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "9C53C72A7A5A359A"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_alienis_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2E2052B2192ED90F"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_volatus_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "43E67955CF27D1C7"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_bestia_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "5099B6F7E9E16017"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_humanus_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "615A62F32C2F77DC"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_corpus_soul_aspect"
+					}
+					type: "item"
+				}
+			]
+			x: 21.00d
+			y: 9.00d
+		}
+		{
+			id: "E157CA1C401D6316"
+			dependencies: [
+				"E7FE9404A539A9ED"
+			]
+			rewards: [
+				{
+					id: "7DA6B67F10F51FC9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					exclude_from_claim_all: true
+					id: "C86AA863FCF7767F"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.00d
+			tasks: [
+				{
+					count: 1L
+					id: "A08B2E3479CD8898"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_exanimis_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "0A476AEC40EE8C5B"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_iter_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "AB9AB06B6715EE1A"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_limus_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "7524A50D35E2D8A2"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_messis_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "F4130D3D4E33E04A"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_metallum_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "BC1353F006848EAB"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_pannus_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "85030AA26A4F7617"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_praecantatio_soul_aspect"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "2EEE35968A12FEFB"
+					item: {
+						count: 1
+						id: "thaumictinkerer:condensed_venenum_soul_aspect"
+					}
+					type: "item"
+				}
+			]
+			x: 25.20d
+			y: -3.00d
+		}
+		{
+			id: "9088CB9D63FF250F"
+			dependencies: [
+				"19ABBE43DA319FA3"
+			]
+			rewards: [
+				{
+					id: "8FE46000B3C3A829"
+					type: "xp"
+					xp: 40
+				}
+				{
+					exclude_from_claim_all: true
+					id: "50E0B73BAAB1525B"
+					table_id: -7358374560397640051L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "2669139E36220C11"
+					item: {
+						count: 1
+						id: "thaumictinkerer:blood_sword"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "DE424B996F0050C3"
+					item: {
+						count: 1
+						id: "thaumictinkerer:boots_of_the_horizontal_shield"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "08780145518E26F2"
+					item: {
+						count: 1
+						id: "thaumictinkerer:leggings_of_the_burning_mantle"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "6045EE58A257897E"
+					item: {
+						count: 1
+						id: "thaumictinkerer:robes_of_the_stratosphere"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "BF60E9ED432F9207"
+					item: {
+						count: 1
+						id: "thaumictinkerer:cowl_of_the_abyssal_depths"
+					}
+					type: "item"
+				}
+			]
+			x: 16.80d
+			y: 3.00d
 		}
 	]
 }

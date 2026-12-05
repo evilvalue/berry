@@ -1,0 +1,48 @@
+{
+	id: "F22E27623913E060"
+	title: "Рыбалка — начало"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{
+			id: "B899770C9282B3B9"
+			item: {
+				count: 1
+				id: "starcatcher:almighty_worm"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4F1E694D732BEB18"
+			item: {
+				count: 1
+				id: "starcatcher:bobber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "45654A08873BCF4E"
+			item: {
+				count: 1
+				id: "starcatcher:humble_rod"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "ECF3A493DF50E232"
+			item: {
+				count: 1
+				id: "starcatcher:hook"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}
