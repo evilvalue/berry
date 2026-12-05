@@ -13,3 +13,7 @@ config/berryauth-secret.txt
 config/berryauth-users.json
 config/berryauth-token.json
 config/berryauth-link.json
+
+# Архивы новой установки (instance.zip ~15 МБ) собираются локально: в git они
+# ломают push и не нужны ни сайту, ни лаунчеру.
+/launcher/

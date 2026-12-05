@@ -8778,10 +8778,6 @@ hash = "db655de8c9798ea4204849f87c167c616a08e4711f33fdb89834628a54048a3f"
 metafile = true
 
 [[files]]
-file = "mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.12.jar"
-hash = "e9635613326e67d44c55578a49d947e5cbd22a33977e213f83f686cde8586218"
-
-[[files]]
 file = "mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.12.pw.toml"
 hash = "5cc532eb606f8474f1277f48377943ce0ff1f2324c3d7eec9b5c756bd38e9e74"
 metafile = true
@@ -9139,10 +9135,6 @@ hash = "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e"
 [[files]]
 file = "mods/ftb-teams-neoforge-2101.1.12.jar"
 hash = "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
-
-[[files]]
-file = "mods/ftb-xmod-compat-neoforge-21.1.14.jar"
-hash = "143c79710af4e17dbff7bb933f2e17c667091353e188e5d53fdaab4220a5ff64"
 
 [[files]]
 file = "mods/ftb-xmod-compat-neoforge-21.1.14.jar.pw.toml"
@@ -9594,6 +9586,11 @@ metafile = true
 [[files]]
 file = "mods/seasonsgreetings-1.0.2_neoforge.1.21.1.pw.toml"
 hash = "c2b5169956a1dae62fc42a8fe2f5194bad2f9493fe0171a8399c23f2b23adf0c"
+metafile = true
+
+[[files]]
+file = "mods/servercore-neoforge-1.5.19_1.21.1.pw.toml"
+hash = "33454564d216f62d011ac78fc0aa2a49977ac1161f10f4accb1d33a9934969df"
 metafile = true
 
 [[files]]
