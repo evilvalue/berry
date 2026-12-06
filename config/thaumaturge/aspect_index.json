@@ -1,6 +1,6 @@
 {
   "fingerprint": "eac6bb1591c4114bde51c3d39b1617b1897ac4099fcfa860140d6a1315bd84ec",
-  "item_count": 24311,
+  "item_count": 24265,
   "recipe_count": 30243,
   "sections": {
     "base_aspects": "b624b71fdd3006c2132e501992e445f76333f70339909cc2b2fc80e8b6582cee",
@@ -21103,11 +21103,6 @@
         "aspect": "thaumaturge:vitreus"
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_magenta": [
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
     "bf_blockpack:birch_glass_door": [
       {
         "aspect": "thaumaturge:herba",
@@ -22104,14 +22099,6 @@
       {
         "aspect": "thaumaturge:machina",
         "amount": 5
-      }
-    ],
-    "mdm:bedroom_set_1grey_single_bed_light_blue": [
-      {
-        "aspect": "thaumaturge:sensus"
-      },
-      {
-        "aspect": "thaumaturge:victus"
       }
     ],
     "beachparty:trunks": [
@@ -31769,14 +31756,6 @@
         "aspect": "thaumaturge:herba"
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_cyan": [
-      {
-        "aspect": "thaumaturge:sensus"
-      },
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
     "natures_spirit:yellow_kaolin_stairs": [
       {
         "aspect": "thaumaturge:terra",
@@ -32292,11 +32271,6 @@
       {
         "aspect": "thaumaturge:terra"
       },
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
-    "mdm:bedroom_set_1grey_single_bed_green": [
       {
         "aspect": "thaumaturge:herba"
       }
@@ -35653,14 +35627,6 @@
         "aspect": "thaumaturge:herba"
       }
     ],
-    "mdm:bedroom_set_1wenge_single_bed_black": [
-      {
-        "aspect": "thaumaturge:aqua"
-      },
-      {
-        "aspect": "thaumaturge:bestia"
-      }
-    ],
     "croptopia:fish_and_chips": [
       {
         "aspect": "thaumaturge:herba",
@@ -37289,11 +37255,6 @@
         "amount": 2
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_green": [
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
     "extrabotany:floating_manalink": [
       {
         "aspect": "thaumaturge:sensus",
@@ -37667,14 +37628,6 @@
       {
         "aspect": "thaumaturge:cognitio",
         "amount": 2
-      }
-    ],
-    "mdm:bedroom_set_1wenge_single_bed_purple": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:sensus"
       }
     ],
     "productivebees:advanced_snake_block_beehive": [
@@ -47483,11 +47436,6 @@
         "amount": 5
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_magenta": [
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
     "dndecor:large_metal_girder": [
       {
         "aspect": "thaumaturge:metallum",
@@ -52465,14 +52413,6 @@
         "aspect": "thaumaturge:terra"
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_red": [
-      {
-        "aspect": "thaumaturge:desiderium"
-      },
-      {
-        "aspect": "thaumaturge:potentia"
-      }
-    ],
     "fetzisasiandeco:roof_block_long_acacia": [
       {
         "aspect": "thaumaturge:terra",
@@ -56090,14 +56030,6 @@
         "amount": 3
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_red": [
-      {
-        "aspect": "thaumaturge:desiderium"
-      },
-      {
-        "aspect": "thaumaturge:potentia"
-      }
-    ],
     "etched:album_jukebox": [
       {
         "aspect": "thaumaturge:potentia",
@@ -57261,14 +57193,6 @@
     "minecraft:iron_nugget": [
       {
         "aspect": "thaumaturge:metallum"
-      }
-    ],
-    "mdm:bedroom_set_1grey_single_bed_pink": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
       }
     ],
     "croptopia:dauphine_potatoes": [
@@ -63722,14 +63646,6 @@
         "amount": 26
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_yellow": [
-      {
-        "aspect": "thaumaturge:terra"
-      },
-      {
-        "aspect": "thaumaturge:desiderium"
-      }
-    ],
     "mcwwindows:dark_oak_four_window": [
       {
         "aspect": "thaumaturge:herba"
@@ -66868,14 +66784,6 @@
       {
         "aspect": "thaumaturge:terra",
         "amount": 3
-      }
-    ],
-    "mdm:bedroom_set_1grey_single_bed_gray": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
       }
     ],
     "create_thaumaturgy:flux_drain": [
@@ -70028,14 +69936,6 @@
       {
         "aspect": "thaumaturge:herba",
         "amount": 10
-      }
-    ],
-    "mdm:bedroom_set_1white_singlebed_light_blue": [
-      {
-        "aspect": "thaumaturge:sensus"
-      },
-      {
-        "aspect": "thaumaturge:victus"
       }
     ],
     "dawnoftimeextras:purple_painted_black_wave": [
@@ -75430,14 +75330,6 @@
         "amount": 4
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_gray": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
-      }
-    ],
     "dustydecorations:pots_and_pans": [
       {
         "aspect": "thaumaturge:metallum",
@@ -76710,11 +76602,6 @@
       },
       {
         "aspect": "thaumaturge:praecantatio"
-      }
-    ],
-    "mdm:bedroom_set_1wenge_single_bed_light_gray": [
-      {
-        "aspect": "thaumaturge:victus"
       }
     ],
     "dotbv:warped_lattice": [
@@ -80256,14 +80143,6 @@
         "amount": 5
       }
     ],
-    "mdm:bedroom_set_1wenge_single_bed_pink": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
-      }
-    ],
     "fetzisasiandeco:orange_mud_bricks": [
       {
         "aspect": "thaumaturge:terra",
@@ -83662,14 +83541,6 @@
         "amount": 9
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_purple": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:sensus"
-      }
-    ],
     "create:powered_toggle_latch": [
       {
         "aspect": "thaumaturge:potentia",
@@ -86674,14 +86545,6 @@
         "aspect": "thaumaturge:desiderium"
       }
     ],
-    "mdm:bedroom_set_1wenge_single_bed_gray": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
-      }
-    ],
     "extrabotany:stonesia": [
       {
         "aspect": "thaumaturge:herba",
@@ -87798,14 +87661,6 @@
         "aspect": "thaumaturge:potentia"
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_pink": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
-      }
-    ],
     "croptopia:ham_sandwich": [
       {
         "aspect": "thaumaturge:herba",
@@ -87993,14 +87848,6 @@
       {
         "aspect": "thaumaturge:ordo",
         "amount": 5
-      }
-    ],
-    "mdm:bedroom_set_1wenge_single_bed_red": [
-      {
-        "aspect": "thaumaturge:desiderium"
-      },
-      {
-        "aspect": "thaumaturge:potentia"
       }
     ],
     "mcwfurnitures:stripped_acacia_glass_kitchen_cabinet": [
@@ -90365,14 +90212,6 @@
       },
       {
         "aspect": "thaumaturge:machina"
-      }
-    ],
-    "mdm:bedroom_set_1wenge_single_bed_orange": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:sensus"
       }
     ],
     "create_new_age:basic_energiser": [
@@ -97554,14 +97393,6 @@
         "amount": 3
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_cyan": [
-      {
-        "aspect": "thaumaturge:sensus"
-      },
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
     "fetzisasiandeco:light_gray_roof_top_block_long_dark_oak": [
       {
         "aspect": "thaumaturge:terra"
@@ -99717,14 +99548,6 @@
       }
     ],
     "dawnoftimeextras:purple_painted_brown_spiral": [
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
-    "mdm:bedroom_set_1wenge_single_bed_cyan": [
-      {
-        "aspect": "thaumaturge:sensus"
-      },
       {
         "aspect": "thaumaturge:herba"
       }
@@ -104003,11 +103826,6 @@
         "amount": 2
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_brown": [
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
     "bf_blockpack:paper_lantern_white_small": [
       {
         "aspect": "thaumaturge:cognitio"
@@ -104659,11 +104477,6 @@
         "aspect": "thaumaturge:herba"
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_brown": [
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
     "minecraft:oxidized_copper_grate": [
       {
         "aspect": "thaumaturge:metallum",
@@ -104952,11 +104765,6 @@
       {
         "aspect": "thaumaturge:sensus",
         "amount": 5
-      }
-    ],
-    "mdm:bedroom_set_1grey_single_bed_blue": [
-      {
-        "aspect": "thaumaturge:sensus"
       }
     ],
     "minecraft:polished_granite_slab": [
@@ -105640,14 +105448,6 @@
       },
       {
         "aspect": "thaumaturge:fabrico"
-      }
-    ],
-    "mdm:bedroom_set_1grey_single_bed_lime": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
       }
     ],
     "create:warped_window": [
@@ -133542,14 +133342,6 @@
         "amount": 5
       }
     ],
-    "mdm:bedroom_set_1wenge_single_bed_light_blue": [
-      {
-        "aspect": "thaumaturge:sensus"
-      },
-      {
-        "aspect": "thaumaturge:victus"
-      }
-    ],
     "botania:frozen_star": [
       {
         "aspect": "thaumaturge:aer",
@@ -141039,14 +140831,6 @@
         "amount": 3
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_black": [
-      {
-        "aspect": "thaumaturge:aqua"
-      },
-      {
-        "aspect": "thaumaturge:bestia"
-      }
-    ],
     "dawnoftimeextras:brown_spiral_template": [
       {
         "aspect": "thaumaturge:herba"
@@ -141518,14 +141302,6 @@
         "aspect": "thaumaturge:herba"
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_orange": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:sensus"
-      }
-    ],
     "bloomingnature:baobab_leaves": [
       {
         "aspect": "thaumaturge:herba",
@@ -141963,14 +141739,6 @@
         "aspect": "thaumaturge:cognitio"
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_black": [
-      {
-        "aspect": "thaumaturge:aqua"
-      },
-      {
-        "aspect": "thaumaturge:bestia"
-      }
-    ],
     "dawnoftimeextras:oak_paper_wall_flat": [
       {
         "aspect": "thaumaturge:herba",
@@ -142379,11 +142147,6 @@
       {
         "aspect": "thaumaturge:terra"
       },
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
-    "mdm:bedroom_set_1wenge_single_bed_green": [
       {
         "aspect": "thaumaturge:herba"
       }
@@ -142848,11 +142611,6 @@
       {
         "aspect": "thaumaturge:machina",
         "amount": 5
-      }
-    ],
-    "mdm:bedroom_set_1white_singlebed_light_gray": [
-      {
-        "aspect": "thaumaturge:victus"
       }
     ],
     "natures_spirit:saxaul_stairs": [
@@ -150336,14 +150094,6 @@
         "amount": 4
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_orange": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:sensus"
-      }
-    ],
     "botania:brown_iridescent_stairs": [
       {
         "aspect": "thaumaturge:herba",
@@ -157719,11 +157469,6 @@
         "aspect": "thaumaturge:cognitio"
       }
     ],
-    "mdm:bedroom_set_1grey_single_bed_light_gray": [
-      {
-        "aspect": "thaumaturge:victus"
-      }
-    ],
     "alpinewhispers:arolla_pine_log": [
       {
         "aspect": "thaumaturge:herba",
@@ -159236,14 +158981,6 @@
         "amount": 15
       }
     ],
-    "mdm:bedroom_set_1wenge_single_bed_lime": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
-      }
-    ],
     "createbigcannons:wrought_iron_cannon_end": [
       {
         "aspect": "thaumaturge:metallum",
@@ -159884,11 +159621,6 @@
       {
         "aspect": "thaumaturge:lux",
         "amount": 5
-      }
-    ],
-    "mdm:bedroom_set_1wenge_single_bed_blue": [
-      {
-        "aspect": "thaumaturge:sensus"
       }
     ],
     "fetzisasiandeco:yellow_roof_stairs_bamboo": [
@@ -163960,11 +163692,6 @@
         "aspect": "thaumaturge:desiderium"
       }
     ],
-    "mdm:bedroom_set_1wenge_single_bed_brown": [
-      {
-        "aspect": "thaumaturge:herba"
-      }
-    ],
     "dotbv:cyan_terracotta_slab": [
       {
         "aspect": "thaumaturge:aqua"
@@ -166467,11 +166194,6 @@
     "mcwwindows:light_blue_mosaic_glass_pane": [
       {
         "aspect": "thaumaturge:vitreus"
-      }
-    ],
-    "mdm:bedroom_set_1wenge_single_bed_magenta": [
-      {
-        "aspect": "thaumaturge:herba"
       }
     ],
     "bf_blockpack:red_sandstone_column": [
@@ -171940,11 +171662,6 @@
         "amount": 20
       }
     ],
-    "mdm:bedroom_set_1white_singlebed_blue": [
-      {
-        "aspect": "thaumaturge:sensus"
-      }
-    ],
     "manaweave_and_runes:scrying_pool": [
       {
         "aspect": "thaumaturge:terra",
@@ -172538,14 +172255,6 @@
       },
       {
         "aspect": "thaumaturge:perditio"
-      }
-    ],
-    "mdm:bedroom_set_1white_singlebed_lime": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:praecantatio"
       }
     ],
     "minecraft:shulker_shell": [
@@ -173189,14 +172898,6 @@
         "amount": 5
       }
     ],
-    "mdm:bedroom_set_1wenge_single_bed_yellow": [
-      {
-        "aspect": "thaumaturge:terra"
-      },
-      {
-        "aspect": "thaumaturge:desiderium"
-      }
-    ],
     "fetzisasiandeco:light_blue_roof_small_long_birch": [
       {
         "aspect": "thaumaturge:terra"
@@ -173262,14 +172963,6 @@
       {
         "aspect": "thaumaturge:herba",
         "amount": 2
-      }
-    ],
-    "mdm:bedroom_set_1white_singlebed_yellow": [
-      {
-        "aspect": "thaumaturge:terra"
-      },
-      {
-        "aspect": "thaumaturge:desiderium"
       }
     ],
     "dawnoftimeextras:light_gray_hanging_noren_flag": [
@@ -181713,22 +181406,6 @@
         "aspect": "thaumaturge:desiderium"
       }
     ],
-    "mdm:furniture_parts": [
-      {
-        "aspect": "thaumaturge:terra",
-        "amount": 3
-      },
-      {
-        "aspect": "thaumaturge:perditio"
-      },
-      {
-        "aspect": "thaumaturge:herba",
-        "amount": 15
-      },
-      {
-        "aspect": "thaumaturge:metallum"
-      }
-    ],
     "dndecor:crimsite_crushing_wheel": [
       {
         "aspect": "thaumaturge:terra",
@@ -189054,14 +188731,6 @@
       },
       {
         "aspect": "thaumaturge:herba"
-      }
-    ],
-    "mdm:bedroom_set_1white_singlebed_purple": [
-      {
-        "aspect": "thaumaturge:herba"
-      },
-      {
-        "aspect": "thaumaturge:sensus"
       }
     ],
     "create:framed_glass": [

@@ -598,7 +598,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "5fadb615d1ca1bf81114e8be55e40ed0c67a47fb4ba171705aaea5e3c0f977ed"
+hash = "20fb8a65ff542d153a7a70a9dcdd6ea0779cadd59ff920b4f36afdd7b461d4fa"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1066,7 +1066,7 @@ hash = "458e02e27bce8f6ee91e47b1302fee38f5f01abde52b9a5a84a1b358666707a2"
 
 [[files]]
 file = "config/thaumaturge/aspect_index.json"
-hash = "6c7cc30dd1ae8eea19efb7f6bc3691e7ee417c326dbcb11aca158960f76049e9"
+hash = "5370dac4fa534dbae623640d609bc677357fd72bbbd12832c234b5628e0806a0"
 
 [[files]]
 file = "config/thaumaturge_tinkerer-common.toml"
@@ -9063,6 +9063,11 @@ hash = "e4a42fe2d0e80389b4730ef4c02f354613b4aa23083b955cf0fcbaaf79d5b15c"
 metafile = true
 
 [[files]]
+file = "mods/display-delight.pw.toml"
+hash = "063634f47239896738fe3c27d33e3449f6f69cdef4400e2852240b2acf5fdfab"
+metafile = true
+
+[[files]]
 file = "mods/dotbv-neoforge-1.21.1-0.2.0.pw.toml"
 hash = "b339522e7ca80424446834c4ec31e7fa167d4de8a9cd585189d54a070316f888"
 metafile = true
@@ -9463,6 +9468,16 @@ hash = "129a38c3a02bcbe89e03e35dc86e6530fa8c2b146d00218f904d57eb1e1d3af0"
 metafile = true
 
 [[files]]
+file = "mods/manyideas-core.pw.toml"
+hash = "70cf5a9345aceae88fa45a66504f5a520716e0f23307a7709148ddfa684f4e46"
+metafile = true
+
+[[files]]
+file = "mods/manyideas-doors.pw.toml"
+hash = "e2561078c62aebcdd7ff8e18e6a7ff29fd69793eb7b243b15757c22b92cc84cc"
+metafile = true
+
+[[files]]
 file = "mods/mcw-furniture-3.4.1-mc1.21.1neoforge.pw.toml"
 hash = "52019f01292cb860fa135485f941fff42f97910267bf122f2f797e31109bb93f"
 metafile = true
@@ -9475,11 +9490,6 @@ metafile = true
 [[files]]
 file = "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.pw.toml"
 hash = "450ed5663bf1d12ffddc78eda5aa56cb7808cbdac6db8102d18461361aaa555f"
-metafile = true
-
-[[files]]
-file = "mods/mdm-3.1-neoforge-1.21.1.pw.toml"
-hash = "c906c6a46400b14f0cb8d36947403c297738142c8f03a6900e44ef834fc39d93"
 metafile = true
 
 [[files]]
@@ -9560,6 +9570,11 @@ metafile = true
 [[files]]
 file = "mods/puzzleslib-v21.1.66-mc1.21.1_neoforge.pw.toml"
 hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
+
+[[files]]
+file = "mods/recipes-library.pw.toml"
+hash = "969f082bcf130442edfbcb1e1336748a8a0128a8bf8aecda998a9d11d5b6254e"
 metafile = true
 
 [[files]]
@@ -9735,6 +9750,11 @@ metafile = true
 [[files]]
 file = "mods/veggies-delight.pw.toml"
 hash = "03787f92417875e7e43a959a9eb07c2c20edbddaa7cbda50205f2c388f8b8c81"
+metafile = true
+
+[[files]]
+file = "mods/viewboard.pw.toml"
+hash = "2b208ce194b24120111f367c7a7271f05b66ebfa26e1c3e9f4a3c1e2d3c21523"
 metafile = true
 
 [[files]]
