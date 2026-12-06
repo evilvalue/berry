@@ -5,44 +5,31 @@
 	order_index: 16
 	rewards: [
 		{
-			id: "037F158FC8132FEB"
+			id: "44DB36C0210ABCEF"
 			item: {
 				count: 1
-				id: "starcatcher:almighty_worm"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "4F1E694D732BEB18"
+			id: "42F1F14D5CF282B7"
 			item: {
 				count: 1
-				id: "starcatcher:bobber"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "45654A08873BCF4E"
+			id: "48B6A35BA77BC89C"
 			item: {
 				count: 1
-				id: "starcatcher:humble_rod"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "289E96DB97A45CE8"
-			item: {
-				count: 1
-				id: "starcatcher:hook"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

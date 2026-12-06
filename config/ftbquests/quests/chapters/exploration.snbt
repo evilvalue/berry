@@ -5,7 +5,7 @@
 	}
 	id: "33B94415A694B259"
 	title: "Исследование"
-	order_index: 1
+	order_index: 2
 	images: [
 		{
 			height: 4.0d
@@ -56,8 +56,9 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.00d
+			x: -0.0d
+			y: -0.0d
+			dependencies: [ ]
 		}
 		{
 			id: "0AB2F38662C17153"
@@ -90,8 +91,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 1.47d
+			x: 1.4d
+			y: 1.6d
 		}
 		{
 			id: "73CCB57A28F689DF"
@@ -124,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 0.12d
+			x: 1.5d
+			y: 0.1d
 		}
 		{
 			id: "679F8DBA510245B3"
@@ -158,42 +159,8 @@
 					type: "item"
 				}
 			]
-			x: 3.00d
-			y: 1.28d
-		}
-		{
-			id: "345EB86C19F74892"
-			dependencies: [
-				"679F8DBA510245B3"
-			]
-			shape: "hexagon"
-			rewards: [
-				{
-					id: "10D5F0410AF29D5A"
-					type: "xp"
-					xp: 25
-				}
-				{
-					exclude_from_claim_all: true
-					id: "46248C07C5EA14AF"
-					table_id: 1962073386803161184L
-					type: "random"
-				}
-			]
-			size: 1.25d
-			tasks: [
-				{
-					count: 1L
-					id: "12E60FB5DFEC3ECC"
-					item: {
-						count: 1
-						id: "minecraft:enchanting_table"
-					}
-					type: "item"
-				}
-			]
-			x: 4.55d
-			y: 1.52d
+			x: 3.0d
+			y: 1.3d
 		}
 		{
 			id: "3047F0D641921C9B"
@@ -229,8 +196,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: -1.34d
+			x: 1.4d
+			y: -1.5d
 		}
 		{
 			id: "7D80A3C7A4DF03FD"
@@ -266,8 +233,8 @@
 					type: "item"
 				}
 			]
-			x: 3.00d
-			y: -1.54d
+			x: 3.0d
+			y: -1.5d
 		}
 		{
 			id: "31CB7A76772F91A6"
@@ -299,8 +266,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 2.69d
+			x: 1.5d
+			y: 2.9d
 		}
 		{
 			id: "1D1BC0C4587F9B10"
@@ -332,8 +299,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: -2.69d
+			x: 1.5d
+			y: -2.9d
 		}
 		{
 			id: "2671C74343B48E9B"
@@ -365,46 +332,13 @@
 					type: "item"
 				}
 			]
-			x: 3.00d
-			y: -2.88d
-		}
-		{
-			id: "19AECD00E987A278"
-			dependencies: [
-				"2671C74343B48E9B"
-			]
-			rewards: [
-				{
-					id: "559A02A9098BEA03"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "772352A4206F780F"
-					table_id: 1962073386803161184L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 2L
-					id: "64D01C6F884D48D0"
-					item: {
-						count: 1
-						id: "deeperdarker:resonarium"
-					}
-					type: "item"
-				}
-			]
-			x: 4.55d
-			y: -2.64d
+			x: 3.0d
+			y: -3.0d
 		}
 		{
 			id: "5041EEDF0A22EDB1"
 			dependencies: [
-				"19AECD00E987A278"
+				"43238E42F76BAF32"
 			]
 			rewards: [
 				{
@@ -431,8 +365,8 @@
 					type: "item"
 				}
 			]
-			x: 6.00d
-			y: -2.64d
+			x: 6.0d
+			y: -2.6d
 		}
 		{
 			id: "7996032C6F43944D"
@@ -464,41 +398,8 @@
 					type: "item"
 				}
 			]
-			x: 3.00d
-			y: -0.07d
-		}
-		{
-			id: "3661C2353B54C5E4"
-			dependencies: [
-				"7996032C6F43944D"
-			]
-			rewards: [
-				{
-					id: "57F2A2E1982A4686"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "00BA03E0F44764A2"
-					table_id: 1962073386803161184L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "25CA61A6D6F10C77"
-					item: {
-						count: 1
-						id: "deeperdarker:ancient_compass"
-					}
-					type: "item"
-				}
-			]
-			x: 4.55d
-			y: 0.18d
+			x: 3.0d
+			y: -0.1d
 		}
 		{
 			id: "63CC391188E7B1D9"
@@ -530,8 +431,8 @@
 					type: "item"
 				}
 			]
-			x: 3.00d
-			y: 2.50d
+			x: 3.0d
+			y: 2.6d
 		}
 	]
 }

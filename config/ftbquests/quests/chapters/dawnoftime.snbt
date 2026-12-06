@@ -5,7 +5,7 @@
 	}
 	id: "1DDA71FFEDA3D49A"
 	title: "Dawn of Time"
-	order_index: 5
+	order_index: 7
 	images: [
 		{
 			height: 4.0d
@@ -57,8 +57,9 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.00d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [ ]
 		}
 		{
 			id: "3F7665F727FC685D"
@@ -91,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 0.61d
+			x: 1.4d
+			y: 0.7d
 		}
 		{
 			id: "2158F935BB6C1B27"
@@ -125,8 +126,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: 2.32d
+			x: 2.9d
+			y: 2.6d
 		}
 		{
 			id: "722B872C864DB4B0"
@@ -158,8 +159,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: -0.61d
+			x: 1.4d
+			y: -0.7d
 		}
 		{
 			id: "3753092D64543F87"
@@ -191,8 +192,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: -0.12d
+			x: 2.9d
+			y: -0.1d
 		}
 		{
 			id: "51ED001A551F0201"
@@ -224,8 +225,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: -2.56d
+			x: 2.9d
+			y: -2.8d
 		}
 		{
 			id: "47B42683CF9F1F31"
@@ -257,8 +258,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: 1.10d
+			x: 2.9d
+			y: 1.2d
 		}
 		{
 			id: "147D6B850791A399"
@@ -290,8 +291,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: -1.34d
+			x: 2.9d
+			y: -1.5d
 		}
 		{
 			id: "0E76BB86FF9CC533"
@@ -323,8 +324,8 @@
 					type: "item"
 				}
 			]
-			x: 4.35d
-			y: -1.34d
+			x: 4.3d
+			y: -1.3d
 		}
 	]
 }

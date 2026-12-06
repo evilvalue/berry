@@ -15,16 +15,6 @@
 			random_bonus: 4
 		}
 		{
-			id: "4F57EC2368880855"
-			item: {
-				count: 1
-				id: "minecraft:torch"
-			}
-			count: 8
-			weight: 1.0f
-			random_bonus: 8
-		}
-		{
 			id: "57F02A9EE4539E26"
 			item: {
 				count: 1
@@ -35,26 +25,6 @@
 			random_bonus: 6
 		}
 		{
-			id: "2A727C84F1D902BC"
-			item: {
-				count: 1
-				id: "minecraft:iron_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "70E752B96D7A7C55"
-			item: {
-				count: 1
-				id: "minecraft:gold_ingot"
-			}
-			count: 1
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
 			id: "6B606201C6E06E87"
 			item: {
 				count: 1
@@ -63,26 +33,6 @@
 			count: 4
 			weight: 1.0f
 			random_bonus: 4
-		}
-		{
-			id: "15DFFC9068D88109"
-			item: {
-				count: 1
-				id: "minecraft:redstone"
-			}
-			count: 6
-			weight: 1.0f
-			random_bonus: 6
-		}
-		{
-			id: "162B4E8866DE49D4"
-			item: {
-				count: 1
-				id: "minecraft:ender_pearl"
-			}
-			count: 1
-			weight: 1.0f
-			random_bonus: 1
 		}
 		{
 			id: "68AEF89488C478D7"
@@ -99,25 +49,6 @@
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "116C91D5ADB79A46"
-			item: {
-				count: 1
-				id: "minecraft:honey_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6C0D807F0BA6C171"
-			item: {
-				count: 1
-				id: "minecraft:diamond"
 			}
 			count: 1
 			weight: 1.0f

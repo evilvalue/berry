@@ -5,143 +5,31 @@
 	order_index: 2
 	rewards: [
 		{
-			id: "3359D2B3BB43A812"
+			id: "6A1D27E024FD74F4"
 			item: {
 				count: 1
-				id: "botania:exoflame"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "7717C8817A09044F"
+			id: "1A33EB7845B9737F"
 			item: {
 				count: 1
-				id: "botania:munchdew"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "4541F6BE86C26051"
+			id: "7DAE88A757A80402"
 			item: {
 				count: 1
-				id: "botania:endoflame"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "443ADEC70B4B19C3"
-			item: {
-				count: 1
-				id: "botania:mana_spreader"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "66FDFE181057FB61"
-			item: {
-				count: 1
-				id: "botania:clayconia"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "61FC416956527A9B"
-			item: {
-				count: 1
-				id: "botania:lexicon"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "554793C7C1B8E0A4"
-			item: {
-				count: 1
-				id: "botania:pure_daisy"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4C330DF2E07398A1"
-			item: {
-				count: 1
-				id: "botania:fertilizer"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2B5786D8D4C8D1EC"
-			item: {
-				count: 1
-				id: "botania:mana_powder"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "45C52B4E2ADCFE79"
-			item: {
-				count: 1
-				id: "botania:mana_pool"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7EF93D80244491CA"
-			item: {
-				count: 1
-				id: "botania:runic_altar"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3F0C9BFFA7326C57"
-			item: {
-				count: 1
-				id: "botania:apothecary_default"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "02F97B20DC6DDFC0"
-			item: {
-				count: 1
-				id: "botania:fallen_kanade"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2F498748D2B2B374"
-			item: {
-				count: 1
-				id: "botania:mana_distributor"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

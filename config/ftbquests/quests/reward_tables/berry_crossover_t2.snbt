@@ -5,122 +5,30 @@
 	order_index: 5
 	rewards: [
 		{
-			id: "5FBF417D970513E0"
+			id: "182548A086F0602E"
 			item: {
 				count: 1
-				id: "thaumaturge:alumentum"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "4E305744C9E5347F"
+			id: "04D03C8AC929A66B"
 			item: {
 				count: 1
-				id: "masterfulbotany:kvasir_mead"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "214C9A989CDD0224"
+			id: "79109A2D60196524"
 			item: {
 				count: 1
-				id: "malum:soul_stained_steel_ingot"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "167A1AA4472892D1"
-			item: {
-				count: 1
-				id: "malum:runic_workbench"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "54605870C95A3D01"
-			item: {
-				count: 1
-				id: "thaumaturge:infusion_matrix"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "043FEBC5BF839552"
-			item: {
-				count: 1
-				id: "botania:mana_powder"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4CBB716E2143F78E"
-			item: {
-				count: 1
-				id: "botania:manasteel_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "14D0165C843AB9F3"
-			item: {
-				count: 1
-				id: "thaumaturge:amber"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7F8A883979DE9A23"
-			item: {
-				count: 1
-				id: "botania:mana_pearl"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2675CB0428166A28"
-			item: {
-				count: 1
-				id: "botania:terrasteel_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7ADA6D95E2E0B96B"
-			item: {
-				count: 1
-				id: "malum:refined_soulstone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3B3F4EAD073E0CC9"
-			item: {
-				count: 1
-				id: "thaumaturge:wand"
-			}
-			count: 1
 			weight: 1.0f
 		}
 	]

@@ -5,198 +5,31 @@
 	order_index: 25
 	rewards: [
 		{
-			id: "72E211E6F56DC078"
+			id: "1A25F29272FFDF02"
 			item: {
 				count: 1
-				id: "malum:tuning_fork"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "468E28FBA8B4FF71"
+			id: "252A38525B52332F"
 			item: {
 				count: 1
-				id: "malum:rune_of_dexterity"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "6F950426D682FA15"
+			id: "106AF5ACEC930D66"
 			item: {
 				count: 1
-				id: "malum:soul_stained_steel_chestplate"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "342DF438876454BB"
-			item: {
-				count: 1
-				id: "malum:runewood_obelisk"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "740093689BCB05A1"
-			item: {
-				count: 1
-				id: "malum:totemic_staff"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "70483E0D230AD785"
-			item: {
-				count: 1
-				id: "malum:hex_ash"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "1918E4D4FF238E7F"
-			item: {
-				count: 1
-				id: "malum:warping_engine"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "56FF3222B444AFC1"
-			item: {
-				count: 1
-				id: "malum:hallowed_gold_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "1176D47D91333C3D"
-			item: {
-				count: 1
-				id: "malum:gilded_ring"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "363A69A6A51A6EBD"
-			item: {
-				count: 1
-				id: "malum:repair_pylon"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "674C30B019478CB4"
-			item: {
-				count: 1
-				id: "malum:alchemical_calx"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3764111EA8ADE5C9"
-			item: {
-				count: 1
-				id: "malum:ring_of_the_hoarder"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "7C8321417D461D02"
-			item: {
-				count: 1
-				id: "malum:rune_of_bolstering"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "2E3E81FA12239751"
-			item: {
-				count: 1
-				id: "malum:rune_of_ailment_cleansing"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5B3AE7297D7C7286"
-			item: {
-				count: 1
-				id: "malum:ether"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6CD7308018D149C8"
-			item: {
-				count: 1
-				id: "malum:blazing_diode"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5F16EC947F706D45"
-			item: {
-				count: 1
-				id: "malum:spirit_catalyzer"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6ED67A478399F624"
-			item: {
-				count: 1
-				id: "malum:soul_hunter_robe"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "353C476C63281BAF"
-			item: {
-				count: 1
-				id: "malum:ring_of_the_endless_well"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "3737B1261DE8D576"
-			item: {
-				count: 1
-				id: "malum:rune_of_scorching"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

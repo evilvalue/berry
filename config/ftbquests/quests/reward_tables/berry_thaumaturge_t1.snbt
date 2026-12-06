@@ -5,82 +5,31 @@
 	order_index: 41
 	rewards: [
 		{
-			id: "510D92BAB1AF337D"
+			id: "1A5977C8D75A61A9"
 			item: {
 				count: 1
-				id: "thaumictinkerer:soul_mould"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "29E1ACC2AED06CD3"
+			id: "0F1960FDA7D80C9F"
 			item: {
 				count: 1
-				id: "thaumaturge:essentia_crystal"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "6CE17D256B9C78D7"
+			id: "2EFF22EBC65CC4E7"
 			item: {
 				count: 1
-				id: "thaumaturge:thaumonomicon"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "5CFC08D10053A30E"
-			item: {
-				count: 1
-				id: "thaumaturge:table_wood"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "4B456B61E004D624"
-			item: {
-				count: 1
-				id: "thaumictinkerer:protoclay"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4FF812CDFB2D239C"
-			item: {
-				count: 1
-				id: "thaumaturge:salis_mundus"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7960B3459B571EFA"
-			item: {
-				count: 1
-				id: "thaumictinkerer:spellbinding_cloth"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "74C7CC8F3FC3904B"
-			item: {
-				count: 1
-				id: "thaumaturge:arcane_workbench"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

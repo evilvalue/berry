@@ -5,103 +5,31 @@
 	order_index: 8
 	rewards: [
 		{
-			id: "2D7F72E78EC285F8"
+			id: "080CB3D96F660B5C"
 			item: {
 				count: 1
-				id: "deeperdarker:ancient_compass"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "7D5BA11084FEB28A"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_gleam"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "3E8031288E30EACA"
+			id: "5B08E05A4ABF67A2"
 			item: {
 				count: 1
-				id: "deeperdarker:angler_fish"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "28DD4F414D0B6707"
+			id: "6D6C359545FB3A1C"
 			item: {
 				count: 1
-				id: "deeperdarker:heart_of_the_deep"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4AABD99F8BF81BAA"
-			item: {
-				count: 1
-				id: "deeperdarker:reinforced_echo_shard"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "47510100323ECCFE"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_stone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2170E508928C2F81"
-			item: {
-				count: 1
-				id: "deeperdarker:echo_sapling"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7854CDDDCACE810F"
-			item: {
-				count: 1
-				id: "deeperdarker:warden_carapace"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "01E2767488C85B8D"
-			item: {
-				count: 1
-				id: "deeperdarker:warden_upgrade_smithing_template"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "76A25449820C2AED"
-			item: {
-				count: 1
-				id: "minecraft:echo_shard"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

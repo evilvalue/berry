@@ -35,16 +35,6 @@
 			random_bonus: 4
 		}
 		{
-			id: "6EDADD99AC4BA54C"
-			item: {
-				count: 1
-				id: "minecraft:ender_pearl"
-			}
-			count: 1
-			weight: 1.0f
-			random_bonus: 1
-		}
-		{
 			id: "60A0830691EC4CB8"
 			item: {
 				count: 1
@@ -62,16 +52,6 @@
 			}
 			count: 1
 			weight: 1.0f
-		}
-		{
-			id: "75A48CF309ED8851"
-			item: {
-				count: 1
-				id: "minecraft:honey_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

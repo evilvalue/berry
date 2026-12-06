@@ -5,94 +5,31 @@
 	order_index: 12
 	rewards: [
 		{
-			id: "5280FDC6B79E5BE6"
+			id: "7F62CEA00671406F"
 			item: {
 				count: 1
-				id: "minecraft:wheat"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "3908CB57619AD1D1"
+			id: "35A50CA73538D7D7"
 			item: {
 				count: 1
-				id: "minecraft:carrot"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "26574EA0686E20C2"
+			id: "09BDF18C0195BB93"
 			item: {
 				count: 1
-				id: "farmersdelight:rich_soil"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "4CFAFD865CECF125"
-			item: {
-				count: 1
-				id: "minecraft:composter"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "51915684F930DF55"
-			item: {
-				count: 1
-				id: "farmersdelight:stove"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "29DCFC6440709E08"
-			item: {
-				count: 1
-				id: "croptopia:tomato_seed"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "4C1955D8C00A52BC"
-			item: {
-				count: 1
-				id: "farmersdelight:cutting_board"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "7E5E2703F011AB36"
-			item: {
-				count: 1
-				id: "farmersdelight:cooking_pot"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "430DE3BFD911846B"
-			item: {
-				count: 1
-				id: "croptopia:tomato"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
 		}
 	]
 }

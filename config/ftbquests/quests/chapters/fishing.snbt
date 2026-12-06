@@ -4,7 +4,7 @@
 		id: "starcatcher:humble_rod"
 	}
 	id: "02D5430D1DDBF3DD"
-	order_index: 12
+	order_index: 14
 	quests: [
 		{
 			id: "0A6C792A1867EABE"
@@ -34,8 +34,8 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.00d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "36F84CD819494B70"
@@ -67,8 +67,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 0.00d
+			x: 1.4d
+			y: 0.0d
 		}
 		{
 			id: "3B9D50E42DA4EC5F"
@@ -100,8 +100,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: 0.00d
+			x: 2.9d
+			y: 0.0d
 		}
 		{
 			id: "502DE808B6BE333E"
@@ -133,8 +133,8 @@
 					type: "item"
 				}
 			]
-			x: 4.35d
-			y: 0.00d
+			x: 4.3d
+			y: 0.0d
 		}
 		{
 			id: "3E602671E6E6EF7A"
@@ -166,8 +166,8 @@
 					type: "item"
 				}
 			]
-			x: 5.80d
-			y: 0.00d
+			x: 5.8d
+			y: 0.0d
 		}
 		{
 			id: "2441CC56F277EF12"
@@ -199,8 +199,8 @@
 					type: "item"
 				}
 			]
-			x: 7.25d
-			y: 0.00d
+			x: 7.2d
+			y: 0.0d
 		}
 		{
 			id: "56B95AF5A64349E7"
@@ -232,8 +232,8 @@
 					type: "item"
 				}
 			]
-			x: 8.70d
-			y: 0.00d
+			x: 8.7d
+			y: 0.0d
 		}
 		{
 			id: "1C981B1963CFC12E"
@@ -265,8 +265,8 @@
 					type: "item"
 				}
 			]
-			x: 10.15d
-			y: 0.00d
+			x: 10.2d
+			y: 0.0d
 		}
 		{
 			id: "111C874E5713776E"
@@ -298,8 +298,8 @@
 					type: "item"
 				}
 			]
-			x: 11.60d
-			y: 0.00d
+			x: 11.6d
+			y: 0.0d
 		}
 		{
 			id: "72CD44A4B31F235E"
@@ -331,8 +331,8 @@
 					type: "item"
 				}
 			]
-			x: 13.05d
-			y: 0.00d
+			x: 13.1d
+			y: 0.0d
 		}
 	]
 	title: "Рыбалка"

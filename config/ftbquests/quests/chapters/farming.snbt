@@ -5,7 +5,7 @@
 	}
 	id: "6B2A87EC56D911C8"
 	title: "Сад и урожай"
-	order_index: 2
+	order_index: 1
 	images: [
 		{
 			height: 4.0d
@@ -57,8 +57,9 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.00d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [ ]
 		}
 		{
 			id: "5A9A5C5BBEF31E7D"
@@ -91,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 0.61d
+			x: 1.4d
+			y: 0.7d
 		}
 		{
 			id: "5372FA3CE6A13553"
@@ -124,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: -0.61d
+			x: 1.4d
+			y: -0.7d
 		}
 		{
 			id: "30C5987D0AAEA707"
@@ -157,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: 0.20d
+			x: 2.9d
+			y: 0.1d
 		}
 		{
 			id: "0D1ED78214E3ABDB"
@@ -190,46 +191,13 @@
 					type: "item"
 				}
 			]
-			x: 4.35d
-			y: 1.02d
-		}
-		{
-			id: "375F6094D4345BBA"
-			dependencies: [
-				"5372FA3CE6A13553"
-			]
-			rewards: [
-				{
-					id: "0D6DB0422E1342E1"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "558896DFEECE8F90"
-					table_id: 530231791410156241L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "51BBC15A6661DDDE"
-					item: {
-						count: 1
-						id: "farmersdelight:cutting_board"
-					}
-					type: "item"
-				}
-			]
-			x: 2.90d
-			y: -1.02d
+			x: 4.3d
+			y: 1.1d
 		}
 		{
 			id: "73B5EA46A9CC4DC3"
 			dependencies: [
-				"375F6094D4345BBA"
+				"0EBF8865303F9330"
 			]
 			rewards: [
 				{
@@ -256,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 4.35d
-			y: -1.42d
+			x: 4.3d
+			y: -1.6d
 		}
 		{
 			id: "7B47FC6FD784D975"
@@ -289,8 +257,8 @@
 					type: "item"
 				}
 			]
-			x: 4.35d
-			y: -0.20d
+			x: 4.3d
+			y: -0.2d
 		}
 		{
 			id: "21C9DB64319764E0"
@@ -322,8 +290,8 @@
 					type: "item"
 				}
 			]
-			x: 5.80d
-			y: -0.20d
+			x: 5.8d
+			y: -0.2d
 		}
 		{
 			id: "577EEDA40094217D"
@@ -355,8 +323,8 @@
 					type: "item"
 				}
 			]
-			x: 7.25d
-			y: -0.20d
+			x: 7.2d
+			y: -0.2d
 		}
 		{
 			id: "53BF6DAD2B58691C"
@@ -388,8 +356,8 @@
 					type: "item"
 				}
 			]
-			x: 8.70d
-			y: -0.20d
+			x: 8.7d
+			y: -0.2d
 		}
 		{
 			id: "4D60346D419FDA9D"
@@ -421,8 +389,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: 1.42d
+			x: 2.9d
+			y: 1.5d
 		}
 	]
 }

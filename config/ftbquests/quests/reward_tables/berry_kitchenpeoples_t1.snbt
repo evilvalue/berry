@@ -5,203 +5,31 @@
 	order_index: 20
 	rewards: [
 		{
-			id: "4D1298722AF6FF6F"
+			id: "5643C688BE880318"
 			item: {
 				count: 1
-				id: "brewery:dried_wheat"
+				id: "minecraft:cookie"
 			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "6C2908A0724CB908"
-			item: {
-				count: 1
-				id: "croptopia:apple_juice"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "7CF4FE18BB662024"
-			item: {
-				count: 1
-				id: "croptopia:tomato"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "607D13CAF2D07578"
-			item: {
-				count: 1
-				id: "farmersdelight:cutting_board"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "2E09E0BDCB8C3DF3"
-			item: {
-				count: 1
-				id: "candlelight:cooking_pan"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "1ECC7EF6190FD6EE"
-			item: {
-				count: 1
-				id: "vinery:apple_mash"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "0DDCE75F37EEC2C1"
-			item: {
-				count: 1
-				id: "bakery:sweet_dough"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "7349209B4FF55703"
-			item: {
-				count: 1
-				id: "croptopia:lemonade"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "2D591B4278FA5AF7"
-			item: {
-				count: 1
-				id: "croptopia:flour"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "33F92BBC94E9CCA0"
-			item: {
-				count: 1
-				id: "croptopia:cucumber"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "1BEC0DACF55628AE"
-			item: {
-				count: 1
-				id: "croptopia:onion"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "4238FA2AE0BE1164"
-			item: {
-				count: 1
-				id: "croptopia:dough"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "313053CE4466A658"
-			item: {
-				count: 1
-				id: "brewery:barrel_main"
-			}
-			count: 1
+			count: 2
 			weight: 1.0f
 		}
 		{
-			id: "731E9ADB9E1F2B3A"
+			id: "62187B3F8AFB7ECD"
 			item: {
 				count: 1
-				id: "croptopia:pizza"
+				id: "minecraft:pumpkin_pie"
 			}
-			count: 3
+			count: 2
 			weight: 1.0f
-			random_bonus: 3
 		}
 		{
-			id: "6318684AC861E2EF"
+			id: "5F2A0D22500D4FE9"
 			item: {
 				count: 1
-				id: "vinery:red_grape"
+				id: "minecraft:melon_slice"
 			}
-			count: 3
+			count: 2
 			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "679B39A55E04A456"
-			item: {
-				count: 1
-				id: "farm_and_charm:dough"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "6B5CBE3E9A9D4934"
-			item: {
-				count: 1
-				id: "bakery:cake_dough"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "56C84DD4D971C2DA"
-			item: {
-				count: 1
-				id: "croptopia:goulash"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "4BFCFF51B71B8C4D"
-			item: {
-				count: 1
-				id: "croptopia:butter"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "12CEAA659735C9BC"
-			item: {
-				count: 1
-				id: "candlelight:cobblestone_stove"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
 		}
 	]
 }

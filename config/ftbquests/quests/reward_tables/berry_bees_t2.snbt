@@ -5,114 +5,31 @@
 	order_index: 1
 	rewards: [
 		{
-			id: "326F6A1716BC5A4F"
+			id: "46D5D84B08F36B94"
 			item: {
 				count: 1
-				id: "productivebees:black_petrified_honey"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "5FC1BFD7A8576810"
+			id: "0CFC523F7DAF19F1"
 			item: {
 				count: 1
-				id: "minecraft:beehive"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "08E34D49F93E2796"
+			id: "5BCFB0BA26C31DAE"
 			item: {
 				count: 1
-				id: "productivebees:bottler"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0A8250E59AF20063"
-			item: {
-				count: 1
-				id: "productivebees:configurable_honeycomb"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "1C337790B32F2B42"
-			item: {
-				count: 1
-				id: "productivebees:expansion_box_oak"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "1D2F04AFC017852D"
-			item: {
-				count: 1
-				id: "productivebees:bee_cage"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4044104B332F7656"
-			item: {
-				count: 1
-				id: "productivebees:catcher"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4830E7E8E0B73BD6"
-			item: {
-				count: 1
-				id: "minecraft:honey_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "1607EF0A2C8E5695"
-			item: {
-				count: 1
-				id: "productivebees:centrifuge"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "60471E1383AD2D7E"
-			item: {
-				count: 1
-				id: "productivebees:advanced_oak_beehive"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4D0353D37F8721D3"
-			item: {
-				count: 1
-				id: "minecraft:honeycomb"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

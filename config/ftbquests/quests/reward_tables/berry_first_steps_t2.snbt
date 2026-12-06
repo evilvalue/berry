@@ -5,183 +5,31 @@
 	order_index: 15
 	rewards: [
 		{
-			id: "1CD4DBF1D4BC741E"
+			id: "4582F968F7FE7927"
 			item: {
 				count: 1
-				id: "minecraft:barrel"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "5AE9F9AB7474E06B"
-			item: {
-				count: 1
-				id: "minecraft:cooked_beef"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "6D714822FAF95BEC"
+			id: "3BF842C2A2B742F2"
 			item: {
 				count: 1
-				id: "minecraft:crafting_table"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "3C3B17E2F3ECED3A"
-			item: {
-				count: 1
-				id: "minecraft:cobblestone"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "2D9EB8B95840884B"
+			id: "7BEDD9CE8CCDB7EA"
 			item: {
 				count: 1
-				id: "minecraft:stone_pickaxe"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "100C4B38C011E6B4"
-			item: {
-				count: 1
-				id: "minecraft:iron_sword"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "3520D93FBBCB28E6"
-			item: {
-				count: 1
-				id: "minecraft:white_bed"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "268616787DE7F243"
-			item: {
-				count: 1
-				id: "minecraft:wooden_pickaxe"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "32B62BC983B2D25A"
-			item: {
-				count: 1
-				id: "minecraft:shield"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "0FAA5A40C7D07A0D"
-			item: {
-				count: 1
-				id: "minecraft:iron_pickaxe"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "2DD87C773AB28FB1"
-			item: {
-				count: 1
-				id: "minecraft:furnace"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "19678463198C5E22"
-			item: {
-				count: 1
-				id: "minecraft:wheat"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2FB0DF4EFC9DF616"
-			item: {
-				count: 1
-				id: "minecraft:compass"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "71966D43CB7CFCF1"
-			item: {
-				count: 1
-				id: "minecraft:torch"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5478BA72532EEBB3"
-			item: {
-				count: 1
-				id: "minecraft:iron_helmet"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "0BD91522352AB46F"
-			item: {
-				count: 1
-				id: "minecraft:bucket"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "669BCC41F70BB4D5"
-			item: {
-				count: 1
-				id: "minecraft:iron_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "11834EF08D213805"
-			item: {
-				count: 1
-				id: "minecraft:oak_log"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "34D30A7E282AC148"
-			item: {
-				count: 1
-				id: "minecraft:bundle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

@@ -5,124 +5,31 @@
 	order_index: 13
 	rewards: [
 		{
-			id: "5250913C50965E3C"
+			id: "7DFBC108D6939C7F"
 			item: {
 				count: 1
-				id: "croptopia:tomato_seed"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "07BB7D88DBDC3816"
-			item: {
-				count: 1
-				id: "farmersdelight:rich_soil"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "5799659594F624BF"
-			item: {
-				count: 1
-				id: "minecraft:wheat"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "675CD3A905E74716"
+			id: "45D95CFFC080DFE3"
 			item: {
 				count: 1
-				id: "farm_and_charm:fertilizer"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "2797BD8B6883CCEA"
-			item: {
-				count: 1
-				id: "farm_and_charm:chicken_coop"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "3FE4A9E6631A70FC"
-			item: {
-				count: 1
-				id: "farm_and_charm:scarecrow"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "2A34B02D2DA58AA8"
-			item: {
-				count: 1
-				id: "farmersdelight:cutting_board"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "14579F633C2089DA"
-			item: {
-				count: 1
-				id: "farmersdelight:cooking_pot"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "37A55A6C74D82777"
-			item: {
-				count: 1
-				id: "farmersdelight:stove"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "60CBACAC65EA2EB3"
-			item: {
-				count: 1
-				id: "croptopia:tomato"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "3A2D1282D03CBC65"
-			item: {
-				count: 1
-				id: "minecraft:composter"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "6232AB8DA2B943E4"
+			id: "5F941DA6016D6AB6"
 			item: {
 				count: 1
-				id: "minecraft:carrot"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

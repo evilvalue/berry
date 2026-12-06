@@ -5,7 +5,7 @@
 	}
 	id: "19CBA39628868CCE"
 	title: "Gaze"
-	order_index: 10
+	order_index: 11
 	images: [
 		{
 			height: 4.0d
@@ -30,40 +30,9 @@
 	]
 	quests: [
 		{
-			id: "787038BD4CE55112"
-			shape: "diamond"
-			rewards: [
-				{
-					id: "3EFE7CD494546188"
-					type: "xp"
-					xp: 35
-				}
-				{
-					exclude_from_claim_all: true
-					id: "6E7752F0F6B9D001"
-					table_id: 151961456615674422L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "26CF860B7F9B7E6B"
-					item: {
-						count: 1
-						id: "gaze:rune_of_ymir"
-					}
-					type: "item"
-				}
-			]
-			x: 0.00d
-			y: 0.00d
-		}
-		{
 			id: "36D68F694CFB93A5"
 			dependencies: [
-				"787038BD4CE55112"
+				"47A4268489E90F2A"
 			]
 			shape: "square"
 			rewards: [
@@ -91,112 +60,13 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 0.61d
-		}
-		{
-			id: "719098D9E756A052"
-			dependencies: [
-				"787038BD4CE55112"
-			]
-			rewards: [
-				{
-					id: "3BB682DBE173BC3E"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "0FFD069B1787F707"
-					table_id: 151961456615674422L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "75DD2DACDA0E5B9B"
-					item: {
-						count: 1
-						id: "gaze:encyclopedia_unveiled"
-					}
-					type: "item"
-				}
-			]
-			x: 1.45d
-			y: -0.61d
-		}
-		{
-			id: "5F64DB7F9116F202"
-			dependencies: [
-				"719098D9E756A052"
-			]
-			rewards: [
-				{
-					id: "5C68225918BDC5F5"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "326D31D3701EE572"
-					table_id: 151961456615674422L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "61D9C837312171D5"
-					item: {
-						count: 1
-						id: "gaze:rune_of_eir"
-					}
-					type: "item"
-				}
-			]
-			x: 2.90d
-			y: -0.61d
-		}
-		{
-			id: "04584AFD61341268"
-			dependencies: [
-				"36D68F694CFB93A5"
-			]
-			rewards: [
-				{
-					id: "5268D319655E7782"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "44FDB09685ADACF4"
-					table_id: 151961456615674422L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "7228C219502D589B"
-					item: {
-						count: 1
-						id: "gaze:soul_rapier"
-					}
-					type: "item"
-				}
-			]
-			x: 2.90d
-			y: 0.61d
+			x: 1.4d
+			y: 0.6d
 		}
 		{
 			id: "3196FC45B1EB61F5"
 			dependencies: [
-				"5F64DB7F9116F202"
+				"1D8388FAD6E49C65"
 			]
 			rewards: [
 				{
@@ -223,8 +93,8 @@
 					type: "item"
 				}
 			]
-			x: 4.35d
-			y: -0.61d
+			x: 4.3d
+			y: -0.6d
 		}
 	]
 }

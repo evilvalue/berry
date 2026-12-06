@@ -5,7 +5,7 @@
 	}
 	id: "718DA6CF4BB19B0B"
 	title: "Кросс-мод"
-	order_index: 11
+	order_index: 13
 	images: [
 		{
 			height: 4.0d
@@ -60,8 +60,8 @@
 					type: "item"
 				}
 			]
-			x: 1.55d
-			y: 1.04d
+			x: 1.5d
+			y: 1.0d
 		}
 		{
 			id: "21236DAD53D7A045"
@@ -91,8 +91,9 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 1.47d
+			x: 0.0d
+			y: 1.5d
+			dependencies: [ ]
 		}
 		{
 			id: "737844DFCEB4AA8C"
@@ -125,8 +126,8 @@
 					type: "item"
 				}
 			]
-			x: 3.10d
-			y: 2.51d
+			x: 3.1d
+			y: 2.6d
 		}
 		{
 			id: "585EDD1966362DDC"
@@ -159,8 +160,8 @@
 					type: "item"
 				}
 			]
-			x: 3.10d
-			y: 1.04d
+			x: 3.1d
+			y: 1.0d
 		}
 		{
 			id: "526CD97B585DE6E8"
@@ -193,8 +194,8 @@
 					type: "item"
 				}
 			]
-			x: 3.10d
-			y: -0.43d
+			x: 3.1d
+			y: -0.6d
 		}
 		{
 			id: "35E453F263C83D66"
@@ -224,8 +225,9 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.00d
+			x: 0.0d
+			y: -0.1d
+			dependencies: [ ]
 		}
 		{
 			id: "1DF040C06BB6DFC0"
@@ -278,8 +280,8 @@
 					type: "item"
 				}
 			]
-			x: 4.90d
-			y: -0.17d
+			x: 4.9d
+			y: -0.2d
 		}
 		{
 			id: "366E97505BE1C63D"
@@ -311,8 +313,8 @@
 					type: "item"
 				}
 			]
-			x: 4.90d
-			y: 1.42d
+			x: 4.9d
+			y: 1.5d
 		}
 		{
 			id: "4B7E55F1D9728301"
@@ -344,8 +346,8 @@
 					type: "item"
 				}
 			]
-			x: 1.55d
-			y: 2.39d
+			x: 1.6d
+			y: 2.5d
 		}
 		{
 			id: "6768196511685D75"
@@ -377,8 +379,8 @@
 					type: "item"
 				}
 			]
-			x: 1.55d
-			y: -0.43d
+			x: 1.6d
+			y: -0.5d
 		}
 	]
 }

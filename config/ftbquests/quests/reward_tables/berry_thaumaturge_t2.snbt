@@ -5,202 +5,31 @@
 	order_index: 42
 	rewards: [
 		{
-			id: "6AB4A0418F7B869D"
+			id: "1423B52B7D719686"
 			item: {
 				count: 1
-				id: "thaumaturge:plate_iron"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "3A81B6705C241542"
+			id: "501ED367979631AA"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_humanus_soul_aspect"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "13BFAD54639256C1"
+			id: "75A7A5E8366E6752"
 			item: {
 				count: 1
-				id: "thaumaturge:fabric"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "694F8F721E2EB6A7"
-			item: {
-				count: 1
-				id: "thaumictinkerer:travel_slab"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2A85EBE2C1EB697F"
-			item: {
-				count: 1
-				id: "thaumictinkerer:cleansing_talisman"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5F4D45EA6ACF8DB2"
-			item: {
-				count: 1
-				id: "thaumaturge:log_greatwood"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3655E6702BEC1BCC"
-			item: {
-				count: 1
-				id: "thaumaturge:ethereal_bloom"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2242492E3A723C8C"
-			item: {
-				count: 1
-				id: "thaumictinkerer:condensed_praecantatio_soul_aspect"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "28F9C642477E931C"
-			item: {
-				count: 1
-				id: "thaumaturge:crucible"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "476C354B12FC5D1D"
-			item: {
-				count: 1
-				id: "thaumictinkerer:transvector_binder"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4899F66C4A822279"
-			item: {
-				count: 1
-				id: "thaumictinkerer:fume_dissipator"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0EAE6FB8F44F91FB"
-			item: {
-				count: 1
-				id: "thaumictinkerer:condensed_ignis_soul_aspect"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0CA3A8478BF8120D"
-			item: {
-				count: 1
-				id: "thaumictinkerer:osmotic_enchanter"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5BE0EA8974B2423A"
-			item: {
-				count: 1
-				id: "thaumictinkerer:ichorcloth_robe"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3AEC7B4F544DF090"
-			item: {
-				count: 1
-				id: "thaumaturge:thaumonomicon"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "1CD5E744F27CF48D"
-			item: {
-				count: 1
-				id: "thaumictinkerer:transvector_interface"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "73278DFDCC35C19F"
-			item: {
-				count: 1
-				id: "thaumaturge:inlay"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7D823427B9B54E9C"
-			item: {
-				count: 1
-				id: "thaumaturge:sanity_soap"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "16C4FD5BB356FA21"
-			item: {
-				count: 1
-				id: "thaumictinkerer:ichorium_sword"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "60B3D8EE771431ED"
-			item: {
-				count: 1
-				id: "thaumictinkerer:condensed_alienis_soul_aspect"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

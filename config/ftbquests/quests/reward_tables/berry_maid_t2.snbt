@@ -5,83 +5,31 @@
 	order_index: 23
 	rewards: [
 		{
-			id: "50F99536D3ECBCEB"
+			id: "12287A8E5E46D296"
 			item: {
 				count: 1
-				id: "touhou_little_maid:gomoku"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "7058AC9A056378D3"
+			id: "4BB92177BA43D889"
 			item: {
 				count: 1
-				id: "touhou_little_maid:model_switcher"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "306D8CBC7CAED7CD"
+			id: "16D60461B4AEE61F"
 			item: {
 				count: 1
-				id: "touhou_little_maid:hakurei_gohei"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "34AD5A2D437FA554"
-			item: {
-				count: 1
-				id: "touhou_little_maid:chair"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5FC32C339B655C91"
-			item: {
-				count: 1
-				id: "touhou_little_maid:maid_backpack_small"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3B1521225E44DC00"
-			item: {
-				count: 1
-				id: "touhou_little_maid:snack_cabinet"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2F5EFD4AECBD6748"
-			item: {
-				count: 1
-				id: "touhou_little_maid:bookshelf"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "738B4A184ED0BAFE"
-			item: {
-				count: 1
-				id: "touhou_little_maid:maid_backpack_middle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

@@ -5,70 +5,30 @@
 	order_index: 14
 	rewards: [
 		{
-			id: "1A17FE86D69B6C92"
+			id: "2C8672AE9AC49A51"
 			item: {
 				count: 1
-				id: "minecraft:oak_log"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "3217D9A894EBEB7D"
+			id: "7D235AE206C7B498"
 			item: {
 				count: 1
-				id: "minecraft:white_bed"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "4F3766C4DE0C2926"
-			item: {
-				count: 1
-				id: "minecraft:wheat"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "34CE8DCB5C45AB09"
+			id: "1E430962431A5713"
 			item: {
 				count: 1
-				id: "minecraft:cooked_beef"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5BB5D4BD93E90332"
-			item: {
-				count: 1
-				id: "minecraft:cobblestone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "42C5BA82843C7C42"
-			item: {
-				count: 1
-				id: "minecraft:wooden_pickaxe"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "2322DA7FED5F19E6"
-			item: {
-				count: 1
-				id: "minecraft:crafting_table"
-			}
-			count: 1
 			weight: 1.0f
 		}
 	]

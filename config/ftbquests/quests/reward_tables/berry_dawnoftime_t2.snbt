@@ -5,93 +5,31 @@
 	order_index: 7
 	rewards: [
 		{
-			id: "7779757E0787820F"
+			id: "47CFFAB45491FE03"
 			item: {
 				count: 1
-				id: "dawnoftimebuilder:charred_spruce_door"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "4459C5D7C01005FE"
-			item: {
-				count: 1
-				id: "dawnoftimebuilder:blue_painted_stone"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "529984AC4DB47E41"
+			id: "44309A1FF43DFD1F"
 			item: {
 				count: 1
-				id: "dawnoftimebuilder:charred_spruce_timber_frame"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "205957B87F7E1C5A"
+			id: "2F3C400F95A899C9"
 			item: {
 				count: 1
-				id: "dawnoftimebuilder:copper_roof_tiles"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "70050AD035E593E4"
-			item: {
-				count: 1
-				id: "dawnoftimebuilder:blue_painted_lattice"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2B052854576D311A"
-			item: {
-				count: 1
-				id: "dawnoftimebuilder:candlestick"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "48A59DF878294661"
-			item: {
-				count: 1
-				id: "dawnoftimebuilder:cobbled_limestone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "09E8BD1FE4128E62"
-			item: {
-				count: 1
-				id: "dawnoftimebuilder:flat_roof_tiles"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4600CB4014E198BF"
-			item: {
-				count: 1
-				id: "dawnoftimebuilder:charred_spruce_roof_support"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

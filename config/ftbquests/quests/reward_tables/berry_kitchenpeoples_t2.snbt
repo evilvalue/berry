@@ -5,202 +5,31 @@
 	order_index: 21
 	rewards: [
 		{
-			id: "231468A87DE297DC"
+			id: "5C24EE69C6009C5F"
 			item: {
 				count: 1
-				id: "croptopia:cheese"
+				id: "minecraft:cookie"
 			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "1F3C53E9EBC52835"
-			item: {
-				count: 1
-				id: "croptopia:onion"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "167F72A1B5366121"
-			item: {
-				count: 1
-				id: "candlelight:omelet"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "4EE53793433A3B37"
-			item: {
-				count: 1
-				id: "vinery:fermentation_barrel"
-			}
-			count: 1
+			count: 2
 			weight: 1.0f
 		}
 		{
-			id: "360BBFC21EACA549"
+			id: "64B4BA134C438E87"
 			item: {
 				count: 1
-				id: "croptopia:food_press"
+				id: "minecraft:pumpkin_pie"
 			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "6D1F7DC5DF577E8D"
-			item: {
-				count: 1
-				id: "farmersdelight:skillet"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "315CBFAEFDEFB647"
-			item: {
-				count: 1
-				id: "croptopia:flour"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "62C282DEE77D187E"
-			item: {
-				count: 1
-				id: "farmersdelight:cooking_pot"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "1A7B4AA86AB3305A"
-			item: {
-				count: 1
-				id: "brewery:beer_oat"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "78042CCD9CE48BC2"
-			item: {
-				count: 1
-				id: "bakery:cake_dough"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "1D947E8BB9A404CB"
-			item: {
-				count: 1
-				id: "farmersdelight:stove"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "0B99D45B4DAB71B1"
-			item: {
-				count: 1
-				id: "farmersdelight:cutting_board"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "31181DA6D828D055"
-			item: {
-				count: 1
-				id: "candlelight:cobblestone_stove"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "603232144B4E3946"
-			item: {
-				count: 1
-				id: "croptopia:tomato"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "5343FF1413F68619"
-			item: {
-				count: 1
-				id: "croptopia:bellpepper"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "0B04866235A36C2F"
-			item: {
-				count: 1
-				id: "croptopia:coffee"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "416176927B2F90E5"
-			item: {
-				count: 1
-				id: "brewery:dried_wheat"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "48E78DADD0AEEDF6"
-			item: {
-				count: 1
-				id: "brewery:wooden_brewingstation"
-			}
-			count: 1
+			count: 2
 			weight: 1.0f
 		}
 		{
-			id: "5EA50618D0797744"
+			id: "4F448B8D72D8F221"
 			item: {
 				count: 1
-				id: "croptopia:mortar_and_pestle"
+				id: "minecraft:melon_slice"
 			}
-			count: 3
+			count: 2
 			weight: 1.0f
-			random_bonus: 3
-		}
-		{
-			id: "274A177DEE9E9407"
-			item: {
-				count: 1
-				id: "croptopia:tea"
-			}
-			count: 3
-			weight: 1.0f
-			random_bonus: 3
 		}
 	]
 }

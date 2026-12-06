@@ -5,7 +5,7 @@
 	}
 	id: "7C901C2AB87EEDDF"
 	title: "Горничные"
-	order_index: 6
+	order_index: 8
 	images: [
 		{
 			height: 4.0d
@@ -57,8 +57,9 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.00d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [ ]
 		}
 		{
 			id: "4AFB3D4573891CEB"
@@ -91,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 0.00d
+			x: 1.4d
+			y: 0.0d
 		}
 		{
 			id: "7F4E153B7B635815"
@@ -124,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: -0.61d
+			x: 2.9d
+			y: -0.7d
 		}
 		{
 			id: "7F66E1D71604A0C2"
@@ -157,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 4.35d
-			y: -0.61d
+			x: 4.3d
+			y: -0.5d
 		}
 		{
 			id: "04E521779B02C69D"
@@ -190,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: -1.83d
+			x: 2.9d
+			y: -2.0d
 		}
 		{
 			id: "7371EA996A6F0FE6"
@@ -223,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: 1.83d
+			x: 2.9d
+			y: 2.0d
 		}
 		{
 			id: "775540DC0B04FE4E"
@@ -256,8 +257,8 @@
 					type: "item"
 				}
 			]
-			x: 2.90d
-			y: 0.61d
+			x: 2.9d
+			y: 0.7d
 		}
 		{
 			id: "6922035345AF3B80"
@@ -289,8 +290,8 @@
 					type: "item"
 				}
 			]
-			x: 4.35d
-			y: -1.83d
+			x: 4.3d
+			y: -1.9d
 		}
 	]
 }

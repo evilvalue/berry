@@ -5,140 +5,31 @@
 	order_index: 10
 	rewards: [
 		{
-			id: "2B1BBD5AB4A7F91C"
+			id: "66BBBCD41337FF2E"
 			item: {
 				count: 1
-				id: "deeperdarker:heart_of_the_deep"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "72E8557ED22588ED"
+			id: "42F645B004D2904D"
 			item: {
 				count: 1
-				id: "deeperdarker:warden_carapace"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "7DDA074649EFE3A1"
+			id: "5EE73FC7AB716595"
 			item: {
 				count: 1
-				id: "minecraft:oak_boat"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "104CFCEAE335F248"
-			item: {
-				count: 1
-				id: "minecraft:ender_eye"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3441093CC994ECED"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "37D66A4C5275508B"
-			item: {
-				count: 1
-				id: "deeperdarker:ancient_compass"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "3E235970D6A8CA32"
-			item: {
-				count: 1
-				id: "minecraft:chest"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "337547096DD8291A"
-			item: {
-				count: 1
-				id: "minecraft:sculk"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0A799A51E13A11B7"
-			item: {
-				count: 1
-				id: "minecraft:filled_map"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "250F4CC5789E436F"
-			item: {
-				count: 1
-				id: "minecraft:ender_pearl"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3454B67842F62D86"
-			item: {
-				count: 1
-				id: "minecraft:anvil"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6232F172D9997146"
-			item: {
-				count: 1
-				id: "minecraft:compass"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "23859E1853A6765C"
-			item: {
-				count: 1
-				id: "minecraft:enchanting_table"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "526A4BDF2877C318"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_bone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

@@ -5,83 +5,31 @@
 	order_index: 24
 	rewards: [
 		{
-			id: "14084B2AB05153FC"
+			id: "597FAD8B5AB29E92"
 			item: {
 				count: 1
-				id: "malum:blazing_quartz"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "20A2AE3CDA762402"
+			id: "3BFB0B4BD2A4620C"
 			item: {
 				count: 1
-				id: "malum:encyclopedia_arcana"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "2A2F56CF08CCEEB7"
-			item: {
-				count: 1
-				id: "malum:natural_quartz"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "4D7660B62ED34D59"
+			id: "6D758DCE6A52D78E"
 			item: {
 				count: 1
-				id: "malum:crude_scythe"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "51C380C159012301"
-			item: {
-				count: 1
-				id: "malum:runewood_log"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4D93AF4F8339C209"
-			item: {
-				count: 1
-				id: "malum:raw_brilliance"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "427B6F53A5E8EFA1"
-			item: {
-				count: 1
-				id: "malum:raw_soulstone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4BBF5937E1EC11AB"
-			item: {
-				count: 1
-				id: "malum:spirit_altar"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

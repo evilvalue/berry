@@ -5,74 +5,31 @@
 	order_index: 17
 	rewards: [
 		{
-			id: "4D1AB5EE5CA44A80"
+			id: "0005A27C7EC259EC"
 			item: {
 				count: 1
-				id: "starcatcher:bobber"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "671107B7CC1FBE0F"
+			id: "7B4C84DEEFF6B26A"
 			item: {
 				count: 1
-				id: "starcatcher:lush_bait"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "77F002AEE9102177"
+			id: "47F1ECF6A248697D"
 			item: {
 				count: 1
-				id: "starcatcher:almighty_worm"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "68282BA942A53EEF"
-			item: {
-				count: 1
-				id: "starcatcher:aquarium"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "65AD153C4FD9702E"
-			item: {
-				count: 1
-				id: "starcatcher:hook"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3529DC4618FFC2E1"
-			item: {
-				count: 1
-				id: "starcatcher:oak_fish_plaque"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7BD55BAE9B8BA90B"
-			item: {
-				count: 1
-				id: "starcatcher:humble_rod"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

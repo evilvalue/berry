@@ -5,123 +5,31 @@
 	order_index: 4
 	rewards: [
 		{
-			id: "12C8C14A405BF279"
+			id: "64F5F12B4CDA4715"
 			item: {
 				count: 1
-				id: "thaumaturge:wand"
-			}
-			count: 1
-			weight: 1.0f
-		}
-		{
-			id: "72C9E9C096F6955E"
-			item: {
-				count: 1
-				id: "malum:runic_workbench"
+				id: "minecraft:cookie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "1EDA2A25671DB334"
+			id: "1D40CF62DE59B5A4"
 			item: {
 				count: 1
-				id: "malum:soul_stained_steel_ingot"
+				id: "minecraft:pumpkin_pie"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "58088AFCF1668FEA"
+			id: "21AD1C5489B9F968"
 			item: {
 				count: 1
-				id: "botania:mana_pearl"
+				id: "minecraft:melon_slice"
 			}
 			count: 2
 			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4327A478CFB62510"
-			item: {
-				count: 1
-				id: "masterfulbotany:kvasir_mead"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "75E3641FB1DB7CEE"
-			item: {
-				count: 1
-				id: "thaumaturge:infusion_matrix"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "189AF624A3194A91"
-			item: {
-				count: 1
-				id: "botania:manasteel_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2747AFC687704B41"
-			item: {
-				count: 1
-				id: "botania:mana_powder"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "519D35CD28E1C9AA"
-			item: {
-				count: 1
-				id: "thaumaturge:alumentum"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0E4A965ECE2EE689"
-			item: {
-				count: 1
-				id: "botania:terrasteel_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7477142F15E2BB36"
-			item: {
-				count: 1
-				id: "malum:refined_soulstone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6F6A8BA564EF1433"
-			item: {
-				count: 1
-				id: "thaumaturge:amber"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }
