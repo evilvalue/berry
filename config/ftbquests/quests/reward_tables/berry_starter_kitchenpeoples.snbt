@@ -1,11 +1,11 @@
 {
-	id: "AC3923156ECC7374"
+	id: "35A8A5FFEE8033F4"
 	title: "Кухня народов — стартовый пул"
 	loot_size: 1
 	order_index: 37
 	rewards: [
 		{
-			id: "DE6E90EF5C4EE4F6"
+			id: "005F61B494DADD29"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -25,7 +25,7 @@
 			random_bonus: 8
 		}
 		{
-			id: "BE17F11F936DF4F1"
+			id: "278E5D73D3CEAC02"
 			item: {
 				count: 1
 				id: "minecraft:coal"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "877906C159A7589E"
+			id: "5A5302E17D8DC788"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
@@ -75,7 +75,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "9D2517173D90FDC1"
+			id: "2B445EBE4AD6F579"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"
@@ -85,7 +85,7 @@
 			random_bonus: 1
 		}
 		{
-			id: "ED5F7B6617C56068"
+			id: "7F72FD8790C56261"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"

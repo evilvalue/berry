@@ -15,7 +15,7 @@
 			random_bonus: 4
 		}
 		{
-			id: "DB563779916EF84A"
+			id: "5C29C2F3123D7737"
 			item: {
 				count: 1
 				id: "minecraft:torch"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "90CA56D29962E5CF"
+			id: "31666A0ADA5243EE"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B091645ECE2898DD"
+			id: "17BDDDF62A46522B"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8F6CFD303181ADB7"
+			id: "142BDBE0D6DC5DD4"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
@@ -75,7 +75,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "8DC9B89EBDC96404"
+			id: "5394818D5861D5E5"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"

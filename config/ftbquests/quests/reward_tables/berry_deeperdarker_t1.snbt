@@ -1,5 +1,5 @@
 {
-	id: "CC235FD91AF24B87"
+	id: "3AFD9357C16628EE"
 	title: "Глубины — начало"
 	loot_size: 1
 	order_index: 8
@@ -14,7 +14,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "C55423B0AAF239C6"
+			id: "7D5BA11084FEB28A"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_gleam"
@@ -64,7 +64,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "89940DA525894745"
+			id: "2170E508928C2F81"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_sapling"
@@ -74,7 +74,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F2465B13CC9ED984"
+			id: "7854CDDDCACE810F"
 			item: {
 				count: 1
 				id: "deeperdarker:warden_carapace"
@@ -94,7 +94,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E87FC2544D1E7E7E"
+			id: "76A25449820C2AED"
 			item: {
 				count: 1
 				id: "minecraft:echo_shard"

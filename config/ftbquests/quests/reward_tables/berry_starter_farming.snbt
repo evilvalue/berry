@@ -25,7 +25,7 @@
 			random_bonus: 8
 		}
 		{
-			id: "84C1A77A9C45DFC9"
+			id: "341B35526D554601"
 			item: {
 				count: 1
 				id: "minecraft:coal"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "DA7B3A52F38B4AAE"
+			id: "2ECB6CA0E099DCB7"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "A5A1A07E98773EC7"
+			id: "42A46EC3AA5C1F01"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8BD2F96A7B17E005"
+			id: "63588F99A9D8544B"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
@@ -65,7 +65,7 @@
 			random_bonus: 4
 		}
 		{
-			id: "FD29007797377387"
+			id: "04F23E22AA78AEE0"
 			item: {
 				count: 1
 				id: "minecraft:redstone"
@@ -95,7 +95,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E1757D387CA15889"
+			id: "7117F4F4518DAC37"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

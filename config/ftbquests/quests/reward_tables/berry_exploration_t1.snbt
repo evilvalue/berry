@@ -1,11 +1,11 @@
 {
-	id: "8639F3287776230A"
+	id: "627FF91C1C324868"
 	title: "Исследование — начало"
 	loot_size: 1
 	order_index: 10
 	rewards: [
 		{
-			id: "B5D0BC5B7263CC0F"
+			id: "2B1BBD5AB4A7F91C"
 			item: {
 				count: 1
 				id: "deeperdarker:heart_of_the_deep"
@@ -64,7 +64,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "ECCBA50C459195F4"
+			id: "3E235970D6A8CA32"
 			item: {
 				count: 1
 				id: "minecraft:chest"
@@ -73,7 +73,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "B3D00E13B2BB58A6"
+			id: "337547096DD8291A"
 			item: {
 				count: 1
 				id: "minecraft:sculk"
@@ -83,7 +83,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "A6D462BDADEE994C"
+			id: "0A799A51E13A11B7"
 			item: {
 				count: 1
 				id: "minecraft:filled_map"
@@ -103,7 +103,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E5E8103BC14FBC0F"
+			id: "3454B67842F62D86"
 			item: {
 				count: 1
 				id: "minecraft:anvil"

@@ -65,7 +65,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "8750B1A35C157D4E"
+			id: "2A34B02D2DA58AA8"
 			item: {
 				count: 1
 				id: "farmersdelight:cutting_board"
@@ -75,7 +75,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "AE5ABB9075EA8DFC"
+			id: "14579F633C2089DA"
 			item: {
 				count: 1
 				id: "farmersdelight:cooking_pot"
@@ -115,7 +115,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "D82765C612B6ECB0"
+			id: "6232AB8DA2B943E4"
 			item: {
 				count: 1
 				id: "minecraft:carrot"

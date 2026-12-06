@@ -1,5 +1,5 @@
 {
-	id: "C71BDEAD862E5892"
+	id: "2D8CC00B067892E8"
 	title: "Кросс-мод — глубина"
 	loot_size: 1
 	order_index: 5
@@ -35,7 +35,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8272B9408DA976BF"
+			id: "167A1AA4472892D1"
 			item: {
 				count: 1
 				id: "malum:runic_workbench"
@@ -65,7 +65,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "FFB5EC3253969057"
+			id: "4CBB716E2143F78E"
 			item: {
 				count: 1
 				id: "botania:manasteel_ingot"
@@ -75,7 +75,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E3B7279269655837"
+			id: "14D0165C843AB9F3"
 			item: {
 				count: 1
 				id: "thaumaturge:amber"
@@ -85,7 +85,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "AD42E3433B18C64D"
+			id: "7F8A883979DE9A23"
 			item: {
 				count: 1
 				id: "botania:mana_pearl"
@@ -95,7 +95,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "839FBA471FA28B72"
+			id: "2675CB0428166A28"
 			item: {
 				count: 1
 				id: "botania:terrasteel_ingot"

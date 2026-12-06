@@ -1,11 +1,11 @@
 {
-	id: "B557D4C2D40A2648"
+	id: "5D518E8BA22AE663"
 	title: "Dawn of Time — стартовый пул"
 	loot_size: 1
 	order_index: 29
 	rewards: [
 		{
-			id: "D50A642D338619CF"
+			id: "7DDD127BD0AB8FF0"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -15,7 +15,7 @@
 			random_bonus: 4
 		}
 		{
-			id: "B25FA6A616CE2A9E"
+			id: "5543DAAA0D85525C"
 			item: {
 				count: 1
 				id: "minecraft:torch"
@@ -25,7 +25,7 @@
 			random_bonus: 8
 		}
 		{
-			id: "9E2F26ADB15EB8E3"
+			id: "54C2EF4571C520C8"
 			item: {
 				count: 1
 				id: "minecraft:coal"
@@ -75,7 +75,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "CFCDC9E95C781D82"
+			id: "633B6F1BC5601510"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"
@@ -104,7 +104,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "C0CC23951B00EDD1"
+			id: "794442D10A78AE49"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"

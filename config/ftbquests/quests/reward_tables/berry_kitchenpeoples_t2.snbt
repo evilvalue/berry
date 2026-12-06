@@ -5,7 +5,7 @@
 	order_index: 21
 	rewards: [
 		{
-			id: "E16A5F85E35E8841"
+			id: "231468A87DE297DC"
 			item: {
 				count: 1
 				id: "croptopia:cheese"
@@ -35,7 +35,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "93F3DA6BB2B18AC5"
+			id: "4EE53793433A3B37"
 			item: {
 				count: 1
 				id: "vinery:fermentation_barrel"
@@ -44,7 +44,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "E80DC3D95B7E08BF"
+			id: "360BBFC21EACA549"
 			item: {
 				count: 1
 				id: "croptopia:food_press"
@@ -54,7 +54,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "A0A423C5A7F03EE7"
+			id: "6D1F7DC5DF577E8D"
 			item: {
 				count: 1
 				id: "farmersdelight:skillet"
@@ -64,7 +64,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "EBE9A523D6FD89F2"
+			id: "315CBFAEFDEFB647"
 			item: {
 				count: 1
 				id: "croptopia:flour"
@@ -94,7 +94,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "AD17809783E6C157"
+			id: "78042CCD9CE48BC2"
 			item: {
 				count: 1
 				id: "bakery:cake_dough"
@@ -104,7 +104,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "CA522C860035456D"
+			id: "1D947E8BB9A404CB"
 			item: {
 				count: 1
 				id: "farmersdelight:stove"
@@ -124,7 +124,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "B962539A5406EC8E"
+			id: "31181DA6D828D055"
 			item: {
 				count: 1
 				id: "candlelight:cobblestone_stove"
@@ -144,7 +144,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "EA7AE59A33411FB8"
+			id: "5343FF1413F68619"
 			item: {
 				count: 1
 				id: "croptopia:bellpepper"
@@ -154,7 +154,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "B39AC588959E7D6F"
+			id: "0B04866235A36C2F"
 			item: {
 				count: 1
 				id: "croptopia:coffee"
@@ -164,7 +164,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "F8699F2F46D902E7"
+			id: "416176927B2F90E5"
 			item: {
 				count: 1
 				id: "brewery:dried_wheat"
@@ -174,7 +174,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "EF60A37D7A5D3758"
+			id: "48E78DADD0AEEDF6"
 			item: {
 				count: 1
 				id: "brewery:wooden_brewingstation"
@@ -193,7 +193,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "98DE5B1702679598"
+			id: "274A177DEE9E9407"
 			item: {
 				count: 1
 				id: "croptopia:tea"

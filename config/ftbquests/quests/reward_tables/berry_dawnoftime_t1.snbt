@@ -1,11 +1,11 @@
 {
-	id: "9017237EACD6AE3E"
+	id: "422B5DCF48D8E57B"
 	title: "Dawn of Time — начало"
 	loot_size: 1
 	order_index: 6
 	rewards: [
 		{
-			id: "C1E08FB3BE0D1167"
+			id: "0D6E737A7EC2F29A"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:copper_roof_tiles"
@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "98949084669A0A13"
+			id: "5E2D2CB919519C32"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:blue_painted_stone"
@@ -54,7 +54,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "EEC763A8953D83B6"
+			id: "14AE5E929B6BA83E"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:blue_painted_lattice"
@@ -64,7 +64,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "9BBE0EE800130D9E"
+			id: "31B68619E7DFE662"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:charred_spruce_timber_frame"
@@ -84,7 +84,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "FE638F7EA5638E2D"
+			id: "535E19846AF5C11F"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:flat_roof_tiles"

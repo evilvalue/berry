@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A000"
+			id: "72A7459FB2AA2061"
 			image: "berrytrip:textures/gui/chapters/first_steps.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A001"
+			id: "40F7BED5271B43E8"
 			image: "berrytrip:textures/gui/chapters/first_steps_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -34,14 +34,14 @@
 			dependencies: [ ]
 			rewards: [
 				{
-					id: "FA886D116754654A"
+					id: "2D2BEB977A22AF88"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "55C947CE69B2FD4D"
-					table_id: -6898745043382277375L
+					table_id: 278666831409724703L
 					type: "random"
 				}
 			]
@@ -68,14 +68,14 @@
 			]
 			rewards: [
 				{
-					id: "9F23A2B5A76FE1C9"
+					id: "4BB551AD165D5BC7"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "ECB11B908AE0A059"
-					table_id: -6898745043382277375L
+					id: "5875CE75A393C22F"
+					table_id: 278666831409724703L
 					type: "random"
 				}
 			]
@@ -84,7 +84,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "DE4C3383BD971031"
+					id: "058F4CB44AC9E47C"
 					item: {
 						count: 1
 						id: "minecraft:crafting_table"
@@ -108,8 +108,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EAAC62AF248DA886"
-					table_id: -6898745043382277375L
+					id: "1852859CB4549698"
+					table_id: 278666831409724703L
 					type: "random"
 				}
 			]
@@ -130,20 +130,20 @@
 			y: 1.47d
 		}
 		{
-			id: "C5178218E6063430"
+			id: "248AA23DAAF2DFD2"
 			dependencies: [
 				"2EA197E0D8BCBC90"
 			]
 			rewards: [
 				{
-					id: "888B730821DDD48E"
+					id: "1C108EBDF44DD18D"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "0F40FFF2BF9CE0F7"
-					table_id: -6898745043382277375L
+					table_id: 278666831409724703L
 					type: "random"
 				}
 			]
@@ -152,7 +152,7 @@
 			tasks: [
 				{
 					count: 16L
-					id: "A9C3C9F8A63576E2"
+					id: "1D4DFCA3737B2E36"
 					item: {
 						count: 1
 						id: "minecraft:cobblestone"
@@ -166,7 +166,7 @@
 		{
 			id: "20A566185EEBB6F9"
 			dependencies: [
-				"C5178218E6063430"
+				"248AA23DAAF2DFD2"
 			]
 			rewards: [
 				{
@@ -176,7 +176,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "85004573C6BD6F50"
+					id: "5F794391216D7DAF"
 					table_id: 6534214570659236567L
 					type: "random"
 				}
@@ -200,7 +200,7 @@
 		{
 			id: "4F812C2E32449821"
 			dependencies: [
-				"C5178218E6063430"
+				"248AA23DAAF2DFD2"
 			]
 			rewards: [
 				{
@@ -232,7 +232,7 @@
 			y: 0.73d
 		}
 		{
-			id: "A3E280E0B2618E44"
+			id: "102DA4B494129672"
 			dependencies: [
 				"4F812C2E32449821"
 			]
@@ -266,20 +266,20 @@
 			y: 0.37d
 		}
 		{
-			id: "D5A176C39B74CE79"
+			id: "615C689F174CBAD1"
 			dependencies: [
 				"667DA54CC22C0812"
 			]
 			rewards: [
 				{
-					id: "CBCED9B0B55237B7"
+					id: "4C81E9A826BD4AC2"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5A78191F960C9BDB"
-					table_id: -6898745043382277375L
+					table_id: 278666831409724703L
 					type: "random"
 				}
 			]
@@ -288,7 +288,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "F8E4C6CE36AEA929"
+					id: "4710F6DA1C367885"
 					item: {
 						count: 1
 						id: "minecraft:cooked_beef"
@@ -300,7 +300,7 @@
 			y: 0.00d
 		}
 		{
-			id: "B95C0E67D9F3552C"
+			id: "412D89F208DD1637"
 			dependencies: [
 				"667DA54CC22C0812"
 			]
@@ -312,8 +312,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F8EECEFD41C47B98"
-					table_id: -6898745043382277375L
+					id: "7612DAD57E27D801"
+					table_id: 278666831409724703L
 					type: "random"
 				}
 			]
@@ -334,9 +334,9 @@
 			y: -1.47d
 		}
 		{
-			id: "B792956CFDA59C68"
+			id: "6DFF240BFEAB51A7"
 			dependencies: [
-				"D5A176C39B74CE79"
+				"615C689F174CBAD1"
 			]
 			rewards: [
 				{
@@ -346,8 +346,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9DD8170D427F4B13"
-					table_id: -6898745043382277375L
+					id: "2B93E09E1774E124"
+					table_id: 278666831409724703L
 					type: "random"
 				}
 			]
@@ -356,7 +356,7 @@
 			tasks: [
 				{
 					count: 16L
-					id: "E26C43DD44DFDA15"
+					id: "3DD41CCCBD2DD531"
 					item: {
 						count: 1
 						id: "minecraft:wheat"
@@ -381,7 +381,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "FE047129105611AE"
+					id: "2C69C35EA8C3E595"
 					table_id: 6534214570659236567L
 					type: "random"
 				}
@@ -391,7 +391,7 @@
 			tasks: [
 				{
 					count: 16L
-					id: "C03A4F1E4017C792"
+					id: "0DA4D64EF1AEB675"
 					item: {
 						count: 1
 						id: "minecraft:iron_ingot"
@@ -409,13 +409,13 @@
 			]
 			rewards: [
 				{
-					id: "BC1245F6611D26AC"
+					id: "66183D730C0D3149"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "908121315CA9A3EE"
+					id: "09A0C23EEA9F0BD6"
 					table_id: 6534214570659236567L
 					type: "random"
 				}
@@ -425,7 +425,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C11D8CE5E94BC8A3"
+					id: "6208526F30F8FE87"
 					item: {
 						count: 1
 						id: "minecraft:iron_pickaxe"
@@ -434,7 +434,7 @@
 				}
 				{
 					count: 1
-					id: "A16E63ED6DADAC4A"
+					id: "66ADCD20D9104789"
 					item: {
 						count: 1
 						id: "minecraft:iron_sword"
@@ -458,7 +458,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8D58E1F85DC81023"
+					id: "63C593D4023839C2"
 					table_id: 7117073854735015746L
 					type: "random"
 				}
@@ -468,7 +468,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "B590A2B17C895792"
+					id: "1BE74E75DE442FBA"
 					item: {
 						count: 1
 						id: "minecraft:iron_helmet"
@@ -477,7 +477,7 @@
 				}
 				{
 					count: 1
-					id: "E8843C0DD8F7CC91"
+					id: "763A8522565C8301"
 					item: {
 						count: 1
 						id: "minecraft:iron_chestplate"
@@ -486,7 +486,7 @@
 				}
 				{
 					count: 1
-					id: "9FAD870BB0ED88D7"
+					id: "7F914546D206EC5E"
 					item: {
 						count: 1
 						id: "minecraft:iron_leggings"
@@ -507,19 +507,19 @@
 			y: 3.31d
 		}
 		{
-			id: "E68ECCEBF9B7CA6C"
+			id: "3BDC6E02C2CD5677"
 			dependencies: [
 				"651C719723DA068B"
 			]
 			rewards: [
 				{
-					id: "F20F15ED7498457D"
+					id: "57DF83BE3B394BF4"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E1E2B8A9B5C2A33B"
+					id: "74939DCC42EF7259"
 					table_id: 6534214570659236567L
 					type: "random"
 				}
@@ -541,7 +541,7 @@
 			y: 6.56d
 		}
 		{
-			id: "E29E9365488BD4E7"
+			id: "6C68C0082AC40700"
 			dependencies: [
 				"651C719723DA068B"
 			]
@@ -563,7 +563,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "E9EE151EBD12D8EB"
+					id: "734385B07C7AA292"
 					item: {
 						count: 1
 						id: "minecraft:bucket"
@@ -581,7 +581,7 @@
 			]
 			rewards: [
 				{
-					id: "BB1B4F2789AB032F"
+					id: "7419C4C12B770908"
 					type: "xp"
 					xp: 15
 				}
@@ -609,7 +609,7 @@
 			y: 5.09d
 		}
 		{
-			id: "984C21F7F0502A88"
+			id: "679168411F69AA2E"
 			dependencies: [
 				"6C991219D86C0F20"
 			]
@@ -621,7 +621,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A6392749058DBA36"
+					id: "2D276E519BD93633"
 					table_id: 7117073854735015746L
 					type: "random"
 				}
@@ -643,13 +643,13 @@
 			y: 3.46d
 		}
 		{
-			id: "E13CACD401A3602A"
+			id: "30E80374BCEA2C84"
 			dependencies: [
 				"651C719723DA068B"
 			]
 			rewards: [
 				{
-					id: "AEE79DF3CA2CE6E8"
+					id: "27833CFC0A1F5C0D"
 					type: "xp"
 					xp: 15
 				}
@@ -665,7 +665,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "B63EB87D212F3462"
+					id: "2FAB9167ED5FDF88"
 					item: {
 						count: 1
 						id: "minecraft:barrel"
@@ -677,19 +677,19 @@
 			y: -2.89d
 		}
 		{
-			id: "FB96EE70E521A096"
+			id: "14B5E29FFFB1F155"
 			dependencies: [
 				"464C5FE18A9EC9F2"
 			]
 			rewards: [
 				{
-					id: "A6202AD8B5DE27E3"
+					id: "4A9A6739DBAFF67B"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F78295DDF651CF59"
+					id: "700BC3639FCC80A9"
 					table_id: 7117073854735015746L
 					type: "random"
 				}
@@ -699,7 +699,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "CB46E4A49279FCB6"
+					id: "1BB64F24C18B9056"
 					item: {
 						count: 1
 						id: "minecraft:gold_ingot"
@@ -723,7 +723,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C7336D857E0B99D0"
+					id: "52AA095DA747ED09"
 					table_id: 7117073854735015746L
 					type: "random"
 				}
@@ -767,7 +767,7 @@
 			tasks: [
 				{
 					count: 3L
-					id: "C2422AA21B5A98B9"
+					id: "752850E30BBED1C6"
 					item: {
 						count: 1
 						id: "minecraft:diamond"
@@ -779,13 +779,13 @@
 			y: -3.04d
 		}
 		{
-			id: "F50DAAE2AC83BA97"
+			id: "0C77BAED1915E1F3"
 			dependencies: [
 				"651C719723DA068B"
 			]
 			rewards: [
 				{
-					id: "95C1A738CBF61FBB"
+					id: "6F1AEFBA23A1497D"
 					type: "xp"
 					xp: 15
 				}
@@ -801,7 +801,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "91625956FB9411BF"
+					id: "53608B7D027DA1FD"
 					item: {
 						count: 1
 						id: "minecraft:compass"
@@ -825,7 +825,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D5871FBF71EB3387"
+					id: "18AE781D7F2931A7"
 					table_id: 7117073854735015746L
 					type: "random"
 				}
@@ -835,7 +835,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "C0C33E391D517B3F"
+					id: "3CD22512256CF770"
 					item: {
 						count: 1
 						id: "minecraft:bookshelf"
@@ -847,20 +847,20 @@
 			y: -3.04d
 		}
 		{
-			id: "A48843A3F44BA5F4"
+			id: "1068993D910E7221"
 			dependencies: [
 				"5A8681A965CD4F51"
 				"162E06041B978A91"
 			]
 			rewards: [
 				{
-					id: "ABFE1ADFCC6AE2DD"
+					id: "3D776BBFBF940884"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D86F4D584D6EFE28"
+					id: "1A2B4A7D6FF01EE3"
 					table_id: 7117073854735015746L
 					type: "random"
 				}
@@ -885,11 +885,11 @@
 			id: "162E06041B978A91"
 			dependencies: [
 				"49F1E253A4D6FF56"
-				"E29E9365488BD4E7"
+				"6C68C0082AC40700"
 			]
 			rewards: [
 				{
-					id: "A3B2D1E3C341B929"
+					id: "13A715A4383ED1C6"
 					type: "xp"
 					xp: 15
 				}
@@ -905,7 +905,7 @@
 			tasks: [
 				{
 					count: 10L
-					id: "91C1E05360D5F2F0"
+					id: "39067B0334010F80"
 					item: {
 						count: 1
 						id: "minecraft:obsidian"
@@ -939,7 +939,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "F593A6522CD8ED19"
+					id: "10E6436DD9BE13E2"
 					item: {
 						count: 1
 						id: "minecraft:flint_and_steel"
@@ -951,7 +951,7 @@
 			y: -0.99d
 		}
 		{
-			id: "B3E9ECFF2D77FFA1"
+			id: "4E154E2E2E6CE17D"
 			dependencies: [
 				"4DFEF94A3A8E5779"
 			]
@@ -987,7 +987,7 @@
 		{
 			id: "4B8F5ADACD6B1FC3"
 			dependencies: [
-				"B3E9ECFF2D77FFA1"
+				"4E154E2E2E6CE17D"
 			]
 			rewards: [
 				{
@@ -1007,7 +1007,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "9BE5E8E9D3860172"
+					id: "6E96C3DB0F38F06F"
 					item: {
 						count: 1
 						id: "minecraft:brewing_stand"
@@ -1019,9 +1019,9 @@
 			y: -1.72d
 		}
 		{
-			id: "B24E07D41A6F6CDE"
+			id: "126A86E8CD5EFC8B"
 			dependencies: [
-				"B3E9ECFF2D77FFA1"
+				"4E154E2E2E6CE17D"
 			]
 			rewards: [
 				{
@@ -1041,7 +1041,7 @@
 			tasks: [
 				{
 					count: 12L
-					id: "E83A3305B4397C10"
+					id: "740BB87E83650ECF"
 					item: {
 						count: 1
 						id: "minecraft:ender_eye"
@@ -1053,13 +1053,13 @@
 			y: -0.25d
 		}
 		{
-			id: "A3D3F73CDD74C4FF"
+			id: "173BB397F7A4BA53"
 			dependencies: [
-				"B24E07D41A6F6CDE"
+				"126A86E8CD5EFC8B"
 			]
 			rewards: [
 				{
-					id: "B3645E739F5F3534"
+					id: "4898DCCDB75566D9"
 					type: "xp"
 					xp: 15
 				}
@@ -1075,7 +1075,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "D334D2B7B7FF082F"
+					id: "3328807536644CDB"
 					item: {
 						count: 1
 						id: "minecraft:chorus_fruit"
@@ -1089,7 +1089,7 @@
 		{
 			id: "1D63742B0C44DA3F"
 			dependencies: [
-				"A3D3F73CDD74C4FF"
+				"173BB397F7A4BA53"
 			]
 			rewards: [
 				{

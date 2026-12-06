@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A014"
+			id: "2F9934C41003257D"
 			image: "berrytrip:textures/gui/chapters/gaze.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A015"
+			id: "4D4D72D51A9830F6"
 			image: "berrytrip:textures/gui/chapters/gaze_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -30,7 +30,7 @@
 	]
 	quests: [
 		{
-			id: "93E43A87BC56A7DE"
+			id: "787038BD4CE55112"
 			shape: "diamond"
 			rewards: [
 				{
@@ -63,7 +63,7 @@
 		{
 			id: "36D68F694CFB93A5"
 			dependencies: [
-				"93E43A87BC56A7DE"
+				"787038BD4CE55112"
 			]
 			shape: "square"
 			rewards: [
@@ -83,7 +83,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "C593BD8616BE0CC2"
+					id: "7BFBC2CEB235356B"
 					item: {
 						count: 1
 						id: "gaze:veil_dagger"
@@ -97,7 +97,7 @@
 		{
 			id: "719098D9E756A052"
 			dependencies: [
-				"93E43A87BC56A7DE"
+				"787038BD4CE55112"
 			]
 			rewards: [
 				{
@@ -107,7 +107,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EF7517269922E6BC"
+					id: "0FFD069B1787F707"
 					table_id: 151961456615674422L
 					type: "random"
 				}
@@ -116,7 +116,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "CBC94F62FE53CC83"
+					id: "75DD2DACDA0E5B9B"
 					item: {
 						count: 1
 						id: "gaze:encyclopedia_unveiled"
@@ -134,7 +134,7 @@
 			]
 			rewards: [
 				{
-					id: "8DD4C72917987216"
+					id: "5C68225918BDC5F5"
 					type: "xp"
 					xp: 10
 				}
@@ -149,7 +149,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "D045C9D708617DD7"
+					id: "61D9C837312171D5"
 					item: {
 						count: 1
 						id: "gaze:rune_of_eir"
@@ -161,13 +161,13 @@
 			y: -0.61d
 		}
 		{
-			id: "B0F1F9CF17959B9D"
+			id: "04584AFD61341268"
 			dependencies: [
 				"36D68F694CFB93A5"
 			]
 			rewards: [
 				{
-					id: "9FEE0754795C4200"
+					id: "5268D319655E7782"
 					type: "xp"
 					xp: 10
 				}
@@ -182,7 +182,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "EFE1E5C5FB77EB7F"
+					id: "7228C219502D589B"
 					item: {
 						count: 1
 						id: "gaze:soul_rapier"
@@ -206,7 +206,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9EFA931291F2BFD5"
+					id: "053F6545BFBAF1D6"
 					table_id: 151961456615674422L
 					type: "random"
 				}

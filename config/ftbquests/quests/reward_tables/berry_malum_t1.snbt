@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8D3FFDE813372E03"
+			id: "20A2AE3CDA762402"
 			item: {
 				count: 1
 				id: "malum:encyclopedia_arcana"
@@ -34,7 +34,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F658B4211D21308C"
+			id: "4D7660B62ED34D59"
 			item: {
 				count: 1
 				id: "malum:crude_scythe"
@@ -44,7 +44,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "ADEE69AF8D02415E"
+			id: "51C380C159012301"
 			item: {
 				count: 1
 				id: "malum:runewood_log"
@@ -54,7 +54,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E7D3F3CA2D837708"
+			id: "4D93AF4F8339C209"
 			item: {
 				count: 1
 				id: "malum:raw_brilliance"
@@ -74,7 +74,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "9EEE974EED5354F5"
+			id: "4BBF5937E1EC11AB"
 			item: {
 				count: 1
 				id: "malum:spirit_altar"

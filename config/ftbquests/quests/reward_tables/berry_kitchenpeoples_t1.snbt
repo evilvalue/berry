@@ -1,5 +1,5 @@
 {
-	id: "A6F5F56B39F8F984"
+	id: "75848B495DCE40CD"
 	title: "Кухня народов — начало"
 	loot_size: 1
 	order_index: 20
@@ -15,7 +15,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "9581ED9677EFD0DA"
+			id: "6C2908A0724CB908"
 			item: {
 				count: 1
 				id: "croptopia:apple_juice"
@@ -75,7 +75,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "FA20D7372623CF21"
+			id: "7349209B4FF55703"
 			item: {
 				count: 1
 				id: "croptopia:lemonade"
@@ -115,7 +115,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "D647225EB510ED53"
+			id: "4238FA2AE0BE1164"
 			item: {
 				count: 1
 				id: "croptopia:dough"
@@ -134,7 +134,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "9CC09F1E773E826B"
+			id: "731E9ADB9E1F2B3A"
 			item: {
 				count: 1
 				id: "croptopia:pizza"
@@ -154,7 +154,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "F4C80F38C21BA63E"
+			id: "679B39A55E04A456"
 			item: {
 				count: 1
 				id: "farm_and_charm:dough"
@@ -164,7 +164,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "CA6D45D7DD6B8584"
+			id: "6B5CBE3E9A9D4934"
 			item: {
 				count: 1
 				id: "bakery:cake_dough"
@@ -174,7 +174,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "94D23453802C280E"
+			id: "56C84DD4D971C2DA"
 			item: {
 				count: 1
 				id: "croptopia:goulash"
@@ -184,7 +184,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "BF23AC4EA61A98DD"
+			id: "4BFCFF51B71B8C4D"
 			item: {
 				count: 1
 				id: "croptopia:butter"

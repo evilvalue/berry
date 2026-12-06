@@ -7,17 +7,17 @@
 	order_index: 12
 	quests: [
 		{
-			id: "E92D8072B3C36BFE"
+			id: "0A6C792A1867EABE"
 			dependencies: [ ]
 			rewards: [
 				{
-					id: "9173A64BFCECF0E7"
+					id: "6770DB2777222C3B"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D64DDE620FBBD53B"
+					id: "547C06C72443D8CD"
 					table_id: 8453895745500690950L
 					type: "random"
 				}
@@ -26,7 +26,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "9666436A8B703FEF"
+					id: "6B9CA0CCF3B61D68"
 					item: {
 						count: 1
 						id: "starcatcher:humble_rod"
@@ -38,9 +38,9 @@
 			y: 0.00d
 		}
 		{
-			id: "8971ADE562902B60"
+			id: "36F84CD819494B70"
 			dependencies: [
-				"E92D8072B3C36BFE"
+				"0A6C792A1867EABE"
 			]
 			rewards: [
 				{
@@ -50,7 +50,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D38DC958A37B3F86"
+					id: "27B4FEC23B59066C"
 					table_id: 8453895745500690950L
 					type: "random"
 				}
@@ -73,17 +73,17 @@
 		{
 			id: "3B9D50E42DA4EC5F"
 			dependencies: [
-				"8971ADE562902B60"
+				"36F84CD819494B70"
 			]
 			rewards: [
 				{
-					id: "C68E87CE3F0694F8"
+					id: "2B229F009054BB11"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "FB4EAEEEFCCEFF78"
+					id: "791BEFF14B7B390F"
 					table_id: 8453895745500690950L
 					type: "random"
 				}
@@ -92,7 +92,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "94175450BD092DE8"
+					id: "4D36E9240E4C0FC8"
 					item: {
 						count: 1
 						id: "starcatcher:hook"
@@ -104,13 +104,13 @@
 			y: 0.00d
 		}
 		{
-			id: "9CAC0AB42161B052"
+			id: "502DE808B6BE333E"
 			dependencies: [
 				"3B9D50E42DA4EC5F"
 			]
 			rewards: [
 				{
-					id: "9619BD4269CA1238"
+					id: "3AB68DCE47BD5C05"
 					type: "xp"
 					xp: 10
 				}
@@ -125,7 +125,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "C62CD9DDAAD2E30C"
+					id: "211B9A75CCAFC3D6"
 					item: {
 						count: 1
 						id: "starcatcher:almighty_worm"
@@ -139,7 +139,7 @@
 		{
 			id: "3E602671E6E6EF7A"
 			dependencies: [
-				"9CAC0AB42161B052"
+				"502DE808B6BE333E"
 			]
 			rewards: [
 				{
@@ -149,8 +149,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "BD874C32D6B03494"
-					table_id: -995815164784418720L
+					id: "41CE9960AC376103"
+					table_id: 3669250886429838181L
 					type: "random"
 				}
 			]
@@ -176,14 +176,14 @@
 			]
 			rewards: [
 				{
-					id: "BE5B327137591B33"
+					id: "2631E1C032CFE6DF"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8631006B00485922"
-					table_id: -995815164784418720L
+					id: "3941AC76AE491F58"
+					table_id: 3669250886429838181L
 					type: "random"
 				}
 			]
@@ -191,7 +191,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "EACDD55ADA0DB88A"
+					id: "304A4BFC65CFB0A8"
 					item: {
 						count: 1
 						id: "starcatcher:aquarium"
@@ -209,14 +209,14 @@
 			]
 			rewards: [
 				{
-					id: "CBEC1EC07E34F496"
+					id: "30CB966A45BB233C"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "273F84B5340321AF"
-					table_id: -995815164784418720L
+					table_id: 3669250886429838181L
 					type: "random"
 				}
 			]
@@ -236,20 +236,20 @@
 			y: 0.00d
 		}
 		{
-			id: "C1EECA04ADD4DC57"
+			id: "1C981B1963CFC12E"
 			dependencies: [
 				"56B95AF5A64349E7"
 			]
 			rewards: [
 				{
-					id: "CF9B2539A24AF6A8"
+					id: "038D838F9123F6FB"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "19C06F7673E67694"
-					table_id: -5139527829605203390L
+					table_id: 5257159124100295809L
 					type: "random"
 				}
 			]
@@ -257,7 +257,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "91BB7FC0B58A09B9"
+					id: "3A0C2265A0832206"
 					item: {
 						count: 1
 						id: "starcatcher:oak_tackle_box_boat"
@@ -271,18 +271,18 @@
 		{
 			id: "111C874E5713776E"
 			dependencies: [
-				"C1EECA04ADD4DC57"
+				"1C981B1963CFC12E"
 			]
 			rewards: [
 				{
-					id: "8FC0CAF758704EF8"
+					id: "654E67A382F87C35"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "74F930C62016CC8D"
-					table_id: -5139527829605203390L
+					table_id: 5257159124100295809L
 					type: "random"
 				}
 			]
@@ -302,7 +302,7 @@
 			y: 0.00d
 		}
 		{
-			id: "D975A502F07BDD1E"
+			id: "72CD44A4B31F235E"
 			dependencies: [
 				"111C874E5713776E"
 			]
@@ -315,7 +315,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3F7423A25F78D5C5"
-					table_id: -5139527829605203390L
+					table_id: 5257159124100295809L
 					type: "random"
 				}
 			]

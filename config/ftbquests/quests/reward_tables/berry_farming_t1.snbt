@@ -1,11 +1,11 @@
 {
-	id: "A9794E159DE24CA1"
+	id: "44753AA939CCC80C"
 	title: "Сад и урожай — начало"
 	loot_size: 1
 	order_index: 12
 	rewards: [
 		{
-			id: "B2754E8A60674A22"
+			id: "5280FDC6B79E5BE6"
 			item: {
 				count: 1
 				id: "minecraft:wheat"
@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F4B293FCF8563828"
+			id: "3908CB57619AD1D1"
 			item: {
 				count: 1
 				id: "minecraft:carrot"
@@ -35,7 +35,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "94E8E44694F8EA68"
+			id: "4CFAFD865CECF125"
 			item: {
 				count: 1
 				id: "minecraft:composter"
@@ -55,7 +55,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "9CBB4E12C6B572F2"
+			id: "29DCFC6440709E08"
 			item: {
 				count: 1
 				id: "croptopia:tomato_seed"
@@ -65,7 +65,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "BF4303F5E0D1D8FB"
+			id: "4C1955D8C00A52BC"
 			item: {
 				count: 1
 				id: "farmersdelight:cutting_board"

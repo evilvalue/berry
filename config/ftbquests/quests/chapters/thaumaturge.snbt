@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A010"
+			id: "3BB4358CDEE7425A"
 			image: "berrytrip:textures/gui/chapters/thaumaturge.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A011"
+			id: "5291F7DA7AB03650"
 			image: "berrytrip:textures/gui/chapters/thaumaturge_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -34,13 +34,13 @@
 			dependencies: [ ]
 			rewards: [
 				{
-					id: "DE9E2E3AADF926D6"
+					id: "708DE82C17F5F2F0"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EA4DD358740C2D86"
+					id: "16C67CA9F8A797E2"
 					table_id: 620825955830659629L
 					type: "random"
 				}
@@ -62,13 +62,13 @@
 			y: 0.00d
 		}
 		{
-			id: "997B2F49D30B7803"
+			id: "7B1E5FAC2156D8A4"
 			dependencies: [
 				"5D2431C0FA590E17"
 			]
 			rewards: [
 				{
-					id: "AF4971B08BC5333B"
+					id: "767373434D492A41"
 					type: "xp"
 					xp: 15
 				}
@@ -84,7 +84,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "FACD7A01ABED5398"
+					id: "25546E1ED08D7035"
 					item: {
 						count: 1
 						id: "thaumaturge:salis_mundus"
@@ -96,13 +96,13 @@
 			y: 0.00d
 		}
 		{
-			id: "8313E593AE233239"
+			id: "145F85D030FE9F55"
 			dependencies: [
-				"997B2F49D30B7803"
+				"7B1E5FAC2156D8A4"
 			]
 			rewards: [
 				{
-					id: "852E26F4483CAEB2"
+					id: "75CAFD23F7E1FBDB"
 					type: "xp"
 					xp: 15
 				}
@@ -118,7 +118,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "DDDBC61A5238A4C2"
+					id: "345C9F1EDB788A59"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumonomicon"
@@ -132,7 +132,7 @@
 		{
 			id: "758E790906F7E786"
 			dependencies: [
-				"8313E593AE233239"
+				"145F85D030FE9F55"
 			]
 			rewards: [
 				{
@@ -152,7 +152,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8D4EFCCD384DF23E"
+					id: "4AB77FE1D3763830"
 					item: {
 						count: 1
 						id: "thaumaturge:arcane_workbench"
@@ -164,7 +164,7 @@
 			y: 1.47d
 		}
 		{
-			id: "D7830A1BA62B8FDD"
+			id: "1B2C7E26DBF974FB"
 			dependencies: [
 				"758E790906F7E786"
 			]
@@ -176,8 +176,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F68FBAD8EDEBFAB4"
-					table_id: -7358374560397640051L
+					id: "5AD7235D910DFF28"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -186,7 +186,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "B5066C5EF6DA1E95"
+					id: "18016812C6E52D37"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumometer"
@@ -198,9 +198,9 @@
 			y: 6.51d
 		}
 		{
-			id: "D34F601A7E9559FD"
+			id: "758EF2AC5941A8C3"
 			dependencies: [
-				"8313E593AE233239"
+				"145F85D030FE9F55"
 			]
 			rewards: [
 				{
@@ -210,7 +210,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CCAEF44145CECAC3"
+					id: "5A4FCF42C153C224"
 					table_id: 620825955830659629L
 					type: "random"
 				}
@@ -234,7 +234,7 @@
 		{
 			id: "2CED852BD333CD6E"
 			dependencies: [
-				"D34F601A7E9559FD"
+				"758EF2AC5941A8C3"
 			]
 			rewards: [
 				{
@@ -244,8 +244,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CEC49F40F3AFF330"
-					table_id: -7358374560397640051L
+					id: "4CA16000FD852092"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -268,18 +268,18 @@
 		{
 			id: "476FFF40753E0E7A"
 			dependencies: [
-				"D34F601A7E9559FD"
+				"758EF2AC5941A8C3"
 			]
 			rewards: [
 				{
-					id: "AC9A875C45BAE5F7"
+					id: "5A66122C44C151BD"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "92C4834C5FB6AA64"
-					table_id: -7358374560397640051L
+					id: "4F346A9539DA7AE8"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -302,19 +302,19 @@
 		{
 			id: "13049F49BAFDD0F2"
 			dependencies: [
-				"D34F601A7E9559FD"
-				"D7830A1BA62B8FDD"
+				"758EF2AC5941A8C3"
+				"1B2C7E26DBF974FB"
 			]
 			rewards: [
 				{
-					id: "F84AA5E0847B8B98"
+					id: "2BD37C2C703AB79B"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2EDEBA8F75C81CB8"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -335,10 +335,10 @@
 			y: -0.01d
 		}
 		{
-			id: "F7B209F2D93B4D48"
+			id: "7CC47254B538796E"
 			dependencies: [
-				"D34F601A7E9559FD"
-				"A66DF4E8CCE291D4"
+				"758EF2AC5941A8C3"
+				"52CCBDFEE54E40E9"
 			]
 			rewards: [
 				{
@@ -348,8 +348,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "FD29DD7CDDAAB6C5"
-					table_id: -7358374560397640051L
+					id: "1E8A678F5E7F3819"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -370,9 +370,9 @@
 			y: 1.55d
 		}
 		{
-			id: "80F5D1E7A7CA7902"
+			id: "06120FF2B4198662"
 			dependencies: [
-				"D7830A1BA62B8FDD"
+				"1B2C7E26DBF974FB"
 			]
 			rewards: [
 				{
@@ -382,8 +382,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "AB336D8C020E0A48"
-					table_id: -7358374560397640051L
+					id: "6A85F3295C68CCB6"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -406,7 +406,7 @@
 		{
 			id: "19B1357570494661"
 			dependencies: [
-				"80F5D1E7A7CA7902"
+				"06120FF2B4198662"
 			]
 			rewards: [
 				{
@@ -416,8 +416,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B488E4F421C1F057"
-					table_id: -7358374560397640051L
+					id: "4C4F8CB8CB0A8E88"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -438,9 +438,9 @@
 			y: 7.55d
 		}
 		{
-			id: "D2A6DFCE422161F5"
+			id: "62F3E09D19D26124"
 			dependencies: [
-				"D7830A1BA62B8FDD"
+				"1B2C7E26DBF974FB"
 			]
 			rewards: [
 				{
@@ -451,7 +451,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7467415EE0571F28"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -460,7 +460,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "EFB41BA2E93DA0FA"
+					id: "00AA403B18241E11"
 					item: {
 						count: 1
 						id: "thaumaturge:shimmerleaf"
@@ -472,9 +472,9 @@
 			y: 3.90d
 		}
 		{
-			id: "E1D7FFB482A636F2"
+			id: "5E4972869EDC3A98"
 			dependencies: [
-				"D2A6DFCE422161F5"
+				"62F3E09D19D26124"
 			]
 			rewards: [
 				{
@@ -484,8 +484,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C64C6B492C2B9A8D"
-					table_id: -7358374560397640051L
+					id: "30B37CD2E7008C8E"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -494,7 +494,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "F21DE5F1CE8DD6E0"
+					id: "14D5FB7AD8C0CFC2"
 					item: {
 						count: 1
 						id: "thaumaturge:cinderpearl"
@@ -508,7 +508,7 @@
 		{
 			id: "70621B1D41CE9F2E"
 			dependencies: [
-				"D2A6DFCE422161F5"
+				"62F3E09D19D26124"
 			]
 			rewards: [
 				{
@@ -519,7 +519,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "045A920EAE968582"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -528,7 +528,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "D431F68864263DFD"
+					id: "43895E85B68F2724"
 					item: {
 						count: 1
 						id: "thaumaturge:vishroom"
@@ -540,9 +540,9 @@
 			y: 4.98d
 		}
 		{
-			id: "D976D827671C73B1"
+			id: "2CAFD9A45E976A38"
 			dependencies: [
-				"D7830A1BA62B8FDD"
+				"1B2C7E26DBF974FB"
 			]
 			rewards: [
 				{
@@ -553,7 +553,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3547CE1E84BA8F16"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -562,7 +562,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "EC2E660DED60440B"
+					id: "5102934EF1FA3719"
 					item: {
 						count: 1
 						id: "thaumaturge:quicksilver"
@@ -583,7 +583,7 @@
 			y: 6.84d
 		}
 		{
-			id: "DF7356535B6A9B9C"
+			id: "01D69332C41FEA88"
 			dependencies: [
 				"758E790906F7E786"
 			]
@@ -596,7 +596,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7E8C747FAB14846C"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -605,7 +605,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "882C8BA5150A3CA2"
+					id: "35CA8F48B468234E"
 					item: {
 						count: 1
 						id: "thaumaturge:crucible"
@@ -619,18 +619,18 @@
 		{
 			id: "4EA7E1C874C8B6F4"
 			dependencies: [
-				"DF7356535B6A9B9C"
+				"01D69332C41FEA88"
 			]
 			rewards: [
 				{
-					id: "85515C4D6BAE94C7"
+					id: "640CE81754465B86"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C80AAC91D6095C8F"
-					table_id: -7358374560397640051L
+					id: "2CAF3B85253FD300"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -651,9 +651,9 @@
 			y: 11.88d
 		}
 		{
-			id: "8554EBDB1AD62D71"
+			id: "666BAA22997BB0D5"
 			dependencies: [
-				"DF7356535B6A9B9C"
+				"01D69332C41FEA88"
 			]
 			rewards: [
 				{
@@ -664,7 +664,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "10A3F4966B73AC40"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -685,9 +685,9 @@
 			y: 16.29d
 		}
 		{
-			id: "FEE974239927D3BF"
+			id: "1E3520367B36E2A9"
 			dependencies: [
-				"DF7356535B6A9B9C"
+				"01D69332C41FEA88"
 			]
 			rewards: [
 				{
@@ -698,7 +698,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "28EC25450AB29791"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -719,9 +719,9 @@
 			y: 13.35d
 		}
 		{
-			id: "C33E369F8FD2AC37"
+			id: "2DBD5D2203325FC6"
 			dependencies: [
-				"DF7356535B6A9B9C"
+				"01D69332C41FEA88"
 			]
 			rewards: [
 				{
@@ -732,7 +732,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0BA98B48ADB7DA7F"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -755,19 +755,19 @@
 		{
 			id: "0E4B8ECE8C8DEDFF"
 			dependencies: [
-				"C33E369F8FD2AC37"
-				"D2A6DFCE422161F5"
+				"2DBD5D2203325FC6"
+				"62F3E09D19D26124"
 			]
 			rewards: [
 				{
-					id: "B695428F159E07B0"
+					id: "7B02FCAB828C64E8"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "1E50B980025E4454"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -790,7 +790,7 @@
 		{
 			id: "18A81973E33601DE"
 			dependencies: [
-				"C33E369F8FD2AC37"
+				"2DBD5D2203325FC6"
 			]
 			rewards: [
 				{
@@ -801,7 +801,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "6C8586693BB97EA6"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -824,7 +824,7 @@
 		{
 			id: "36D579B308A15CFF"
 			dependencies: [
-				"C33E369F8FD2AC37"
+				"2DBD5D2203325FC6"
 			]
 			rewards: [
 				{
@@ -835,7 +835,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "31C18533268195E2"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -865,22 +865,22 @@
 			y: 14.90d
 		}
 		{
-			id: "B835D608816F6345"
+			id: "445C1C657DBD631E"
 			dependencies: [
 				"36D579B308A15CFF"
-				"FBD2513A0C79E8C5"
-				"AD059EE81BCC79DE"
+				"6C76471C76254079"
+				"6A01757567EB6C5B"
 			]
 			rewards: [
 				{
-					id: "B194F1A8632B3C25"
+					id: "138F931C2F3A138C"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B3F84A2B8FD38FA0"
-					table_id: -4005558702517983853L
+					id: "34180E8949501904"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -889,7 +889,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "D1810D156D1000E6"
+					id: "1335B2545899B41C"
 					item: {
 						count: 1
 						id: "thaumaturge:spa"
@@ -903,8 +903,8 @@
 		{
 			id: "5C9B152816A119EC"
 			dependencies: [
-				"C33E369F8FD2AC37"
-				"AD059EE81BCC79DE"
+				"2DBD5D2203325FC6"
+				"6A01757567EB6C5B"
 			]
 			rewards: [
 				{
@@ -915,7 +915,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "76F450A4F00783A2"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -938,7 +938,7 @@
 		{
 			id: "501E275863754FED"
 			dependencies: [
-				"DF7356535B6A9B9C"
+				"01D69332C41FEA88"
 			]
 			rewards: [
 				{
@@ -948,8 +948,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D85B0792FCEB13D7"
-					table_id: -7358374560397640051L
+					id: "0D8C25F192101E63"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -970,7 +970,7 @@
 			y: 14.82d
 		}
 		{
-			id: "CA9C8B86E6D8C6AD"
+			id: "4C5BB4A737DCFE4E"
 			dependencies: [
 				"501E275863754FED"
 			]
@@ -983,7 +983,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "379D6A6DF14664B7"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -992,7 +992,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "D10EF0B4E2585F47"
+					id: "1253790DEEDDE2BC"
 					item: {
 						count: 1
 						id: "thaumaturge:ingot_thaumium"
@@ -1006,18 +1006,18 @@
 		{
 			id: "1FC5B7CB508130DA"
 			dependencies: [
-				"CA9C8B86E6D8C6AD"
+				"4C5BB4A737DCFE4E"
 			]
 			rewards: [
 				{
-					id: "FC526E304D6F5281"
+					id: "727F3C9735E49F65"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "FC44842F69FC2616"
-					table_id: -4005558702517983853L
+					id: "7E86F18E9FB55946"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1026,7 +1026,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "E1950338720ED70B"
+					id: "2B530966013EB096"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumium_pickaxe"
@@ -1044,14 +1044,14 @@
 			]
 			rewards: [
 				{
-					id: "9B7255E254035EAE"
+					id: "353A7E57A9FD84BF"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B2C8CFB3026B01E0"
-					table_id: -4005558702517983853L
+					id: "7C37B8435F812C66"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1060,7 +1060,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8F525B1CBB7BDD15"
+					id: "1E06C4FDCD767538"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumium_sword"
@@ -1078,14 +1078,14 @@
 			]
 			rewards: [
 				{
-					id: "8113C901642631F5"
+					id: "16619E2DDBBC9D0D"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D6F70A4802E9EE80"
-					table_id: -4005558702517983853L
+					id: "2264CE8BD8A43573"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1106,9 +1106,9 @@
 			y: 33.32d
 		}
 		{
-			id: "8929B268CD0A81F3"
+			id: "34E08EB9E0035FE7"
 			dependencies: [
-				"CA9C8B86E6D8C6AD"
+				"4C5BB4A737DCFE4E"
 			]
 			rewards: [
 				{
@@ -1119,7 +1119,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "55DD874B9E6B3716"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1140,9 +1140,9 @@
 			y: 29.42d
 		}
 		{
-			id: "948722C131F55CF1"
+			id: "434F6195C8A95ECC"
 			dependencies: [
-				"FEE974239927D3BF"
+				"1E3520367B36E2A9"
 				"501E275863754FED"
 			]
 			rewards: [
@@ -1153,8 +1153,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E76CF406D7244AD0"
-					table_id: -7358374560397640051L
+					id: "095D69D43DAB2A52"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -1163,7 +1163,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "D6F15F03896AD359"
+					id: "6098F5288E28713F"
 					item: {
 						count: 1
 						id: "thaumaturge:smelter_basic"
@@ -1172,7 +1172,7 @@
 				}
 				{
 					count: 1
-					id: "99EA636970D824D5"
+					id: "172B0D25D55B4C92"
 					item: {
 						count: 1
 						id: "thaumaturge:alembic"
@@ -1184,9 +1184,9 @@
 			y: 18.46d
 		}
 		{
-			id: "FBD2513A0C79E8C5"
+			id: "6C76471C76254079"
 			dependencies: [
-				"948722C131F55CF1"
+				"434F6195C8A95ECC"
 			]
 			rewards: [
 				{
@@ -1196,8 +1196,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C31F93C8E7ABB279"
-					table_id: -4005558702517983853L
+					id: "07E09D7D69851F06"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1227,9 +1227,9 @@
 			y: 26.48d
 		}
 		{
-			id: "D065E09C3C9B8840"
+			id: "57FCDED99512DDF9"
 			dependencies: [
-				"FBD2513A0C79E8C5"
+				"6C76471C76254079"
 			]
 			rewards: [
 				{
@@ -1239,8 +1239,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B63BF58D19AF86FF"
-					table_id: -4005558702517983853L
+					id: "4D87E9DAB3D29A73"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1249,7 +1249,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "953D5C1FD6504496"
+					id: "7C226984F7E05A82"
 					item: {
 						count: 1
 						id: "thaumaturge:jar_void"
@@ -1263,8 +1263,8 @@
 		{
 			id: "013238B8D54A81AF"
 			dependencies: [
-				"FBD2513A0C79E8C5"
-				"AD059EE81BCC79DE"
+				"6C76471C76254079"
+				"6A01757567EB6C5B"
 			]
 			rewards: [
 				{
@@ -1275,7 +1275,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "343F2A7F3A635F35"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1284,7 +1284,7 @@
 			tasks: [
 				{
 					count: 16L
-					id: "D7AFDCDEE47C990B"
+					id: "134F9E9AB0793CF7"
 					item: {
 						count: 1
 						id: "thaumaturge:tube"
@@ -1296,7 +1296,7 @@
 			y: 29.28d
 		}
 		{
-			id: "9D7275214B415850"
+			id: "3F9328880FEBE277"
 			dependencies: [
 				"013238B8D54A81AF"
 			]
@@ -1308,8 +1308,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9450F9BEC4FF8D8C"
-					table_id: -4005558702517983853L
+					id: "38A118660428EABA"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1336,14 +1336,14 @@
 			]
 			rewards: [
 				{
-					id: "C8711C2B344762D2"
+					id: "270A2124A6C1FC98"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D8F64D318CF4C0A3"
-					table_id: -4005558702517983853L
+					id: "6EDEF6DCB8287AF5"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1370,14 +1370,14 @@
 			]
 			rewards: [
 				{
-					id: "F020F51448276DFE"
+					id: "5C913BFEF4756879"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "1FE80CB33A45B518"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1401,8 +1401,8 @@
 			id: "27331706220D63C0"
 			dependencies: [
 				"013238B8D54A81AF"
-				"CE6E511A51531C98"
-				"C2BFF080B11A4486"
+				"3DE708B44144F61E"
+				"0386463F00686BDA"
 			]
 			rewards: [
 				{
@@ -1413,7 +1413,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "401A5D4CDA3478E7"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1422,7 +1422,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C739546D6C749857"
+					id: "48048AE4873AFE8C"
 					item: {
 						count: 1
 						id: "thaumaturge:flux_scrubber"
@@ -1434,20 +1434,20 @@
 			y: 25.09d
 		}
 		{
-			id: "CE6E511A51531C98"
+			id: "3DE708B44144F61E"
 			dependencies: [
-				"948722C131F55CF1"
+				"434F6195C8A95ECC"
 			]
 			rewards: [
 				{
-					id: "E61AE8996EA2C6CD"
+					id: "368298EBC3ADAD67"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5AC1869FF619EE5B"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1456,7 +1456,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "F4295E45BAC494F6"
+					id: "2762F85795CC4569"
 					item: {
 						count: 1
 						id: "thaumaturge:bellows"
@@ -1471,7 +1471,7 @@
 			id: "6E0C5F2C22623751"
 			dependencies: [
 				"013238B8D54A81AF"
-				"CE6E511A51531C98"
+				"3DE708B44144F61E"
 			]
 			rewards: [
 				{
@@ -1481,8 +1481,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EE6634D03A05D460"
-					table_id: -4005558702517983853L
+					id: "482AB10ACDA94FF0"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1512,7 +1512,7 @@
 			y: 31.22d
 		}
 		{
-			id: "973FD2FFC9EBC13E"
+			id: "42FDC88F079A570B"
 			dependencies: [
 				"013238B8D54A81AF"
 			]
@@ -1524,8 +1524,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CBB18FA25CCDD2F3"
-					table_id: -4005558702517983853L
+					id: "27DC081D5C5EB5E6"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1534,7 +1534,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "CD608F177270DBCE"
+					id: "60AE4475F3AAA5E7"
 					item: {
 						count: 1
 						id: "thaumaturge:centrifuge"
@@ -1546,7 +1546,7 @@
 			y: 33.91d
 		}
 		{
-			id: "964A3FA88D221997"
+			id: "0DE74F6F0AC922B2"
 			dependencies: [
 				"013238B8D54A81AF"
 			]
@@ -1558,8 +1558,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F09E703C414504EE"
-					table_id: -4005558702517983853L
+					id: "713848B0C14A91B5"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1568,7 +1568,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "DCC4A3622D92C8A3"
+					id: "7272147209879026"
 					item: {
 						count: 1
 						id: "thaumaturge:smelter_thaumium"
@@ -1582,8 +1582,8 @@
 		{
 			id: "7E17E4FA3C189272"
 			dependencies: [
-				"973FD2FFC9EBC13E"
-				"964A3FA88D221997"
+				"42FDC88F079A570B"
+				"0DE74F6F0AC922B2"
 				"2FB2C3A5C575B69E"
 			]
 			rewards: [
@@ -1594,8 +1594,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B21B2102A0D8A6C6"
-					table_id: -4005558702517983853L
+					id: "580ABA0B609016B7"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1604,7 +1604,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "9E11297A2FF6430A"
+					id: "35E6AD2068810951"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumatorium"
@@ -1625,20 +1625,20 @@
 			y: 32.03d
 		}
 		{
-			id: "8F992E6B64FFDAEA"
+			id: "407E3F99E318366C"
 			dependencies: [
 				"7E17E4FA3C189272"
 			]
 			rewards: [
 				{
-					id: "BD35C4572DDE664B"
+					id: "0F929233BE434789"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "7DC6D884A2A76D43"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1670,20 +1670,20 @@
 		{
 			id: "77F9E32C9C5971CE"
 			dependencies: [
-				"948722C131F55CF1"
+				"434F6195C8A95ECC"
 				"061BBAC782A58AAF"
 				"013238B8D54A81AF"
 			]
 			rewards: [
 				{
-					id: "89E8D74128AE839A"
+					id: "4CA83AB55C1231C9"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "7ADC8DA1A4A66AF7"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1692,7 +1692,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "B8F285D82199F640"
+					id: "4511D922BCEDBAA5"
 					item: {
 						count: 1
 						id: "thaumaturge:condenser"
@@ -1701,7 +1701,7 @@
 				}
 				{
 					count: 1
-					id: "A021D61AAC93C94B"
+					id: "2B2D090A9AE9D57C"
 					item: {
 						count: 1
 						id: "thaumaturge:condenser_lattice"
@@ -1713,21 +1713,21 @@
 			y: 25.34d
 		}
 		{
-			id: "C5E415AC440FB74B"
+			id: "4F6AC4E2B7309815"
 			dependencies: [
 				"77F9E32C9C5971CE"
 				"17D071A93890B64F"
 			]
 			rewards: [
 				{
-					id: "E4DC57D8E932A7D1"
+					id: "2E24E747C816DD63"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A8D636AAF2AA4777"
-					table_id: -4005558702517983853L
+					id: "59F6050EE51C5805"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1736,7 +1736,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "BFAF14E3140BA905"
+					id: "5C96F2695C366DF0"
 					item: {
 						count: 1
 						id: "thaumaturge:causality_collapser"
@@ -1750,19 +1750,19 @@
 		{
 			id: "044F81DA4F7B8F71"
 			dependencies: [
-				"DF7356535B6A9B9C"
-				"AD059EE81BCC79DE"
+				"01D69332C41FEA88"
+				"6A01757567EB6C5B"
 			]
 			rewards: [
 				{
-					id: "980D3B024CCCB1AF"
+					id: "36A8F2028E63F929"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "ABD270B179A5E3E0"
-					table_id: -7358374560397640051L
+					id: "6657D20292AB2ECD"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -1771,7 +1771,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "EAEA13F9DF7FE8A8"
+					id: "43D30CC1F325F147"
 					item: {
 						count: 1
 						id: "thaumaturge:vis_resonator"
@@ -1789,14 +1789,14 @@
 			]
 			rewards: [
 				{
-					id: "94DF31DC779BA38C"
+					id: "475FABD865B6682E"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "79B341906D568755"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -1805,7 +1805,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "983D14FD588BB30A"
+					id: "425815666AA20D8E"
 					item: {
 						count: 1
 						id: "thaumaturge:wand"
@@ -1823,14 +1823,14 @@
 			]
 			rewards: [
 				{
-					id: "C9C61C1F9D0B9E70"
+					id: "73ADF34D2229DB09"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2E292991C197DDE4"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1839,7 +1839,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C4A2646FCAA437A7"
+					id: "59B040190E73AC87"
 					item: {
 						count: 1
 						id: "thaumaturge:focus_1"
@@ -1848,7 +1848,7 @@
 				}
 				{
 					count: 1
-					id: "FB0AF29BB51CD863"
+					id: "30914C602B4F2475"
 					item: {
 						count: 1
 						id: "thaumaturge:focal_manipulator"
@@ -1867,14 +1867,14 @@
 			]
 			rewards: [
 				{
-					id: "C060B6F838FD1A69"
+					id: "4E8FE7EE762A5FDB"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A2C53FB095C850F9"
-					table_id: -4005558702517983853L
+					id: "620F6C06F4F173CD"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1883,7 +1883,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C0067A8E0C91324A"
+					id: "2FA9DE1508A30415"
 					item: {
 						count: 1
 						id: "thaumaturge:focus_pouch"
@@ -1901,14 +1901,14 @@
 			]
 			rewards: [
 				{
-					id: "A628D76B604C5084"
+					id: "67E46B8E75AA38C1"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "0D169A15D962B5FB"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1929,20 +1929,20 @@
 			y: 22.27d
 		}
 		{
-			id: "E0F56C1727F20045"
+			id: "39A4C68091C148C5"
 			dependencies: [
 				"68637C19F74E9057"
 			]
 			rewards: [
 				{
-					id: "DB39163D761B065A"
+					id: "5A28C066D5022D44"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EA7BE571A65CFC84"
-					table_id: -4005558702517983853L
+					id: "05CA13F06D8F3069"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1951,7 +1951,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "F744C85368C82B2E"
+					id: "7BF08B4423DB6C64"
 					item: {
 						count: 1
 						id: "thaumaturge:recharge_pedestal"
@@ -1963,9 +1963,9 @@
 			y: 16.39d
 		}
 		{
-			id: "F86FA312645D1974"
+			id: "26C838F71894FFF8"
 			dependencies: [
-				"E0F56C1727F20045"
+				"39A4C68091C148C5"
 			]
 			rewards: [
 				{
@@ -1975,8 +1975,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A0A4B07F1C335E3E"
-					table_id: -4005558702517983853L
+					id: "167CB11376EB0516"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -1985,7 +1985,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C176F68B0EB62798"
+					id: "145D91B9A7A8EDF7"
 					item: {
 						count: 1
 						id: "thaumaturge:arcane_workbench_charger"
@@ -1999,7 +1999,7 @@
 		{
 			id: "744717740F13B403"
 			dependencies: [
-				"E0F56C1727F20045"
+				"39A4C68091C148C5"
 			]
 			rewards: [
 				{
@@ -2010,7 +2010,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "33ACE174FF214EE8"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2019,7 +2019,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "B7D603EC3B3CFC9C"
+					id: "007D896F4A8FEFED"
 					item: {
 						count: 1
 						id: "thaumaturge:vis_battery"
@@ -2037,14 +2037,14 @@
 			]
 			rewards: [
 				{
-					id: "F8BA66255223ECA9"
+					id: "3A935228680E2FEC"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4DBBB2AB4142D693"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2053,7 +2053,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "CCDA45A38614FAA1"
+					id: "24BC549F8C663FCF"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_cap_gold"
@@ -2065,20 +2065,20 @@
 			y: 19.33d
 		}
 		{
-			id: "D66E794925858434"
+			id: "6309D266EA3C61BD"
 			dependencies: [
 				"75703B5229F6E742"
 			]
 			rewards: [
 				{
-					id: "C870262735A89489"
+					id: "145F4B23374B4659"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "0D7B6072067EDEA5"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2087,7 +2087,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "850887AB1D1C1177"
+					id: "74CBAAB92EAFFD1E"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_cap_copper"
@@ -2099,7 +2099,7 @@
 			y: 21.39d
 		}
 		{
-			id: "FCC07126AF67F71A"
+			id: "53259750C884250D"
 			dependencies: [
 				"75703B5229F6E742"
 				"17D071A93890B64F"
@@ -2112,8 +2112,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9C025701CEFF4E9A"
-					table_id: -4005558702517983853L
+					id: "723B26AB9AF01003"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2122,7 +2122,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "CB7BAD7F145F74BA"
+					id: "38760F75CCD5F382"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_cap_silver"
@@ -2141,14 +2141,14 @@
 			]
 			rewards: [
 				{
-					id: "B38E8969ECDF26A0"
+					id: "70205E523AC7A285"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C4D73785B9DB41A9"
-					table_id: -4005558702517983853L
+					id: "12571A510A3C8AAD"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2169,10 +2169,10 @@
 			y: 6.69d
 		}
 		{
-			id: "C087902EDA5E8C0F"
+			id: "6A7B60E17F1D6BB7"
 			dependencies: [
 				"20E61B5B125E5983"
-				"882153A337B3184A"
+				"08936C4771037DA5"
 			]
 			rewards: [
 				{
@@ -2182,8 +2182,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "AB5A6BD52EC53C6D"
-					table_id: -4005558702517983853L
+					id: "087C3B5096637BC1"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2204,20 +2204,20 @@
 			y: 13.21d
 		}
 		{
-			id: "CAAA7DF023FD3B06"
+			id: "2F39C43654D40800"
 			dependencies: [
 				"68637C19F74E9057"
 			]
 			rewards: [
 				{
-					id: "B4C98D81F18804AF"
+					id: "2F807D7EE7C9C6D6"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9E97FE5DD8CCA925"
-					table_id: -4005558702517983853L
+					id: "14E0AD364BA439DE"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2238,20 +2238,20 @@
 			y: 20.80d
 		}
 		{
-			id: "866DD97169A2524A"
+			id: "294216692F9AAFF9"
 			dependencies: [
-				"CAAA7DF023FD3B06"
+				"2F39C43654D40800"
 			]
 			rewards: [
 				{
-					id: "A0D60C204B90ED76"
+					id: "31A13EA28DB2FEEB"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "68BDF4696302294F"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2277,19 +2277,19 @@
 		{
 			id: "062FC5E4C9276C79"
 			dependencies: [
-				"CAAA7DF023FD3B06"
+				"2F39C43654D40800"
 				"17D071A93890B64F"
 			]
 			rewards: [
 				{
-					id: "B9527081EB3193AA"
+					id: "182BF2ED368D5807"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "324C1AA38FAA267D"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2298,7 +2298,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "D0A01A3C1DC89D2C"
+					id: "3AFE46ACD98D676C"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_rod_silverwood"
@@ -2310,9 +2310,9 @@
 			y: 15.51d
 		}
 		{
-			id: "ACD545F507E59BC4"
+			id: "608DF513ECD2FD45"
 			dependencies: [
-				"CAAA7DF023FD3B06"
+				"2F39C43654D40800"
 				"17D071A93890B64F"
 			]
 			rewards: [
@@ -2323,8 +2323,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A22F2716EEACC6E9"
-					table_id: -4005558702517983853L
+					id: "4DC8FE5503715487"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2333,7 +2333,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "A0EBD549844E2CD9"
+					id: "58AEF5D99A148941"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_rod_obsidian"
@@ -2345,20 +2345,20 @@
 			y: 16.98d
 		}
 		{
-			id: "FC2A785C69883AEB"
+			id: "252EB53C13FB4932"
 			dependencies: [
-				"ACD545F507E59BC4"
+				"608DF513ECD2FD45"
 			]
 			rewards: [
 				{
-					id: "953FD320D10BF627"
+					id: "30AD17AEEA0E24FD"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "6FE5A2AA27D92B9D"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2367,7 +2367,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "B04DE66F94969811"
+					id: "668A67D9A34CCFCB"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_rod_blaze"
@@ -2379,9 +2379,9 @@
 			y: 15.43d
 		}
 		{
-			id: "CFE76600F6D40EAB"
+			id: "74D4601BA57AEDA3"
 			dependencies: [
-				"ACD545F507E59BC4"
+				"608DF513ECD2FD45"
 			]
 			rewards: [
 				{
@@ -2392,7 +2392,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0FD72BB42769FFCC"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2401,7 +2401,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8314D5C4F9648AF8"
+					id: "505DBD3AB7422D75"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_rod_ice"
@@ -2413,9 +2413,9 @@
 			y: 14.21d
 		}
 		{
-			id: "CD16047549C36E3D"
+			id: "50FAE611091DFC38"
 			dependencies: [
-				"CAAA7DF023FD3B06"
+				"2F39C43654D40800"
 				"17D071A93890B64F"
 			]
 			rewards: [
@@ -2426,8 +2426,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F9AEFF87A5FCB17D"
-					table_id: -4005558702517983853L
+					id: "4460C52987A0CFD8"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2436,7 +2436,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "97E9436FB59EB258"
+					id: "4D1E52286BC623B5"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_rod_quartz"
@@ -2450,18 +2450,18 @@
 		{
 			id: "362B978862ACF541"
 			dependencies: [
-				"CD16047549C36E3D"
+				"50FAE611091DFC38"
 			]
 			rewards: [
 				{
-					id: "AE66DF217507B8D6"
+					id: "605FE073AAEC629A"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "0AB738E185D1AD37"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2470,7 +2470,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "BAE66FDAA183DE58"
+					id: "6B1DDBE6373F054A"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_rod_reed"
@@ -2482,20 +2482,20 @@
 			y: 12.49d
 		}
 		{
-			id: "DE8BFF458EB44C06"
+			id: "51ACAC18907BB050"
 			dependencies: [
-				"CD16047549C36E3D"
+				"50FAE611091DFC38"
 			]
 			rewards: [
 				{
-					id: "B879F2C1E5F86D93"
+					id: "2D0D74A854A57DA9"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "243645CB62C8FC63"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2504,7 +2504,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8D427DAD929F17C1"
+					id: "1E2BE091C6BE99C2"
 					item: {
 						count: 1
 						id: "thaumaturge:wand_rod_bone"
@@ -2529,7 +2529,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "42FE5D7047C98469"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2538,7 +2538,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "F2334EBACCE73009"
+					id: "637F6AAE724FD4EB"
 					item: {
 						count: 1
 						id: "thaumaturge:primal_charm"
@@ -2564,7 +2564,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1D2CF49D515D3CAC"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2573,7 +2573,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "98247D314DA79CEC"
+					id: "62AE8319F449C9B9"
 					item: {
 						count: 1
 						id: "thaumaturge:staff_rod_greatwood"
@@ -2591,14 +2591,14 @@
 			]
 			rewards: [
 				{
-					id: "FABB68AB04964DD1"
+					id: "378758579B0F8389"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9A5C411D78481D45"
-					table_id: -4005558702517983853L
+					id: "5D5B991BB4C6CC7A"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2607,7 +2607,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "F908E70596C59B27"
+					id: "1E305473BE0B2276"
 					item: {
 						count: 1
 						id: "thaumaturge:staff_rod_silverwood"
@@ -2619,7 +2619,7 @@
 			y: 17.62d
 		}
 		{
-			id: "F88D26E6895960E0"
+			id: "343352FC1FF923CA"
 			dependencies: [
 				"0D8045DA37309EC7"
 			]
@@ -2631,8 +2631,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "996756F6C5B95C66"
-					table_id: -4005558702517983853L
+					id: "52F7FA251E1C5B27"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2655,7 +2655,7 @@
 		{
 			id: "2ED27157A4F28252"
 			dependencies: [
-				"F88D26E6895960E0"
+				"343352FC1FF923CA"
 			]
 			rewards: [
 				{
@@ -2666,7 +2666,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "200DDA37A4E7358E"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2675,7 +2675,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "9CABA06B52BBF817"
+					id: "0412C31CB2C4D0D2"
 					item: {
 						count: 1
 						id: "thaumaturge:staff_rod_primal"
@@ -2700,8 +2700,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B4D0E76B0E5EAFB8"
-					table_id: -4005558702517983853L
+					id: "5C464FBCF1596965"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2722,21 +2722,21 @@
 			y: 5.22d
 		}
 		{
-			id: "EBB00C918F54A504"
+			id: "22679D17CB8E9821"
 			dependencies: [
 				"3961220854F65DD9"
-				"F88D26E6895960E0"
+				"343352FC1FF923CA"
 			]
 			rewards: [
 				{
-					id: "9DBFBF4F9C76F3A0"
+					id: "2A8A78A4AD34DE90"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "36C691FD172AB189"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2745,7 +2745,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "BF04B26DD0F4FB8A"
+					id: "265FA6EA3C6AFFE3"
 					item: {
 						count: 1
 						id: "thaumaturge:focus_3"
@@ -2769,8 +2769,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B2D368D2CFB92900"
-					table_id: -4005558702517983853L
+					id: "48D4A3872FB2C94C"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2803,8 +2803,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E4BBD55A63ACCEF6"
-					table_id: -4005558702517983853L
+					id: "39C6F5A75D9E60AE"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2813,7 +2813,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "FAD3C396026BBDF4"
+					id: "7732D75C600DFE5F"
 					item: {
 						count: 1
 						id: "thaumaturge:jar_node"
@@ -2842,7 +2842,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "697B03A297EE011D"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2851,7 +2851,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "9DDCB6B636A9BB06"
+					id: "7DBD0B90E08AE2DE"
 					item: {
 						count: 1
 						id: "thaumaturge:node_stabilizer_advanced"
@@ -2876,7 +2876,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "6102AA5EE860C0B9"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2897,20 +2897,20 @@
 			y: 16.78d
 		}
 		{
-			id: "C2BFF080B11A4486"
+			id: "0386463F00686BDA"
 			dependencies: [
 				"10869492E6F0BFFA"
 			]
 			rewards: [
 				{
-					id: "FF2F9F813E3CFD93"
+					id: "48E1973C69328DB2"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A1AE04C3132E8EC6"
-					table_id: -4005558702517983853L
+					id: "35D8F1386C1FA6ED"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -2931,21 +2931,21 @@
 			y: 14.68d
 		}
 		{
-			id: "D08D6B7CB08824F8"
+			id: "7211F1886C3B2AFF"
 			dependencies: [
 				"501E275863754FED"
-				"D7830A1BA62B8FDD"
+				"1B2C7E26DBF974FB"
 			]
 			rewards: [
 				{
-					id: "8B4DF3FFB9E4E8D7"
+					id: "245678CBF2F5B449"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "110BEB0F66F27F28"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -2954,7 +2954,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "BC2B3870D1C61193"
+					id: "78908AFBA0F71A79"
 					item: {
 						count: 1
 						id: "thaumaturge:goggles_revealing"
@@ -2966,9 +2966,9 @@
 			y: 16.68d
 		}
 		{
-			id: "845D67BC1439B0A7"
+			id: "20A6B3922320747B"
 			dependencies: [
-				"D08D6B7CB08824F8"
+				"7211F1886C3B2AFF"
 			]
 			rewards: [
 				{
@@ -2979,7 +2979,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5EB3295C9AC06010"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -3000,20 +3000,20 @@
 			y: 23.54d
 		}
 		{
-			id: "DC71F69D97D0FFBA"
+			id: "55ED7FA9334C7782"
 			dependencies: [
-				"D08D6B7CB08824F8"
+				"7211F1886C3B2AFF"
 			]
 			rewards: [
 				{
-					id: "98C5683777017D18"
+					id: "01FDA11556D8EEBC"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F8816DC728F381C7"
-					table_id: -7358374560397640051L
+					id: "7933D9B07F44A141"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -3034,9 +3034,9 @@
 			y: 22.07d
 		}
 		{
-			id: "ACDE6110BA8307B5"
+			id: "10283D25DC6EBEB1"
 			dependencies: [
-				"CA9C8B86E6D8C6AD"
+				"4C5BB4A737DCFE4E"
 				"281F12917A82DFBB"
 			]
 			rewards: [
@@ -3047,8 +3047,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "BE7FFC24578A90FC"
-					table_id: -4005558702517983853L
+					id: "1946F7E817907BF3"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3071,18 +3071,18 @@
 		{
 			id: "297F34B8CE742080"
 			dependencies: [
-				"ACDE6110BA8307B5"
+				"10283D25DC6EBEB1"
 			]
 			rewards: [
 				{
-					id: "86D76C4B903A1FD0"
+					id: "3B6E1ED1CE8832D6"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "FF50EA4D278C7CD5"
-					table_id: -4005558702517983853L
+					id: "0CF97F732C1C453E"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3103,9 +3103,9 @@
 			y: 19.59d
 		}
 		{
-			id: "BFCA72A6182C84AA"
+			id: "16B3FC471B0470EF"
 			dependencies: [
-				"ACDE6110BA8307B5"
+				"10283D25DC6EBEB1"
 			]
 			rewards: [
 				{
@@ -3116,7 +3116,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "386D063B11E57AD4"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3137,9 +3137,9 @@
 			y: 23.25d
 		}
 		{
-			id: "B811129FAC220C0D"
+			id: "1F77D4A234966E7F"
 			dependencies: [
-				"ACDE6110BA8307B5"
+				"10283D25DC6EBEB1"
 			]
 			rewards: [
 				{
@@ -3150,7 +3150,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "016D0147ECA85716"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3159,7 +3159,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "B6BAF38EF0BD5502"
+					id: "0BE0B96CD64ECCFF"
 					item: {
 						count: 1
 						id: "thaumaturge:arcane_key_iron"
@@ -3171,20 +3171,20 @@
 			y: 22.03d
 		}
 		{
-			id: "8169F1F662222C17"
+			id: "6A46690F65595AAB"
 			dependencies: [
-				"ACDE6110BA8307B5"
+				"10283D25DC6EBEB1"
 			]
 			rewards: [
 				{
-					id: "CDF096883C380949"
+					id: "1005F46E1AE73FB4"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "856EC7944814E9BB"
-					table_id: -4005558702517983853L
+					id: "2658963AAFFA67BB"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3207,7 +3207,7 @@
 		{
 			id: "77544C63747E28A7"
 			dependencies: [
-				"CA9C8B86E6D8C6AD"
+				"4C5BB4A737DCFE4E"
 			]
 			rewards: [
 				{
@@ -3218,7 +3218,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "04308698318625AE"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3239,20 +3239,20 @@
 			y: 30.89d
 		}
 		{
-			id: "AD059EE81BCC79DE"
+			id: "6A01757567EB6C5B"
 			dependencies: [
-				"D08D6B7CB08824F8"
+				"7211F1886C3B2AFF"
 			]
 			rewards: [
 				{
-					id: "84AFD16F5E9FBC32"
+					id: "7E9473BBFB75434B"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "154C78B19A78BB36"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -3261,7 +3261,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "9B22362F97516A38"
+					id: "14BD2A1532D85B56"
 					item: {
 						count: 1
 						id: "thaumaturge:mechanism_simple"
@@ -3284,18 +3284,18 @@
 		{
 			id: "061BBAC782A58AAF"
 			dependencies: [
-				"AD059EE81BCC79DE"
+				"6A01757567EB6C5B"
 			]
 			rewards: [
 				{
-					id: "B851EC2B4DC062CC"
+					id: "663B89CD22E74D5D"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E56372CF1EDBA762"
-					table_id: -4005558702517983853L
+					id: "77C37CA06AE88998"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3316,9 +3316,9 @@
 			y: 23.40d
 		}
 		{
-			id: "A66DF4E8CCE291D4"
+			id: "52CCBDFEE54E40E9"
 			dependencies: [
-				"D08D6B7CB08824F8"
+				"7211F1886C3B2AFF"
 			]
 			rewards: [
 				{
@@ -3328,8 +3328,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8163C44557E22AD5"
-					table_id: -7358374560397640051L
+					id: "30E5864006A9BFBA"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -3338,7 +3338,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "9E38C4905D29E2CD"
+					id: "326F7F0383FC3741"
 					item: {
 						count: 1
 						id: "thaumaturge:mirrored_glass"
@@ -3352,7 +3352,7 @@
 		{
 			id: "204058444E71B213"
 			dependencies: [
-				"D08D6B7CB08824F8"
+				"7211F1886C3B2AFF"
 			]
 			rewards: [
 				{
@@ -3363,7 +3363,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "01B15EFA4749909C"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -3391,14 +3391,14 @@
 			]
 			rewards: [
 				{
-					id: "B966662BE1CE314E"
+					id: "10E2C4C4071AEEC7"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CC225EF9F4794AC4"
-					table_id: -4005558702517983853L
+					id: "5965F11BD61BAA17"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3407,7 +3407,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "F9B746E7B8E790C4"
+					id: "08A973B0921A0943"
 					item: {
 						count: 1
 						id: "thaumaturge:lamp_growth"
@@ -3419,7 +3419,7 @@
 			y: 17.52d
 		}
 		{
-			id: "C599D9D805437603"
+			id: "2C552CAE7C4098C3"
 			dependencies: [
 				"204058444E71B213"
 				"17D071A93890B64F"
@@ -3432,8 +3432,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F3353187E522A345"
-					table_id: -4005558702517983853L
+					id: "07872F86CF3C397A"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3442,7 +3442,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "941F4A299A20C4A8"
+					id: "4EAC8CA3C33B4C0E"
 					item: {
 						count: 1
 						id: "thaumaturge:lamp_fertility"
@@ -3454,20 +3454,20 @@
 			y: 18.99d
 		}
 		{
-			id: "F923B6F4C7E7EF91"
+			id: "26F6AC89E372E638"
 			dependencies: [
-				"D08D6B7CB08824F8"
+				"7211F1886C3B2AFF"
 			]
 			rewards: [
 				{
-					id: "ED604C217E91963C"
+					id: "288D129B38222DAC"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "736A8ABD4AB5ADAE"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -3476,7 +3476,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "9917D6DE4433EB55"
+					id: "78BAB321FE5E61B1"
 					item: {
 						count: 1
 						id: "thaumaturge:hungry_chest"
@@ -3490,18 +3490,18 @@
 		{
 			id: "586E9C79344A98D4"
 			dependencies: [
-				"F923B6F4C7E7EF91"
+				"26F6AC89E372E638"
 			]
 			rewards: [
 				{
-					id: "A2D5B5D277E1E587"
+					id: "3EC7A42F297B59EC"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4C601F932719751C"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3524,18 +3524,18 @@
 		{
 			id: "061DB7F812F31DE1"
 			dependencies: [
-				"D08D6B7CB08824F8"
+				"7211F1886C3B2AFF"
 			]
 			rewards: [
 				{
-					id: "F4C8D5588439D956"
+					id: "04887526B42F186B"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "66A495D17116263F"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -3544,7 +3544,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "93480A975CB45446"
+					id: "5A30C853F3DD0AFF"
 					item: {
 						count: 1
 						id: "thaumaturge:infernal_furnace"
@@ -3558,7 +3558,7 @@
 		{
 			id: "680B3F58B777B963"
 			dependencies: [
-				"AD059EE81BCC79DE"
+				"6A01757567EB6C5B"
 			]
 			rewards: [
 				{
@@ -3568,8 +3568,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8ACF04E662CBFE68"
-					table_id: -4005558702517983853L
+					id: "22680C47EAAA2B5D"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3596,14 +3596,14 @@
 			]
 			rewards: [
 				{
-					id: "ACD32BBC54DF32FE"
+					id: "6736D8E182BE6814"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "93DC06343D5B55D6"
-					table_id: -4005558702517983853L
+					id: "5ACAB5FBE434237B"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3612,7 +3612,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "FD6042807594D551"
+					id: "0EC34ABC2BA638B1"
 					item: {
 						count: 1
 						id: "thaumaturge:arcane_ear"
@@ -3630,14 +3630,14 @@
 			]
 			rewards: [
 				{
-					id: "F7DD0C9498129568"
+					id: "649DEF652D798404"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "313341B787DAD524"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3646,7 +3646,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C92DD973F5E17454"
+					id: "6280A4000E014439"
 					item: {
 						count: 1
 						id: "thaumaturge:vis_generator"
@@ -3660,18 +3660,18 @@
 		{
 			id: "0B97EDEF4B84F76C"
 			dependencies: [
-				"AD059EE81BCC79DE"
+				"6A01757567EB6C5B"
 			]
 			rewards: [
 				{
-					id: "A621F55FA06E2ACA"
+					id: "2F4330B4BE580D3B"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "77D22AC9A27ACA3F"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3692,7 +3692,7 @@
 			y: 24.87d
 		}
 		{
-			id: "836B8153244D7352"
+			id: "11FFAFC82FA1F799"
 			dependencies: [
 				"0B97EDEF4B84F76C"
 			]
@@ -3705,7 +3705,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "006958B38C6FB7B5"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3714,7 +3714,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "96D839516D6548C9"
+					id: "211B75A8078B6530"
 					item: {
 						count: 1
 						id: "thaumaturge:pattern_crafter"
@@ -3726,21 +3726,21 @@
 			y: 26.81d
 		}
 		{
-			id: "C48EB2056645341B"
+			id: "430E0013347D178E"
 			dependencies: [
-				"A66DF4E8CCE291D4"
+				"52CCBDFEE54E40E9"
 				"17D071A93890B64F"
 			]
 			rewards: [
 				{
-					id: "EB7759E3A430260B"
+					id: "00F5D31E4B3D1DC0"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B5086E61D07A880E"
-					table_id: -4005558702517983853L
+					id: "1E567B8075544095"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3749,7 +3749,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "F2162776EAE8CA3D"
+					id: "257FA4CFF99AEDB7"
 					item: {
 						count: 1
 						id: "thaumaturge:mirror"
@@ -3763,18 +3763,18 @@
 		{
 			id: "4BF09F6040719162"
 			dependencies: [
-				"C48EB2056645341B"
+				"430E0013347D178E"
 			]
 			rewards: [
 				{
-					id: "9E1E4DE98B78B599"
+					id: "6A9858B343FD5A74"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "014A82B294875979"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3783,7 +3783,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "9B890A96FE820C5F"
+					id: "14F7AB846AE4D61A"
 					item: {
 						count: 1
 						id: "thaumaturge:mirror_essentia"
@@ -3795,20 +3795,20 @@
 			y: 13.68d
 		}
 		{
-			id: "F63AA8FE4D3C22D1"
+			id: "2972CBB92C748480"
 			dependencies: [
-				"C48EB2056645341B"
+				"430E0013347D178E"
 			]
 			rewards: [
 				{
-					id: "FBAF6D18B02A1313"
+					id: "6E2936B9D177C746"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "6D5A948014E4477C"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3817,7 +3817,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C6ABF004F25E13EC"
+					id: "5D9073EA53D668A2"
 					item: {
 						count: 1
 						id: "thaumaturge:hand_mirror"
@@ -3829,9 +3829,9 @@
 			y: 16.62d
 		}
 		{
-			id: "A0FA7F44A2C0ED99"
+			id: "4E2B9407B892FB28"
 			dependencies: [
-				"C48EB2056645341B"
+				"430E0013347D178E"
 			]
 			rewards: [
 				{
@@ -3842,7 +3842,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "074F12794CAA3130"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3865,18 +3865,18 @@
 		{
 			id: "395F5F81D7B98C23"
 			dependencies: [
-				"E0F56C1727F20045"
+				"39A4C68091C148C5"
 			]
 			rewards: [
 				{
-					id: "C2A2CB459C9C9862"
+					id: "0DDE9E36C464469C"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "49928D3A1FB7E734"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3897,7 +3897,7 @@
 			y: 11.10d
 		}
 		{
-			id: "9597AC66C4386605"
+			id: "6F97355F755171E1"
 			dependencies: [
 				"2FB2C3A5C575B69E"
 			]
@@ -3909,8 +3909,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9257B2EA59B7E374"
-					table_id: -4005558702517983853L
+					id: "2CCA287DE249B4BA"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3933,19 +3933,19 @@
 		{
 			id: "7A2CF7A3DB790439"
 			dependencies: [
-				"9597AC66C4386605"
-				"85A56BB080850C4F"
+				"6F97355F755171E1"
+				"55415AB8C5B6B1CB"
 			]
 			rewards: [
 				{
-					id: "D0E7CFAD3F2F5943"
+					id: "1A21AC6BD9E71BB2"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5E07E4C1ABBF285A"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3966,21 +3966,21 @@
 			y: 27.89d
 		}
 		{
-			id: "8C5892D25A546875"
+			id: "04454FD1A1224E37"
 			dependencies: [
-				"9597AC66C4386605"
+				"6F97355F755171E1"
 				"281F12917A82DFBB"
 			]
 			rewards: [
 				{
-					id: "BE2F66EDC62F908C"
+					id: "32A04C4999524534"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5AE3D9905D05D8DC"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -3989,7 +3989,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8A699C916C929345"
+					id: "3933CCF0783DD035"
 					item: {
 						count: 1
 						id: "thaumaturge:arcane_bore"
@@ -4004,7 +4004,7 @@
 			id: "2FB2C3A5C575B69E"
 			dependencies: [
 				"061BBAC782A58AAF"
-				"D08D6B7CB08824F8"
+				"7211F1886C3B2AFF"
 				"044F81DA4F7B8F71"
 				"17D071A93890B64F"
 			]
@@ -4016,8 +4016,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C46502314799CE9F"
-					table_id: -7358374560397640051L
+					id: "3492DF5134B3C5DA"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -4035,7 +4035,7 @@
 				}
 				{
 					count: 1
-					id: "C7B195F4A1E70439"
+					id: "633883919974C67E"
 					item: {
 						count: 1
 						id: "thaumaturge:mind_clockwork"
@@ -4047,20 +4047,20 @@
 			y: 23.87d
 		}
 		{
-			id: "890799B0B636640B"
+			id: "01B52120FF085CD3"
 			dependencies: [
 				"2FB2C3A5C575B69E"
 			]
 			rewards: [
 				{
-					id: "8BC66ECF89AF5661"
+					id: "1CDC0B51B14959CF"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "63B83D19764DF972"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4083,18 +4083,18 @@
 		{
 			id: "5770AE4F421D562E"
 			dependencies: [
-				"890799B0B636640B"
+				"01B52120FF085CD3"
 			]
 			rewards: [
 				{
-					id: "B0810CA411A34D01"
+					id: "5FBD86E7C6B99231"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "899D6295263F12C3"
-					table_id: -4005558702517983853L
+					id: "171B50DC8E8DA45A"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4103,7 +4103,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "95572303513A8C23"
+					id: "79EC1BDC0C18AE86"
 					item: {
 						count: 1
 						id: "thaumaturge:golem_bell"
@@ -4130,14 +4130,14 @@
 			]
 			rewards: [
 				{
-					id: "A3D0986ADDFAFE8A"
+					id: "51C27268F2E520F2"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E9D91842E0BE1702"
-					table_id: -4005558702517983853L
+					id: "4D321A0855FB0FE5"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4158,7 +4158,7 @@
 			y: 31.85d
 		}
 		{
-			id: "EAFCB20119F50A98"
+			id: "5583E40E6F7E86D1"
 			dependencies: [
 				"01CA720F5BA0BD45"
 			]
@@ -4170,8 +4170,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CDA1D212FF3182EF"
-					table_id: -4005558702517983853L
+					id: "79E00BB13D29ACBC"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4192,20 +4192,20 @@
 			y: 30.01d
 		}
 		{
-			id: "B97ECE6CD1D861EF"
+			id: "56C83D0EDC087BAC"
 			dependencies: [
-				"EAFCB20119F50A98"
+				"5583E40E6F7E86D1"
 			]
 			rewards: [
 				{
-					id: "F32F238FEE6DB72C"
+					id: "1BCC8EEC2D89D8FC"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D5F1A1FB25B4C400"
-					table_id: -4005558702517983853L
+					id: "35AF4DFCA33DA5E8"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4228,18 +4228,18 @@
 		{
 			id: "214122877D835DA1"
 			dependencies: [
-				"B97ECE6CD1D861EF"
+				"56C83D0EDC087BAC"
 			]
 			rewards: [
 				{
-					id: "BD78118D943E478B"
+					id: "7E48CF04E5CA9C28"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EE6E25ACA59601D6"
-					table_id: -4005558702517983853L
+					id: "69FBA1567D2B28FC"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4248,7 +4248,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "A53EA5DF0B5B8118"
+					id: "03768051F7950382"
 					item: {
 						count: 1
 						id: "thaumaturge:seal_provider"
@@ -4272,8 +4272,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "DFA21F4FD6210DE5"
-					table_id: -4005558702517983853L
+					id: "2D01A312169B7B31"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4282,7 +4282,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "FAFBB87C52636330"
+					id: "684086586AFF25CB"
 					item: {
 						count: 1
 						id: "thaumaturge:seal_stock"
@@ -4306,8 +4306,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F7F3C331B3F1672C"
-					table_id: -4005558702517983853L
+					id: "4D936F2F06E45793"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4325,7 +4325,7 @@
 				}
 				{
 					count: 1
-					id: "FC19C52DA68D6F32"
+					id: "3C3FFF8634DCB0BE"
 					item: {
 						count: 1
 						id: "thaumaturge:module_aggression"
@@ -4343,14 +4343,14 @@
 			]
 			rewards: [
 				{
-					id: "EDB11499BEE3F5A3"
+					id: "1483C2E25C8A1077"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5D4B32CB02C4696D"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4371,20 +4371,20 @@
 			y: 30.38d
 		}
 		{
-			id: "85A56BB080850C4F"
+			id: "55415AB8C5B6B1CB"
 			dependencies: [
-				"890799B0B636640B"
+				"01B52120FF085CD3"
 			]
 			rewards: [
 				{
-					id: "C2BCFCD9CD16F5A6"
+					id: "40417FE1C531B801"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "24BF06777637D4F8"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4405,7 +4405,7 @@
 			y: 34.62d
 		}
 		{
-			id: "9F1E7728DBAF492E"
+			id: "120A13B50B7CF6D7"
 			dependencies: [
 				"2FB2C3A5C575B69E"
 			]
@@ -4417,8 +4417,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F89DA6CAACB97A57"
-					table_id: -4005558702517983853L
+					id: "5A8C752E738F3278"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4445,14 +4445,14 @@
 			]
 			rewards: [
 				{
-					id: "AA1047874B76BD62"
+					id: "7EA1A0D60449ADF6"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "0F836018C529DED9"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4461,7 +4461,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "BCEAF7B30AB84B76"
+					id: "58DA2B67872F53CB"
 					item: {
 						count: 1
 						id: "thaumaturge:seal_harvest"
@@ -4476,7 +4476,7 @@
 			id: "29FD91AD02088C44"
 			dependencies: [
 				"5770AE4F421D562E"
-				"85A56BB080850C4F"
+				"55415AB8C5B6B1CB"
 			]
 			rewards: [
 				{
@@ -4487,7 +4487,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "37EBF6DF20B9F82F"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4496,7 +4496,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C3F0F00EBB9084A0"
+					id: "264801E0CD99BF75"
 					item: {
 						count: 1
 						id: "thaumaturge:seal_use"
@@ -4508,10 +4508,10 @@
 			y: 34.79d
 		}
 		{
-			id: "F2886611E7822E9C"
+			id: "5FA5ECAC7035DEBA"
 			dependencies: [
 				"521700521A339B22"
-				"85A56BB080850C4F"
+				"55415AB8C5B6B1CB"
 			]
 			rewards: [
 				{
@@ -4521,8 +4521,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D2568B5E001482EA"
-					table_id: -4005558702517983853L
+					id: "3F53587333EB0EF5"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4531,7 +4531,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8DF30E2401180671"
+					id: "517E4402CDFA9EA9"
 					item: {
 						count: 1
 						id: "thaumaturge:seal_lumber"
@@ -4543,21 +4543,21 @@
 			y: 31.48d
 		}
 		{
-			id: "B8DF12217DAE935C"
+			id: "2AE6D523C37EA9CC"
 			dependencies: [
 				"310B8B02F2DD2D5E"
-				"85A56BB080850C4F"
+				"55415AB8C5B6B1CB"
 			]
 			rewards: [
 				{
-					id: "9A4FE54FE93B844F"
+					id: "505531B386E30D67"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B4050C2B2778F8A1"
-					table_id: -4005558702517983853L
+					id: "0A4BEFB2F00CF555"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4566,7 +4566,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "A11655353169EEFB"
+					id: "1AE72FF4D3BEAC11"
 					item: {
 						count: 1
 						id: "thaumaturge:seal_butcher"
@@ -4580,7 +4580,7 @@
 		{
 			id: "003AA5CFEA4B60C1"
 			dependencies: [
-				"890799B0B636640B"
+				"01B52120FF085CD3"
 			]
 			rewards: [
 				{
@@ -4591,7 +4591,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "18433032501D420F"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4614,7 +4614,7 @@
 		{
 			id: "416FDA0DF3F6F567"
 			dependencies: [
-				"890799B0B636640B"
+				"01B52120FF085CD3"
 			]
 			rewards: [
 				{
@@ -4624,8 +4624,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B734D11E8F6B7032"
-					table_id: -4005558702517983853L
+					id: "7BF81261DF3E2EFD"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4634,7 +4634,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8203C7F76CB6BE1C"
+					id: "32FB3FAFE3732D39"
 					item: {
 						count: 1
 						id: "thaumaturge:golem_top_hat"
@@ -4646,21 +4646,21 @@
 			y: 37.56d
 		}
 		{
-			id: "A0271BDDF349E6E0"
+			id: "213E7A80CF2A3E5F"
 			dependencies: [
-				"890799B0B636640B"
-				"FBD2513A0C79E8C5"
+				"01B52120FF085CD3"
+				"6C76471C76254079"
 			]
 			rewards: [
 				{
-					id: "A565134B5046E8BA"
+					id: "205FDC82F8276784"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "16B91BA5E6E1BC5E"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4669,7 +4669,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8C4D229A4DFFD101"
+					id: "22482C083A2385F4"
 					item: {
 						count: 1
 						id: "thaumaturge:jar_brain"
@@ -4683,18 +4683,18 @@
 		{
 			id: "1AE3CF170E393F2F"
 			dependencies: [
-				"DF7356535B6A9B9C"
+				"01D69332C41FEA88"
 			]
 			rewards: [
 				{
-					id: "A754A1771A5B4B71"
+					id: "6C4CCF36B6DBD269"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E72E516444001FBF"
-					table_id: -7358374560397640051L
+					id: "7FFF6E1E2CFE9A3D"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -4703,7 +4703,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "97EAF7E258141A16"
+					id: "634A6E1BDF95EDA5"
 					item: {
 						count: 1
 						id: "thaumaturge:fabric"
@@ -4727,8 +4727,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9A8DEDB5D015AA72"
-					table_id: -7358374560397640051L
+					id: "37C35BFA598E85B0"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -4737,7 +4737,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "98B34CE3E1F0F232"
+					id: "30BE3A30BBDB1796"
 					item: {
 						count: 1
 						id: "thaumaturge:cloth_chest"
@@ -4749,7 +4749,7 @@
 			y: 11.96d
 		}
 		{
-			id: "EA260A98A0368E87"
+			id: "09462C1DBD70A97E"
 			dependencies: [
 				"447FD53D23D25162"
 			]
@@ -4761,8 +4761,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8EF466661ED2EFF0"
-					table_id: -4005558702517983853L
+					id: "6E505560D2B131BE"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4771,7 +4771,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "BF86002AAC848320"
+					id: "3EE165115E2F7949"
 					item: {
 						count: 1
 						id: "thaumaturge:cloth_legs"
@@ -4783,20 +4783,20 @@
 			y: 11.16d
 		}
 		{
-			id: "830DCB5CF2667CC6"
+			id: "787E0F6F92F637D5"
 			dependencies: [
 				"447FD53D23D25162"
 			]
 			rewards: [
 				{
-					id: "BD939993EC65CBB2"
+					id: "71AE150274A2274D"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CD105075A81D96F7"
-					table_id: -4005558702517983853L
+					id: "0B1419138EDAD517"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4805,7 +4805,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C76418764C96EFE1"
+					id: "448EB3E3B52E7DEC"
 					item: {
 						count: 1
 						id: "thaumaturge:cloth_boots"
@@ -4823,14 +4823,14 @@
 			]
 			rewards: [
 				{
-					id: "EC3FE79379D9A474"
+					id: "390D32E8C2139D7C"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "38FB6F0924458D4B"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -4857,14 +4857,14 @@
 			]
 			rewards: [
 				{
-					id: "9798BC90C46D8DB4"
+					id: "272BBC5E9DEB9C8F"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "6A29D8220B914EC8"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4873,7 +4873,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "ED59F957EE30AFBA"
+					id: "299C3CCAF8551EBB"
 					item: {
 						count: 1
 						id: "thaumaturge:ring_mundane"
@@ -4885,20 +4885,20 @@
 			y: 7.50d
 		}
 		{
-			id: "F772357F7526A4E4"
+			id: "03A09DCD3E85D83C"
 			dependencies: [
 				"662C7D87C5E22CD5"
 			]
 			rewards: [
 				{
-					id: "A669147E594B5579"
+					id: "250D926D6F1996BA"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CD57F53B0194DD15"
-					table_id: -4005558702517983853L
+					id: "637F0FD9A3E1D614"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4922,7 +4922,7 @@
 			id: "17D071A93890B64F"
 			dependencies: [
 				"1AE3CF170E393F2F"
-				"CA9C8B86E6D8C6AD"
+				"4C5BB4A737DCFE4E"
 			]
 			rewards: [
 				{
@@ -4932,8 +4932,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F9D69424BFBD367B"
-					table_id: -7358374560397640051L
+					id: "58B6B2CEAE8950AC"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -4942,7 +4942,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "E940357073C1CF8D"
+					id: "46B1455592FE8901"
 					item: {
 						count: 1
 						id: "thaumaturge:infusion_matrix"
@@ -4963,7 +4963,7 @@
 			y: 12.88d
 		}
 		{
-			id: "8FAD1342DF487A15"
+			id: "7AADA5833793C486"
 			dependencies: [
 				"17D071A93890B64F"
 			]
@@ -4975,8 +4975,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E14C8F1D06C6A4F3"
-					table_id: -4005558702517983853L
+					id: "07160C57FD7AF5A1"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -4994,7 +4994,7 @@
 				}
 				{
 					count: 1
-					id: "F4E2034EC7EEBCBA"
+					id: "23C6CBC775DE0BAF"
 					item: {
 						count: 1
 						id: "thaumaturge:matrix_cost"
@@ -5019,8 +5019,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "BF27AE035C075ED4"
-					table_id: -7358374560397640051L
+					id: "46590301592F3CC8"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -5050,9 +5050,9 @@
 			y: 18.09d
 		}
 		{
-			id: "8FFA0A7866C82824"
+			id: "037F22DA3EC33F31"
 			dependencies: [
-				"8FAD1342DF487A15"
+				"7AADA5833793C486"
 			]
 			rewards: [
 				{
@@ -5063,7 +5063,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "503109D973331F1D"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5072,7 +5072,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8CC4CA443A4C3932"
+					id: "3F14452A4FC43437"
 					item: {
 						count: 1
 						id: "thaumaturge:pedestal_eldritch"
@@ -5086,7 +5086,7 @@
 		{
 			id: "36A110C17280080C"
 			dependencies: [
-				"8FAD1342DF487A15"
+				"7AADA5833793C486"
 			]
 			rewards: [
 				{
@@ -5096,8 +5096,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9FCC927DBF4468D0"
-					table_id: -4005558702517983853L
+					id: "112E7A3ADEF66FC4"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5118,7 +5118,7 @@
 			y: 1.07d
 		}
 		{
-			id: "BB2AEF331651FF59"
+			id: "0FD98043C7022CE3"
 			dependencies: [
 				"17D071A93890B64F"
 			]
@@ -5130,8 +5130,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CC301D4F4172F7A9"
-					table_id: -4005558702517983853L
+					id: "549197C2A1210F15"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5140,7 +5140,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "EBDADDE81128F80E"
+					id: "6E716B7369C049AB"
 					item: {
 						count: 1
 						id: "thaumaturge:crystal_aer"
@@ -5154,7 +5154,7 @@
 		{
 			id: "7A35AC4D39D6D3AB"
 			dependencies: [
-				"BB2AEF331651FF59"
+				"0FD98043C7022CE3"
 			]
 			rewards: [
 				{
@@ -5164,8 +5164,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "ABD6DB3C4EDF4E95"
-					table_id: -4005558702517983853L
+					id: "308EAA79F1B0B984"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5174,7 +5174,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "CC29F4340708EB63"
+					id: "4BAEF1F7A13C00D0"
 					item: {
 						count: 1
 						id: "thaumaturge:crystal_ignis"
@@ -5188,7 +5188,7 @@
 		{
 			id: "406606583E0063D3"
 			dependencies: [
-				"BB2AEF331651FF59"
+				"0FD98043C7022CE3"
 			]
 			rewards: [
 				{
@@ -5199,7 +5199,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "523CF87BC760E37B"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5208,7 +5208,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "F6C481D4F1A0C144"
+					id: "3BF242163B071076"
 					item: {
 						count: 1
 						id: "thaumaturge:crystal_aqua"
@@ -5222,7 +5222,7 @@
 		{
 			id: "6D32AC2914D565CF"
 			dependencies: [
-				"BB2AEF331651FF59"
+				"0FD98043C7022CE3"
 			]
 			rewards: [
 				{
@@ -5233,7 +5233,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2FD80A8A9B52B852"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5256,18 +5256,18 @@
 		{
 			id: "7648FFB1464CAA3C"
 			dependencies: [
-				"BB2AEF331651FF59"
+				"0FD98043C7022CE3"
 			]
 			rewards: [
 				{
-					id: "D5DE1FCF32EAE47F"
+					id: "60B5642DB9EE5D3F"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E0DC41C481BC2F92"
-					table_id: -4005558702517983853L
+					id: "7F2DEEB90E0B4E7F"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5288,9 +5288,9 @@
 			y: 2.42d
 		}
 		{
-			id: "F9F716BD95727618"
+			id: "48405B75165B840F"
 			dependencies: [
-				"BB2AEF331651FF59"
+				"0FD98043C7022CE3"
 			]
 			rewards: [
 				{
@@ -5300,8 +5300,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C22B0E88D9ED3AFA"
-					table_id: -4005558702517983853L
+					id: "317D7FED1E24DAF3"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5328,14 +5328,14 @@
 			]
 			rewards: [
 				{
-					id: "B28529F7F0DD39E3"
+					id: "6F3B7025A7E30592"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2ED93335CBE89F6E"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5369,7 +5369,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "25FC823428117A31"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5378,7 +5378,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "B63CF6BCB8544800"
+					id: "69549EAF93B7372E"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumostatic_harness"
@@ -5404,7 +5404,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4BB0A06106106CDD"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5413,7 +5413,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "A4CA26AACE3BE237"
+					id: "1B0B6A2DD10F0DAA"
 					item: {
 						count: 1
 						id: "thaumaturge:cloud_ring"
@@ -5438,7 +5438,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3541A3EECE28DA2A"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5447,7 +5447,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "C2D3492CAEDF70CC"
+					id: "4B7E174E1D2444DB"
 					item: {
 						count: 1
 						id: "thaumaturge:curiosity_band"
@@ -5472,7 +5472,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "50F507E3979CCCB1"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5481,7 +5481,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "911BBB203B8AFF0C"
+					id: "39DEAB879068E456"
 					item: {
 						count: 1
 						id: "thaumaturge:verdant_charm"
@@ -5505,8 +5505,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F58E67FEA8E9C3C9"
-					table_id: -4005558702517983853L
+					id: "27742BF0F6F0402E"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5533,14 +5533,14 @@
 			]
 			rewards: [
 				{
-					id: "F3ED33AC9ECAE599"
+					id: "2A2986CDC1012142"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F955B16511829810"
-					table_id: -4005558702517983853L
+					id: "7DD0AA578B1B0E30"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5549,7 +5549,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "8974217D08DDBC1E"
+					id: "0468826C688154B0"
 					item: {
 						count: 1
 						id: "thaumaturge:fortress_helm"
@@ -5561,7 +5561,7 @@
 			y: 10.11d
 		}
 		{
-			id: "BD77B574363EBA6A"
+			id: "6B074B6245FDDFD7"
 			dependencies: [
 				"0372DBCF8209A12D"
 			]
@@ -5573,8 +5573,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "847F47C98084B94F"
-					table_id: -4005558702517983853L
+					id: "2ECCC7D3489F8F82"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5583,7 +5583,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "D56167C9592A84DA"
+					id: "177F67B6C8DB5902"
 					item: {
 						count: 1
 						id: "thaumaturge:fortress_chest"
@@ -5607,8 +5607,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9246A6585DBCBF40"
-					table_id: -4005558702517983853L
+					id: "1140ECCF4A2FE2D7"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5641,8 +5641,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CF6A5DAD5ADF1188"
-					table_id: -4005558702517983853L
+					id: "3D8ACE018DD2F88F"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5663,20 +5663,20 @@
 			y: 8.64d
 		}
 		{
-			id: "BCFD60AF9349337F"
+			id: "0357463A95B5F9AB"
 			dependencies: [
 				"77A85AF8E00AE549"
 			]
 			rewards: [
 				{
-					id: "E8BB05BAB0064228"
+					id: "393F8B4DD7B8280F"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "85576E9853C60643"
-					table_id: -4005558702517983853L
+					id: "72CB6D184D4248ED"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5697,20 +5697,20 @@
 			y: 5.67d
 		}
 		{
-			id: "F8F6D43AAD977ED1"
+			id: "3D2BD26A9241AC2D"
 			dependencies: [
 				"77A85AF8E00AE549"
 			]
 			rewards: [
 				{
-					id: "8FC1ADF6036771D9"
+					id: "5E26A377CF8FB083"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "DEAA5D363EB043A3"
-					table_id: -4005558702517983853L
+					id: "6517A5BE0B6997EF"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5737,14 +5737,14 @@
 			]
 			rewards: [
 				{
-					id: "BE4B1C5025C46543"
+					id: "30F7B3F51110FAE4"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "97D7D4064E781CE7"
-					table_id: -4005558702517983853L
+					id: "32EA9DAE31BE7575"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5765,20 +5765,20 @@
 			y: 4.45d
 		}
 		{
-			id: "E7462E03E846C28B"
+			id: "51BA2AA618123070"
 			dependencies: [
 				"17D071A93890B64F"
 			]
 			rewards: [
 				{
-					id: "8558A8B8A79ED91A"
+					id: "257ED0F9C1170DC4"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CC0A0EAD081C8008"
-					table_id: -4005558702517983853L
+					id: "38C66ECCA8E2BC83"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5796,7 +5796,7 @@
 				}
 				{
 					count: 1
-					id: "EBF1DC1C4A684E7F"
+					id: "51583EBA56760F30"
 					item: {
 						count: 1
 						id: "thaumaturge:paving_stone_barrier"
@@ -5821,7 +5821,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "66944DC71FE9E61C"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -5830,7 +5830,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "B1B9E5538D386346"
+					id: "2132009DAFC30408"
 					item: {
 						count: 1
 						id: "thaumaturge:curio_rites"
@@ -5845,20 +5845,20 @@
 			}
 		}
 		{
-			id: "CA426EF1199DA5E0"
+			id: "1CDFCC5E2615803B"
 			dependencies: [
 				"7DEC11D469B6E7A2"
 			]
 			rewards: [
 				{
-					id: "DD676E7260FB4C7C"
+					id: "355CCB962825D445"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "81632FE00D9BD525"
-					table_id: -4005558702517983853L
+					id: "04751CEAF0720006"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5867,7 +5867,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "A351B3D978FEA322"
+					id: "0E88335B99629B54"
 					item: {
 						count: 1
 						id: "thaumaturge:curio_rites"
@@ -5881,18 +5881,18 @@
 		{
 			id: "6C37725AD9BD5059"
 			dependencies: [
-				"CA426EF1199DA5E0"
+				"1CDFCC5E2615803B"
 			]
 			rewards: [
 				{
-					id: "A088D3F809D76682"
+					id: "2D2316618071E6DD"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "581D53588E82A132"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5901,7 +5901,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "938CA8CDC360E9AC"
+					id: "22D6872998994C10"
 					item: {
 						count: 1
 						id: "thaumaturge:loot_bag_rare"
@@ -5918,18 +5918,18 @@
 		{
 			id: "7B1817A2041AB2DB"
 			dependencies: [
-				"CA426EF1199DA5E0"
+				"1CDFCC5E2615803B"
 			]
 			rewards: [
 				{
-					id: "BB82C5F2C85ED5BB"
+					id: "4098127117C34FEE"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2FC26199906C546C"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5938,7 +5938,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "9CB4B6DA588FAEE1"
+					id: "7011FFACB4341005"
 					item: {
 						count: 1
 						id: "thaumaturge:void_seed"
@@ -5950,21 +5950,21 @@
 			y: 30.21d
 		}
 		{
-			id: "882153A337B3184A"
+			id: "08936C4771037DA5"
 			dependencies: [
 				"7B1817A2041AB2DB"
-				"CA9C8B86E6D8C6AD"
+				"4C5BB4A737DCFE4E"
 			]
 			rewards: [
 				{
-					id: "EE7DB042044AA207"
+					id: "084A059AA6231557"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C97D17C91EB132FB"
-					table_id: -4005558702517983853L
+					id: "21299C664D6A657D"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -5985,20 +5985,20 @@
 			y: 24.91d
 		}
 		{
-			id: "CB003CF5CAE126A9"
+			id: "47313695560905C3"
 			dependencies: [
-				"882153A337B3184A"
+				"08936C4771037DA5"
 			]
 			rewards: [
 				{
-					id: "8FA41CF56123A8AE"
+					id: "6E6FF386E7F9EEC2"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "02B649993E3A3CE6"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6021,18 +6021,18 @@
 		{
 			id: "3BC3AA8DD454A487"
 			dependencies: [
-				"CB003CF5CAE126A9"
+				"47313695560905C3"
 			]
 			rewards: [
 				{
-					id: "CEDCCFF693D2D5C1"
+					id: "26339C12E4750D8A"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4D4220BB53700FAF"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6055,7 +6055,7 @@
 		{
 			id: "5B425F9698CABB65"
 			dependencies: [
-				"CB003CF5CAE126A9"
+				"47313695560905C3"
 			]
 			rewards: [
 				{
@@ -6065,8 +6065,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F22B6AB0CC1E5328"
-					table_id: -4005558702517983853L
+					id: "59A1B29F587BAF3A"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6075,7 +6075,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "A5800C237DBAAFE0"
+					id: "1FCA63EA6BCCDA09"
 					item: {
 						count: 1
 						id: "thaumaturge:void_chest"
@@ -6089,7 +6089,7 @@
 		{
 			id: "26A5AD5E45BB985B"
 			dependencies: [
-				"882153A337B3184A"
+				"08936C4771037DA5"
 				"0372DBCF8209A12D"
 			]
 			rewards: [
@@ -6100,8 +6100,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "FB44498F9B1A49E9"
-					table_id: -4005558702517983853L
+					id: "520D3DB004E18640"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6122,7 +6122,7 @@
 			y: 16.15d
 		}
 		{
-			id: "E03B0207D7E31FDE"
+			id: "7C70DC2C6B9F82B1"
 			dependencies: [
 				"26A5AD5E45BB985B"
 			]
@@ -6134,8 +6134,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D46F0BF223400D5D"
-					table_id: -4005558702517983853L
+					id: "76F332C3A375015C"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6144,7 +6144,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "FBA67AC100829E34"
+					id: "0E5408E9237C1A02"
 					item: {
 						count: 1
 						id: "thaumaturge:void_robe_chest"
@@ -6169,7 +6169,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "15B83ABF6B77270D"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6178,7 +6178,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "DC7B39179A405436"
+					id: "0A3905F43AEB1E18"
 					item: {
 						count: 1
 						id: "thaumaturge:void_robe_legs"
@@ -6190,10 +6190,10 @@
 			y: 16.02d
 		}
 		{
-			id: "918C1F1DBF986951"
+			id: "77BC5933A854A2C2"
 			dependencies: [
-				"882153A337B3184A"
-				"964A3FA88D221997"
+				"08936C4771037DA5"
+				"0DE74F6F0AC922B2"
 			]
 			rewards: [
 				{
@@ -6204,7 +6204,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "79FCEF0187F9FD84"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6225,10 +6225,10 @@
 			y: 28.54d
 		}
 		{
-			id: "A501526AD54BF2E3"
+			id: "79DDFE8C2D9A7547"
 			dependencies: [
-				"918C1F1DBF986951"
-				"F88D26E6895960E0"
+				"77BC5933A854A2C2"
+				"343352FC1FF923CA"
 			]
 			rewards: [
 				{
@@ -6238,8 +6238,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C0B2644311CD4911"
-					table_id: -4005558702517983853L
+					id: "5287D2106DA47161"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6265,20 +6265,20 @@
 		{
 			id: "207FC9053D26E0F0"
 			dependencies: [
-				"882153A337B3184A"
-				"973FD2FFC9EBC13E"
+				"08936C4771037DA5"
+				"42FDC88F079A570B"
 				"17D071A93890B64F"
 			]
 			rewards: [
 				{
-					id: "A5C96C622722B4CD"
+					id: "0AA36ED5AA7EFB1D"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "70B87344EFDEAE2D"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6301,7 +6301,7 @@
 		{
 			id: "676C4ED1850F40E5"
 			dependencies: [
-				"882153A337B3184A"
+				"08936C4771037DA5"
 				"17D071A93890B64F"
 			]
 			rewards: [
@@ -6312,8 +6312,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B0F54BF38C16148B"
-					table_id: -4005558702517983853L
+					id: "1939FE7C7679F9A2"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6322,7 +6322,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "A73A970C55B04A9B"
+					id: "6D4DA6C6C2C27B23"
 					item: {
 						count: 1
 						id: "thaumaturge:void_siphon"
@@ -6334,21 +6334,21 @@
 			y: 22.66d
 		}
 		{
-			id: "CBA8BA8883808571"
+			id: "32661BE3858D1A5D"
 			dependencies: [
-				"882153A337B3184A"
-				"F88D26E6895960E0"
+				"08936C4771037DA5"
+				"343352FC1FF923CA"
 			]
 			rewards: [
 				{
-					id: "EBC797E99C70B357"
+					id: "37DCE56564B7DBBC"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "172901808FE6DA99"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6357,7 +6357,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "CCC1CCD4F487EA59"
+					id: "0AE83BCBA3976FCD"
 					item: {
 						count: 1
 						id: "thaumaturge:voidseer_charm"
@@ -6371,8 +6371,8 @@
 		{
 			id: "65B846737F9EC14E"
 			dependencies: [
-				"882153A337B3184A"
-				"A0FA7F44A2C0ED99"
+				"08936C4771037DA5"
+				"4E2B9407B892FB28"
 			]
 			rewards: [
 				{
@@ -6383,7 +6383,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "358358A649C29EC1"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6406,20 +6406,20 @@
 		{
 			id: "54A0DB2172B6D451"
 			dependencies: [
-				"882153A337B3184A"
+				"08936C4771037DA5"
 				"77A85AF8E00AE549"
-				"F88D26E6895960E0"
+				"343352FC1FF923CA"
 			]
 			rewards: [
 				{
-					id: "A5F97B2BB77FEC88"
+					id: "19D6C957BE0A5918"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5C940416B50B2616"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6440,9 +6440,9 @@
 			y: 18.58d
 		}
 		{
-			id: "DF15C2ED0EF44605"
+			id: "1EA8F43BF31994F3"
 			dependencies: [
-				"882153A337B3184A"
+				"08936C4771037DA5"
 				"17D071A93890B64F"
 			]
 			rewards: [
@@ -6453,8 +6453,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "84A3ED9777D026CA"
-					table_id: -4005558702517983853L
+					id: "7A82BC6912A528C4"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6463,7 +6463,7 @@
 			tasks: [
 				{
 					count: 1
-					id: "CE997BB7FC2AA40C"
+					id: "239F318E810CA5E6"
 					item: {
 						count: 1
 						id: "thaumaturge:eldritch_eye"
@@ -6475,20 +6475,20 @@
 			y: 20.87d
 		}
 		{
-			id: "BC084F6EE3C715C1"
+			id: "4DD6611E53E060EC"
 			dependencies: [
-				"DF15C2ED0EF44605"
+				"1EA8F43BF31994F3"
 			]
 			rewards: [
 				{
-					id: "F7B2C7A5027EE58F"
+					id: "1FBB348299E0432B"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B14994B6053C5805"
-					table_id: -4005558702517983853L
+					id: "09ADADB79BAD40C5"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6514,7 +6514,7 @@
 		{
 			id: "6FA3871430EA6B2C"
 			dependencies: [
-				"BC084F6EE3C715C1"
+				"4DD6611E53E060EC"
 			]
 			rewards: [
 				{
@@ -6524,8 +6524,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "84751C3DD0F7DFA5"
-					table_id: -4005558702517983853L
+					id: "69EC187D51DA297D"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6551,7 +6551,7 @@
 		{
 			id: "584EB1CABF14EFEC"
 			dependencies: [
-				"BC084F6EE3C715C1"
+				"4DD6611E53E060EC"
 			]
 			rewards: [
 				{
@@ -6562,7 +6562,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "213B8023493ECCE6"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6588,17 +6588,17 @@
 		{
 			id: "19ABBE43DA319FA3"
 			dependencies: [
-				"8313E593AE233239"
+				"145F85D030FE9F55"
 			]
 			rewards: [
 				{
-					id: "A534CC92BF783418"
+					id: "769B194E322DC76C"
 					type: "xp"
 					xp: 30
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8653DF981B5A02F4"
+					id: "333AD4A9FDD1F758"
 					table_id: 620825955830659629L
 					type: "random"
 				}
@@ -6608,7 +6608,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "FD8A81DE144E9467"
+					id: "4A4C4DCFD564E017"
 					item: {
 						count: 1
 						id: "thaumictinkerer:protoclay"
@@ -6638,20 +6638,20 @@
 			y: 0.00d
 		}
 		{
-			id: "97B56161AF60D2B4"
+			id: "000224ED222D5389"
 			dependencies: [
 				"19ABBE43DA319FA3"
 			]
 			rewards: [
 				{
-					id: "E1CF4F12659C1334"
+					id: "63E934909A321AC8"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3B9484F1A9EDFC3F"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -6672,9 +6672,9 @@
 			y: -5.85d
 		}
 		{
-			id: "C0376493559C8C56"
+			id: "0A34E83186A5F891"
 			dependencies: [
-				"97B56161AF60D2B4"
+				"000224ED222D5389"
 			]
 			rewards: [
 				{
@@ -6684,8 +6684,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B20456B53AC74A84"
-					table_id: -7358374560397640051L
+					id: "29950A37B8E777F6"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -6694,7 +6694,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "91B12FAC16C02674"
+					id: "219CBD482B27C4E1"
 					item: {
 						count: 1
 						id: "thaumictinkerer:dark_quartz_block"
@@ -6703,7 +6703,7 @@
 				}
 				{
 					count: 2L
-					id: "EAF9D49294310886"
+					id: "1CC18ACBBD8C89A5"
 					item: {
 						count: 1
 						id: "thaumictinkerer:dark_quartz_pillar"
@@ -6712,7 +6712,7 @@
 				}
 				{
 					count: 2L
-					id: "C757AA98DC03C90B"
+					id: "285A693DA83B1A8A"
 					item: {
 						count: 1
 						id: "thaumictinkerer:dark_quartz_stairs"
@@ -6721,7 +6721,7 @@
 				}
 				{
 					count: 2L
-					id: "F6D6932A65506930"
+					id: "35278A691F4F63F2"
 					item: {
 						count: 1
 						id: "thaumictinkerer:dark_quartz_slab"
@@ -6730,7 +6730,7 @@
 				}
 				{
 					count: 1L
-					id: "D758BD1D6315B8B0"
+					id: "707B1D41438254A0"
 					item: {
 						count: 1
 						id: "thaumictinkerer:chiseled_dark_quartz_block"
@@ -6742,20 +6742,20 @@
 			y: -11.36d
 		}
 		{
-			id: "C6AA8379C3349262"
+			id: "1ACB1FC9961B2CEB"
 			dependencies: [
 				"19ABBE43DA319FA3"
 			]
 			rewards: [
 				{
-					id: "BD871F643C5A41A2"
+					id: "1C0EC9B4E6E657F9"
 					type: "xp"
 					xp: 40
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F59A318E8AD2B956"
-					table_id: -7358374560397640051L
+					id: "33FD59A670B6575D"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -6764,7 +6764,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8BF16A31E2718C40"
+					id: "7BE167CFD87C21A3"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichor"
@@ -6778,18 +6778,18 @@
 		{
 			id: "43C388A0AEC63078"
 			dependencies: [
-				"C6AA8379C3349262"
+				"1ACB1FC9961B2CEB"
 			]
 			rewards: [
 				{
-					id: "DB75C04AD447BD69"
+					id: "6BCBA55EB3A1F7BC"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5A199B506294C2B4"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -6798,7 +6798,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "9E28212D7981B29C"
+					id: "4EB916BFE5A116F3"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichor_cloth"
@@ -6807,7 +6807,7 @@
 				}
 				{
 					count: 2L
-					id: "FC75F276F123D4A7"
+					id: "2C43D8127ACB7BAC"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichorium_ingot"
@@ -6816,7 +6816,7 @@
 				}
 				{
 					count: 4L
-					id: "A3E13743732605A3"
+					id: "75650C9CB4CC724C"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichorium_nugget"
@@ -6825,7 +6825,7 @@
 				}
 				{
 					count: 1L
-					id: "CDCC362AE129FABC"
+					id: "27671277CC659FDB"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichorium_cap"
@@ -6843,14 +6843,14 @@
 			]
 			rewards: [
 				{
-					id: "BB39F97E2348B550"
+					id: "0F10448B6B1ABFA1"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "6E71D308AE2B6A92"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -6868,7 +6868,7 @@
 				}
 				{
 					count: 1L
-					id: "A0617847B254A248"
+					id: "09D5479CCB48E530"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichorium_axe"
@@ -6898,7 +6898,7 @@
 			y: 2.54d
 		}
 		{
-			id: "9BD8CCCF4DF7A198"
+			id: "672229EDF2EF45CC"
 			dependencies: [
 				"074A8F96F3D9146B"
 			]
@@ -6911,7 +6911,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7560B4EB313DF869"
-					table_id: -4005558702517983853L
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -6938,7 +6938,7 @@
 				}
 				{
 					count: 1L
-					id: "C37AE7599EDA4BAA"
+					id: "3B7FA50A156E0886"
 					item: {
 						count: 1
 						id: "thaumictinkerer:awakened_ichorium_shovel"
@@ -6947,7 +6947,7 @@
 				}
 				{
 					count: 1L
-					id: "E33641E5BF1D543B"
+					id: "70CA435C121D32F9"
 					item: {
 						count: 1
 						id: "thaumictinkerer:awakened_ichorium_sword"
@@ -6959,7 +6959,7 @@
 			y: -0.32d
 		}
 		{
-			id: "AFE9D2576788E6C3"
+			id: "746E2AC7289AAF16"
 			dependencies: [
 				"43C388A0AEC63078"
 			]
@@ -6971,8 +6971,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "831DABF33C016A1A"
-					table_id: -7358374560397640051L
+					id: "17F72E789E8A12CC"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -6999,7 +6999,7 @@
 				}
 				{
 					count: 1L
-					id: "BE9CC54671DFA836"
+					id: "7F69D0BBD1ED3EA4"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichorcloth_boots"
@@ -7008,7 +7008,7 @@
 				}
 				{
 					count: 1L
-					id: "E03B13817FEB98A9"
+					id: "78AF86227D2BB466"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichorcloth_cowl"
@@ -7022,18 +7022,18 @@
 		{
 			id: "700B4D8BE92C73F1"
 			dependencies: [
-				"AFE9D2576788E6C3"
+				"746E2AC7289AAF16"
 			]
 			rewards: [
 				{
-					id: "B4D51E646939047E"
+					id: "21AB71A5CF1F6D64"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A88A540724039F6C"
-					table_id: -4005558702517983853L
+					id: "41615F1A57973EDA"
+					table_id: 3329503713340530288L
 					type: "random"
 				}
 			]
@@ -7042,7 +7042,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "F47C2187DF1773B1"
+					id: "411389980B0073A3"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ichor_pouch"
@@ -7078,14 +7078,14 @@
 			]
 			rewards: [
 				{
-					id: "878990FFDCC3557A"
+					id: "1D608636F8F7816C"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "59F8988EDF8A3E3C"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7094,7 +7094,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "B64D348922D9A9DD"
+					id: "28EFB9BCFDD45258"
 					item: {
 						count: 1
 						id: "thaumictinkerer:focus_dislocation"
@@ -7124,20 +7124,20 @@
 			y: -4.50d
 		}
 		{
-			id: "BAA2FAFC6E5AE4A3"
+			id: "0C55095D7C2CAEF5"
 			dependencies: [
 				"38F530DE688EE02B"
 			]
 			rewards: [
 				{
-					id: "BD1155329202F575"
+					id: "0BC3506815B2D1A5"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "BDE4CB1ED1EA999F"
-					table_id: -7358374560397640051L
+					id: "29DA4A8E346466E3"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7173,7 +7173,7 @@
 				}
 				{
 					count: 1L
-					id: "B89C27FD3002D703"
+					id: "1F4397102418F377"
 					item: {
 						count: 1
 						id: "thaumictinkerer:focus_deflect"
@@ -7191,14 +7191,14 @@
 			]
 			rewards: [
 				{
-					id: "C75BF2BC95C96988"
+					id: "367F26A345AEE7F0"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B14B7CEE37A49F0E"
-					table_id: -7358374560397640051L
+					id: "6CA79E7B6CDDDC2D"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7207,7 +7207,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "C4900F61E29AE41A"
+					id: "7EAED0AF4C1D5307"
 					item: {
 						count: 1
 						id: "thaumictinkerer:focus_telekinesis"
@@ -7225,7 +7225,7 @@
 				}
 				{
 					count: 1L
-					id: "88B3979C16EFF43D"
+					id: "12BB874A1D912A1C"
 					item: {
 						count: 1
 						id: "thaumictinkerer:focus_ender_chest"
@@ -7250,7 +7250,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "750BA18E52F0B996"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7277,7 +7277,7 @@
 				}
 				{
 					count: 1L
-					id: "A582CA4C8878B3FD"
+					id: "632950AAB9A91A82"
 					item: {
 						count: 1
 						id: "thaumictinkerer:transvector_interface"
@@ -7289,20 +7289,20 @@
 			y: -10.02d
 		}
 		{
-			id: "AF0871A022DA569E"
+			id: "37F4E9DD2DCD7D96"
 			dependencies: [
 				"35E1B420C86F1782"
 			]
 			rewards: [
 				{
-					id: "B0AB0D51E6BE8FC3"
+					id: "619961B93D943378"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "62713C1CE834669F"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7311,7 +7311,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "ED33A8E9B590AA61"
+					id: "3711504679A5D3D4"
 					item: {
 						count: 1
 						id: "thaumictinkerer:warp_gate"
@@ -7320,7 +7320,7 @@
 				}
 				{
 					count: 1L
-					id: "DEC5B36592F023E0"
+					id: "78CC8B5B1828C518"
 					item: {
 						count: 1
 						id: "thaumictinkerer:placement_mirror"
@@ -7338,14 +7338,14 @@
 			]
 			rewards: [
 				{
-					id: "B52BD48E57088D14"
+					id: "0795165C29A79A1A"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B370D290F0139793"
-					table_id: -7358374560397640051L
+					id: "72EB07E5F485B478"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7372,7 +7372,7 @@
 				}
 				{
 					count: 1L
-					id: "FB58B304B4634260"
+					id: "64717808A4CF3259"
 					item: {
 						count: 1
 						id: "thaumictinkerer:dynamism_tablet"
@@ -7396,8 +7396,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9F9A51490E008636"
-					table_id: -7358374560397640051L
+					id: "272558465E33294F"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7415,7 +7415,7 @@
 				}
 				{
 					count: 1L
-					id: "D0F7E3C1A99200D5"
+					id: "5E75E64DC88B8F0F"
 					item: {
 						count: 1
 						id: "thaumictinkerer:kinetic_attractor"
@@ -7424,7 +7424,7 @@
 				}
 				{
 					count: 1L
-					id: "D27DE246B2871A5A"
+					id: "67574644D617F897"
 					item: {
 						count: 1
 						id: "thaumictinkerer:necromancy_tablet"
@@ -7442,14 +7442,14 @@
 			]
 			rewards: [
 				{
-					id: "B14DEAC0886CAFD2"
+					id: "7D7C4A5D1210A414"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "71E747754979557A"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7458,7 +7458,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "D0C8E91275267A7F"
+					id: "1CCECFCFB3FB2F43"
 					item: {
 						count: 1
 						id: "thaumictinkerer:levitational_locomotive"
@@ -7467,7 +7467,7 @@
 				}
 				{
 					count: 1L
-					id: "D74C67C8A057C0E6"
+					id: "4E394D296537E5E8"
 					item: {
 						count: 1
 						id: "thaumictinkerer:levitational_locomotive_relay"
@@ -7479,20 +7479,20 @@
 			y: -3.79d
 		}
 		{
-			id: "BDA5EE6D1D79934A"
+			id: "75B01DF0F41F3BC4"
 			dependencies: [
 				"6702E91618A3D38D"
 			]
 			rewards: [
 				{
-					id: "C9F17AFADAEC6852"
+					id: "2B371698504CE15D"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2CF6CD6652E17093"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7501,7 +7501,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8D6B6C31A1E8F38D"
+					id: "67A5BFC31006ED5A"
 					item: {
 						count: 1
 						id: "thaumictinkerer:essentia_funnel"
@@ -7534,8 +7534,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C00A92325316BAB6"
-					table_id: -7358374560397640051L
+					id: "26325A5ECD2E695E"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7544,7 +7544,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "D1D03D3B2FEF066E"
+					id: "12C7DBA0F24B2971"
 					item: {
 						count: 1
 						id: "thaumictinkerer:share_tome"
@@ -7568,8 +7568,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "BED08203E1A60DC5"
-					table_id: -7358374560397640051L
+					id: "428C615C8061F477"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7590,7 +7590,7 @@
 			y: -5.03d
 		}
 		{
-			id: "F1EBDB05D94FF578"
+			id: "6B91636ACF85C3D2"
 			dependencies: [
 				"19ABBE43DA319FA3"
 			]
@@ -7602,8 +7602,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "800D8E7A2AE8B001"
-					table_id: -7358374560397640051L
+					id: "1B14FED086198E8A"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7621,7 +7621,7 @@
 				}
 				{
 					count: 1L
-					id: "9579023F86615ED4"
+					id: "435F56B3C591FBD4"
 					item: {
 						count: 1
 						id: "thaumictinkerer:cleansing_talisman"
@@ -7630,7 +7630,7 @@
 				}
 				{
 					count: 1L
-					id: "8D903227D50EE8F9"
+					id: "0F6D6E8355BB9930"
 					item: {
 						count: 1
 						id: "thaumictinkerer:xp_talisman"
@@ -7651,7 +7651,7 @@
 			y: -0.34d
 		}
 		{
-			id: "BB64F4CFF8042A75"
+			id: "5B49B71549BCDA1A"
 			dependencies: [
 				"19ABBE43DA319FA3"
 			]
@@ -7664,7 +7664,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4E834798C5A9C978"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7673,7 +7673,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "FA8B2B5525BB3B5F"
+					id: "28F4F135FDADDBC6"
 					item: {
 						count: 1
 						id: "thaumictinkerer:bright_nitor"
@@ -7703,20 +7703,20 @@
 			y: 5.16d
 		}
 		{
-			id: "9F1349EFEB52B742"
+			id: "01A0457B6AF8B33E"
 			dependencies: [
-				"BB64F4CFF8042A75"
+				"5B49B71549BCDA1A"
 			]
 			rewards: [
 				{
-					id: "B29F8D83F2DDB7D3"
+					id: "36B5829C779C7758"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "976F6E9AB2CCF6E0"
-					table_id: -7358374560397640051L
+					id: "3DDB8A8E3797EE3B"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7725,7 +7725,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "F4731190119275F2"
+					id: "7F7D7B9BCE3841C1"
 					item: {
 						count: 1
 						id: "thaumictinkerer:aer_imbued_fire"
@@ -7734,7 +7734,7 @@
 				}
 				{
 					count: 1L
-					id: "B8ED117D1E07F01E"
+					id: "0FA4C27FBC66C4B9"
 					item: {
 						count: 1
 						id: "thaumictinkerer:aqua_imbued_fire"
@@ -7743,7 +7743,7 @@
 				}
 				{
 					count: 1L
-					id: "E8398F0C1D26DC42"
+					id: "62780B2FAA532AD6"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ignis_imbued_fire"
@@ -7784,7 +7784,7 @@
 		{
 			id: "0FE03F373696E6FB"
 			dependencies: [
-				"9F1349EFEB52B742"
+				"01A0457B6AF8B33E"
 			]
 			rewards: [
 				{
@@ -7795,7 +7795,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0567C2F3DFEA86C4"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7804,7 +7804,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "C97B1C41EAD6DBEC"
+					id: "08788938D79F68D2"
 					item: {
 						count: 1
 						id: "thaumictinkerer:aer_infused_potion"
@@ -7813,7 +7813,7 @@
 				}
 				{
 					count: 1L
-					id: "B85F21B8C2C092FA"
+					id: "0E4EFE35F60F9A14"
 					item: {
 						count: 1
 						id: "thaumictinkerer:aqua_infused_potion"
@@ -7822,7 +7822,7 @@
 				}
 				{
 					count: 1L
-					id: "FCAA53BB64F918BE"
+					id: "5A62A91F6B3F82E8"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ignis_infused_potion"
@@ -7843,20 +7843,20 @@
 			y: 3.76d
 		}
 		{
-			id: "B433325F100D1558"
+			id: "6D33242F36666C40"
 			dependencies: [
 				"19ABBE43DA319FA3"
 			]
 			rewards: [
 				{
-					id: "8EDAC710F0FE0F21"
+					id: "35466A294B8D8120"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3E3DA162339AAC01"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7865,7 +7865,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "E4B43582C40CAFC4"
+					id: "5403339A5EE29099"
 					item: {
 						count: 1
 						id: "thaumictinkerer:ethereal_platform"
@@ -7904,20 +7904,20 @@
 			y: -1.69d
 		}
 		{
-			id: "D95A0EC223B8AC39"
+			id: "706C6F5A355DA92A"
 			dependencies: [
 				"19ABBE43DA319FA3"
 			]
 			rewards: [
 				{
-					id: "EA17DCE78F75EACA"
+					id: "4F4961CCCDA9AA36"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4B9BC09A59107744"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7947,9 +7947,9 @@
 			y: 2.47d
 		}
 		{
-			id: "E7FE9404A539A9ED"
+			id: "165FE9D36EF42D51"
 			dependencies: [
-				"D95A0EC223B8AC39"
+				"706C6F5A355DA92A"
 			]
 			rewards: [
 				{
@@ -7959,8 +7959,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C14E197E8C8AF652"
-					table_id: -7358374560397640051L
+					id: "73BC7879E919BF84"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -7978,7 +7978,7 @@
 				}
 				{
 					count: 1L
-					id: "9738B34F0280EEB7"
+					id: "684DA5002BCB787E"
 					item: {
 						count: 1
 						id: "thaumictinkerer:condensed_aqua_soul_aspect"
@@ -7987,7 +7987,7 @@
 				}
 				{
 					count: 1L
-					id: "A822CB1407FDC3E2"
+					id: "2F24273E223C6D15"
 					item: {
 						count: 1
 						id: "thaumictinkerer:condensed_ignis_soul_aspect"
@@ -8005,7 +8005,7 @@
 				}
 				{
 					count: 1L
-					id: "9C53C72A7A5A359A"
+					id: "0C8CCFC76BF14563"
 					item: {
 						count: 1
 						id: "thaumictinkerer:condensed_alienis_soul_aspect"
@@ -8053,9 +8053,9 @@
 			y: -1.35d
 		}
 		{
-			id: "E157CA1C401D6316"
+			id: "5B61E2A9CD60EFED"
 			dependencies: [
-				"E7FE9404A539A9ED"
+				"165FE9D36EF42D51"
 			]
 			rewards: [
 				{
@@ -8065,8 +8065,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C86AA863FCF7767F"
-					table_id: -7358374560397640051L
+					id: "0AF3D38B3AB90AA1"
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -8075,7 +8075,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "A08B2E3479CD8898"
+					id: "6E4C6C2B729C8D4D"
 					item: {
 						count: 1
 						id: "thaumictinkerer:condensed_exanimis_soul_aspect"
@@ -8093,7 +8093,7 @@
 				}
 				{
 					count: 1L
-					id: "AB9AB06B6715EE1A"
+					id: "4D2579D854976D79"
 					item: {
 						count: 1
 						id: "thaumictinkerer:condensed_limus_soul_aspect"
@@ -8111,7 +8111,7 @@
 				}
 				{
 					count: 1L
-					id: "F4130D3D4E33E04A"
+					id: "40E8973BD1DF3F81"
 					item: {
 						count: 1
 						id: "thaumictinkerer:condensed_metallum_soul_aspect"
@@ -8120,7 +8120,7 @@
 				}
 				{
 					count: 1L
-					id: "BC1353F006848EAB"
+					id: "068B7D04C135B0E6"
 					item: {
 						count: 1
 						id: "thaumictinkerer:condensed_pannus_soul_aspect"
@@ -8129,7 +8129,7 @@
 				}
 				{
 					count: 1L
-					id: "85030AA26A4F7617"
+					id: "280D196182BC146B"
 					item: {
 						count: 1
 						id: "thaumictinkerer:condensed_praecantatio_soul_aspect"
@@ -8150,20 +8150,20 @@
 			y: -1.37d
 		}
 		{
-			id: "9088CB9D63FF250F"
+			id: "33E2DBC2FF90A134"
 			dependencies: [
 				"19ABBE43DA319FA3"
 			]
 			rewards: [
 				{
-					id: "8FE46000B3C3A829"
+					id: "58BCC9B2131FB2FB"
 					type: "xp"
 					xp: 40
 				}
 				{
 					exclude_from_claim_all: true
 					id: "50E0B73BAAB1525B"
-					table_id: -7358374560397640051L
+					table_id: 3150081804696543108L
 					type: "random"
 				}
 			]
@@ -8181,7 +8181,7 @@
 				}
 				{
 					count: 1L
-					id: "DE424B996F0050C3"
+					id: "7E7F566EB4479AA7"
 					item: {
 						count: 1
 						id: "thaumictinkerer:boots_of_the_horizontal_shield"
@@ -8208,7 +8208,7 @@
 				}
 				{
 					count: 1L
-					id: "BF60E9ED432F9207"
+					id: "3DEAA38AE0FC8230"
 					item: {
 						count: 1
 						id: "thaumictinkerer:cowl_of_the_abyssal_depths"

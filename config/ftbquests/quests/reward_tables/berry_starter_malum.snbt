@@ -1,5 +1,5 @@
 {
-	id: "D03D7D16E07AD562"
+	id: "067B3D87F6D53D10"
 	title: "Малум — стартовый пул"
 	loot_size: 1
 	order_index: 39
@@ -15,7 +15,7 @@
 			random_bonus: 4
 		}
 		{
-			id: "A4923C1D65E9FAF8"
+			id: "6C564086E67D32B4"
 			item: {
 				count: 1
 				id: "minecraft:torch"
@@ -25,7 +25,7 @@
 			random_bonus: 8
 		}
 		{
-			id: "B6DE4055BAF9D31D"
+			id: "5418C002DEBADF9F"
 			item: {
 				count: 1
 				id: "minecraft:coal"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "AF21EDAAC67DF52A"
+			id: "3F0F792677696FFA"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -75,7 +75,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "976F70CF0AC79E85"
+			id: "2D1E82479D1F888C"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"
@@ -104,7 +104,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "B55786A049BB2C1B"
+			id: "053C53AA62DB2BE9"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"

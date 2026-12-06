@@ -14,7 +14,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "99A00AACBC1FE3AB"
+			id: "72C9E9C096F6955E"
 			item: {
 				count: 1
 				id: "malum:runic_workbench"
@@ -24,7 +24,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "EF58295C2EF720D9"
+			id: "1EDA2A25671DB334"
 			item: {
 				count: 1
 				id: "malum:soul_stained_steel_ingot"
@@ -34,7 +34,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E8858CF536A886D2"
+			id: "58088AFCF1668FEA"
 			item: {
 				count: 1
 				id: "botania:mana_pearl"
@@ -54,7 +54,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B361490C3764F409"
+			id: "75E3641FB1DB7CEE"
 			item: {
 				count: 1
 				id: "thaumaturge:infusion_matrix"
@@ -64,7 +64,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8FA6B2E6C92E7E38"
+			id: "189AF624A3194A91"
 			item: {
 				count: 1
 				id: "botania:manasteel_ingot"
@@ -74,7 +74,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B970ACA2852F722A"
+			id: "2747AFC687704B41"
 			item: {
 				count: 1
 				id: "botania:mana_powder"
@@ -84,7 +84,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "92D252562B2D6527"
+			id: "519D35CD28E1C9AA"
 			item: {
 				count: 1
 				id: "thaumaturge:alumentum"

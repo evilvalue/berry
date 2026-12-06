@@ -1,11 +1,11 @@
 {
-	id: "F22E27623913E060"
+	id: "32EBCC3D9D700B65"
 	title: "Рыбалка — начало"
 	loot_size: 1
 	order_index: 16
 	rewards: [
 		{
-			id: "B899770C9282B3B9"
+			id: "037F158FC8132FEB"
 			item: {
 				count: 1
 				id: "starcatcher:almighty_worm"
@@ -35,7 +35,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "ECF3A493DF50E232"
+			id: "289E96DB97A45CE8"
 			item: {
 				count: 1
 				id: "starcatcher:hook"

@@ -1,11 +1,11 @@
 {
-	id: "AB9A8269BD7FBCA0"
+	id: "58B26DF08ECD4FD4"
 	title: "Dawn of Time — глубина"
 	loot_size: 1
 	order_index: 7
 	rewards: [
 		{
-			id: "B985F22D186A44BD"
+			id: "7779757E0787820F"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:charred_spruce_door"
@@ -14,7 +14,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "BF32B292AA44CE0B"
+			id: "4459C5D7C01005FE"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:blue_painted_stone"
@@ -24,7 +24,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "D8A4702F7DF47BBE"
+			id: "529984AC4DB47E41"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:charred_spruce_timber_frame"
@@ -64,7 +64,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8C66036AD534EFDB"
+			id: "48A59DF878294661"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:cobbled_limestone"
@@ -74,7 +74,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8B2D252E25656AA5"
+			id: "09E8BD1FE4128E62"
 			item: {
 				count: 1
 				id: "dawnoftimebuilder:flat_roof_tiles"

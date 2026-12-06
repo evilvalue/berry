@@ -1,5 +1,5 @@
 {
-	id: "C86965951970E593"
+	id: "2E34C5FCA0019E70"
 	title: "Тауматургия — глубина"
 	loot_size: 1
 	order_index: 42
@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "94B38BBCD0B4EA77"
+			id: "3A81B6705C241542"
 			item: {
 				count: 1
 				id: "thaumictinkerer:condensed_humanus_soul_aspect"
@@ -35,7 +35,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "81C6A68AB47083C6"
+			id: "694F8F721E2EB6A7"
 			item: {
 				count: 1
 				id: "thaumictinkerer:travel_slab"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B3ACE8C3CC41C5E0"
+			id: "5F4D45EA6ACF8DB2"
 			item: {
 				count: 1
 				id: "thaumaturge:log_greatwood"
@@ -65,7 +65,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "EC6B360F75D5A708"
+			id: "3655E6702BEC1BCC"
 			item: {
 				count: 1
 				id: "thaumaturge:ethereal_bloom"
@@ -75,7 +75,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F8E81C6C05671709"
+			id: "2242492E3A723C8C"
 			item: {
 				count: 1
 				id: "thaumictinkerer:condensed_praecantatio_soul_aspect"
@@ -85,7 +85,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "CE38AFE41E15A8BD"
+			id: "28F9C642477E931C"
 			item: {
 				count: 1
 				id: "thaumaturge:crucible"
@@ -95,7 +95,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B0AAA3C5DA484313"
+			id: "476C354B12FC5D1D"
 			item: {
 				count: 1
 				id: "thaumictinkerer:transvector_binder"
@@ -115,7 +115,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F8957E50754E208F"
+			id: "0EAE6FB8F44F91FB"
 			item: {
 				count: 1
 				id: "thaumictinkerer:condensed_ignis_soul_aspect"
@@ -125,7 +125,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F459B81764760E7F"
+			id: "0CA3A8478BF8120D"
 			item: {
 				count: 1
 				id: "thaumictinkerer:osmotic_enchanter"
@@ -145,7 +145,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "DF9DEF4D8D93F861"
+			id: "3AEC7B4F544DF090"
 			item: {
 				count: 1
 				id: "thaumaturge:thaumonomicon"
@@ -154,7 +154,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "BAB0A5CF70392591"
+			id: "1CD5E744F27CF48D"
 			item: {
 				count: 1
 				id: "thaumictinkerer:transvector_interface"
@@ -164,7 +164,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "9523F4200F07BCFC"
+			id: "73278DFDCC35C19F"
 			item: {
 				count: 1
 				id: "thaumaturge:inlay"
@@ -174,7 +174,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B3E74797255B6D75"
+			id: "7D823427B9B54E9C"
 			item: {
 				count: 1
 				id: "thaumaturge:sanity_soap"
@@ -184,7 +184,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "80FE02E958252B5F"
+			id: "16C4FD5BB356FA21"
 			item: {
 				count: 1
 				id: "thaumictinkerer:ichorium_sword"

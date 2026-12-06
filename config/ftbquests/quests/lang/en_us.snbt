@@ -21,32 +21,32 @@
 	quest.4410D1392FDD97A0.quest_desc: [
 		"Настольная книга ботаника — начните с неё."
 	]
-	quest.DA9CD1235C8950DC.title: "Цветочный котёл"
-	quest.DA9CD1235C8950DC.quest_desc: [
+	quest.19ABD02CE1B1C354.title: "Цветочный котёл"
+	quest.19ABD02CE1B1C354.quest_desc: [
 		"Котёл превращает лепестки в функциональные цветы."
 	]
 	quest.4FFBEAFE2B311512.title: "Мана-бассейн"
 	quest.4FFBEAFE2B311512.quest_desc: [
 		"Бассейн хранит ману — главный ресурс школы."
 	]
-	quest.D9DE51D7FCD11FFE.title: "Распространитель"
-	quest.D9DE51D7FCD11FFE.quest_desc: [
+	quest.5AD471876365EB71.title: "Распространитель"
+	quest.5AD471876365EB71.quest_desc: [
 		"Распространитель качает ману от цветов к бассейну."
 	]
-	quest.911ECC4DE0B1B8B7.title: "Мана-порошок"
-	quest.911ECC4DE0B1B8B7.quest_desc: [
+	quest.2AF7C02E04F8DA3F.title: "Мана-порошок"
+	quest.2AF7C02E04F8DA3F.quest_desc: [
 		"Порошок нужен для сплавов и рун."
 	]
-	quest.E30333167928F7EF.title: "Рунический алтарь"
-	quest.E30333167928F7EF.quest_desc: [
+	quest.209E2BCA118DF944.title: "Рунический алтарь"
+	quest.209E2BCA118DF944.quest_desc: [
 		"Алтарь собирает руны из нескольких ингредиентов."
 	]
 	quest.2644D178AA47B4B9.title: "Руна маны"
 	quest.2644D178AA47B4B9.quest_desc: [
 		"Первая руна — базовая для большинства рецептов."
 	]
-	quest.BC8F4F3F20E31A89.title: "Террасталь"
-	quest.BC8F4F3F20E31A89.quest_desc: [
+	quest.1635774F1F2B5D74.title: "Террасталь"
+	quest.1635774F1F2B5D74.quest_desc: [
 		"Вершина главы: сплав маны, алмаза и жемчуга."
 	]
 	chapter.4F5660F36BEBD8DF.chapter_subtitle: [
@@ -59,122 +59,122 @@
 	quest.06367F430E1CD67E.quest_desc: [
 		"Янтарь тауматурга в мана-бассейне даёт мана-порошок — ботанику не нужно искать пыль."
 	]
-	quest.D22FF4F52802BE27.title: "Янтарь из душ"
-	quest.D22FF4F52802BE27.quest_desc: [
+	quest.21236DAD53D7A045.title: "Янтарь из душ"
+	quest.21236DAD53D7A045.quest_desc: [
 		"Очищенный душный камень под алхимическим катализатором отдаёт янтарь."
 	]
-	quest.908FA7196C8FB318.title: "Алюментум на алтаре"
-	quest.908FA7196C8FB318.quest_desc: [
+	quest.737844DFCEB4AA8C.title: "Алюментум на алтаре"
+	quest.737844DFCEB4AA8C.quest_desc: [
 		"Уголь, мана-порошок и огненный порошок на руническом алтаре дают топливо Thaumaturge."
 	]
-	quest.90345FD0C9B11EF4.title: "Манасталь на верстаке"
-	quest.90345FD0C9B11EF4.quest_desc: [
+	quest.585EDD1966362DDC.title: "Манасталь на верстаке"
+	quest.585EDD1966362DDC.quest_desc: [
 		"Железо, мана-порошок и соль мира под аспектом металла — вход тауматурга в ботанические сплавы."
 	]
-	quest.FDB919410D65613F.title: "Жемчуг без цветов"
-	quest.FDB919410D65613F.quest_desc: [
+	quest.526CD97B585DE6E8.title: "Жемчуг без цветов"
+	quest.526CD97B585DE6E8.quest_desc: [
 		"Эндер-жемчуг, три янтаря и два мана-порошка на арканном верстаке заменяют цветочную плантацию."
 	]
-	quest.A3FE74419E8797D8.title: "Душесталь из таумия"
-	quest.A3FE74419E8797D8.quest_desc: [
+	quest.35E453F263C83D66.title: "Душесталь из таумия"
+	quest.35E453F263C83D66.quest_desc: [
 		"Таумиевый слиток и три очищенных душных камня на алтаре духов — вход тауматурга в Malum."
 	]
-	quest.D78C88F816DA4B15.title: "Мастер трёх школ"
-	quest.D78C88F816DA4B15.quest_desc: [
+	quest.1DF040C06BB6DFC0.title: "Мастер трёх школ"
+	quest.1DF040C06BB6DFC0.quest_desc: [
 		"Соберите вершину каждой школы: террасталь, рунный верстак и матрицу инфузии. Дальше — только ваш путь."
 	]
-	quest.FAEB92B5CDBE0233.title: "Компас"
-	quest.FAEB92B5CDBE0233.quest_desc: [
+	quest.481710A4DE80306F.title: "Компас"
+	quest.481710A4DE80306F.quest_desc: [
 		"Терралит меняет карту — компас не помешает."
 	]
-	quest.9500F8B3293CA57B.title: "Жемчуг"
-	quest.9500F8B3293CA57B.quest_desc: [
+	quest.0AB2F38662C17153.title: "Жемчуг"
+	quest.0AB2F38662C17153.quest_desc: [
 		"Жемчуг нужен и для телепортов, и для рецептов школ."
 	]
 	quest.73CCB57A28F689DF.title: "Панцирь хранителя"
 	quest.73CCB57A28F689DF.quest_desc: [
 		"Трофей из Глубинной тьмы: докажите, что были внизу."
 	]
-	quest.D691165BD588BA9E.title: "Котёл для готовки"
-	quest.D691165BD588BA9E.quest_desc: [
+	quest.2554FBEA7055119C.title: "Котёл для готовки"
+	quest.2554FBEA7055119C.quest_desc: [
 		"Farmer's Delight: горячая еда даёт больше сытости."
 	]
 	quest.5A9A5C5BBEF31E7D.title: "Свой огород"
 	quest.5A9A5C5BBEF31E7D.quest_desc: [
 		"Croptopia добавляет десятки культур — начните с томатов."
 	]
-	quest.D803DC9AC11713F9.title: "Наковальня"
-	quest.D803DC9AC11713F9.quest_desc: [
+	quest.679F8DBA510245B3.title: "Наковальня"
+	quest.679F8DBA510245B3.quest_desc: [
 		"Починка и переименование предметов."
 	]
 	quest.345EB86C19F74892.title: "Стол зачарований"
 	quest.345EB86C19F74892.quest_desc: [
 		"Алмазы и обсидиан — и база готова к зачарованиям."
 	]
-	quest.B1E3C0DE00000002.title: "Карта BerryTrip"
-	quest.B1E3C0DE00000002.quest_desc: "JourneyMap рисует карту по мере ходьбы, а Shared Maps открывает всем игрокам уже изученные чанки. Вейпоинты ставьте вручную — они видны на карте и в мире."
-	quest.B1E3C0DE00000003.title: "Общий лут"
-	quest.B1E3C0DE00000003.quest_desc: "Lootr делает сундуки личными: каждый видит свой лут. С FTB Teams можно включить общий лут на команду в конфиге Lootr — тогда первым открытый сундук делят все."
-	quest.B1E3C0DE00000005.title: "Пасека"
-	quest.B1E3C0DE00000005.quest_desc: "Productive Bees превращает пчёл в производство: ульи, рамки, центрифуги. Centrifuge Tiers добавляет улучшения центрифуг — сота перестаёт быть рутиной."
-	quest.844D4EB42E1FB46A.title: "Воздушный слиток"
-	quest.844D4EB42E1FB46A.quest_desc: "Aerialite плавят на терра-плитке: бутылка воздуха Края, драконье стекло и мембрана фантома, 500 000 маны. Терра-плитка требует террастали, так что раньше не выйдет."
+	quest.3047F0D641921C9B.title: "Карта BerryTrip"
+	quest.3047F0D641921C9B.quest_desc: "JourneyMap рисует карту по мере ходьбы, а Shared Maps открывает всем игрокам уже изученные чанки. Вейпоинты ставьте вручную — они видны на карте и в мире."
+	quest.7D80A3C7A4DF03FD.title: "Общий лут"
+	quest.7D80A3C7A4DF03FD.quest_desc: "Lootr делает сундуки личными: каждый видит свой лут. С FTB Teams можно включить общий лут на команду в конфиге Lootr — тогда первым открытый сундук делят все."
+	quest.4505933F2AB9C247.title: "Пасека"
+	quest.4505933F2AB9C247.quest_desc: "Productive Bees превращает пчёл в производство: ульи, рамки, центрифуги. Centrifuge Tiers добавляет улучшения центрифуг — сота перестаёт быть рутиной."
+	quest.3AFD86836484E903.title: "Воздушный слиток"
+	quest.3AFD86836484E903.quest_desc: "Aerialite плавят на терра-плитке: бутылка воздуха Края, драконье стекло и мембрана фантома, 500 000 маны. Терра-плитка требует террастали, так что раньше не выйдет."
 	quest.3D32FEAECC788A6A.title: "Альфсталь"
 	quest.3D32FEAECC788A6A.quest_desc: "Альфсталь — не террасталь: инфьюзер Masterful Botany берёт элементиум, драконье стекло и пыльцу пикси, 1 500 000 маны. Из слитка куют броню и инструменты Alf."
-	quest.EE760783B603D703.title: "Пилон альфов"
-	quest.EE760783B603D703.quest_desc: "Пилон природы, обёрнутый альфсталью: слеза гаста, самородки альфстали и natura pylon — апгрейд обычного пилона."
-	quest.BEE47558C969B710.title: "Продвинутый улей"
-	quest.BEE47558C969B710.quest_desc: "Advanced Beehive собирается из досок, сот, костра, ножниц и любого улья. В интерфейсе есть клетки: пустая вынимает пчёл, полная — подсаживает."
+	quest.5D5BDBC6EBE1F17B.title: "Пилон альфов"
+	quest.5D5BDBC6EBE1F17B.quest_desc: "Пилон природы, обёрнутый альфсталью: слеза гаста, самородки альфстали и natura pylon — апгрейд обычного пилона."
+	quest.67447DA843CA8CD9.title: "Продвинутый улей"
+	quest.67447DA843CA8CD9.quest_desc: "Advanced Beehive собирается из досок, сот, костра, ножниц и любого улья. В интерфейсе есть клетки: пустая вынимает пчёл, полная — подсаживает."
 	quest.5E5D7688FA3D22FD.title: "Центрифуга"
 	quest.5E5D7688FA3D22FD.quest_desc: "Железный корпус и точильный камень. Крутит соты в мёд и ресурсы; heated и powered версии — отдельные улучшения."
-	quest.DCE0A29261CC7A02.title: "Пчелиная клетка"
-	quest.DCE0A29261CC7A02.quest_desc: "Две доски и бутылка мёда дают сразу четыре клетки: переносить пчёл и заселять улей, не теряя ни одной."
+	quest.54CDDB908645AADC.title: "Пчелиная клетка"
+	quest.54CDDB908645AADC.quest_desc: "Две доски и бутылка мёда дают сразу четыре клетки: переносить пчёл и заселять улей, не теряя ни одной."
 	quest.6D0332DEF2B1BC36.title: "Плита"
 	quest.6D0332DEF2B1BC36.quest_desc: "Три железа, пять булыжника и костёр. На плите готовят в кастрюле и на сковороде Candlelight."
 	quest.09357D345647A5D6.title: "Масло"
 	quest.09357D345647A5D6.quest_desc: "Взбивается в миске из молока: ведро даёт четыре куска масла. База для выпечки и жарки."
-	quest.DE09E712B72CEDC8.title: "Хлебный нож"
-	quest.DE09E712B72CEDC8.quest_desc: "Нож режет буханки и пироги на порции — без него Bakery-стол не собрать. Дальше — стойка для пирогов и витрины."
-	quest.B54C8566C72D928C.title: "Виноград"
-	quest.B54C8566C72D928C.quest_desc: "Мешок винограда разбирается на девять ягод. Сама лоза растёт на шпалере."
+	quest.54371043FE0D56A8.title: "Хлебный нож"
+	quest.54371043FE0D56A8.quest_desc: "Нож режет буханки и пироги на порции — без него Bakery-стол не собрать. Дальше — стойка для пирогов и витрины."
+	quest.51CE4B28575B5C5C.title: "Виноград"
+	quest.51CE4B28575B5C5C.quest_desc: "Мешок винограда разбирается на девять ягод. Сама лоза растёт на шпалере."
 	quest.748A45A502D49E81.title: "Виноградный горшок"
 	quest.748A45A502D49E81.quest_desc: "Горшок из досок и плит: в нём лоза растёт где угодно, хоть в каменном доме."
-	quest.93E43A87BC56A7DE.title: "Руна Имира"
-	quest.93E43A87BC56A7DE.quest_desc: "Gaze подключается к Malum: руны куются в рунной мастерской школы. Руна Имира — одна из восьми."
+	quest.787038BD4CE55112.title: "Руна Имира"
+	quest.787038BD4CE55112.quest_desc: "Gaze подключается к Malum: руны куются в рунной мастерской школы. Руна Имира — одна из восьми."
 	quest.36D68F694CFB93A5.title: "Кинжал Вуали"
 	quest.36D68F694CFB93A5.quest_desc: "Veil's Edge собирается на алтаре духов — оружие Gaze для тех, кто уже освоил рунный сплав."
-	quest.A73D544FD05F02E3.title: "Бутовый камень"
-	quest.A73D544FD05F02E3.quest_desc: "Dawn of Time начинает с камня: два на два дрипстоуна дают четыре бута — стены, колонны, фундамент."
-	quest.C4876333193D69A5.title: "Черепица"
-	quest.C4876333193D69A5.quest_desc: "Плоская черепица для крыш: из неё же делаются коньки, края и дымоходы."
+	quest.4B2F70FC31371F26.title: "Бутовый камень"
+	quest.4B2F70FC31371F26.quest_desc: "Dawn of Time начинает с камня: два на два дрипстоуна дают четыре бута — стены, колонны, фундамент."
+	quest.3F7665F727FC685D.title: "Черепица"
+	quest.3F7665F727FC685D.quest_desc: "Плоская черепица для крыш: из неё же делаются коньки, края и дымоходы."
 	quest.2158F935BB6C1B27.title: "Канделябр"
 	quest.2158F935BB6C1B27.quest_desc: "Свеча и железный слиток — маленькая деталь, которая держит весь японский интерьер."
-	quest.ACB7F2E5A65FEA27.title: "Тост с мёдом"
-	quest.ACB7F2E5A65FEA27.quest_desc: "More Delight: ломтик хлеба и бутылка мёда — простой завтрак, который не приедается."
+	quest.206A09447A39E9F4.title: "Тост с мёдом"
+	quest.206A09447A39E9F4.quest_desc: "More Delight: ломтик хлеба и бутылка мёда — простой завтрак, который не приедается."
 	quest.19FCA65E81EF8D70.title: "Чесночный хлеб"
 	quest.19FCA65E81EF8D70.quest_desc: "Veggies Delight добавляет грядки: чеснок, брокколи, цукини. Начать стоит с чесночного хлеба."
-	quest.F4669BED6A03A851.title: "Осенний урожай"
-	quest.F4669BED6A03A851.quest_desc: "Stardew Valley Food: сытное блюдо из тыквы и корнеплодов — под осень и долгие шахты."
+	quest.51ACA5B820941CB3.title: "Осенний урожай"
+	quest.51ACA5B820941CB3.quest_desc: "Stardew Valley Food: сытное блюдо из тыквы и корнеплодов — под осень и долгие шахты."
 	quest.4B96FD3329191207.title: "Стул для горничной"
 	quest.4B96FD3329191207.quest_desc: "Touhou Little Maid начинается с мебели: шерсть и доски дают стул, на котором горничная сможет сидеть."
-	quest.A56FE57347B2E1BA.title: "Горничная"
-	quest.A56FE57347B2E1BA.quest_desc: [
+	quest.4AFB3D4573891CEB.title: "Горничная"
+	quest.4AFB3D4573891CEB.quest_desc: [
 		"Постройте алтарь и активируйте его гоэем, затем выложите подношения: алмаз, лазурит, железо, золото, редстоун и уголь. Горничная поселится и будет носить вещи, готовить и охранять дом."
 	]
-	quest.8032194ACE1D21F1.title: "Лодка"
-	quest.8032194ACE1D21F1.quest_desc: [
+	quest.31CB7A76772F91A6.title: "Лодка"
+	quest.31CB7A76772F91A6.quest_desc: [
 		"По воде быстрее и безопаснее, чем через лес."
 	]
-	quest.CB93E56DCD7DEDA5.title: "Тёмный скалк"
-	quest.CB93E56DCD7DEDA5.quest_desc: [
+	quest.1D1BC0C4587F9B10.title: "Тёмный скалк"
+	quest.1D1BC0C4587F9B10.quest_desc: [
 		"Скалк ведёт в Глубокую тьму — туда, где тишина важнее брони."
 	]
-	quest.E4A25F4D051182F7.title: "Скалк-кость"
-	quest.E4A25F4D051182F7.quest_desc: [
+	quest.2671C74343B48E9B.title: "Скалк-кость"
+	quest.2671C74343B48E9B.quest_desc: [
 		"Кости стража пригодятся для резонария и эха."
 	]
-	quest.B452A57FDB4FDCF4.title: "Резонарий"
-	quest.B452A57FDB4FDCF4.quest_desc: [
+	quest.19AECD00E987A278.title: "Резонарий"
+	quest.19AECD00E987A278.quest_desc: [
 		"Резонарий — металл Глубокой тьмы, отзывается на звук и эхо."
 	]
 	quest.5041EEDF0A22EDB1.title: "Резонариевый клинок"
@@ -197,8 +197,8 @@
 	quest.5372FA3CE6A13553.quest_desc: [
 		"Компостер превращает урожай в костную муку для новых грядок."
 	]
-	quest.D6F2325C6710D9C4.title: "Пшеница"
-	quest.D6F2325C6710D9C4.quest_desc: [
+	quest.30C5987D0AAEA707.title: "Пшеница"
+	quest.30C5987D0AAEA707.quest_desc: [
 		"Пшеница — основа хлеба, а хлеб — основа всего."
 	]
 	quest.0D1ED78214E3ABDB.title: "Морковь и картофель"
@@ -217,8 +217,8 @@
 	quest.7B47FC6FD784D975.quest_desc: [
 		"Богатая почва сама подкармливает посадки."
 	]
-	quest.8B1E310B2548471B.title: "Куриный загон"
-	quest.8B1E310B2548471B.quest_desc: [
+	quest.21C9DB64319764E0.title: "Куриный загон"
+	quest.21C9DB64319764E0.quest_desc: [
 		"Курятник даёт яйца и перья без беготни по лесу."
 	]
 	quest.577EEDA40094217D.title: "Удобрение"
@@ -241,16 +241,16 @@
 	quest.5750D993519B1E8B.quest_desc: [
 		"Свой улей можно перенести в сад и собирать мёд рядом с домом."
 	]
-	quest.FE927E2B6303C9FB.title: "Разливочный аппарат"
-	quest.FE927E2B6303C9FB.quest_desc: [
+	quest.6E0DB58734BD6CF2.title: "Разливочный аппарат"
+	quest.6E0DB58734BD6CF2.quest_desc: [
 		"Боттлер разливает мёд по бутылкам без ручной работы."
 	]
 	quest.1B3413413F289D1F.title: "Ловец пчёл"
 	quest.1B3413413F289D1F.quest_desc: [
 		"Ловец переносит пчёл между ульями и на новые пасеки."
 	]
-	quest.93058108061AB6CA.title: "Расширение улья"
-	quest.93058108061AB6CA.quest_desc: [
+	quest.430F6B7AA8A0034C.title: "Расширение улья"
+	quest.430F6B7AA8A0034C.quest_desc: [
 		"Расширение вмещает больше пчёл и повышает выработку."
 	]
 	quest.33256456146CE222.title: "Петрифицированный мёд"
@@ -265,28 +265,28 @@
 	quest.3E20C29078D75A90.quest_desc: [
 		"На сковороде жарятся котлеты, стейки и овощи."
 	]
-	quest.E7A43562012000AA.title: "Кастрюля"
-	quest.E7A43562012000AA.quest_desc: [
+	quest.7B10A05553478E0C.title: "Кастрюля"
+	quest.7B10A05553478E0C.quest_desc: [
 		"Суп и рагу варятся только в кастрюле."
 	]
 	quest.759F2954E37E0753.title: "Томатный суп"
 	quest.759F2954E37E0753.quest_desc: [
 		"Первый горячий суп на новой кухне."
 	]
-	quest.ADEA96A1A26838EB.title: "Тесто"
-	quest.ADEA96A1A26838EB.quest_desc: [
+	quest.0245FE2F8CBFE235.title: "Тесто"
+	quest.0245FE2F8CBFE235.quest_desc: [
 		"Из теста получаются хлеб, пироги и булочки."
 	]
-	quest.90E7341B59B541CA.title: "Яблочный пирог"
-	quest.90E7341B59B541CA.quest_desc: [
+	quest.7B6E8ECE7079BA33.title: "Яблочный пирог"
+	quest.7B6E8ECE7079BA33.quest_desc: [
 		"Пирог — лучший десерт для всей команды."
 	]
 	quest.253382C90C83C6EE.title: "Пивоварня"
 	quest.253382C90C83C6EE.quest_desc: [
 		"Бочка открывает пивоварение и выдержку напитков."
 	]
-	quest.E571CB440D4E02F5.title: "Хмель"
-	quest.E571CB440D4E02F5.quest_desc: [
+	quest.13121E2B6C3A2C92.title: "Хмель"
+	quest.13121E2B6C3A2C92.quest_desc: [
 		"Без хмеля не сварить нормального пива."
 	]
 	quest.3D074F6FFC551F9D.title: "Пшеничное пиво"
@@ -297,8 +297,8 @@
 	quest.163381687CF52CCE.quest_desc: [
 		"Зёрна собирают с кофейного куста и обжаривают."
 	]
-	quest.F7B4D6A9105C0B80.title: "Чёрный кофе"
-	quest.F7B4D6A9105C0B80.quest_desc: [
+	quest.7330841899A5DDC5.title: "Чёрный кофе"
+	quest.7330841899A5DDC5.quest_desc: [
 		"Кружка кофе согревает в пещерах и на стройке."
 	]
 	quest.722B872C864DB4B0.title: "Деревянный каркас"
@@ -309,20 +309,20 @@
 	quest.3753092D64543F87.quest_desc: [
 		"Без подпорок крыша теряет форму."
 	]
-	quest.C031323037F58C2A.title: "Дверь из обожжённой ели"
-	quest.C031323037F58C2A.quest_desc: [
+	quest.51ED001A551F0201.title: "Дверь из обожжённой ели"
+	quest.51ED001A551F0201.quest_desc: [
 		"Дверь в стиле старинной усадьбы."
 	]
-	quest.E00081E83A1DC4BC.title: "Медная крыша"
-	quest.E00081E83A1DC4BC.quest_desc: [
+	quest.47B42683CF9F1F31.title: "Медная крыша"
+	quest.47B42683CF9F1F31.quest_desc: [
 		"Медная черепица патинирует и выглядит всё лучше со временем."
 	]
 	quest.147D6B850791A399.title: "Синяя решётка"
 	quest.147D6B850791A399.quest_desc: [
 		"Решётки задают силуэт восточного дома."
 	]
-	quest.FFFDB78B23525332.title: "Синий резной камень"
-	quest.FFFDB78B23525332.quest_desc: [
+	quest.0E76BB86FF9CC533.title: "Синий резной камень"
+	quest.0E76BB86FF9CC533.quest_desc: [
 		"Камень с росписью — для фасада и садовых стен."
 	]
 	quest.7F4E153B7B635815.title: "Рюкзак горничной"
@@ -333,40 +333,40 @@
 	quest.7F66E1D71604A0C2.quest_desc: [
 		"Горничная сможет носить больше вещей и чаще ходить за добычей."
 	]
-	quest.EB806B3DAD4BC524.title: "Шкаф для закусок"
-	quest.EB806B3DAD4BC524.quest_desc: [
+	quest.04E521779B02C69D.title: "Шкаф для закусок"
+	quest.04E521779B02C69D.quest_desc: [
 		"Шкаф хранит еду, чтобы горничная сама перекусывала."
 	]
 	quest.7371EA996A6F0FE6.title: "Настольная игра"
 	quest.7371EA996A6F0FE6.quest_desc: [
 		"Гомоку развлекает горничную, пока вы на вылазке."
 	]
-	quest.F48849664DBF4EB1.title: "Книжная полка"
-	quest.F48849664DBF4EB1.quest_desc: [
+	quest.775540DC0B04FE4E.title: "Книжная полка"
+	quest.775540DC0B04FE4E.quest_desc: [
 		"Полка повышает настроение и обучение помощницы."
 	]
 	quest.6922035345AF3B80.title: "Переключатель моделей"
 	quest.6922035345AF3B80.quest_desc: [
 		"Смена модели меняет облик горничной."
 	]
-	quest.9A7B1E3C659E8CDA.title: "Чистая маргаритка"
-	quest.9A7B1E3C659E8CDA.quest_desc: [
+	quest.494E54A06DFE6DA8.title: "Чистая маргаритка"
+	quest.494E54A06DFE6DA8.quest_desc: [
 		"Маргаритка очищает камень и землю от примесей."
 	]
 	quest.3CDA38F4189AEC5E.title: "Флоральная подкормка"
 	quest.3CDA38F4189AEC5E.quest_desc: [
 		"Подкормка мгновенно выращивает цветы и саженцы."
 	]
-	quest.AD992778B356E83D.title: "Эндер-воздух"
-	quest.AD992778B356E83D.quest_desc: [
+	quest.754C3469EE2BE502.title: "Эндер-воздух"
+	quest.754C3469EE2BE502.quest_desc: [
 		"Эндер-воздух нужен для продвинутых цветов и предметов."
 	]
-	quest.B9D326115CF3685D.title: "Мана-зеркало"
-	quest.B9D326115CF3685D.quest_desc: [
+	quest.07E31FBFE1E01C85.title: "Мана-зеркало"
+	quest.07E31FBFE1E01C85.quest_desc: [
 		"Зеркало возвращает домой из любой точки мира."
 	]
-	quest.D8A3B3D500AC22CF.title: "Кольцо маны"
-	quest.D8A3B3D500AC22CF.quest_desc: [
+	quest.5EA388291A192400.title: "Кольцо маны"
+	quest.5EA388291A192400.quest_desc: [
 		"Кольцо наполняет инструменты маной прямо в руке."
 	]
 	quest.6F989C6D76D83ED7.title: "Алхимический катализатор"
@@ -385,8 +385,8 @@
 	quest.5F64DB7F9116F202.quest_desc: [
 		"Руна Эйр исцеляет и снимает порчу."
 	]
-	quest.B0F1F9CF17959B9D.title: "Душевная рапира"
-	quest.B0F1F9CF17959B9D.quest_desc: [
+	quest.04584AFD61341268.title: "Душевная рапира"
+	quest.04584AFD61341268.quest_desc: [
 		"Рапира вытягивает души одним точным уколом."
 	]
 	quest.3196FC45B1EB61F5.title: "Руна за гранью покрова"
@@ -401,24 +401,24 @@
 	quest.4B7E55F1D9728301.quest_desc: [
 		"Мёд Квасира варится из редких ингредиентов трёх школ."
 	]
-	quest.F884B6BFE65CFC18.title: "Рунный жезл"
-	quest.F884B6BFE65CFC18.quest_desc: [
+	quest.6768196511685D75.title: "Рунный жезл"
+	quest.6768196511685D75.quest_desc: [
 		"Жезл, усиленный рунами Малума, открывает новые фокусы."
 	]
-	quest.E92D8072B3C36BFE.title: "Скромная удочка"
-	quest.E92D8072B3C36BFE.quest_desc: [
+	quest.0A6C792A1867EABE.title: "Скромная удочка"
+	quest.0A6C792A1867EABE.quest_desc: [
 		"Первая удочка Starcatcher: с неё начинается вся рыбалка."
 	]
-	quest.8971ADE562902B60.title: "Поплавок"
-	quest.8971ADE562902B60.quest_desc: [
+	quest.36F84CD819494B70.title: "Поплавок"
+	quest.36F84CD819494B70.quest_desc: [
 		"Поплавок показывает поклёвку и держит наживку на глубине."
 	]
 	quest.3B9D50E42DA4EC5F.title: "Крючок"
 	quest.3B9D50E42DA4EC5F.quest_desc: [
 		"Крючок можно улучшать: медный, железный, аметистовый."
 	]
-	quest.9CAC0AB42161B052.title: "Червь"
-	quest.9CAC0AB42161B052.quest_desc: [
+	quest.502DE808B6BE333E.title: "Червь"
+	quest.502DE808B6BE333E.quest_desc: [
 		"Универсальная наживка, которую любят почти все рыбы."
 	]
 	quest.3E602671E6E6EF7A.title: "Приманка"
@@ -433,344 +433,344 @@
 	quest.56B95AF5A64349E7.quest_desc: [
 		"Трофейная табличка для самой крупной рыбы."
 	]
-	quest.C1EECA04ADD4DC57.title: "Ящик снастей"
-	quest.C1EECA04ADD4DC57.quest_desc: [
+	quest.1C981B1963CFC12E.title: "Ящик снастей"
+	quest.1C981B1963CFC12E.quest_desc: [
 		"Лодка-ящик хранит снасти и перевозит улов."
 	]
 	quest.111C874E5713776E.title: "Светящийся поплавок"
 	quest.111C874E5713776E.quest_desc: [
 		"Светящийся поплавок видно ночью и под водой."
 	]
-	quest.D975A502F07BDD1E.title: "Рыба-звезда"
-	quest.D975A502F07BDD1E.quest_desc: [
+	quest.72CD44A4B31F235E.title: "Рыба-звезда"
+	quest.72CD44A4B31F235E.quest_desc: [
 		"Самая красивая рыба Starcatcher — северное сияние в ведре."
 	]
 	chapter.02D5430D1DDBF3DD.title: "Рыбалка"
 	quest.667DA54CC22C0812.title: "Дерево вручную"
 	quest.794678CE054F5C8C.title: "Верстак"
 	quest.2EA197E0D8BCBC90.title: "Деревянная кирка"
-	quest.C5178218E6063430.title: "В камень"
+	quest.248AA23DAAF2DFD2.title: "В камень"
 	quest.20A566185EEBB6F9.title: "Каменная кирка"
 	quest.4F812C2E32449821.title: "Печь"
-	quest.A3E280E0B2618E44.title: "Факел"
-	quest.D5A176C39B74CE79.title: "Стейк"
-	quest.B95C0E67D9F3552C.title: "Белая кровать"
-	quest.B792956CFDA59C68.title: "Пшеница"
+	quest.102DA4B494129672.title: "Факел"
+	quest.615C689F174CBAD1.title: "Стейк"
+	quest.412D89F208DD1637.title: "Белая кровать"
+	quest.6DFF240BFEAB51A7.title: "Пшеница"
 	quest.651C719723DA068B.title: "Железный слиток"
 	quest.464C5FE18A9EC9F2.title: "Железная кирка"
 	quest.4AB87025CDBBA558.title: "Железный комплект"
-	quest.E68ECCEBF9B7CA6C.title: "Щит"
-	quest.E29E9365488BD4E7.title: "Ведро"
+	quest.3BDC6E02C2CD5677.title: "Щит"
+	quest.6C68C0082AC40700.title: "Ведро"
 	quest.6C991219D86C0F20.title: "Соберите вещи"
-	quest.984C21F7F0502A88.title: "Больше места"
-	quest.E13CACD401A3602A.title: "Складская"
-	quest.FB96EE70E521A096.title: "Золотой слиток"
+	quest.679168411F69AA2E.title: "Больше места"
+	quest.30E80374BCEA2C84.title: "Складская"
+	quest.14B5E29FFFB1F155.title: "Золотой слиток"
 	quest.4502292C9A849213.title: "Редстоун"
 	quest.49F1E253A4D6FF56.title: "Алмаз"
-	quest.F50DAAE2AC83BA97.title: "Знать, куда идти"
+	quest.0C77BAED1915E1F3.title: "Знать, куда идти"
 	quest.5A8681A965CD4F51.title: "Книжная полка"
-	quest.A48843A3F44BA5F4.title: "Стол зачарований"
+	quest.1068993D910E7221.title: "Стол зачарований"
 	quest.162E06041B978A91.title: "Обсидиан"
 	quest.4DFEF94A3A8E5779.title: "В Нижний мир"
-	quest.B3E9ECFF2D77FFA1.title: "Огненный стержень"
+	quest.4E154E2E2E6CE17D.title: "Огненный стержень"
 	quest.4B8F5ADACD6B1FC3.title: "Варочная стойка"
-	quest.B24E07D41A6F6CDE.title: "Око Эндера"
-	quest.A3D3F73CDD74C4FF.title: "Убийца дракона"
+	quest.126A86E8CD5EFC8B.title: "Око Эндера"
+	quest.173BB397F7A4BA53.title: "Убийца дракона"
 	quest.1D63742B0C44DA3F.title: "Элитры"
-	quest.A09F2B9A711DEEC4.title: "Энциклопедия Арканы"
-	quest.AED16EFF2D93649B.title: "Рудный камень душ"
+	quest.29F1C3B086C139B2.title: "Энциклопедия Арканы"
+	quest.65F11AF72B71291F.title: "Рудный камень душ"
 	quest.7F91A8E47F423FA7.title: "Сырая блисталь"
-	quest.B727D602CE588CE0.title: "Природный кварц"
+	quest.63976D56761D7788.title: "Природный кварц"
 	quest.5386120830CD20D8.title: "Бревно рунного дерева"
-	quest.CD9335894C686747.title: "Грубая коса"
-	quest.F909E77BBA212DD4.title: "Чародейский дух"
-	quest.9C334CCBFA9BE17F.title: "Сакральный дух"
-	quest.E69DDB14E2F76302.title: "Скверный дух"
-	quest.FDB933350F2C535E.title: "Дух земли"
+	quest.451CD6237337D7F0.title: "Грубая коса"
+	quest.7AC434266129AB0A.title: "Чародейский дух"
+	quest.2F311F1556EB5F83.title: "Сакральный дух"
+	quest.730B6AC740191EA7.title: "Скверный дух"
+	quest.6CD3BA46F2F7F5C0.title: "Дух земли"
 	quest.0437EA7D1A58576D.title: "Дух воздуха"
-	quest.E61AE6707607540E.title: "Дух воды"
-	quest.D867C9F8771E1BC6.title: "Инфернальный дух"
+	quest.2CB01B23C74E629D.title: "Дух воды"
+	quest.1C007CDE3281B5F6.title: "Инфернальный дух"
 	quest.0C1985DAA99A6748.title: "Жуткий дух"
-	quest.E4DDD99E41C3CD94.title: "Алтарь духа"
-	quest.A0FF8AEAABEA1B2D.title: "Пьедестал из рунного дерева"
+	quest.1B1DFAEDA1ECDB99.title: "Алтарь духа"
+	quest.79879E3A9FB9E20F.title: "Пьедестал из рунного дерева"
 	quest.07BB189A8F380158.title: "Священный золотой слиток"
 	quest.2D1D801ACA9428EC.title: "Слиток духостали"
-	quest.AF937972BF2DD124.title: "Комплект из духостали"
-	quest.BBD2E0F4153FA1C1.title: "Комплект охотника за душами"
-	quest.B486D5BA9CFFF7F8.title: "Душетканый шёлк"
+	quest.254386154C47D983.title: "Комплект из духостали"
+	quest.3F499D47D8CC51CA.title: "Комплект охотника за душами"
+	quest.7B196C44E42AFF19.title: "Душетканый шёлк"
 	quest.2A7408F37629ABB8.title: "Банка для духов"
-	quest.E032F5C2B62101BA.title: "Душетканый мешочек"
+	quest.064D915F567CE0D4.title: "Душетканый мешочек"
 	quest.1FB91B4ED1591F02.title: "Эфир"
-	quest.908D1CB4980E2881.title: "Арканный древесный уголь"
+	quest.36826B90EAA21420.title: "Арканный древесный уголь"
 	quest.3C5E07C937D60EF0.title: "Алхимическая окалина"
 	quest.1304E68D018C88EF.title: "Колдовской пепел"
-	quest.D7ECD3E9BBEF628D.title: "Живая плоть"
+	quest.2C2B43F905F6EE18.title: "Живая плоть"
 	quest.7E87BDD7D46BE97D.title: "Позолоченное кольцо"
-	quest.EDAE43182CF0704E.title: "Позолоченный пояс"
+	quest.59AE0A760895D248.title: "Позолоченный пояс"
 	quest.43669C69DCA553B9.title: "Изысканное кольцо"
-	quest.F9C9A15A13E97A62.title: "Изысканное ожерелье"
-	quest.A857ACB9F3B7ECA6.title: "Рунная брошь"
+	quest.315132FF53110796.title: "Изысканное ожерелье"
+	quest.0E16926E143EFCE7.title: "Рунная брошь"
 	quest.76EFC354F6BF0481.title: "Кольцо исцеления"
-	quest.8A1A66E15EA48674.title: "Кольцо бесстрашия"
+	quest.30F56A07F179B691.title: "Кольцо бесстрашия"
 	quest.595BEC936753ABB3.title: "Кольцо алхимического дела"
-	quest.92FDC2B5864EA97B.title: "Кольцо плетения маны"
-	quest.84A1817E78D16A9A.title: "Кольцо собирателя"
-	quest.F126DE0AAA11299E.title: "Кольцо эзотерических трофеев"
+	quest.2F1F5F0F08A2586F.title: "Кольцо плетения маны"
+	quest.25CD19EA82E7C45B.title: "Кольцо собирателя"
+	quest.7B321FAA36A95B58.title: "Кольцо эзотерических трофеев"
 	quest.6AEC70FA1E1A1199.title: "Кольцо ненасытности"
 	quest.28BF3D5B7ADB8DF2.title: "Кольцо разрушителя"
 	quest.48C8B7733A7CDD5A.title: "Ожерелье тайного зеркала"
 	quest.473ACEC455D9CE74.title: "Ожерелье небольшого преимущества"
 	quest.368AEC8E49A6BF08.title: "Ожерелье блаженной гармонии"
 	quest.71DF74960B2DC664.title: "Пояс голода"
-	quest.988ED5DA2B03B3C9.title: "Пояс проклятья магов"
+	quest.356862FC00D8E76B.title: "Пояс проклятья магов"
 	quest.0B2B071F951690E6.title: "Стеклянная брошь"
 	quest.09D3C2D7A7014A8E.title: "Ядро ветра"
 	quest.4E549A88EBE38158.title: "Кольцо восходящей грани"
-	quest.F995371892267F96.title: "Кольцо воющего вихря"
-	quest.B234D21D4C3A0B0D.title: "Основание тотема из рунного дерева"
-	quest.F42463D78B39121A.title: "Тотемный посох"
-	quest.8DECB3C191CD00C3.title: "Бревно дерева души"
-	quest.A28E13FF66FB72F7.title: "Основание тотема из дерева души"
-	quest.DB1EA9C6DDB50316.title: "Тигель духа"
+	quest.7A450D0667694588.title: "Кольцо воющего вихря"
+	quest.03C8883BA78CCC3A.title: "Основание тотема из рунного дерева"
+	quest.573E20D7D4AE2195.title: "Тотемный посох"
+	quest.03EC020425612875.title: "Бревно дерева души"
+	quest.3B2342D2441BC831.title: "Основание тотема из дерева души"
+	quest.6B5A3639DC13033C.title: "Тигель духа"
 	quest.69293E0255BC278F.title: "Сущность железа"
-	quest.9DAF705471EF5243.title: "Железный узел"
-	quest.C3BA6F050FECA647.title: "Камертон"
-	quest.AB9E62D158A5A7AE.title: "Катализатор духов"
+	quest.4AFAB03B7BDE1EBF.title: "Железный узел"
+	quest.3F505CA4966A20AD.title: "Камертон"
+	quest.5CD141DF248372D3.title: "Катализатор духов"
 	quest.4EAEE5038B40AA1B.title: "Экранирующий аппарат"
 	quest.283EEE123E738CDC.title: "Искажающий механизм"
-	quest.B900E050E2A2DA3B.title: "Ускоряющая инкрустация"
+	quest.1801A0D962B5DF9C.title: "Ускоряющая инкрустация"
 	quest.113F3667355EA673.title: "Пылающий диод"
-	quest.EAF2221AED6963E9.title: "Стабилизатор примесей"
-	quest.D5AD32639FA98336.title: "Призматическая линза фокуса"
-	quest.8323349B431F1185.title: "Замысловатая сборка"
+	quest.4EAF71F1D2AA02DA.title: "Стабилизатор примесей"
+	quest.0A02AE964ABE9775.title: "Призматическая линза фокуса"
+	quest.11C8A99B5980A4FE.title: "Замысловатая сборка"
 	quest.456684A676227E85.title: "Починяющий рассеиватель"
 	quest.7A4383CC21BF3FD6.title: "Привод сочувствия"
 	quest.2F83A9779FC707C0.title: "Подозрительное устройство"
 	quest.5C09C38BC7ADFAA6.title: "Едкий катализатор"
-	quest.FFFFE0A74288966C.title: "Настройщик резонанса"
-	quest.9A3F473A9E807F84.title: "Пилон починки"
+	quest.51BC8316ACF9FED2.title: "Настройщик резонанса"
+	quest.574C4BF5983A5AEB.title: "Пилон починки"
 	quest.76318460B12CE3B0.title: "Обелиск из рунного дерева"
-	quest.D5C56E9762896000.title: "Обелиск мудрости"
+	quest.4233AD64FE3E37CA.title: "Обелиск мудрости"
 	quest.10522D9C96BC64BF.title: "Рунный верстак"
 	quest.2EA61A7B43E01D67.title: "Руна жизненности"
-	quest.D7147927CE7A81C1.title: "Руна защиты"
+	quest.5E6B2546F9E8B3F2.title: "Руна защиты"
 	quest.77F27EA537ECD67A.title: "Руна отбора"
-	quest.E7DB0342AA50197D.title: "Руна ловкости"
+	quest.69C580329C6CEE78.title: "Руна ловкости"
 	quest.7E9F1813EB832CB5.title: "Руна усиления"
-	quest.EFCC48E6593797FE.title: "Руна опаления"
-	quest.CE5EBE9928DD8F9B.title: "Руна очищения недугов"
-	quest.F41E5E133CF79D4C.title: "Руна нестойкого искажения"
-	quest.FEA824D0F9381C94.title: "Руна пылкого огня"
+	quest.34D735DEFDF52FD4.title: "Руна опаления"
+	quest.4DAE23610C519A8A.title: "Руна очищения недугов"
+	quest.4AF36FE527F9770B.title: "Руна нестойкого искажения"
+	quest.05B8203EDD2C5955.title: "Руна пылкого огня"
 	quest.3C4288F2D7761B5A.title: "Руна текучей хватки"
-	quest.90B27FC1291B0AF9.title: "Руна воющего шквала"
+	quest.3687CC68F680C524.title: "Руна воющего шквала"
 	quest.6BD8BC37985500B9.title: "Руна каменного оберега"
 	quest.3699D6EC1BAA0644.title: "Руна огненного объятия"
 	quest.5477AA890FC139CB.title: "Руна добрых приливов"
 	quest.6DC5AE93CC0935D9.title: "Руна дубовой мощи"
 	quest.00EFAB6E0A6FAE5F.title: "Руна небесной привязи"
-	quest.F92FCE591A52D7A4.title: "Жаровня привязки душ"
+	quest.4F9899631010BFAB.title: "Жаровня привязки душ"
 	quest.4FF37A733DEA8981.title: "Плачущий колодец"
-	quest.9FB1B8A406AA08CD.title: "Нулевая плита"
+	quest.62A1B2126D24AD8C.title: "Нулевая плита"
 	quest.13F6C8A1B7FF6B86.title: "Пустотная соль"
-	quest.FCB4DEEDBBC9CA7E.title: "Мнемонический фрагмент"
+	quest.1B516EE972A71899.title: "Мнемонический фрагмент"
 	quest.0627B372ABF088EC.title: "Энциклопедия эзотерики"
-	quest.F1154BF8333DF5AA.title: "Золотые угли"
-	quest.89457A5696927761.title: "Слиток злокачественного олова"
-	quest.8C6C0D1F02F16414.title: "Комплект злокачественной крепости"
-	quest.D54D2805EEEB3909.title: "Тирвинг"
+	quest.4A5F81FF438B444E.title: "Золотые угли"
+	quest.1DDD8AF93D699EC7.title: "Слиток злокачественного олова"
+	quest.39D3AFC36B19E234.title: "Комплект злокачественной крепости"
+	quest.0254DE0F0BC4BBAE.title: "Тирвинг"
 	quest.57D734106A832B2B.title: "Край избавления"
 	quest.672F0085AD0285E8.title: "Мистическая коробка"
 	quest.327789AA2F6A8DCC.title: "Злокачественный свинец"
 	quest.41DAD969E86F1D5F.title: "Ожерелье скрытого клинка"
 	quest.0B12131B01CEB9B6.title: "Кольцо отзвука тайных знаний"
-	quest.FC8256E2E8952186.title: "Кольцо растущей плоти"
-	quest.A863ABE9B228A0B4.title: "Кольцо жуткой сосредоточенности"
-	quest.F16890B70E4D222A.title: "Аномальный чертёж"
-	quest.AEB4CC6EE0236BE1.title: "Полный чертёж"
-	quest.E778E147689F2013.title: "Сплавленное сознание"
-	quest.BBADB747AAC3DC9E.title: "Пояс безграничных"
-	quest.F0F786086A3B8EDC.title: "Звёздный механизм"
-	quest.AB29AAAD4422C03C.title: "Руна поддержки"
+	quest.4A7CC34F6B66BAD6.title: "Кольцо растущей плоти"
+	quest.7DB018F9E7038267.title: "Кольцо жуткой сосредоточенности"
+	quest.1BCDFDE0617845EF.title: "Аномальный чертёж"
+	quest.39E1B77D1EC8A7AB.title: "Полный чертёж"
+	quest.06021822B088245D.title: "Сплавленное сознание"
+	quest.5EF75E9F93F1A2EE.title: "Пояс безграничных"
+	quest.5FA0EE61B52291D1.title: "Звёздный механизм"
+	quest.2D1D812F4815256B.title: "Руна поддержки"
 	quest.35BB3A62DFBDAB27.title: "Руна ереси"
-	quest.854254D10C670EC8.title: "Руна магматического утешения"
-	quest.E4933CA46776D585.title: "Руна несокрушимости"
+	quest.5871CB8900036C1F.title: "Руна магматического утешения"
+	quest.491655823A984770.title: "Руна несокрушимости"
 	quest.569782BC920B8F1B.title: "Руна кругового усиления"
-	quest.A343F40F6A953BBD.title: "Руна мастерства чар"
+	quest.2C076F661C5ADA76.title: "Руна мастерства чар"
 	quest.6BD294BE386F6B4F.title: "Руна удвоенной длительности"
 	quest.2621B2E3A1A84B4A.title: "Руна неестественной выносливости"
-	quest.853E5F25E34D440F.title: "Цилиндр"
+	quest.5F3E05DF215B90CA.title: "Цилиндр"
 	quest.7A91C956EB9835A1.title: "Энциклопедия без покрова"
-	quest.E7CAF721CBFB8411.title: "Мешочек духов"
-	quest.CFED632731AA02F6.title: "Руна Эйр"
+	quest.6A4C6C5666F832A5.title: "Мешочек духов"
+	quest.1D8388FAD6E49C65.title: "Руна Эйр"
 	quest.47A4268489E90F2A.title: "Руна Имира"
 	quest.364AE8F967087FCB.title: "Руна Гимира"
-	quest.BBB1FEA3E235A9B5.title: "Руна Фафнира"
+	quest.45DD9169DC8ED096.title: "Руна Фафнира"
 	quest.338C4289E15F87FE.title: "Руна Мимира"
 	quest.41A34DEC6511F32C.title: "Руна Свалинн"
 	quest.0C499E05524D38FE.title: "Руна Хёда"
-	quest.8B362F90D7CAE2CB.title: "Руна Нотт"
-	quest.8F0CE54C0336F464.title: "Брошь лени"
+	quest.430A53C1C3485BF7.title: "Руна Нотт"
+	quest.6F9A8191352417C5.title: "Брошь лени"
 	quest.20F1BFF6B9B9BF3C.title: "Кольцо праздной медитации"
 	quest.28E311089424A492.title: "Кольцо этики магов"
 	quest.3499B863CE740C75.title: "Ожерелье тайного заряда"
-	quest.B97769651CF260A1.title: "Верстак зачарований"
+	quest.252FCE424ADEDDEF.title: "Верстак зачарований"
 	quest.2F4DCB9B3EED221A.title: "Сабля духов"
-	quest.CC718261D12EC1F8.title: "Душевная рапира"
-	quest.8DD04EBF61DDD76F.title: "Сейд"
+	quest.6A5442BDD49B3655.title: "Душевная рапира"
+	quest.19C6872246ED8545.title: "Сейд"
 	quest.7FFAAEBF6D3E9063.title: "Край вуали"
 	quest.6DC3CD8967A2E36D.title: "Стремительная спираль"
 	quest.6CBE56564A7AFEE8.title: "Расколотый мир"
-	quest.B7FEF99FF1CA7B1C.title: "Копия дхармачакры"
+	quest.7AD3EEDDEB8C689C.title: "Копия дхармачакры"
 	quest.5D2431C0FA590E17.title: "Кристалл вис"
-	quest.997B2F49D30B7803.title: "Салис Мундус"
-	quest.8313E593AE233239.title: "Таумономикон"
+	quest.7B1E5FAC2156D8A4.title: "Салис Мундус"
+	quest.145F85D030FE9F55.title: "Таумономикон"
 	quest.758E790906F7E786.title: "Магический верстак"
-	quest.D7830A1BA62B8FDD.title: "Таумометр"
-	quest.D34F601A7E9559FD.title: "Деревянный стол"
+	quest.1B2C7E26DBF974FB.title: "Таумометр"
+	quest.758EF2AC5941A8C3.title: "Деревянный стол"
 	quest.2CED852BD333CD6E.title: "Письменные принадлежности"
 	quest.476FFF40753E0E7A.title: "Бумага"
 	quest.13049F49BAFDD0F2.title: "Стол деконструкции"
-	quest.F7B209F2D93B4D48.title: "Анализатор рассудка"
-	quest.80F5D1E7A7CA7902.title: "Бревно великого дерева"
+	quest.7CC47254B538796E.title: "Анализатор рассудка"
+	quest.06120FF2B4198662.title: "Бревно великого дерева"
 	quest.19B1357570494661.title: "Бревно серебряного дерева"
-	quest.D2A6DFCE422161F5.title: "Мерцающий лист"
-	quest.E1D7FFB482A636F2.title: "Тлеющая жемчужина"
+	quest.62F3E09D19D26124.title: "Мерцающий лист"
+	quest.5E4972869EDC3A98.title: "Тлеющая жемчужина"
 	quest.70621B1D41CE9F2E.title: "Висомор"
-	quest.D976D827671C73B1.title: "Ртуть"
-	quest.DF7356535B6A9B9C.title: "Тигель"
+	quest.2CAFD9A45E976A38.title: "Ртуть"
+	quest.01D69332C41FEA88.title: "Тигель"
 	quest.4EA7E1C874C8B6F4.title: "Жёлтый Нитор"
-	quest.8554EBDB1AD62D71.title: "Фиалы"
-	quest.FEE974239927D3BF.title: "Алюментум"
-	quest.C33E369F8FD2AC37.title: "Волшебный жир"
+	quest.666BAA22997BB0D5.title: "Фиалы"
+	quest.1E3520367B36E2A9.title: "Алюментум"
+	quest.2DBD5D2203325FC6.title: "Волшебный жир"
 	quest.0E4B8ECE8C8DEDFF.title: "Эфирный цветок"
 	quest.18A81973E33601DE.title: "Вечная урна"
 	quest.36D579B308A15CFF.title: "Соль для ванны"
-	quest.B835D608816F6345.title: "Мистический Спа"
+	quest.445C1C657DBD631E.title: "Мистический Спа"
 	quest.5C9B152816A119EC.title: "Распылитель для зелий"
 	quest.501E275863754FED.title: "Алхимический латунный слиток"
-	quest.CA9C8B86E6D8C6AD.title: "Таумиевый слиток"
+	quest.4C5BB4A737DCFE4E.title: "Таумиевый слиток"
 	quest.1FC5B7CB508130DA.title: "Таумиевая кирка"
 	quest.2C3DB33C0E002CC9.title: "Таумиевый меч"
 	quest.328BD696439FD08D.title: "Таумиевый нагрудник"
-	quest.8929B268CD0A81F3.title: "Кластер железа"
-	quest.948722C131F55CF1.title: "Плавильня эссенции"
-	quest.FBD2513A0C79E8C5.title: "Банка"
-	quest.D065E09C3C9B8840.title: "Банка пустоты"
+	quest.34E08EB9E0035FE7.title: "Кластер железа"
+	quest.434F6195C8A95ECC.title: "Плавильня эссенции"
+	quest.6C76471C76254079.title: "Банка"
+	quest.57FCDED99512DDF9.title: "Банка пустоты"
 	quest.013238B8D54A81AF.title: "Труба эссенции"
-	quest.9D7275214B415850.title: "Клапан Эссенции"
+	quest.3F9328880FEBE277.title: "Клапан Эссенции"
 	quest.143CDEE22F8A013E.title: "Резонатор Эссенции"
 	quest.66A75DD07D01F7B9.title: "Кристаллизатор эссенции"
 	quest.27331706220D63C0.title: "Очиститель флюкса"
-	quest.CE6E511A51531C98.title: "Мистические меха"
+	quest.3DE708B44144F61E.title: "Мистические меха"
 	quest.6E0C5F2C22623751.title: "Вспомогательный жидкостный насос"
-	quest.973FD2FFC9EBC13E.title: "Центрифуга Эссенции"
-	quest.964A3FA88D221997.title: "Плавильня эссенции из Таумиума"
+	quest.42FDC88F079A570B.title: "Центрифуга Эссенции"
+	quest.0DE74F6F0AC922B2.title: "Плавильня эссенции из Таумиума"
 	quest.7E17E4FA3C189272.title: "Талуматориум"
-	quest.8F992E6B64FFDAEA.title: "Впускной трансфузер эссенции"
+	quest.407E3F99E318366C.title: "Впускной трансфузер эссенции"
 	quest.77F9E32C9C5971CE.title: "Конденсатор потока"
-	quest.C5E415AC440FB74B.title: "Коллапс причинности"
+	quest.4F6AC4E2B7309815.title: "Коллапс причинности"
 	quest.044F81DA4F7B8F71.title: "Резонатор вис"
 	quest.68637C19F74E9057.title: "Посох"
 	quest.281F12917A82DFBB.title: "Пустая малая линза фокуса"
 	quest.7BA2B666789DCE4D.title: "Подсумок для линз фокуса"
 	quest.51899B56CDC2FAFF.title: "Каменный стол"
-	quest.E0F56C1727F20045.title: "Пьедестал зарядки"
-	quest.F86FA312645D1974.title: "Зарядное устройство для верстака"
+	quest.39A4C68091C148C5.title: "Пьедестал зарядки"
+	quest.26C838F71894FFF8.title: "Зарядное устройство для верстака"
 	quest.744717740F13B403.title: "вис Батарея"
 	quest.75703B5229F6E742.title: "Золотое навершие"
-	quest.D66E794925858434.title: "Медное навершие"
-	quest.FCC07126AF67F71A.title: "Заряженное серебряное навершие"
+	quest.6309D266EA3C61BD.title: "Медное навершие"
+	quest.53259750C884250D.title: "Заряженное серебряное навершие"
 	quest.20E61B5B125E5983.title: "Заряженное таумиевое навершие"
-	quest.C087902EDA5E8C0F.title: "Заряженное пустотное навершие"
-	quest.CAAA7DF023FD3B06.title: "Стержень из великого дерева"
-	quest.866DD97169A2524A.title: "Улучшенный жезл"
+	quest.6A7B60E17F1D6BB7.title: "Заряженное пустотное навершие"
+	quest.2F39C43654D40800.title: "Стержень из великого дерева"
+	quest.294216692F9AAFF9.title: "Улучшенный жезл"
 	quest.062FC5E4C9276C79.title: "Стержень серебряного дерева"
-	quest.ACD545F507E59BC4.title: "Обсидиановый стержень"
-	quest.FC2A785C69883AEB.title: "Пылающий стержень"
-	quest.CFE76600F6D40EAB.title: "Ледяной стержень"
-	quest.CD16047549C36E3D.title: "Кварцевый стержень"
+	quest.608DF513ECD2FD45.title: "Обсидиановый стержень"
+	quest.252EB53C13FB4932.title: "Пылающий стержень"
+	quest.74D4601BA57AEDA3.title: "Ледяной стержень"
+	quest.50FAE611091DFC38.title: "Кварцевый стержень"
 	quest.362B978862ACF541.title: "Тростниковый стержень"
-	quest.DE8BFF458EB44C06.title: "Костный стержень"
+	quest.51ACAC18907BB050.title: "Костный стержень"
 	quest.09972E74CBFCA556.title: "Первородный амулет"
 	quest.0D8045DA37309EC7.title: "Ядро посоха великого дерева"
 	quest.12657985BB2E0F7F.title: "Ядро посоха серебряного дерева"
-	quest.F88D26E6895960E0.title: "Первородная жемчужина"
+	quest.343352FC1FF923CA.title: "Первородная жемчужина"
 	quest.2ED27157A4F28252.title: "Первородное ядро посоха"
 	quest.3961220854F65DD9.title: "Пустая расширенная линза фокуса"
-	quest.EBB00C918F54A504.title: "Пустая улучшенная линза фокуса"
+	quest.22679D17CB8E9821.title: "Пустая улучшенная линза фокуса"
 	quest.4091E60FA3F47ADD.title: "Стабилизатор узлов"
 	quest.364E0DEF48F03A19.title: "Узел в банке"
 	quest.5AC79DAEAFAEABC1.title: "Усовершенствованный стабилизатор узлов"
 	quest.10869492E6F0BFFA.title: "Преобразователь узлов"
-	quest.C2BFF080B11A4486.title: "Ретранслятор вис"
-	quest.D08D6B7CB08824F8.title: "Очки откровения"
-	quest.845D67BC1439B0A7.title: "Решётка для предметов"
-	quest.DC71F69D97D0FFBA.title: "Латунный подсвечник"
-	quest.ACDE6110BA8307B5.title: "Тайная дверь"
+	quest.0386463F00686BDA.title: "Ретранслятор вис"
+	quest.7211F1886C3B2AFF.title: "Очки откровения"
+	quest.20A6B3922320747B.title: "Решётка для предметов"
+	quest.55ED7FA9334C7782.title: "Латунный подсвечник"
+	quest.10283D25DC6EBEB1.title: "Тайная дверь"
 	quest.297F34B8CE742080.title: "Защищённое стекло"
-	quest.BFCA72A6182C84AA.title: "Тайная нажимная плита"
-	quest.B811129FAC220C0D.title: "Железный ключ"
-	quest.8169F1F662222C17.title: "Золотой ключ"
+	quest.16B3FC471B0470EF.title: "Тайная нажимная плита"
+	quest.1F77D4A234966E7F.title: "Железный ключ"
+	quest.6A46690F65595AAB.title: "Золотой ключ"
 	quest.77544C63747E28A7.title: "Тайное точило"
-	quest.AD059EE81BCC79DE.title: "Простой мистический механизм"
+	quest.6A01757567EB6C5B.title: "Простой мистический механизм"
 	quest.061BBAC782A58AAF.title: "Сложный мистический механизм"
-	quest.A66DF4E8CCE291D4.title: "Зеркальное стекло"
+	quest.52CCBDFEE54E40E9.title: "Зеркальное стекло"
 	quest.204058444E71B213.title: "Мистическая лампа"
 	quest.709BD1ADB0E1A440.title: "Лампа роста"
-	quest.C599D9D805437603.title: "Лампа плодовитости"
-	quest.F923B6F4C7E7EF91.title: "Голодный сундук"
+	quest.2C552CAE7C4098C3.title: "Лампа плодовитости"
+	quest.26F6AC89E372E638.title: "Голодный сундук"
 	quest.586E9C79344A98D4.title: "Мистический Левитатор"
 	quest.061DB7F812F31DE1.title: "Адская печь"
 	quest.680B3F58B777B963.title: "Редстоун реле"
 	quest.0A7549ADCC855ADE.title: "Мистическое ухо"
 	quest.585C4AD2DB4FD1F1.title: "Генератор вис"
 	quest.0B97EDEF4B84F76C.title: "Таумическая Диоптра"
-	quest.836B8153244D7352.title: "Мистический шаблонный сборщик"
-	quest.C48EB2056645341B.title: "Волшебное зеркало"
+	quest.11FFAFC82FA1F799.title: "Мистический шаблонный сборщик"
+	quest.430E0013347D178E.title: "Волшебное зеркало"
 	quest.4BF09F6040719162.title: "Зеркало Эссенции"
-	quest.F63AA8FE4D3C22D1.title: "Волшебное ручное зеркало"
-	quest.A0FA7F44A2C0ED99.title: "Таумономикон обмена"
+	quest.2972CBB92C748480.title: "Волшебное ручное зеркало"
+	quest.4E2B9407B892FB28.title: "Таумономикон обмена"
 	quest.395F5F81D7B98C23.title: "Мистический крюк"
-	quest.9597AC66C4386605.title: "Автоматический арбалет"
+	quest.6F97355F755171E1.title: "Автоматический арбалет"
 	quest.7A2CF7A3DB790439.title: "Усовершенствованный автоматизированный арбалет"
-	quest.8C5892D25A546875.title: "Мистический бур"
+	quest.04454FD1A1224E37.title: "Мистический бур"
 	quest.2FB2C3A5C575B69E.title: "Пресс для големов"
-	quest.890799B0B636640B.title: "Голем"
+	quest.01B52120FF085CD3.title: "Голем"
 	quest.5770AE4F421D562E.title: "Колокол Големансера"
 	quest.01CA720F5BA0BD45.title: "Печать: Сбор"
-	quest.EAFCB20119F50A98.title: "Печать: Хранение"
-	quest.B97ECE6CD1D861EF.title: "Печать: Опустошение"
+	quest.5583E40E6F7E86D1.title: "Печать: Хранение"
+	quest.56C83D0EDC087BAC.title: "Печать: Опустошение"
 	quest.214122877D835DA1.title: "Печать: Снабжение"
 	quest.015EA2966399EE47.title: "Печать: Склад"
 	quest.310B8B02F2DD2D5E.title: "Печать: Защита"
 	quest.521700521A339B22.title: "Печать: Разрушение"
-	quest.85A56BB080850C4F.title: "Биотаумический разум"
-	quest.9F1E7728DBAF492E.title: "Путы голема"
+	quest.55415AB8C5B6B1CB.title: "Биотаумический разум"
+	quest.120A13B50B7CF6D7.title: "Путы голема"
 	quest.61A7A36DE88D3540.title: "Печать: Сбор урожая"
 	quest.29FD91AD02088C44.title: "Печать: Использование"
-	quest.F2886611E7822E9C.title: "Печать: Лесоруб"
-	quest.B8DF12217DAE935C.title: "Печать: Мясник"
+	quest.5FA5ECAC7035DEBA.title: "Печать: Лесоруб"
+	quest.2AE6D523C37EA9CC.title: "Печать: Мясник"
 	quest.003AA5CFEA4B60C1.title: "Модуль зрения"
 	quest.416FDA0DF3F6F567.title: "Аксессуар: Цилиндр"
-	quest.A0271BDDF349E6E0.title: "Мозг в банке"
+	quest.213E7A80CF2A3E5F.title: "Мозг в банке"
 	quest.1AE3CF170E393F2F.title: "Зачарованная ткань"
 	quest.447FD53D23D25162.title: "Ученические одеяния"
-	quest.EA260A98A0368E87.title: "Ученические поножи"
-	quest.830DCB5CF2667CC6.title: "Ученические ботинки"
+	quest.09462C1DBD70A97E.title: "Ученические поножи"
+	quest.787E0F6F92F637D5.title: "Ученические ботинки"
 	quest.662C7D87C5E22CD5.title: "Обычный амулет"
 	quest.759D36B620840566.title: "Обычное кольцо"
-	quest.F772357F7526A4E4.title: "Обычный пояс"
+	quest.03A09DCD3E85D83C.title: "Обычный пояс"
 	quest.17D071A93890B64F.title: "Руническая Матрица"
-	quest.8FAD1342DF487A15.title: "Камень скорости инфузии"
+	quest.7AADA5833793C486.title: "Камень скорости инфузии"
 	quest.55FF56EE33952F06.title: "Стабилизатор"
-	quest.8FFA0A7866C82824.title: "Потусторонний пьедестал"
+	quest.037F22DA3EC33F31.title: "Потусторонний пьедестал"
 	quest.36A110C17280080C.title: "Древний пьедестал"
-	quest.BB2AEF331651FF59.title: "Кристалл Аэр"
+	quest.0FD98043C7022CE3.title: "Кристалл Аэр"
 	quest.7A35AC4D39D6D3AB.title: "Кристалл Игнис"
 	quest.406606583E0063D3.title: "Кристалл Аква"
 	quest.6D32AC2914D565CF.title: "Кристалл Терра"
 	quest.7648FFB1464CAA3C.title: "Кристалл Ордо"
-	quest.F9F716BD95727618.title: "Кристалл Энтропии"
+	quest.48405B75165B840F.title: "Кристалл Энтропии"
 	quest.1ADD854C5E49EC42.title: "Сапоги Путешественника"
 	quest.7A27154B6B11AB03.title: "Таумостатическая упряжь"
 	quest.55A7EBBA25BA65D6.title: "Кольцо шагающего по облакам"
@@ -778,155 +778,155 @@
 	quest.48689BD3DBD98FDB.title: "Амулет «Зеленое сердце»"
 	quest.1BD2A0C1B5A6B456.title: "Амулет бессмертия"
 	quest.0372DBCF8209A12D.title: "Шлем крепости Таумиум"
-	quest.BD77B574363EBA6A.title: "Кираса крепости Таумиум"
+	quest.6B074B6245FDDFD7.title: "Кираса крепости Таумиум"
 	quest.4084152CD8C8875E.title: "Набедренные щитки «Крепость Таумиум»"
 	quest.77A85AF8E00AE549.title: "Кирка Ядра"
-	quest.BCFD60AF9349337F.title: "Топор Потока"
-	quest.F8F6D43AAD977ED1.title: "Меч Зефира"
+	quest.0357463A95B5F9AB.title: "Топор Потока"
+	quest.3D2BD26A9241AC2D.title: "Меч Зефира"
 	quest.376AABD9D7F5FD40.title: "Лопата землеройной машины"
-	quest.E7462E03E846C28B.title: "Тротуарный камень путешествий"
+	quest.51BA2AA618123070.title: "Тротуарный камень путешествий"
 	quest.7DEC11D469B6E7A2.title: "Багровый культ"
-	quest.CA426EF1199DA5E0.title: "Багровые обряды"
+	quest.1CDFCC5E2615803B.title: "Багровые обряды"
 	quest.6C37725AD9BD5059.title: "Лидер культа"
 	quest.7B1817A2041AB2DB.title: "Семя пустоты"
-	quest.882153A337B3184A.title: "Слиток металла пустоты"
-	quest.CB003CF5CAE126A9.title: "Пустотная кирка"
+	quest.08936C4771037DA5.title: "Слиток металла пустоты"
+	quest.47313695560905C3.title: "Пустотная кирка"
 	quest.3BC3AA8DD454A487.title: "Пустотный меч"
 	quest.5B425F9698CABB65.title: "Пустотный нагрудник"
 	quest.26A5AD5E45BB985B.title: "Пустотный капюшон тауматурга"
-	quest.E03B0207D7E31FDE.title: "Пустотная мантия тауматурга"
+	quest.7C70DC2C6B9F82B1.title: "Пустотная мантия тауматурга"
 	quest.42C2D5C038240376.title: "Пустотные поножи тауматурга"
-	quest.918C1F1DBF986951.title: "Плавильня эссенции из металла пустоты"
-	quest.A501526AD54BF2E3.title: "Продвинутая алхимическая печь"
+	quest.77BC5933A854A2C2.title: "Плавильня эссенции из металла пустоты"
+	quest.79DDFE8C2D9A7547.title: "Продвинутая алхимическая печь"
 	quest.207FC9053D26E0F0.title: "Резервуар эссенции"
 	quest.676C4ED1850F40E5.title: "Пустотный Сифон"
-	quest.CBA8BA8883808571.title: "Жемчужина Провидца Пустоты"
+	quest.32661BE3858D1A5D.title: "Жемчужина Провидца Пустоты"
 	quest.65B846737F9EC14E.title: "Таумономикон Связывания"
 	quest.54A0DB2172B6D451.title: "Первородный Дробитель"
-	quest.DF15C2ED0EF44605.title: "Зловещий Глаз"
-	quest.BC084F6EE3C715C1.title: "Запредельные стражи"
+	quest.1EA8F43BF31994F3.title: "Зловещий Глаз"
+	quest.4DD6611E53E060EC.title: "Запредельные стражи"
 	quest.6FA3871430EA6B2C.title: "Запредельный страж"
 	quest.584EB1CABF14EFEC.title: "Запредельный голем"
-	quest.EFEEA76F7231FB50.title: "Endoflame"
+	quest.40872A342FEC763F.title: "Endoflame"
 	quest.292684D3119F1729.title: "Hydroangeas"
-	quest.AD4DC88F763F4D7E.title: "Gourmaryllis"
-	quest.FC2B0403AA2A9ED0.title: "Thermalily"
+	quest.7A6FEECF91C4592A.title: "Gourmaryllis"
+	quest.0D03A8BE25F87315.title: "Thermalily"
 	quest.172320B5437A82C0.title: "Entropinnyum"
-	quest.B3651A5114B72EB7.title: "Kekimurus"
+	quest.09F30DAF2D328BDC.title: "Kekimurus"
 	quest.29AD761FD3F0C549.title: "Munchdew"
-	quest.8F773527923A2271.title: "Narslimmus"
+	quest.14A3D8CD711910CE.title: "Narslimmus"
 	quest.1054E559F480DF17.title: "Rosa Arcana"
-	quest.FBC8B8569F5676D4.title: "Dandelifeon"
-	quest.C4EA96432B9B1254.title: "Shulk Me Not"
-	quest.9EB9EB63DDBFC453.title: "Spectrolus"
-	quest.F56DC312275713B0.title: "Clayconia"
-	quest.FA020337D974FC37.title: "Agricarnation"
-	quest.EDA764E406BA4903.title: "Hopperhock"
+	quest.06DB3A3EBBA8E480.title: "Dandelifeon"
+	quest.47509814FFE3C9AF.title: "Shulk Me Not"
+	quest.5CDAF4F5B596137D.title: "Spectrolus"
+	quest.5D04DABB19F44560.title: "Clayconia"
+	quest.15386CD652BFC380.title: "Agricarnation"
+	quest.0A584633A3E21280.title: "Hopperhock"
 	quest.3EA3F3B8A871B40F.title: "Rannuncarpus"
-	quest.CC46ED8142D1D95C.title: "Orechid"
+	quest.475587354D94890A.title: "Orechid"
 	quest.3D0C3E626D11977A.title: "Orechid Ignem"
 	quest.352F84AA45A2F504.title: "Fallen Kanade"
 	quest.72E0E5F8B30DC7AB.title: "Bellethorne"
 	quest.3C8A635BB2BC52ED.title: "Dreadthorne"
-	quest.DBA5F02B73F4A802.title: "Loonium"
+	quest.382D9968787A54CD.title: "Loonium"
 	quest.1925AFEF4C58DD52.title: "Jaded Amaranthus"
-	quest.F3CC0BC9B1B4BB7A.title: "Exoflame"
-	quest.9B7ABF5B008EC2AD.title: "Pollidisiac"
-	quest.B283B20C086221D9.title: "Bubbell"
+	quest.7D5796B77D7B3EB7.title: "Exoflame"
+	quest.0242451053558F7F.title: "Pollidisiac"
+	quest.426F01C8801280A3.title: "Bubbell"
 	quest.51A72EC4ECFF9BF2.title: "Daffomill"
 	quest.5D93A5564D0B34BF.title: "Mana Splitter"
-	quest.AA236925A3A7F9A5.title: "Spark"
+	quest.4FA07823B77CF038.title: "Spark"
 	quest.3A9C64373FF374BA.title: "Mana Pylon"
 	quest.13AF621FB05FFDDC.title: "Mana Tablet"
 	quest.4DDF76AA2DDFF482.title: "Mana Diamond"
-	quest.843B7CFC3A6A76DB.title: "Mana Pearl"
-	quest.88F241ED70F7C269.title: "Greater Band of Mana"
+	quest.3B7417AB8EAECD97.title: "Mana Pearl"
+	quest.3744DCF158D4B9BF.title: "Greater Band of Mana"
 	quest.00BA1CF257084143.title: "Sojourner's Sash"
 	quest.77C339C00E4315DC.title: "Rune of Air"
 	quest.430C849EBD92FD8B.title: "Rune of Earth"
-	quest.CB358474C8D5771E.title: "Rune of Water"
-	quest.8603AC434D1B8F58.title: "Rune of Fire"
-	quest.AEFF7B09E2E754BE.title: "Rune of Spring"
+	quest.46B24ED77B718C22.title: "Rune of Water"
+	quest.4D451FF660AFE437.title: "Rune of Fire"
+	quest.07C8F833EB1DCF08.title: "Rune of Spring"
 	quest.02C9072430EDCB1B.title: "Rune of Summer"
 	quest.4156B7D401D9E5DC.title: "Rune of Autumn"
-	quest.C1710FA6567255DC.title: "Rune of Winter"
-	quest.8678323C81AE6FE4.title: "Manasteel Chestplate"
+	quest.78D642CA79CD45F0.title: "Rune of Winter"
+	quest.18E5838C1B4D3E59.title: "Manasteel Chestplate"
 	quest.6F484B397A58E3BC.title: "Elementium Ingot"
-	quest.A40EA21D7FCC6537.title: "Elementium Sword"
-	quest.979CFD6A60AB13CF.title: "Terra Shatterer"
+	quest.1505E5CB139BFE5D.title: "Elementium Sword"
+	quest.3B63C04FBE13FEBE.title: "Terra Shatterer"
 	quest.2C5118160C1F5ED2.title: "Terra Blade"
 	quest.5D0894E34CCD296D.title: "Terra Truncator"
-	quest.DD369C4617F40746.title: "Rod of the Terra Firma"
-	quest.86A27C0E95711ACF.title: "Elven Gateway Core"
-	quest.D89F1493E06CF181.title: "Dreamwood Log"
-	quest.D8C3670D6D503CA5.title: "Dragonstone"
-	quest.8F867C800722698E.title: "Pixie Dust"
+	quest.123DD5E074396ED0.title: "Rod of the Terra Firma"
+	quest.087C8A86BB852858.title: "Elven Gateway Core"
+	quest.717F3251054BE752.title: "Dreamwood Log"
+	quest.09852B58A0DCA077.title: "Dragonstone"
+	quest.7A21753D50A252D7.title: "Pixie Dust"
 	quest.34C7063EB1BBB9F2.title: "Gaia Pylon"
 	quest.29B770DB89923559.title: "Gaia Spirit Ingot"
-	quest.CE15CBFFD861740C.title: "Gaia Mana Spreader"
+	quest.4FA128CDEDFDFB35.title: "Gaia Mana Spreader"
 	quest.2AE8CAB764AD3F8D.title: "Elementium Hammer"
 	quest.5D4A9DAF62DA03EE.title: "Challenge Ticket"
 	quest.4558BCB45370DD8F.title: "Alf Blade"
-	quest.DD3B6D92E368CE4D.title: "Alf Shatterer"
-	quest.E078B265EC2E3C03.title: "Mana-Infuser"
+	quest.6244241000605ED9.title: "Alf Shatterer"
+	quest.21C2D007AA567302.title: "Mana-Infuser"
 	quest.5D903155F564E6C0.title: "Mead of Kvasir"
 	quest.7461AC20D800CE8E.title: "Echo of the Deep"
 	quest.098256A85F30AC53.title: "Warden Carapace"
 	quest.3F8A165E639F8F86.title: "Reinforced Echo Shard"
-	quest.B82E6D9C6F2C2D3C.title: "Otherside Portal"
+	quest.0D4469E2F34214D5.title: "Otherside Portal"
 	quest.3268F039431644CD.title: "Ancient Compass"
 	quest.783C94EC28FAD758.title: "Sculk Gleam"
 	quest.6334F11A7A433AAD.title: "Grime Ball"
-	quest.AAFDF599D59C2912.title: "Grime Brick"
+	quest.603D163D5A4B62B5.title: "Grime Brick"
 	quest.2CDC982849A53782.title: "Sculk Grime"
-	quest.90805FC36EB6C0BA.title: "Sculk Bone"
+	quest.20D3F239CF3BF2AF.title: "Sculk Bone"
 	quest.48211CAF14917DC8.title: "Crystallized Amber"
 	quest.545BF7A40B17248F.title: "Lite"
 	quest.43238E42F76BAF32.title: "Resonarium"
 	quest.4B2AB4DA78027CAB.title: "Resonarium Plate"
-	quest.8FFABE5D18F629A2.title: "Резонариевый комплект"
+	quest.30B5FFBE395DF7D1.title: "Резонариевый комплект"
 	quest.78E01FAE22EA30C1.title: "Resonarium Upgrade Smithing Template"
 	quest.1BC87216FA8A8E62.title: "Warden Upgrade Smithing Template"
-	quest.ABB4A422CD9846F2.title: "Sonorous Staff"
-	quest.9471AB2F9C393508.title: "Sculk Transmitter"
-	quest.A2FC1BEC41E10157.title: "Soul Crystal"
-	quest.D0554CEF8F23CFFB.title: "Soul Dust"
-	quest.EFD45B4884210B50.title: "Soul Elytra"
-	quest.8C82D4B5BA9B3ADC.title: "Sculk Jaw"
-	quest.F986EB241BEE6712.title: "Echo Sapling"
+	quest.4A9E22C3D0E98541.title: "Sonorous Staff"
+	quest.2F2F642138132229.title: "Sculk Transmitter"
+	quest.65D74704F521F487.title: "Soul Crystal"
+	quest.05F31E90227A2A76.title: "Soul Dust"
+	quest.0185EE410DF6BAC6.title: "Soul Elytra"
+	quest.50501EE04A1AF8EF.title: "Sculk Jaw"
+	quest.13B09A9E310A89A0.title: "Echo Sapling"
 	quest.5B5F38FD43CF9EDE.title: "Echo Log"
-	quest.EB958E233E2A36B5.title: "Blooming Stem"
+	quest.489A7C0E99E40C3B.title: "Blooming Stem"
 	quest.2D889E59080878F0.title: "Bloom Berries"
 	quest.28FE674870518A4F.title: "Ice Lily"
-	quest.A83A81CCE21B9F62.title: "Lily Flower"
-	quest.CF3B9327F6285191.title: "Raw Angler Fish"
-	quest.A39AD5D895BB5756.title: "Cooked Angler Fish"
+	quest.2082DFD6A19AF4E1.title: "Lily Flower"
+	quest.0205E5020A77785E.title: "Raw Angler Fish"
+	quest.7480CD336B43349A.title: "Cooked Angler Fish"
 	quest.50F365E0C9F8D828.title: "Sculk Stone"
-	quest.BC58013438630ECE.title: "Sculk Stone Bricks"
+	quest.2C78AFE4276FB0EF.title: "Sculk Stone Bricks"
 	quest.2794707C29CC7CC3.title: "Chiseled Sculk Stone"
 	quest.78170AF2A6AC4FAA.title: "Polished Sculk Stone"
 	quest.726A28B7EED0605C.title: "Gloomslate"
-	quest.E068A3343B7F4C28.title: "Gloomslate Bricks"
+	quest.695A4D69D542EA3C.title: "Gloomslate Bricks"
 	quest.55444CC0FEBA8ED1.title: "Soundproof Glass"
 	quest.0EBF8865303F9330.title: "Cutting Board"
-	quest.8E5FC7E16D6FD228.title: "Cooking Pot"
-	quest.95E4401108BD9BA3.title: "Stove"
+	quest.19189D0B03763005.title: "Cooking Pot"
+	quest.43A02AA9D7540213.title: "Stove"
 	quest.0A04B432994EABB4.title: "Skillet"
-	quest.DF565CAD2DF8C960.title: "Mortar and Pestle"
+	quest.3ACF723BFF3A501D.title: "Mortar and Pestle"
 	quest.5D0590726BB43835.title: "All Purpose Food Press"
 	quest.0C090716CD200545.title: "Bread Knife"
-	quest.CB399F83AF0EB209.title: "Rolling Pin"
+	quest.3FF5804CB638AAB1.title: "Rolling Pin"
 	quest.6FBE51F5C75B42A5.title: "Caking Station"
 	quest.304539827D05B457.title: "Tomato"
-	quest.90BEC5F691A88095.title: "Cucumber"
+	quest.7AA33403ECE41C8F.title: "Cucumber"
 	quest.44E717CEE610D7ED.title: "Onion"
 	quest.3E3D5F78CC343055.title: "Garlic"
 	quest.338926E1EFD6C8AA.title: "Bell Pepper"
-	quest.CB0C2A47B11E01D4.title: "Chile Pepper"
-	quest.C78705F031275DFE.title: "Eggplant"
+	quest.5D245D3B8EF03093.title: "Chile Pepper"
+	quest.0344E9529A986FF8.title: "Eggplant"
 	quest.517A616A6EB5E6A7.title: "Zucchini"
-	quest.CD10BC4FC07F5A43.title: "Broccoli"
-	quest.DD41A0BF6CD40A74.title: "Cauliflower"
+	quest.207A9B8C9BEA8F13.title: "Broccoli"
+	quest.095B892E4EDC9867.title: "Cauliflower"
 	quest.58CADC840E6A5907.title: "Spinach"
 	quest.50A9C36BF6EC96E6.title: "Kale"
 	quest.6D53BB247332F6C6.title: "Celery"
@@ -934,98 +934,98 @@
 	quest.3AA264A4AF6CC0E4.title: "Radish"
 	quest.7D5352FEAFCF54D4.title: "Turnip"
 	quest.363AED7BC119A3CF.title: "Leek"
-	quest.FFF54459CA930791.title: "Corn"
-	quest.D95F93F54A0CD66F.title: "Soybeans"
+	quest.7A3DC6049D885A21.title: "Corn"
+	quest.376FDD8C681574F6.title: "Soybeans"
 	quest.4E555644AC00610B.title: "Peanut"
 	quest.1E2F296DFB469C97.title: "Flour"
-	quest.B761228B0B726162.title: "Dough"
+	quest.70113E8AAA0ACAF9.title: "Dough"
 	quest.02B82543B96DA932.title: "Butter"
-	quest.C37811AF86DC3E41.title: "Cheese"
-	quest.8F717A090A2156B8.title: "Salt"
-	quest.ED377CDFBEA22794.title: "Olive Oil"
-	quest.A6A73EE2CA9E291F.title: "Yeast"
+	quest.5010E5E93E911CE7.title: "Cheese"
+	quest.6A6E86248FA61714.title: "Salt"
+	quest.5F9A9A8610BE322C.title: "Olive Oil"
+	quest.50B93125E701852D.title: "Yeast"
 	quest.5A850ACFA189A6C3.title: "Tomato Sauce"
-	quest.963CA796830D2221.title: "Peanut Butter"
-	quest.8FB0C31DFFF92C17.title: "Chocolate"
+	quest.16D02353CD97B713.title: "Peanut Butter"
+	quest.6F56ABBAF5928D2D.title: "Chocolate"
 	quest.62B31626CF77F913.title: "Caramel"
-	quest.D6E117634AD56776.title: "Yoghurt"
+	quest.24C93F6EEE215612.title: "Yoghurt"
 	quest.5DC03C55EC481CC9.title: "Tofu"
 	quest.2E996FBE96ADF6B7.title: "Noodle"
 	quest.0A750C9A9DE049F6.title: "Borscht"
-	quest.F59203C1DAB50047.title: "Goulash"
+	quest.084E4E992B26419A.title: "Goulash"
 	quest.725EBF2F96EFEE2B.title: "Pizza"
-	quest.8284998E8B3BD891.title: "Cheeseburger"
-	quest.F119FFD344D88551.title: "Sushi"
-	quest.D92F98C8C58B399F.title: "Fried Chicken"
+	quest.66759D81ADAF8845.title: "Cheeseburger"
+	quest.2C3C7011C1CC8C8A.title: "Sushi"
+	quest.78ADFF2D1014ED02.title: "Fried Chicken"
 	quest.0BD05C30BC541A61.title: "Fish and Chips"
-	quest.E0954549A70E00E6.title: "Beef Stew"
+	quest.5464168BD3626994.title: "Beef Stew"
 	quest.753B1CFCF5EB314B.title: "Ratatouille"
 	quest.44C9E26AD2935882.title: "Taco"
 	quest.3642AED781208EFA.title: "Burrito"
-	quest.EA0884E96D61ECE3.title: "Vegetable Soup"
+	quest.32CD905559A1E774.title: "Vegetable Soup"
 	quest.147B25EEB636B16B.title: "Dumplings"
-	quest.A39A6286A4E6E3C0.title: "Pasta with Meatballs"
+	quest.1027727A37C533CD.title: "Pasta with Meatballs"
 	quest.385D843CFCA89CE1.title: "Bolognese"
-	quest.EC52E6BD0B2F623F.title: "Apple Juice"
+	quest.4B95BDD441874DBF.title: "Apple Juice"
 	quest.2511FE44607FC863.title: "Orange Juice"
-	quest.DA886E08998B7F9E.title: "Lemonade"
-	quest.C1F0C4C55A6F458F.title: "Tea"
+	quest.7257FEDBE4DC8BB2.title: "Lemonade"
+	quest.527F83DC2E208812.title: "Tea"
 	quest.2E9B80D197C630D9.title: "Coffee"
 	quest.2AB00CC24410528D.title: "Hot Cocoa"
 	quest.16E558301F93BBAD.title: "Apple Cider"
-	quest.DFC85CA48D108ED3.title: "Mead"
-	quest.A06F4BD523974D3B.title: "Wine"
+	quest.641599AB52B34DCD.title: "Mead"
+	quest.7FE9B1D2F5DA529C.title: "Wine"
 	quest.4902C0A162774F51.title: "Beer"
 	quest.642BECC91868D246.title: "Rum"
 	quest.12C2A37E64ECB793.title: "Milk Bottle"
-	quest.FD8277FE6EB71B78.title: "Dough"
-	quest.E76E86D015F2A20C.title: "Sweet Dough"
-	quest.95E8ECCD10F48D35.title: "Cake Dough"
+	quest.6F822FDDBF45BD09.title: "Dough"
+	quest.43FB90AD0E48897A.title: "Sweet Dough"
+	quest.03519D267AB6BA1E.title: "Cake Dough"
 	quest.4C7490350ECE251E.title: "Croissant"
-	quest.CD230100FD691C6B.title: "Apple Pie"
+	quest.0D573320815BA88C.title: "Apple Pie"
 	quest.6073B22554C065B1.title: "Pudding"
 	quest.326FCC641D0692BA.title: "Red Grape"
-	quest.EF56804758358D45.title: "White Grape"
-	quest.9FA376F50902AE7A.title: "Fermentation Barrel"
-	quest.EF4066D2ECC70E51.title: "Apple Press"
+	quest.4D2623448ED0D003.title: "White Grape"
+	quest.4EA4457C13C3D666.title: "Fermentation Barrel"
+	quest.7CAB28841A4AA383.title: "Apple Press"
 	quest.63569533141D367C.title: "Red Wine"
 	quest.147AE86B0AD5DF8C.title: "Wine Bottle"
-	quest.FE7EC073E4C2554A.title: "Grapevine Pot"
+	quest.1C47C9673012C0FC.title: "Grapevine Pot"
 	quest.12D2FEBE17EC17C2.title: "Storage Pot"
 	quest.241FD21136E75D2A.title: "Wooden Brewing Station"
 	quest.3D29EA5057D85D96.title: "Big Barrel"
 	quest.695C635BB84B04D6.title: "Wheat Beer"
 	quest.67538D145FA56DB7.title: "Barley Beer"
-	quest.F9A4CD9673F399FC.title: "Oat Beer"
+	quest.45182AABE9A65478.title: "Oat Beer"
 	quest.5BC45F16F21A1BAA.title: "Hops Beer"
-	quest.AEF43C7E84F51F8E.title: "Beer Mug"
-	quest.915B1F1BF3BCBC36.title: "Pretzel"
+	quest.2C5CEDF23C854CF5.title: "Beer Mug"
+	quest.12391558EF099750.title: "Pretzel"
 	quest.1C91723CF8636564.title: "Highland Hearth Signature"
 	quest.19C36FF775004E54.title: "Cobblestone Stove"
-	quest.BE12D80CB273228F.title: "Cooking Pan"
+	quest.54119FCFDDD9F8E3.title: "Cooking Pan"
 	quest.49D555C1E54B5E3E.title: "Plate"
-	quest.8B45AB33D382575D.title: "Wine Glass"
+	quest.565F7BCBF0067C2E.title: "Wine Glass"
 	quest.12C23A35A450E85C.title: "Omelette"
 	quest.31B26ABAE759D403.title: "Mushroom Soup"
 	quest.1C39229DDEF955CB.title: "Tomato Soup"
 	quest.0F41990A16FA69F6.title: "Mousse au Chocolat"
-	quest.86AD74385620A4A2.title: "Cooking Hat"
-	quest.BDBAE514A74D236B.title: "Shepherd's Pie"
-	quest.B400CA34E3468871.title: "Roast Chicken"
-	quest.F18EC56F83B29168.title: "Chocolate Tart"
+	quest.2AD8A9EBB08E2D1A.title: "Cooking Hat"
+	quest.7C7B106475F4D56D.title: "Shepherd's Pie"
+	quest.0A6102901F2D670A.title: "Roast Chicken"
+	quest.4BABDD308242C406.title: "Chocolate Tart"
 	quest.3BBE8D9C403BBA0D.title: "Linzer Tart"
 	quest.10ACD9BFFC7B6731.title: "Bundt Cake"
 	quest.3BA68535CFEA4B89.title: "Apple Mash"
-	quest.E1364C3F178F4FC9.title: "Cider"
-	quest.C3200392B03291E0.title: "White Grape Seeds"
-	quest.8B8309D8090614FA.title: "Dried Wheat"
+	quest.403B44614D158B00.title: "Cider"
+	quest.0D9974A34D0F2BFC.title: "White Grape Seeds"
+	quest.1C1DC06F65E3A793.title: "Dried Wheat"
 	quest.497C85B0FF977B66.title: "Cloche"
 	quest.7C68AD590AFDDE10.title: "Лазанья"
 	quest.071455D20D86029D.title: "Хлеб"
 	quest.73EF0B3E0E0445E9.title: "Багет"
 	quest.2222E90ADF31FF3E.title: "Булочка"
 	quest.0E5D5A097C6542A0.title: "Вафля"
-	quest.866DD97169A2524A.quest_desc: [
+	quest.294216692F9AAFF9.quest_desc: [
 		"Зачаруйте на матрице таумиевое навершие и поставьте его на жезл — он даст больше вис."
 	]
 	quest.364E0DEF48F03A19.quest_desc: [
@@ -1037,10 +1037,10 @@
 	quest.6C37725AD9BD5059.quest_desc: [
 		"Победите претора культистов — с него падает редкий лут."
 	]
-	quest.A501526AD54BF2E3.quest_desc: [
+	quest.79DDFE8C2D9A7547.quest_desc: [
 		"Соберите продвинутую алхимическую печь: она плавит эссенцию быстрее и экономичнее."
 	]
-	quest.BC084F6EE3C715C1.quest_desc: [
+	quest.4DD6611E53E060EC.quest_desc: [
 		"Во Внешних землях победите Потусторонних Стражей и заберите их глаз."
 	]
 	quest.6FA3871430EA6B2C.quest_desc: [
@@ -1049,31 +1049,31 @@
 	quest.584EB1CABF14EFEC.quest_desc: [
 		"Победите Потустороннего Голема — с него падает редкий лут."
 	]
-	quest.B82E6D9C6F2C2D3C.quest_desc: [
+	quest.0D4469E2F34214D5.quest_desc: [
 		"Портал открывается в древнем городе: победите Стража, заберите Сердце бездны и используйте его на пустой рамке из укреплённого глубинного сланца."
 	]
 	quest.667DA54CC22C0812.quest_desc: [
 		"Срубите дерево голыми руками — брёвна понадобятся для верстака и инструментов."
 	]
-	quest.C5178218E6063430.quest_desc: [
+	quest.248AA23DAAF2DFD2.quest_desc: [
 		"Наройте булыжник деревянной киркой: из него делают каменные инструменты и печь."
 	]
 	quest.6C991219D86C0F20.quest_desc: [
 		"Сшейте из кроличьей шкуры и нити мешок — в нём удобно носить мелочь."
 	]
-	quest.984C21F7F0502A88.quest_desc: [
+	quest.679168411F69AA2E.quest_desc: [
 		"Поставьте сундук: в него сложите запас, который не носите с собой."
 	]
-	quest.E13CACD401A3602A.quest_desc: [
+	quest.30E80374BCEA2C84.quest_desc: [
 		"Соберите бочку — компактный склад, который открывается и без верстака."
 	]
-	quest.F50DAAE2AC83BA97.quest_desc: [
+	quest.0C77BAED1915E1F3.quest_desc: [
 		"Скрафтите компас: он всегда покажет на точку появления."
 	]
 	quest.4DFEF94A3A8E5779.quest_desc: [
 		"Сделайте огниво и подожгите обсидиановую рамку портала."
 	]
-	quest.A3D3F73CDD74C4FF.quest_desc: [
+	quest.173BB397F7A4BA53.quest_desc: [
 		"Победите дракона Края и доберитесь до внешних островов: там растёт хорус."
 	]
 	quest.4FF37A733DEA8981.quest_desc: [
@@ -1083,16 +1083,16 @@
 	quest.19ABBE43DA319FA3.quest_desc: [
 		"Протоклей, душевная форма и чарующая ткань — с них начинается любая поделка Thaumic Tinkerer."
 	]
-	quest.97B56161AF60D2B4.title: "Тёмный кварц"
-	quest.97B56161AF60D2B4.quest_desc: [
+	quest.000224ED222D5389.title: "Тёмный кварц"
+	quest.000224ED222D5389.quest_desc: [
 		"Дымчатый кварц добывают из обычного кварца и флюкса. Он нужен почти во всех механизмах мода."
 	]
-	quest.C0376493559C8C56.title: "Кварцевая кладка"
-	quest.C0376493559C8C56.quest_desc: [
+	quest.0A34E83186A5F891.title: "Кварцевая кладка"
+	quest.0A34E83186A5F891.quest_desc: [
 		"Из тёмного кварца строят прочные декоративные блоки, ступени и плиты."
 	]
-	quest.C6AA8379C3349262.title: "Ихор"
-	quest.C6AA8379C3349262.quest_desc: [
+	quest.1ACB1FC9961B2CEB.title: "Ихор"
+	quest.1ACB1FC9961B2CEB.quest_desc: [
 		"Ихор — сгусток чистой жизненной силы. Ради него придётся хорошо потрудиться."
 	]
 	quest.43C388A0AEC63078.title: "Ихориевые материалы"
@@ -1103,12 +1103,12 @@
 	quest.074A8F96F3D9146B.quest_desc: [
 		"Ихорий прочнее таумия: кирка, топор, лопата и меч из него служат очень долго."
 	]
-	quest.9BD8CCCF4DF7A198.title: "Пробуждённый ихорий"
-	quest.9BD8CCCF4DF7A198.quest_desc: [
+	quest.672229EDF2EF45CC.title: "Пробуждённый ихорий"
+	quest.672229EDF2EF45CC.quest_desc: [
 		"Пробуждённые инструменты сами чинятся и работают быстрее обычных."
 	]
-	quest.AFE9D2576788E6C3.title: "Ихоровая броня"
-	quest.AFE9D2576788E6C3.quest_desc: [
+	quest.746E2AC7289AAF16.title: "Ихоровая броня"
+	quest.746E2AC7289AAF16.quest_desc: [
 		"Мантия, штаны, сапоги и капюшон из ихора дают защиту и запас вис."
 	]
 	quest.700B4D8BE92C73F1.title: "Ихориевые мелочи"
@@ -1119,8 +1119,8 @@
 	quest.38F530DE688EE02B.quest_desc: [
 		"Дислокация, полёт и возвращение домой — три фокуса, которые меняют путешествия."
 	]
-	quest.BAA2FAFC6E5AE4A3.title: "Боевые фокусы"
-	quest.BAA2FAFC6E5AE4A3.quest_desc: [
+	quest.0C55095D7C2CAEF5.title: "Боевые фокусы"
+	quest.0C55095D7C2CAEF5.quest_desc: [
 		"Теневое копьё, пламя ифрита, исцеление и искажение — арсенал на любой бой."
 	]
 	quest.0B1035574BBB8775.title: "Полезные фокусы"
@@ -1131,8 +1131,8 @@
 	quest.35E1B420C86F1782.quest_desc: [
 		"Связыватель, дислокатор и интерфейс переносят блоки и предметы на расстоянии."
 	]
-	quest.AF0871A022DA569E.title: "Небесные врата"
-	quest.AF0871A022DA569E.quest_desc: [
+	quest.37F4E9DD2DCD7D96.title: "Небесные врата"
+	quest.37F4E9DD2DCD7D96.quest_desc: [
 		"Врата и зеркало-создатель позволяют мгновенно попасть в заранее отмеченное место."
 	]
 	quest.6702E91618A3D38D.title: "Приборы тауматурга"
@@ -1147,8 +1147,8 @@
 	quest.495A761FA7A5669B.quest_desc: [
 		"Локомотив и его ретранслятор перевозят вагонетки по воздуху."
 	]
-	quest.BDA5EE6D1D79934A.title: "Эссенция без потерь"
-	quest.BDA5EE6D1D79934A.quest_desc: [
+	quest.75B01DF0F41F3BC4.title: "Эссенция без потерь"
+	quest.75B01DF0F41F3BC4.quest_desc: [
 		"Воронка и рассеиватель пара собирают и чистят эссенцию."
 	]
 	quest.53BE6898991E92AD.title: "Распространение знаний"
@@ -1159,55 +1159,55 @@
 	quest.2B73AEE70BDC42A1.quest_desc: [
 		"Небесная жемчужина — редкий кристалл, который ценят коллекционеры."
 	]
-	quest.F1EBDB05D94FF578.title: "Талисманы"
-	quest.F1EBDB05D94FF578.quest_desc: [
+	quest.6B91636ACF85C3D2.title: "Талисманы"
+	quest.6B91636ACF85C3D2.quest_desc: [
 		"Кольцо-поглотитель, очищающий талисман, талисман опыта и кошачий амулет."
 	]
-	quest.BB64F4CFF8042A75.title: "Свет и тьма"
-	quest.BB64F4CFF8042A75.quest_desc: [
+	quest.5B49B71549BCDA1A.title: "Свет и тьма"
+	quest.5B49B71549BCDA1A.quest_desc: [
 		"Гиперэнергетический нитор и газообразные свет с тенью освещают даже самые тёмные углы."
 	]
-	quest.9F1349EFEB52B742.title: "Стихийные огни"
-	quest.9F1349EFEB52B742.quest_desc: [
+	quest.01A0457B6AF8B33E.title: "Стихийные огни"
+	quest.01A0457B6AF8B33E.quest_desc: [
 		"Шесть стихийных огней — аэр, аква, игнис, ордо, пердицио и терра."
 	]
 	quest.0FE03F373696E6FB.title: "Стихийные зелья"
 	quest.0FE03F373696E6FB.quest_desc: [
 		"Из стихийных огней варят зелья аэра, аквы, игниса и терры."
 	]
-	quest.B433325F100D1558.title: "Дороги тауматурга"
-	quest.B433325F100D1558.quest_desc: [
+	quest.6D33242F36666C40.title: "Дороги тауматурга"
+	quest.6D33242F36666C40.quest_desc: [
 		"Эфирная платформа и дорожные плиты позволяют строить парящие тропы."
 	]
-	quest.D95A0EC223B8AC39.title: "Одушевлённые семена"
-	quest.D95A0EC223B8AC39.quest_desc: [
+	quest.706C6F5A355DA92A.title: "Одушевлённые семена"
+	quest.706C6F5A355DA92A.quest_desc: [
 		"Семена и сгущённый аспект урожая превращают ферму в источник эссенции."
 	]
-	quest.E7FE9404A539A9ED.title: "Сгущённые аспекты I"
-	quest.E7FE9404A539A9ED.quest_desc: [
+	quest.165FE9D36EF42D51.title: "Сгущённые аспекты I"
+	quest.165FE9D36EF42D51.quest_desc: [
 		"Первая половина сгущённых аспектов: аэр, аква, игнис, терра, алиенис, волатус, бестия, гуманус и корпус."
 	]
-	quest.E157CA1C401D6316.title: "Сгущённые аспекты II"
-	quest.E157CA1C401D6316.quest_desc: [
+	quest.5B61E2A9CD60EFED.title: "Сгущённые аспекты II"
+	quest.5B61E2A9CD60EFED.quest_desc: [
 		"Вторая половина: экзанимис, итер, лимус, мессис, металлум, паннус, праэкантацио и вененум."
 	]
-	quest.9088CB9D63FF250F.title: "Снаряжение из другого мира"
-	quest.9088CB9D63FF250F.quest_desc: [
+	quest.33E2DBC2FF90A134.title: "Снаряжение из другого мира"
+	quest.33E2DBC2FF90A134.quest_desc: [
 		"Проклятый клинок, сапоги горизонтального щита, штаны горящей мантии, мантия стратосферы и капюшон бездны."
 	]
 	quest.4AB87025CDBBA558.quest_desc: [
 		"Полный сет железной брони: шлем, нагрудник, поножи и ботинки. Надевайте всё сразу — каждая часть добавляет защиту, а вместе они держат удар моба и падение в шахту."
 	]
-	quest.8FFABE5D18F629A2.quest_desc: [
+	quest.30B5FFBE395DF7D1.quest_desc: [
 		"Резонарий — металл Потусторонья: инструменты и броня из него гудят от эха. Соберите полный набор — кирку, топор, меч, лопату, мотыгу и четыре части брони. Броня глушит шёпот глубин, инструменты быстрее обычных."
 	]
-	quest.AF937972BF2DD124.quest_desc: [
+	quest.254386154C47D983.quest_desc: [
 		"Духосталь — сплав духа и стали. Из слитков куют косу, кирку, топор, меч и полный сет брони; всё это открывается сразу после Слитка духостали, так что собирайте комплект целиком."
 	]
-	quest.BBD2E0F4153FA1C1.quest_desc: [
+	quest.3F499D47D8CC51CA.quest_desc: [
 		"Одежда охотника за душами: капюшон, роба, штаны и ботинки. В полном сете она защищает и помогает работать с духами — надевайте все четыре части."
 	]
-	quest.8C6C0D1F02F16414.quest_desc: [
+	quest.39D3AFC36B19E234.quest_desc: [
 		"Броня злокачественной крепости — тяжёлый сет позднего Малума: шлем, нагрудник, поножи и ботинки. Собирайте все четыре части, иначе сет не даёт полной защиты."
 	]
 	quest.794678CE054F5C8C.quest_desc: [
@@ -1222,16 +1222,16 @@
 	quest.4F812C2E32449821.quest_desc: [
 		"Build a &eFurnace&r. Smelt logs into charcoal if you cannot find coal yet."
 	]
-	quest.A3E280E0B2618E44.quest_desc: [
+	quest.102DA4B494129672.quest_desc: [
 		"Torches keep hostile mobs from spawning around your base. Place them generously."
 	]
-	quest.D5A176C39B74CE79.quest_desc: [
+	quest.615C689F174CBAD1.quest_desc: [
 		"Hunt some animals and cook the meat. &eSolCarrot&r rewards a varied diet with extra hearts, so try many different foods!"
 	]
-	quest.B95C0E67D9F3552C.quest_desc: [
+	quest.412D89F208DD1637.quest_desc: [
 		"Shear or hunt sheep for wool and craft a bed. Sleeping skips the night and sets your respawn point. Any colour counts."
 	]
-	quest.B792956CFDA59C68.quest_desc: [
+	quest.6DFF240BFEAB51A7.quest_desc: [
 		"Till dirt with a hoe near water and plant seeds. &eRightClickHarvest&r lets you harvest and replant crops with a right click."
 	]
 	quest.651C719723DA068B.quest_desc: [
@@ -1240,13 +1240,13 @@
 	quest.464C5FE18A9EC9F2.quest_desc: [
 		"An iron pickaxe can mine diamonds, gold and redstone."
 	]
-	quest.E68ECCEBF9B7CA6C.quest_desc: [
+	quest.3BDC6E02C2CD5677.quest_desc: [
 		"A shield blocks most attacks and explosions from the front."
 	]
-	quest.E29E9365488BD4E7.quest_desc: [
+	quest.6C68C0082AC40700.quest_desc: [
 		"A bucket lets you move water and lava, put out fires and milk cows."
 	]
-	quest.FB96EE70E521A096.quest_desc: [
+	quest.14B5E29FFFB1F155.quest_desc: [
 		"Gold is used heavily in magical recipes: wand caps, altars and hallowed gold."
 	]
 	quest.4502292C9A849213.quest_desc: [
@@ -1258,59 +1258,59 @@
 	quest.5A8681A965CD4F51.quest_desc: [
 		"Craft some bookshelves. They power the enchanting table, and one of them may soon become something far more interesting."
 	]
-	quest.A48843A3F44BA5F4.quest_desc: [
+	quest.1068993D910E7221.quest_desc: [
 		"Craft an &eEnchanting Table&r and surround it with bookshelves (one block gap) for the best enchantments. &eApotheosis&r reworks enchanting: more bookshelf types change Eterna, Quanta and Arcana."
 	]
 	quest.162E06041B978A91.quest_desc: [
 		"Pour water over still lava to create obsidian and mine it with a diamond pickaxe. Ten blocks are enough for a Nether portal."
 	]
-	quest.B3E9ECFF2D77FFA1.quest_desc: [
+	quest.4E154E2E2E6CE17D.quest_desc: [
 		"Blazes live in Nether fortresses. Their rods make brewing stands and Eyes of Ender."
 	]
 	quest.4B8F5ADACD6B1FC3.quest_desc: [
 		"Brew potions with nether wart and a brewing stand. Fire resistance will save your life more than once."
 	]
-	quest.B24E07D41A6F6CDE.quest_desc: [
+	quest.126A86E8CD5EFC8B.quest_desc: [
 		"Combine blaze powder with ender pearls. Throw an eye to see which way the stronghold lies. Many Cataclysm locator eyes are also built from Eyes of Ender."
 	]
 	quest.1D63742B0C44DA3F.quest_desc: [
 		"Search End cities for ships carrying an &eElytra&r."
 	]
-	quest.A09F2B9A711DEEC4.quest_desc: [
+	quest.29F1C3B086C139B2.quest_desc: [
 		"&5Malum&r is dark magic built around the &espirits&r of living things. Craft the &eEncyclopedia Arcana&r. It explains every mechanic of the mod, and the quests here follow its chapters."
 	]
-	quest.AED16EFF2D93649B.quest_desc: [
+	quest.65F11AF72B71291F.quest_desc: [
 		"&eSoulstone Ore&r is common underground. Smelt raw soulstone into &eRefined Soulstone&r."
 	]
 	quest.7F91A8E47F423FA7.quest_desc: [
 		"&eBrilliance&r ore holds experience. Refined brilliance can be turned into bottles of enchanting."
 	]
-	quest.B727D602CE588CE0.quest_desc: [
+	quest.63976D56761D7788.quest_desc: [
 		"&eNatural Quartz&r is found in caves, &eBlazing Quartz&r in the Nether. Both are used in early spirit work."
 	]
 	quest.5386120830CD20D8.quest_desc: [
 		"&eRunewood&r trees grow in plains and forests. Their logs, sap and planks are used everywhere in Malum."
 	]
-	quest.CD9335894C686747.quest_desc: [
+	quest.451CD6237337D7F0.quest_desc: [
 		"&6Why:&r all Malum magic is paid in &espirits&r: crystals of a soul's impulses. A sword just kills; a &escythe&r shatters the soul and releases its spirits."
 		"&6How to collect&r &e1.&r Kill creatures with the scythe (&e1&r). Spirit crystals fly to you. &e2.&r Each creature gives its own kinds: Arcane from nearly all, Sacred from peaceful animals, Wicked from monsters, elemental ones from matching mobs. &e3.&r Store them in &eSpirit Jars&r (&e2&r): one kind per jar, almost no limit."
 		"&6Tips&r - The scythe has a wide sweep: hit groups. - &eSpirit Plunder&r gives more spirits but wears the scythe faster. - A &eSoulwoven Pouch&r picks spirits up for you. - Hover over a mob in the Encyclopedia to see which spirits it holds."
 	]
-	quest.F909E77BBA212DD4.quest_desc: [
+	quest.7AC434266129AB0A.quest_desc: [
 		"Kill creatures with the scythe and collect their spirits. &eArcane&r spirits come from almost everything, &eSacred&r from peaceful animals, &eWicked&r from hostile monsters."
 	]
-	quest.FDB933350F2C535E.quest_desc: [
+	quest.6CD3BA46F2F7F5C0.quest_desc: [
 		"Different creatures carry different spirits: &eEarthen&r (zombies, spiders), &eAerial&r (phantoms, chickens), &eAqueous&r (drowned, fish), &eInfernal&r (blazes, Nether mobs)."
 	]
 	quest.0C1985DAA99A6748.quest_desc: [
 		"&5Eldritch&r spirits come from endermen, witches and other otherworldly creatures."
 	]
-	quest.E4DDD99E41C3CD94.quest_desc: [
+	quest.1B1DFAEDA1ECDB99.quest_desc: [
 		"&6Why:&r the &eSpirit Altar&r is Malum's main crafting station. It pours spirits into an item and fuses side ingredients into it: hallowed gold, soulstained steel, trinkets, runes, most of the mod. &e(1)&r altar, &e(2)&r item pedestals, &e(3)&r obelisks."
 		"&6How to use&r &e1.&r Right-click the altar with the main item. &e2.&r Put the required spirits into the altar. &e3.&r Put every side ingredient on a runewood or soulwood &eItem Pedestal&r no farther than &e4 blocks&r from the altar. &e4.&r Wait. Spirits flow into the item, pedestal items are pulled in, and the result appears on the altar. The recipe in EMI shows the spirits and the pedestal items."
 		"&6Speeding it up&r Infusion is slow. Each &eRunewood Obelisk&r near the altar makes it &ea quarter faster&r, up to four of them. &6Tips&r - Several pedestals can be used at once, so one place works for every recipe. - A &eBrilliant Obelisk&r does nothing for the altar, but counts as five bookshelves for an enchanting table."
 	]
-	quest.A0FF8AEAABEA1B2D.quest_desc: [
+	quest.79879E3A9FB9E20F.quest_desc: [
 		"Pedestals around the altar hold the side ingredients of infusion recipes."
 	]
 	quest.07BB189A8F380158.quest_desc: [
@@ -1319,19 +1319,19 @@
 	quest.2D1D801ACA9428EC.quest_desc: [
 		"Infuse iron with wicked and arcane spirits to make &eSoulstained Steel&r: the main metal of Malum."
 	]
-	quest.B486D5BA9CFFF7F8.quest_desc: [
+	quest.7B196C44E42AFF19.quest_desc: [
 		"Silk woven with spirits, for armour and pouches."
 	]
 	quest.2A7408F37629ABB8.quest_desc: [
 		"Each &eSpirit Jar&r stores a large amount of one spirit type."
 	]
-	quest.E032F5C2B62101BA.quest_desc: [
+	quest.064D915F567CE0D4.quest_desc: [
 		"Picks up spirits automatically."
 	]
 	quest.1FB91B4ED1591F02.quest_desc: [
 		"A coloured magical flame. Place it as a light or turn it into ether torches and braziers."
 	]
-	quest.908D1CB4980E2881.quest_desc: [
+	quest.36826B90EAA21420.quest_desc: [
 		"Burns twice as long as regular charcoal."
 	]
 	quest.3C5E07C937D60EF0.quest_desc: [
@@ -1340,13 +1340,13 @@
 	quest.7E87BDD7D46BE97D.quest_desc: [
 		"Every Malum curio starts as a plain base. &eGilded&r trinkets are made of hallowed gold, &eornate&r ones of soul-stained steel. At the Spirit Altar spirits and materials turn these bases into curios with real effects."
 	]
-	quest.A857ACB9F3B7ECA6.quest_desc: [
+	quest.0E16926E143EFCE7.quest_desc: [
 		"Brooches sit in their own curio slot. The &eRunic Brooch&r is forged from hallowed gold, the &eElaborate Brooch&r from soul-stained steel. Both are the bases for finer brooches."
 	]
 	quest.76EFC354F6BF0481.quest_desc: [
 		"Infuse the &eGilded Ring&r. Most of these rings react each time you collect a spirit: &eCurative Talent&r heals you, &eAlchemical Mastery&r cuts bad potion effects short and stretches good ones, &eManaweaving&r speeds up Soul Ward recovery. The &eRing of the Hoarder&r pulls blast debris and loot straight into your inventory."
 	]
-	quest.F126DE0AAA11299E.quest_desc: [
+	quest.7B321FAA36A95B58.quest_desc: [
 		"The &eOrnate Ring&r takes harsher infusions: &eEsoteric Spoils&r for richer spirit loot, &eDesperate Voracity&r for living off rotten food, &eDemolitionist&r for bigger explosions."
 	]
 	quest.48C8B7733A7CDD5A.quest_desc: [
@@ -1355,7 +1355,7 @@
 	quest.71DF74960B2DC664.quest_desc: [
 		"Upgrade the &eGilded Belt&r. The &eBelt of the Starved&r draws power from hunger; the &eBelt of the Prospector&r applies fortune to the explosions you cause."
 	]
-	quest.988ED5DA2B03B3C9.quest_desc: [
+	quest.356862FC00D8E76B.quest_desc: [
 		"Twisted rock, soulwood and soul-stained plating turn a gilded belt into the &eBelt of the Magebane&r, made for fighting mages. It is also the base of the Belt of the Limitless."
 	]
 	quest.0B2B071F951690E6.quest_desc: [
@@ -1364,21 +1364,21 @@
 	quest.09D3C2D7A7014A8E.quest_desc: [
 		"Focus a &eZephyr Impetus&r in the Spirit Crucible to free a &eWind Nucleus&r. Bound into an ornate ring it reshapes wind enchantments: &eRising Edge&r alters Ascension, &eHowling Maelstrom&r alters Rebound."
 	]
-	quest.B234D21D4C3A0B0D.quest_desc: [
+	quest.03C8883BA78CCC3A.quest_desc: [
 		"&6Why:&r totems work on the world around them: healing, growth, faster smelting of dropped ores, buffs, hurting or culling mobs. These are &erites&r."
 		"&6How to build&r &e1.&r Engrave a spirit into a &eRunewood Log&r (&e1&r): it gets that spirit's rune. An axe strips it off again. &e2.&r Stack the engraved logs on top of a &eRunewood Totem Base&r (&e2&r). The set of runes decides the rite; the Encyclopedia lists every rite and its runes. &e3.&r Activate the base. The rite works while the arcana keeps flowing."
 		"&6Tips&r - Hold the &eTotemic Staff&r (&e3&r) to see each totem's area. - A &eSoulwood&r base performs the corrupted version of a rite: usually the opposite effect. - A &eWaveform&r base saves its energy and fires only on a redstone pulse, so several rites can be timed together."
 	]
-	quest.F42463D78B39121A.quest_desc: [
+	quest.573E20D7D4AE2195.quest_desc: [
 		"A staff for configuring and controlling totems."
 	]
-	quest.8DECB3C191CD00C3.quest_desc: [
+	quest.03EC020425612875.quest_desc: [
 		"Blight corrupts runewood into &eSoulwood&r. Its sap is cursed."
 	]
-	quest.A28E13FF66FB72F7.quest_desc: [
+	quest.3B2342D2441BC831.quest_desc: [
 		"A soulwood totem performs the corrupted version of every rite."
 	]
-	quest.DB1EA9C6DDB50316.quest_desc: [
+	quest.6B5A3639DC13033C.quest_desc: [
 		"&6Why:&r the &eSpirit Crucible&r focuses spirits into a catalyst. With a metal &eImpetus&r it makes &eore nodes&r, so one ore gives far more ingots. It also makes rare materials of the mod."
 		"&6How to use&r &e1.&r Put the catalyst (&e1&r) and the spirits into the crucible. &e2.&r Each focusing cycle makes a product and wears the impetus a little. A worn impetus must be repaired. &e3.&r Smelt the nodes into ingots. &6Catalyzers&r (&e2&r) Each fueled &eSpirit Catalyzer&r near the crucible speeds it up, up to 8. More catalyzers also mean more wear on the impetus."
 		"&6Augments&r Augments made from &eAlchemical Calx&r change the crucible: speed, efficiency, output, durability use. Put them into a catalyzer, or up to four straight into the crucible. Copies of one augment stack. &6Tuning Fork&r (&e3&r) Hold it to see the crucible's stats. Use it on the crucible to raise one stat at the cost of the others."
@@ -1386,31 +1386,31 @@
 	quest.69293E0255BC278F.quest_desc: [
 		"Focusing with a metal impetus produces &eNodes&r that smelt into extra ingots. A worn impetus can be repaired."
 	]
-	quest.9DAF705471EF5243.quest_desc: [
+	quest.4AFAB03B7BDE1EBF.quest_desc: [
 		"Produce iron and gold nodes and smelt them."
 	]
-	quest.C3BA6F050FECA647.quest_desc: [
+	quest.3F505CA4966A20AD.quest_desc: [
 		"Lets you tune the crucible's attributes."
 	]
-	quest.AB9E62D158A5A7AE.quest_desc: [
+	quest.5CD141DF248372D3.quest_desc: [
 		"Catalyzers and augments placed around the crucible boost speed, efficiency and output."
 	]
 	quest.4EAEE5038B40AA1B.quest_desc: [
 		"&eAlchemical Calx&r is the focus of every augment. Put augments into the &eSpirit Catalyzer&r, or up to four straight into the &eSpirit Crucible&r: each shifts its stats — speed, fuel use, instability, bonus output. Augments of the same kind stack. Hold the &eTuning Fork&r to read the resulting stats."
 	]
-	quest.EAF2221AED6963E9.quest_desc: [
+	quest.4EAF71F1D2AA02DA.quest_desc: [
 		"Hex ash, prismarine, emerald and living flesh give augments for precise tuning: stabilising impurities, focusing output, mending the crucible."
 	]
 	quest.2F83A9779FC707C0.quest_desc: [
 		"Warp flux, blazing quartz with prismarine, and refined brilliance make augments with unusual trade-offs. Test them with the Tuning Fork."
 	]
-	quest.9A3F473A9E807F84.quest_desc: [
+	quest.574C4BF5983A5AEB.quest_desc: [
 		"Repairs items on nearby pedestals using spirits."
 	]
 	quest.76318460B12CE3B0.quest_desc: [
 		"Obelisks work as powerful bookshelves for enchanting."
 	]
-	quest.D5C56E9762896000.quest_desc: [
+	quest.4233AD64FE3E37CA.quest_desc: [
 		"An upgraded obelisk."
 	]
 	quest.10522D9C96BC64BF.quest_desc: [
@@ -1419,30 +1419,30 @@
 	quest.2EA61A7B43E01D67.quest_desc: [
 		"At the &eRunic Workbench&r tainted rock and spirits become runes. Runes take their own curio slots and give constant bonuses: health, armour, attack speed, fire, cleansing of bad effects and more."
 	]
-	quest.FEA824D0F9381C94.quest_desc: [
+	quest.05B8203EDD2C5955.quest_desc: [
 		"Runewood planks carry another set of runes, tied to fire, water, wind and stone."
 	]
 	quest.3699D6EC1BAA0644.quest_desc: [
 		"Soulwood planks hold runes of fiery embrace, good tides, oaken might and the sky tether."
 	]
-	quest.F92FCE591A52D7A4.quest_desc: [
+	quest.4F9899631010BFAB.quest_desc: [
 		"&6Why:&r the &eSoulbinding Brazier&r binds a &egeas&r (an oath) to your soul. A geas gives a strong lasting bonus and asks a lasting price. The Encyclopedia lists every pact and oath."
 		"&6How to bind&r &e1.&r Put the central item, the extra ingredients and the spirits straight into the brazier (&e1&r). &e2.&r Light it with &eEther&r (&e2&r). &e3.&r Interact with the lit brazier to offer your blood and seal the pact. Several players can offer blood together. A creature can be bound too: give it &eWeakness&r before lighting the brazier."
 		"&6Limits&r - A soul holds only &etwo&r geasa at once. A third one fails. - A geas cannot simply be taken off. To forswear it, assemble the same pact on the brazier but light it with &eParacausal Flame&r: the contract burns away. Choose carefully: the downside stays with you as long as the bonus."
 	]
-	quest.9FB1B8A406AA08CD.quest_desc: [
+	quest.62A1B2126D24AD8C.quest_desc: [
 		"Offer items to the well to receive &eNull Slate&r, &eVoid Salts&r and &eMnemonic Fragments&r."
 	]
 	quest.0627B372ABF088EC.quest_desc: [
 		"The well hands out the second book: forbidden void knowledge."
 	]
-	quest.F1154BF8333DF5AA.quest_desc: [
+	quest.4A5F81FF438B444E.quest_desc: [
 		"Another gift of the well, used for the most advanced infusions."
 	]
-	quest.89457A5696927761.quest_desc: [
+	quest.1DDD8AF93D699EC7.quest_desc: [
 		"Refine &eMalignant Lead&r from the well into &eMalignant Pewter&r, the endgame metal of Malum."
 	]
-	quest.D54D2805EEEB3909.quest_desc: [
+	quest.0254DE0F0BC4BBAE.quest_desc: [
 		"A sword that deals extra magic damage based on the spirits of its target."
 	]
 	quest.57D734106A832B2B.quest_desc: [
@@ -1457,67 +1457,67 @@
 	quest.41DAD969E86F1D5F.quest_desc: [
 		"Null slate and malignant lead push necklaces further. The &eHidden Blade&r gives up the sweeping attack and answers the pain you take with a flurry of counter-strikes. The &eWatcher&r triggers your spirit-collection effects whenever you hit an enemy at full health."
 	]
-	quest.F16890B70E4D222A.quest_desc: [
+	quest.1BCDFDE0617845EF.quest_desc: [
 		"Throw an iron block into the Weeping Well to receive an &eAnomalous Design&r. Complete it at the Spirit Altar, then give the &eComplete Design&r back to the well: it returns &eFused Consciousness&r, the strongest void material."
 	]
-	quest.BBADB747AAC3DC9E.quest_desc: [
+	quest.5EF75E9F93F1A2EE.quest_desc: [
 		"Fused Consciousness, void salts, null slate and a mnemonic fragment turn the Belt of the Magebane into the &eBelt of the Limitless&r, the peak of Malum trinkets."
 	]
-	quest.F0F786086A3B8EDC.quest_desc: [
+	quest.5FA0EE61B52291D1.quest_desc: [
 		"Fused Consciousness and null slate form a &eCore Augment&r. It goes into the core of the Spirit Crucible and changes how the whole machine works."
 	]
-	quest.AB29AAAD4422C03C.quest_desc: [
+	quest.2D1D812F4815256B.quest_desc: [
 		"Null slate carries the strongest runes: Indomitability, Heresy, Spell Mastery, Twinned Duration and others."
 	]
-	quest.853E5F25E34D440F.quest_desc: [
+	quest.5F3E05DF215B90CA.quest_desc: [
 		"Throw black wool into the Weeping Well. The void returns a &eTop Hat&r."
 	]
 	quest.7A91C956EB9835A1.quest_desc: [
 		"&3Gaze&r continues Malum's study of the void. Infuse the &eEncyclopedia Esoterica&r at the Spirit Altar to unveil it: the new book documents the sabers, runes and trinkets of the addon."
 	]
-	quest.E7CAF721CBFB8411.quest_desc: [
+	quest.6A4C6C5666F832A5.quest_desc: [
 		"Hallowed gold upgrades the Soulwoven Pouch into the &eSpirit-Channel Pouch&r."
 	]
-	quest.CFED632731AA02F6.quest_desc: [
+	quest.1D8388FAD6E49C65.quest_desc: [
 		"Gaze adds runes named after figures of Norse myth: Eir, Ymir, Gymir, Fafnir, Mimir, Svalinn, Hodr and Nott. Carve them on the Runic Workbench from wind charges, glow ink, blighted gunk, soulwood, astral weave and void salts."
 	]
-	quest.8F0CE54C0336F464.quest_desc: [
+	quest.6F9A8191352417C5.quest_desc: [
 		"Concentrated Gluttony and soul-stained plating turn the Runic Brooch into the &eSloth Brooch&r."
 	]
 	quest.20F1BFF6B9B9BF3C.quest_desc: [
 		"Fused Consciousness feeds three trinkets: the &eRing of Idle Meditation&r, the &eRing of Mage Ethics&r (it needs a Nether Star) and the &eNecklace of Arcane Charge&r."
 	]
-	quest.B97769651CF260A1.quest_desc: [
+	quest.252FCE424ADEDDEF.quest_desc: [
 		"Soulwood, soulwoven silk, hallowed gold and malignant pewter plating build the &eEnchantment Workbench&r of Gaze."
 	]
 	quest.2F4DCB9B3EED221A.quest_desc: [
 		"A Complete Design, prismarine, amethyst and malignant pewter forge the &eSpirit Saber&r, the main weapon of the addon."
 	]
-	quest.CC718261D12EC1F8.quest_desc: [
+	quest.6A5442BDD49B3655.quest_desc: [
 		"The &eSoul Rapier&r grows from a soul-stained sword, the &eSeidhr&r from a Tyrving, &eVeil's Edge&r from a soulwood log and cursed sap, and the &eSwift Spiral&r from a trident and a zephyr impetus."
 	]
 	quest.6CBE56564A7AFEE8.quest_desc: [
 		"The rarest relic of Gaze consumes the &eDragon Egg&r itself, together with a Complete Design and auric embers."
 	]
-	quest.B7FEF99FF1CA7B1C.quest_desc: [
+	quest.7AD3EEDDEB8C689C.quest_desc: [
 		"Fused Consciousness, auric embers and a large strange crystal make the &eReplica Dharmachakra&r."
 	]
 	quest.5D2431C0FA590E17.quest_desc: [
 		"&dThaumaturge&r is the core magic mod of the pack. Everything starts with &eVis Crystals&r: small glowing crystal clusters that grow on stone in caves. Each one carries a primal aspect (Air, Fire, Water, Earth, Order or Entropy).  Mine a few of them, ideally of different colours."
 	]
-	quest.997B2F49D30B7803.quest_desc: [
+	quest.7B1E5FAC2156D8A4.quest_desc: [
 		"Combine vis crystals of &edifferent aspects&r in a crafting grid to make &eSalis Mundus&r. The exact recipe is shown in EMI and in the Thaumonomicon. This magical dust is the key to all early thaumaturgy."
 	]
-	quest.8313E593AE233239.quest_desc: [
+	quest.145F85D030FE9F55.quest_desc: [
 		"Right-click a &ebookshelf&r while holding Salis Mundus. The shelf turns into the &eThaumonomicon&r, the research book that guides your whole journey.  The quests in this branch follow its research tree. If you are unsure what to do, read the matching entry in the book."
 	]
 	quest.758E790906F7E786.quest_desc: [
 		"Sprinkle Salis Mundus on an ordinary &ecrafting table&r to turn it into an &eArcane Workbench&r. Arcane recipes draw &dVis&r from the aura of the chunk and often need vis crystals in the side slots."
 	]
-	quest.D7830A1BA62B8FDD.quest_desc: [
+	quest.1B2C7E26DBF974FB.quest_desc: [
 		"Craft a &eThaumometer&r on the Arcane Workbench. Look through it at blocks, items and creatures to &escan&r them: every new scan gives you research knowledge and reveals aspects. Scan everything you meet!"
 	]
-	quest.D34F601A7E9559FD.quest_desc: [
+	quest.758EF2AC5941A8C3.quest_desc: [
 		"&6Why:&r every Thaumaturge recipe is locked behind research. Research is paid for with &eresearch points&r of aspects, and you get them by studying the world."
 		"&6How it works&r &e1.&r Hold right-click with the &eThaumometer&r on blocks, items and creatures. Each new scan gives points of its aspects. The first find of an aspect gives 2 extra. &e2.&r Put two &eWooden Tables&r side by side and click one with &eScribing Tools&r: this is the &eResearch Table&r. In it you combine two aspects into a compound one (purple button). The parts are spent even if the mix is wrong."
 		"&e3.&r Open the Thaumonomicon with scribing tools and paper in your inventory and click a theory on the entry's requirement page. You get a &eResearch Note&r. &e4.&r Put the note into the table. Drag aspects onto the hex grid so that neighbours match or combine, until all outer aspects are joined. Each placed aspect costs 1 point and some ink. The finished note becomes a discovery: use it to learn the entry. &7Simple entries skip the note and just take points from your pool.&r"
@@ -1526,22 +1526,22 @@
 	quest.13049F49BAFDD0F2.quest_desc: [
 		"Research Expertise unlocks the &eDeconstruction Table&r. It destroys an item and turns it into raw knowledge. Useful when you are stuck on theories."
 	]
-	quest.F7B209F2D93B4D48.quest_desc: [
+	quest.7CC47254B538796E.quest_desc: [
 		"Some research and items give you &5Warp&r. With enough warp you will hear whispers, see things and suffer strange events. The &eSanity Checker&r shows how much warp you carry."
 	]
-	quest.80F5D1E7A7CA7902.quest_desc: [
+	quest.06120FF2B4198662.quest_desc: [
 		"&eGreatwood&r trees grow in forests and magical biomes. Their wood is used for wand cores, furniture and much more. Grab a sapling too."
 	]
 	quest.19B1357570494661.quest_desc: [
 		"&eSilverwood&r is rare and usually grows near aura nodes. It is a superb wand core material."
 	]
-	quest.D2A6DFCE422161F5.quest_desc: [
+	quest.62F3E09D19D26124.quest_desc: [
 		"Find the three magical plants: &eShimmerleaf&r (near silverwood), &eCinderpearl&r (deserts) and &eVishroom&r (dark caves). They are rich in aspects."
 	]
-	quest.D976D827671C73B1.quest_desc: [
+	quest.2CAFD9A45E976A38.quest_desc: [
 		"Mine &eCinnabar Ore&r and smelt it into &eQuicksilver&r. Break &eAmber Bearing Stone&r for &eAmber&r. Both are common alchemical ingredients."
 	]
-	quest.DF7356535B6A9B9C.quest_desc: [
+	quest.01D69332C41FEA88.quest_desc: [
 		"&6Why:&r the &eCrucible&r is the heart of alchemy. It melts items into essentia and spends that essentia to transmute a catalyst: thaumium, brass, nitor, alumentum and more."
 		"&6How to use&r &e1.&r Sprinkle Salis Mundus on a cauldron. Put the crucible over heat: fire, lava or nitor. &e2.&r Fill it with water and wait until it boils. &e3.&r Throw in items that carry the aspects you need, or click the top with them. &e4.&r Throw in the &ecatalyst&r (for thaumium: an iron ingot). The recipe in EMI shows the essentia it needs."
 		"&6Watch out&r - Each craft uses some water: refill it, or let an Everfull Urn do it. - Enough essentia and several catalysts craft several items at once. - Essentia slowly dissolves. &5Purple puffs&r mean it escaped into the aura as &5flux&r. Add only what you need and craft soon. - Shift + right-click with an empty hand empties the crucible."
@@ -1549,13 +1549,13 @@
 	quest.4EA7E1C874C8B6F4.quest_desc: [
 		"&eNitor&r is a floating flame, an excellent light source and an ingredient in many recipes."
 	]
-	quest.8554EBDB1AD62D71.quest_desc: [
+	quest.666BAA22997BB0D5.quest_desc: [
 		"&eEssentia Phials&r can hold a small amount of essentia. Right-click a filled crucible or jar to fill one."
 	]
-	quest.FEE974239927D3BF.quest_desc: [
+	quest.1E3520367B36E2A9.quest_desc: [
 		"&eAlumentum&r burns very hot and long. It can also be thrown like an explosive."
 	]
-	quest.C33E369F8FD2AC37.quest_desc: [
+	quest.2DBD5D2203325FC6.quest_desc: [
 		"Hedge alchemy lets you make useful everyday materials in the crucible: &eMagic Tallow&r, leather, string, slime, gunpowder and more."
 	]
 	quest.0E4B8ECE8C8DEDFF.quest_desc: [
@@ -1567,7 +1567,7 @@
 	quest.36D579B308A15CFF.quest_desc: [
 		"&eSanity Soap&r reduces temporary warp. &eBath Salts&r turn water into purifying fluid that removes it even faster."
 	]
-	quest.B835D608816F6345.quest_desc: [
+	quest.445C1C657DBD631E.quest_desc: [
 		"The &eArcane Spa&r pumps purifying fluid into a pool for you."
 	]
 	quest.5C9B152816A119EC.quest_desc: [
@@ -1576,24 +1576,24 @@
 	quest.501E275863754FED.quest_desc: [
 		"Transmute iron in the crucible to get &eAlchemical Brass&r. It is used for devices, mechanisms and gold-capped wands."
 	]
-	quest.CA9C8B86E6D8C6AD.quest_desc: [
+	quest.4C5BB4A737DCFE4E.quest_desc: [
 		"&eThaumium&r is iron infused with Praecantatio and Terra in the crucible. It is the backbone metal of intermediate thaumaturgy: tools, armour, devices and wand caps."
 	]
 	quest.1FC5B7CB508130DA.quest_desc: [
 		"Thaumium tools and armour are tougher than iron and very enchantable."
 	]
-	quest.8929B268CD0A81F3.quest_desc: [
+	quest.34E08EB9E0035FE7.quest_desc: [
 		"Throw ores into the crucible with Salis Mundus to get &eNative Clusters&r. A cluster smelts into two ingots."
 	]
-	quest.948722C131F55CF1.quest_desc: [
+	quest.434F6195C8A95ECC.quest_desc: [
 		"&6Why:&r infusion and many devices eat &eessentia&r by the hundred. The &eEssentia Smeltery&r turns any spare item into pure, sorted essentia."
 		"&6The chain&r &e1.&r The smeltery burns fuel like a furnace and melts the items you put in into raw slurry. About one time in five a bit of it becomes &5flux&r. &e2.&r &eAlembics&r on top distil the slurry into separate aspects. Stack several for more storage. Alumentum as fuel makes it much faster. &e3.&r &eEssentia Tubes&r carry it away. Essentia flows to whatever pulls it: jars, the infusion altar, the Thaumatorium. &e4.&r &eWarded Jars&r store it. A &eLabel&r locks a jar to one aspect."
 		"&6Tube rules&r - A tube carries only one aspect at a time, and the strongest pull wins. Use &evalves&r and filters, or the network jams. - Gas venting from a tube means two pulls fight each other. - A &eVoid Jar&r at the end destroys leftovers so the line never blocks. - Click a jar on an alembic to fill it by hand; Shift-click with an empty hand empties it."
 	]
-	quest.FBD2513A0C79E8C5.quest_desc: [
+	quest.6C76471C76254079.quest_desc: [
 		"&eWarded Jars&r store essentia. Put a &eLabel&r on a jar to make it accept only one aspect."
 	]
-	quest.D065E09C3C9B8840.quest_desc: [
+	quest.57FCDED99512DDF9.quest_desc: [
 		"A &eVoid Jar&r destroys excess essentia instead of blocking the line."
 	]
 	quest.013238B8D54A81AF.quest_desc: [
@@ -1605,28 +1605,28 @@
 	quest.27331706220D63C0.quest_desc: [
 		"Powered by &eaer&r vis from a vis relay or an energised node, the &eFlux Scrubber&r removes flux goo and gas within 16 blocks and even reclaims a little essentia from it."
 	]
-	quest.CE6E511A51531C98.quest_desc: [
+	quest.3DE708B44144F61E.quest_desc: [
 		"Bellows make furnaces and smelteries work faster."
 	]
 	quest.6E0C5F2C22623751.quest_desc: [
 		"The &eAuxiliary Slurry Pump&r and &eVenting Port&r attach to a smeltery to speed it up and reduce flux."
 	]
-	quest.973FD2FFC9EBC13E.quest_desc: [
+	quest.42FDC88F079A570B.quest_desc: [
 		"The &eCentrifuge&r breaks compound essentia into its two component aspects."
 	]
-	quest.964A3FA88D221997.quest_desc: [
+	quest.0DE74F6F0AC922B2.quest_desc: [
 		"An improved smeltery made of thaumium."
 	]
 	quest.7E17E4FA3C189272.quest_desc: [
 		"The &eThaumatorium&r is an automated crucible: it pulls essentia from tubes and crafts alchemy recipes it has been taught. Place it above a crucible and add a brain box."
 	]
-	quest.8F992E6B64FFDAEA.quest_desc: [
+	quest.407E3F99E318366C.quest_desc: [
 		"Filling and emptying &eTransfusers&r move essentia between networks and devices over distance."
 	]
 	quest.77F9E32C9C5971CE.quest_desc: [
 		"Too much flux in the aura spawns taint, flux rifts and dangerous effects. The &eFlux Condenser&r with lattices pulls flux out of the aura."
 	]
-	quest.C5E415AC440FB74B.quest_desc: [
+	quest.4F6AC4E2B7309815.quest_desc: [
 		"A &eCausality Collapser&r thrown into a flux rift closes it for good."
 	]
 	quest.044F81DA4F7B8F71.quest_desc: [
@@ -1648,10 +1648,10 @@
 	quest.51899B56CDC2FAFF.quest_desc: [
 		"Used as a base for several auromancy devices."
 	]
-	quest.E0F56C1727F20045.quest_desc: [
+	quest.39A4C68091C148C5.quest_desc: [
 		"Place a wand on the &eRecharge Pedestal&r to slowly refill it with Vis from the local aura."
 	]
-	quest.F86FA312645D1974.quest_desc: [
+	quest.26C838F71894FFF8.quest_desc: [
 		"Put it on top of the Arcane Workbench so it can pull Vis from a wider area."
 	]
 	quest.744717740F13B403.quest_desc: [
@@ -1660,28 +1660,28 @@
 	quest.75703B5229F6E742.quest_desc: [
 		"&eGold Caps&r reduce the Vis cost of everything you cast."
 	]
-	quest.D66E794925858434.quest_desc: [
+	quest.6309D266EA3C61BD.quest_desc: [
 		"Copper caps are cheap and decent for an early wand."
 	]
-	quest.FCC07126AF67F71A.quest_desc: [
+	quest.53259750C884250D.quest_desc: [
 		"Silver caps are made inert on the arcane workbench and then awakened with salis mundus on the infusion altar."
 	]
 	quest.20E61B5B125E5983.quest_desc: [
 		"Inert thaumium caps come from the arcane workbench; charged on the infusion altar, they greatly improve wand efficiency."
 	]
-	quest.C087902EDA5E8C0F.quest_desc: [
+	quest.6A7B60E17F1D6BB7.quest_desc: [
 		"The best caps in the mod. Requires Void Metal from the eldritch research."
 	]
-	quest.CAAA7DF023FD3B06.quest_desc: [
+	quest.2F39C43654D40800.quest_desc: [
 		"The &eGreatwood Rod&r holds much more Vis than a plain wooden stick."
 	]
 	quest.062FC5E4C9276C79.quest_desc: [
 		"The &eSilverwood Rod&r has a large capacity and is required for staves."
 	]
-	quest.ACD545F507E59BC4.quest_desc: [
+	quest.608DF513ECD2FD45.quest_desc: [
 		"Elemental rods slowly regenerate one primal aspect on their own."
 	]
-	quest.CD16047549C36E3D.quest_desc: [
+	quest.50FAE611091DFC38.quest_desc: [
 		"More rods with their own regeneration aspects. Collect them all!"
 	]
 	quest.09972E74CBFCA556.quest_desc: [
@@ -1693,7 +1693,7 @@
 	quest.12657985BB2E0F7F.quest_desc: [
 		"The silverwood staff core is the best non-primal staff."
 	]
-	quest.F88D26E6895960E0.quest_desc: [
+	quest.343352FC1FF923CA.quest_desc: [
 		"A &ePrimordial Pearl&r holds all primal aspects in perfect balance. It is a rare treasure of the eldritch places of the world. Read the Thaumonomicon entry to learn where to find it."
 	]
 	quest.2ED27157A4F28252.quest_desc: [
@@ -1702,7 +1702,7 @@
 	quest.3961220854F65DD9.quest_desc: [
 		"An &eAdvanced Focus&r can hold more complex spells. Made by infusion."
 	]
-	quest.EBB00C918F54A504.quest_desc: [
+	quest.22679D17CB8E9821.quest_desc: [
 		"A &eGreater Focus&r lets you combine many effects and modifiers into one devastating spell."
 	]
 	quest.4091E60FA3F47ADD.quest_desc: [
@@ -1714,31 +1714,31 @@
 	quest.10869492E6F0BFFA.quest_desc: [
 		"The &eNode Transducer&r pulls Vis out of a node in a controlled way and sends it through relays."
 	]
-	quest.C2BFF080B11A4486.quest_desc: [
+	quest.0386463F00686BDA.quest_desc: [
 		"&eVis Relays&r carry Vis from a transducer to devices and other relays."
 	]
-	quest.D08D6B7CB08824F8.quest_desc: [
+	quest.7211F1886C3B2AFF.quest_desc: [
 		"Research &eDiscovering Artifice&r and craft &eGoggles of Revealing&r. They show aura nodes, essentia contents and aspects without holding a Thaumometer."
 	]
-	quest.845D67BC1439B0A7.quest_desc: [
+	quest.20A6B3922320747B.quest_desc: [
 		"Toggle the &eItem Grate&r by hand or with redstone. When open, dropped items fall through it and items piped in from above come out below."
 	]
-	quest.DC71F69D97D0FFBA.quest_desc: [
+	quest.55ED7FA9334C7782.quest_desc: [
 		"Brass, thaumium and void metal candle holders keep your tallow candles upright. The metal matters more than a mundane smith would guess."
 	]
-	quest.ACDE6110BA8307B5.quest_desc: [
+	quest.10283D25DC6EBEB1.quest_desc: [
 		"Imprinted with memory, the &eArcane Door&r, &eWarded Glass&r and &eArcane Pressure Plate&r obey only the one who placed them, and only a wand of the owner removes them. Iron and gold &ekeys&r share access with friends."
 	]
 	quest.77544C63747E28A7.quest_desc: [
 		"A grindstone reinforced with thaumium, built on the arcane workbench."
 	]
-	quest.AD059EE81BCC79DE.quest_desc: [
+	quest.6A01757567EB6C5B.quest_desc: [
 		"&eSimple Arcane Mechanisms&r and &eIron Plates&r are components for almost every device in this chapter."
 	]
 	quest.061BBAC782A58AAF.quest_desc: [
 		"&eComplex Arcane Mechanisms&r are needed for golems, turrets and advanced machines."
 	]
-	quest.A66DF4E8CCE291D4.quest_desc: [
+	quest.52CCBDFEE54E40E9.quest_desc: [
 		"An ingredient for mirrors and arcane lenses."
 	]
 	quest.204058444E71B213.quest_desc: [
@@ -1747,10 +1747,10 @@
 	quest.709BD1ADB0E1A440.quest_desc: [
 		"Speeds up the growth of nearby plants. Consumes Herba essentia."
 	]
-	quest.C599D9D805437603.quest_desc: [
+	quest.2C552CAE7C4098C3.quest_desc: [
 		"Makes nearby animals breed. Consumes Victus essentia."
 	]
-	quest.F923B6F4C7E7EF91.quest_desc: [
+	quest.26F6AC89E372E638.quest_desc: [
 		"A chest that swallows items dropped on top of it. Great for collecting drops."
 	]
 	quest.586E9C79344A98D4.quest_desc: [
@@ -1771,37 +1771,37 @@
 	quest.0B97EDEF4B84F76C.quest_desc: [
 		"The &eDioptra&r displays the Vis and flux levels of the chunks around it."
 	]
-	quest.836B8153244D7352.quest_desc: [
+	quest.11FFAFC82FA1F799.quest_desc: [
 		"Crafts items from a pattern automatically when fed ingredients."
 	]
-	quest.C48EB2056645341B.quest_desc: [
+	quest.430E0013347D178E.quest_desc: [
 		"Two linked &eMagic Mirrors&r teleport items thrown into one out of the other, over any distance."
 	]
 	quest.4BF09F6040719162.quest_desc: [
 		"Linked mirrors that transport essentia instead of items."
 	]
-	quest.F63AA8FE4D3C22D1.quest_desc: [
+	quest.2972CBB92C748480.quest_desc: [
 		"Link a hand mirror to a magic mirror to send items home from anywhere."
 	]
-	quest.A0FA7F44A2C0ED99.quest_desc: [
+	quest.4E2B9407B892FB28.quest_desc: [
 		"Lets other players copy research you have completed."
 	]
 	quest.395F5F81D7B98C23.quest_desc: [
 		"A Vis-powered grappling hook."
 	]
-	quest.9597AC66C4386605.quest_desc: [
+	quest.6F97355F755171E1.quest_desc: [
 		"A turret that shoots arrows at hostile creatures."
 	]
 	quest.7A2CF7A3DB790439.quest_desc: [
 		"Can be configured to target only certain creatures."
 	]
-	quest.8C5892D25A546875.quest_desc: [
+	quest.04454FD1A1224E37.quest_desc: [
 		"Redesign a turret to target the ground instead of enemies. The &eArcane Bore&r carries a limited wand with the breaker focus effect and digs large areas on its own."
 	]
 	quest.2FB2C3A5C575B69E.quest_desc: [
 		"Build the &eGolem Press&r and craft a &eClockwork Mind&r. In the press you combine a material, head, arms, legs and addons into a golem."
 	]
-	quest.890799B0B636640B.quest_desc: [
+	quest.01B52120FF085CD3.quest_desc: [
 		"Press your first &eGolem&r. Material studies (wood, clay, iron, brass, thaumium, void metal) unlock stronger golem bodies."
 	]
 	quest.5770AE4F421D562E.quest_desc: [
@@ -1812,10 +1812,10 @@
 	quest.01CA720F5BA0BD45.quest_desc: [
 		"Golems pick up items in the seal area and bring them home."
 	]
-	quest.EAFCB20119F50A98.quest_desc: [
+	quest.5583E40E6F7E86D1.quest_desc: [
 		"Golems put what they carry into the marked container."
 	]
-	quest.B97ECE6CD1D861EF.quest_desc: [
+	quest.56C83D0EDC087BAC.quest_desc: [
 		"Golems take items out of the marked container."
 	]
 	quest.214122877D835DA1.quest_desc: [
@@ -1830,10 +1830,10 @@
 	quest.521700521A339B22.quest_desc: [
 		"Golems with breaker arms break blocks in the seal area."
 	]
-	quest.85A56BB080850C4F.quest_desc: [
+	quest.55415AB8C5B6B1CB.quest_desc: [
 		"A brain infused with magic. Golems with it can handle complex tasks and filters."
 	]
-	quest.9F1E7728DBAF492E.quest_desc: [
+	quest.120A13B50B7CF6D7.quest_desc: [
 		"Powered by redstone, the &eGolem Fetter&r stops every golem that walks over it until the signal is gone."
 	]
 	quest.61A7A36DE88D3540.quest_desc: [
@@ -1842,10 +1842,10 @@
 	quest.29FD91AD02088C44.quest_desc: [
 		"Golems use the item they hold on the marked block."
 	]
-	quest.F2886611E7822E9C.quest_desc: [
+	quest.5FA5ECAC7035DEBA.quest_desc: [
 		"Golems chop down trees and replant saplings."
 	]
-	quest.B8DF12217DAE935C.quest_desc: [
+	quest.2AE6D523C37EA9CC.quest_desc: [
 		"Golems cull excess animals, keeping breeding pairs alive."
 	]
 	quest.003AA5CFEA4B60C1.quest_desc: [
@@ -1854,7 +1854,7 @@
 	quest.416FDA0DF3F6F567.quest_desc: [
 		"Top hats, fezzes, bowties, spectacles. Your golems deserve to look good."
 	]
-	quest.A0271BDDF349E6E0.quest_desc: [
+	quest.213E7A80CF2A3E5F.quest_desc: [
 		"A brain in a warded jar that absorbs experience orbs around it."
 	]
 	quest.1AE3CF170E393F2F.quest_desc: [
@@ -1871,19 +1871,19 @@
 		"&6How to use&r &e1.&r Build the altar from the Thaumonomicon page and complete it with Salis Mundus: the pillars form around the &eRunic Matrix&r. &e2.&r Put the target item on the central pedestal under the matrix. &e3.&r Put the other ingredients on &eArcane Pedestals&r around it. &e4.&r Keep &eWarded Jars&r with the needed essentia nearby. &e5.&r Click the matrix with your wand. It drains essentia first, then the items."
 		"&6Instability&r If essentia runs out or an item is missing, the craft stalls and the risk grows: items fly off pedestals, flux appears, worse things happen. - Keep pedestals &esymmetric&r: every pedestal needs a twin on the opposite side. - Candles, skulls and similar decor placed symmetrically lower instability. - &eStabilizers&r connected to pedestals by &eRedstone Inlay&r catch discharges (runes glow on protected pedestals). - Speed or cost stones go under the four pillars."
 	]
-	quest.8FAD1342DF487A15.quest_desc: [
+	quest.7AADA5833793C486.quest_desc: [
 		"Place these stones near the matrix to make infusions faster or cheaper."
 	]
 	quest.55FF56EE33952F06.quest_desc: [
 		"&eStabilizers&r and &eRedstone Inlays&r around the altar greatly reduce instability."
 	]
-	quest.8FFA0A7866C82824.quest_desc: [
+	quest.037F22DA3EC33F31.quest_desc: [
 		"An infusion altar made of eldritch stone behaves differently. Scan eldritch stone to unlock it."
 	]
 	quest.36A110C17280080C.quest_desc: [
 		"An infusion altar made of ancient stone. Scan ancient stone to unlock it."
 	]
-	quest.BB2AEF331651FF59.quest_desc: [
+	quest.0FD98043C7022CE3.quest_desc: [
 		"Infuse vis crystals with seeds to make &eCrystal Seeds&r that grow new crystals on stone. Collect all six primal types."
 	]
 	quest.1ADD854C5E49EC42.quest_desc: [
@@ -1910,25 +1910,25 @@
 	quest.77A85AF8E00AE549.quest_desc: [
 		"Each elemental tool has a special ability: the pickaxe reveals ores, the axe pulls items in, the sword creates updrafts, the shovel digs 3×3."
 	]
-	quest.E7462E03E846C28B.quest_desc: [
+	quest.51BA2AA618123070.quest_desc: [
 		"Paving stones of travel speed you up, barrier stones block mobs."
 	]
-	quest.CA426EF1199DA5E0.quest_desc: [
+	quest.1CDFCC5E2615803B.quest_desc: [
 		"Find the book the cultists call &eThe Crimson Rites&r and study it. It unlocks &5Delving into the Eldritch&r."
 	]
 	quest.7B1817A2041AB2DB.quest_desc: [
 		"Strange &5Void Seeds&r are morphically unstable. Binding them with metal might make them useful."
 	]
-	quest.882153A337B3184A.quest_desc: [
+	quest.08936C4771037DA5.quest_desc: [
 		"&5Void Metal&r is thaumium bound to a void seed. It self-repairs but gives warp."
 	]
-	quest.CB003CF5CAE126A9.quest_desc: [
+	quest.47313695560905C3.quest_desc: [
 		"Void metal tools and armour repair themselves over time."
 	]
 	quest.26A5AD5E45BB985B.quest_desc: [
 		"Combines the protection of fortress armour with the Vis discount of robes."
 	]
-	quest.918C1F1DBF986951.quest_desc: [
+	quest.77BC5933A854A2C2.quest_desc: [
 		"The fastest and most efficient essentia smeltery."
 	]
 	quest.207FC9053D26E0F0.quest_desc: [
@@ -1937,7 +1937,7 @@
 	quest.676C4ED1850F40E5.quest_desc: [
 		"Draws flux from the aura and condenses it into new void seeds."
 	]
-	quest.CBA8BA8883808571.quest_desc: [
+	quest.32661BE3858D1A5D.quest_desc: [
 		"A charm that grants knowledge of the eldritch, at the price of your sanity."
 	]
 	quest.65B846737F9EC14E.quest_desc: [
@@ -1946,7 +1946,7 @@
 	quest.54A0DB2172B6D451.quest_desc: [
 		"A pickaxe and shovel in one, mining a 3×3 area and refining ores."
 	]
-	quest.DF15C2ED0EF44605.quest_desc: [
+	quest.1EA8F43BF31994F3.quest_desc: [
 		"The obelisks are doors and the eyes are keys. Craft &5Eldritch Eyes&r and seat four of them in the keystone of an eldritch altar."
 	]
 }

@@ -1,5 +1,5 @@
 {
-	id: "D18A1DAEB2FC8DF5"
+	id: "1E351F98F48DAD29"
 	title: "Кухня — стартовый пул"
 	loot_size: 1
 	order_index: 36
@@ -15,7 +15,7 @@
 			random_bonus: 4
 		}
 		{
-			id: "814384F7B5ACA515"
+			id: "3F8CDA99389AD282"
 			item: {
 				count: 1
 				id: "minecraft:torch"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "E4FFAB3DBC3FF189"
+			id: "6D2CF2D083B2AD21"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "9BD030C234C38AE8"
+			id: "1C15D4D7110DD6BD"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
@@ -85,7 +85,7 @@
 			random_bonus: 1
 		}
 		{
-			id: "A50B1BD22DA114EE"
+			id: "73794DEA51F2DACB"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
@@ -95,7 +95,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B2DCEFE128F526BD"
+			id: "0F6043BA69F86246"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

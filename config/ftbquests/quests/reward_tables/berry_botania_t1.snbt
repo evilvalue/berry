@@ -1,5 +1,5 @@
 {
-	id: "DC655554B15E6F5D"
+	id: "1052B33D7B1E2652"
 	title: "Ботаника — начало"
 	loot_size: 1
 	order_index: 2
@@ -25,7 +25,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "C8069448C041CC40"
+			id: "4541F6BE86C26051"
 			item: {
 				count: 1
 				id: "botania:endoflame"
@@ -64,7 +64,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "EA2CA084D8652C5A"
+			id: "554793C7C1B8E0A4"
 			item: {
 				count: 1
 				id: "botania:pure_daisy"
@@ -74,7 +74,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "BD37E330AFC0ED60"
+			id: "4C330DF2E07398A1"
 			item: {
 				count: 1
 				id: "botania:fertilizer"
@@ -84,7 +84,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B3BCA4FD48110172"
+			id: "2B5786D8D4C8D1EC"
 			item: {
 				count: 1
 				id: "botania:mana_powder"
@@ -124,7 +124,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "D288A60EBE7F116C"
+			id: "02F97B20DC6DDFC0"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
@@ -134,7 +134,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "D421BA9277EDE2A5"
+			id: "2F498748D2B2B374"
 			item: {
 				count: 1
 				id: "botania:mana_distributor"

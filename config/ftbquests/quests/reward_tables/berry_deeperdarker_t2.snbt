@@ -5,7 +5,7 @@
 	order_index: 9
 	rewards: [
 		{
-			id: "C0122BDD6A32493A"
+			id: "06FDD4E0A70946F8"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_plate"
@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "DB695E968DF83A03"
+			id: "31A54D6D6F863F2D"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_hoe"
@@ -24,7 +24,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "D8B9155D0725FA08"
+			id: "1FDB352DA127A66C"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate_bricks"
@@ -34,7 +34,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F446087115698F20"
+			id: "615B0A80C40392F5"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_ball"
@@ -44,7 +44,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "ADA1A94CC7B33710"
+			id: "0D0CC699538CA580"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_boots"
@@ -63,7 +63,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "D40E950EAF5C3A2D"
+			id: "07517A1E82C576B0"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_chestplate"
@@ -92,7 +92,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E05EE8F739915B37"
+			id: "48E8B56A8C384C51"
 			item: {
 				count: 1
 				id: "deeperdarker:blooming_stem"
@@ -121,7 +121,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B8F1772FA409ED04"
+			id: "1F8E1532D875C71A"
 			item: {
 				count: 1
 				id: "deeperdarker:soul_dust"
@@ -131,7 +131,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "941F0102BC2EC1E6"
+			id: "4337688537041285"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_sword"
@@ -140,7 +140,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "88EEEB0C438F013A"
+			id: "32ECE18BC6AA910D"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_log"
@@ -150,7 +150,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "99C4B255D3E59AEB"
+			id: "0E036654803AC5BF"
 			item: {
 				count: 1
 				id: "deeperdarker:angler_fish"
@@ -179,7 +179,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "A5066B14B66B94AD"
+			id: "11B36B18348DA51F"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_brick"
@@ -189,7 +189,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "BD4A077EE4DC02EA"
+			id: "55420D93C17C2E3F"
 			item: {
 				count: 1
 				id: "deeperdarker:warden_upgrade_smithing_template"

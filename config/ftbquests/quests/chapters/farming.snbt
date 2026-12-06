@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A004"
+			id: "47224097CA39965F"
 			image: "berrytrip:textures/gui/chapters/farming.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A005"
+			id: "0D6CAA1CBAE3F1AE"
 			image: "berrytrip:textures/gui/chapters/farming_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -30,7 +30,7 @@
 	]
 	quests: [
 		{
-			id: "D691165BD588BA9E"
+			id: "2554FBEA7055119C"
 			shape: "rsquare"
 			rewards: [
 				{
@@ -40,7 +40,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8A26AD35852C4B4C"
+					id: "1143565AB173C25A"
 					table_id: 530231791410156241L
 					type: "random"
 				}
@@ -49,7 +49,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "E3FED4A697F58506"
+					id: "1AF3296F4F53E759"
 					item: {
 						count: 1
 						id: "farmersdelight:cooking_pot"
@@ -63,18 +63,18 @@
 		{
 			id: "5A9A5C5BBEF31E7D"
 			dependencies: [
-				"D691165BD588BA9E"
+				"2554FBEA7055119C"
 			]
 			shape: "rsquare"
 			rewards: [
 				{
-					id: "811AE083E5AD8904"
+					id: "30374C56A109FB8D"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E00E49C152321448"
+					id: "67A8348A046AED92"
 					table_id: 530231791410156241L
 					type: "random"
 				}
@@ -97,11 +97,11 @@
 		{
 			id: "5372FA3CE6A13553"
 			dependencies: [
-				"D691165BD588BA9E"
+				"2554FBEA7055119C"
 			]
 			rewards: [
 				{
-					id: "BEB5179931AF3F2F"
+					id: "6F950F62A43837B4"
 					type: "xp"
 					xp: 10
 				}
@@ -128,7 +128,7 @@
 			y: -0.61d
 		}
 		{
-			id: "D6F2325C6710D9C4"
+			id: "30C5987D0AAEA707"
 			dependencies: [
 				"5A9A5C5BBEF31E7D"
 			]
@@ -163,11 +163,11 @@
 		{
 			id: "0D1ED78214E3ABDB"
 			dependencies: [
-				"D6F2325C6710D9C4"
+				"30C5987D0AAEA707"
 			]
 			rewards: [
 				{
-					id: "F119E66C0BE53572"
+					id: "39AF1F259C59EAA8"
 					type: "xp"
 					xp: 10
 				}
@@ -182,7 +182,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "80A36D176815FFCA"
+					id: "525A1C3331FBF6C6"
 					item: {
 						count: 1
 						id: "minecraft:carrot"
@@ -200,7 +200,7 @@
 			]
 			rewards: [
 				{
-					id: "F9D9B353443B54AA"
+					id: "0D6DB0422E1342E1"
 					type: "xp"
 					xp: 10
 				}
@@ -239,7 +239,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "AD6B0A4ACCCC2082"
+					id: "38B206DDA8A453F2"
 					table_id: 530231791410156241L
 					type: "random"
 				}
@@ -262,17 +262,17 @@
 		{
 			id: "7B47FC6FD784D975"
 			dependencies: [
-				"D6F2325C6710D9C4"
+				"30C5987D0AAEA707"
 			]
 			rewards: [
 				{
-					id: "9F68D942F2A78F7B"
+					id: "651D3BC31B561963"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B67A1884386DFD63"
+					id: "5FBCC9556921312C"
 					table_id: 530231791410156241L
 					type: "random"
 				}
@@ -293,7 +293,7 @@
 			y: -0.20d
 		}
 		{
-			id: "8B1E310B2548471B"
+			id: "21C9DB64319764E0"
 			dependencies: [
 				"7B47FC6FD784D975"
 			]
@@ -306,7 +306,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0D9626F4BF2CA96F"
-					table_id: -6234866354367607647L
+					table_id: 4932913465347852300L
 					type: "random"
 				}
 			]
@@ -314,7 +314,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8F3BD7FA40F8436D"
+					id: "146C36B575F6DC12"
 					item: {
 						count: 1
 						id: "farm_and_charm:chicken_coop"
@@ -328,7 +328,7 @@
 		{
 			id: "577EEDA40094217D"
 			dependencies: [
-				"8B1E310B2548471B"
+				"21C9DB64319764E0"
 			]
 			rewards: [
 				{
@@ -338,8 +338,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "871FB800AAA27272"
-					table_id: -6234866354367607647L
+					id: "03C326C02D552CD2"
+					table_id: 4932913465347852300L
 					type: "random"
 				}
 			]
@@ -347,7 +347,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "C0298B398E54DEC0"
+					id: "5C443AC9131BBA2C"
 					item: {
 						count: 1
 						id: "farm_and_charm:fertilizer"
@@ -365,14 +365,14 @@
 			]
 			rewards: [
 				{
-					id: "A5ED9FD4F59E327F"
+					id: "6622794543B8CDF1"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2C11891F6FD52547"
-					table_id: -6234866354367607647L
+					table_id: 4932913465347852300L
 					type: "random"
 				}
 			]
@@ -413,7 +413,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "CA1A968D1BA29814"
+					id: "4F923C6D83C3CF2F"
 					item: {
 						count: 1
 						id: "croptopia:tomato_seed"

@@ -1,5 +1,5 @@
 {
-	id: "E4668FBEE77F8126"
+	id: "53C394B71A988F9F"
 	title: "Горничные — начало"
 	loot_size: 1
 	order_index: 22
@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "C472F48EC66203AF"
+			id: "5A70DFB37F9AD816"
 			item: {
 				count: 1
 				id: "touhou_little_maid:maid_backpack_small"
@@ -25,7 +25,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "EDA57A84C125C3B2"
+			id: "7F1528AE36F9EB69"
 			item: {
 				count: 1
 				id: "touhou_little_maid:model_switcher"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "BCA5C06E9DAD7806"
+			id: "3CEDE5D2520E463C"
 			item: {
 				count: 1
 				id: "touhou_little_maid:gomoku"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B8EBFB4C8F514285"
+			id: "59F36A73FEE437AC"
 			item: {
 				count: 1
 				id: "touhou_little_maid:bookshelf"
@@ -64,7 +64,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "C58D1D575C6948E8"
+			id: "206A6513F2187D4D"
 			item: {
 				count: 1
 				id: "touhou_little_maid:snack_cabinet"
@@ -74,7 +74,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "BB72C2EC746EE2E6"
+			id: "48952BAF4466EB68"
 			item: {
 				count: 1
 				id: "touhou_little_maid:hakurei_gohei"

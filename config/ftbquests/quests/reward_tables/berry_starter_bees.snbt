@@ -1,5 +1,5 @@
 {
-	id: "DB5CC097A025575C"
+	id: "59CF9F0ED86EF325"
 	title: "Пчёлы — стартовый пул"
 	loot_size: 1
 	order_index: 26
@@ -15,7 +15,7 @@
 			random_bonus: 4
 		}
 		{
-			id: "8881C0722A532412"
+			id: "270B0C4DB761D76E"
 			item: {
 				count: 1
 				id: "minecraft:torch"
@@ -25,7 +25,7 @@
 			random_bonus: 8
 		}
 		{
-			id: "E4175D28DFE3C07C"
+			id: "3D9B621639E0242A"
 			item: {
 				count: 1
 				id: "minecraft:coal"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "BF7EBA58A0D1D5E6"
+			id: "2254E758202F7FD2"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -95,7 +95,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "DA51FDB90EBF9BF4"
+			id: "71C3C99A80E670BA"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

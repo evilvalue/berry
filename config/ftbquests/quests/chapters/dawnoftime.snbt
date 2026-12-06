@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A00A"
+			id: "71FC736A105483C6"
 			image: "berrytrip:textures/gui/chapters/dawnoftime.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A00B"
+			id: "3EF8C05CECE8B3ED"
 			image: "berrytrip:textures/gui/chapters/dawnoftime_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -30,7 +30,7 @@
 	]
 	quests: [
 		{
-			id: "A73D544FD05F02E3"
+			id: "4B2F70FC31371F26"
 			shape: "square"
 			rewards: [
 				{
@@ -41,7 +41,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "52204B0081DBF254"
-					table_id: -5379597296624589240L
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]
@@ -49,7 +49,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "DEE994B193560015"
+					id: "486DDD7F8DA4C2BD"
 					item: {
 						count: 1
 						id: "dawnoftimebuilder:cobbled_limestone"
@@ -61,9 +61,9 @@
 			y: 0.00d
 		}
 		{
-			id: "C4876333193D69A5"
+			id: "3F7665F727FC685D"
 			dependencies: [
-				"A73D544FD05F02E3"
+				"4B2F70FC31371F26"
 			]
 			shape: "rsquare"
 			rewards: [
@@ -74,8 +74,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "FC158EB2A323A434"
-					table_id: -5379597296624589240L
+					id: "295677C45A44C9E3"
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]
@@ -97,19 +97,19 @@
 		{
 			id: "2158F935BB6C1B27"
 			dependencies: [
-				"C4876333193D69A5"
+				"3F7665F727FC685D"
 			]
 			shape: "square"
 			rewards: [
 				{
-					id: "A34F6138E3D9A19C"
+					id: "6CA58F4F2CAC3208"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "00F3111663165916"
-					table_id: -5379597296624589240L
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]
@@ -117,7 +117,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "9AD76A9501DE0400"
+					id: "75DCEC8375F65C17"
 					item: {
 						count: 1
 						id: "dawnoftimebuilder:candlestick"
@@ -131,18 +131,18 @@
 		{
 			id: "722B872C864DB4B0"
 			dependencies: [
-				"A73D544FD05F02E3"
+				"4B2F70FC31371F26"
 			]
 			rewards: [
 				{
-					id: "8FEA21A6C600F378"
+					id: "5E2764398FAA8899"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "882CDF231144BACB"
-					table_id: -5379597296624589240L
+					id: "5BC2E6A33F42E7E5"
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]
@@ -150,7 +150,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "F242F382B7DC4C3F"
+					id: "706E2A3890E6274D"
 					item: {
 						count: 1
 						id: "dawnoftimebuilder:charred_spruce_timber_frame"
@@ -175,7 +175,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1E02EAA0C901EF98"
-					table_id: -5379597296624589240L
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]
@@ -195,20 +195,20 @@
 			y: -0.12d
 		}
 		{
-			id: "C031323037F58C2A"
+			id: "51ED001A551F0201"
 			dependencies: [
 				"722B872C864DB4B0"
 			]
 			rewards: [
 				{
-					id: "DDFF5B6D9D1170D3"
+					id: "4CC7CDBE4DC75C2F"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D500C613B39D644A"
-					table_id: -5379597296624589240L
+					id: "3E6D53394388D1FE"
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]
@@ -228,20 +228,20 @@
 			y: -2.56d
 		}
 		{
-			id: "E00081E83A1DC4BC"
+			id: "47B42683CF9F1F31"
 			dependencies: [
-				"C4876333193D69A5"
+				"3F7665F727FC685D"
 			]
 			rewards: [
 				{
-					id: "85FEE0AEB725A3D9"
+					id: "24940B39A50EF5FF"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "81B60F0725D3F5BB"
-					table_id: -5379597296624589240L
+					id: "220ED177233D11D1"
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]
@@ -267,14 +267,14 @@
 			]
 			rewards: [
 				{
-					id: "F1F908A9454234FE"
+					id: "51C8835370303168"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "77317D7F3446BAC7"
-					table_id: -5379597296624589240L
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]
@@ -294,20 +294,20 @@
 			y: -1.34d
 		}
 		{
-			id: "FFFDB78B23525332"
+			id: "0E76BB86FF9CC533"
 			dependencies: [
 				"147D6B850791A399"
 			]
 			rewards: [
 				{
-					id: "FF48F47EB913A70A"
+					id: "3E25D36A7305E1D7"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EAFA14004266870E"
-					table_id: -5379597296624589240L
+					id: "6A00A0B9BF82079F"
+					table_id: 6724312449013180003L
 					type: "random"
 				}
 			]

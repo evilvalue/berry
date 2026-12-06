@@ -21,32 +21,32 @@
 	quest.4410D1392FDD97A0.quest_desc: [
 		"Настольная книга ботаника — начните с неё."
 	]
-	quest.DA9CD1235C8950DC.title: "Цветочный котёл"
-	quest.DA9CD1235C8950DC.quest_desc: [
+	quest.19ABD02CE1B1C354.title: "Цветочный котёл"
+	quest.19ABD02CE1B1C354.quest_desc: [
 		"Котёл превращает лепестки в функциональные цветы."
 	]
 	quest.4FFBEAFE2B311512.title: "Мана-бассейн"
 	quest.4FFBEAFE2B311512.quest_desc: [
 		"Бассейн хранит ману — главный ресурс школы."
 	]
-	quest.D9DE51D7FCD11FFE.title: "Распространитель"
-	quest.D9DE51D7FCD11FFE.quest_desc: [
+	quest.5AD471876365EB71.title: "Распространитель"
+	quest.5AD471876365EB71.quest_desc: [
 		"Распространитель качает ману от цветов к бассейну."
 	]
-	quest.911ECC4DE0B1B8B7.title: "Мана-порошок"
-	quest.911ECC4DE0B1B8B7.quest_desc: [
+	quest.2AF7C02E04F8DA3F.title: "Мана-порошок"
+	quest.2AF7C02E04F8DA3F.quest_desc: [
 		"Порошок нужен для сплавов и рун."
 	]
-	quest.E30333167928F7EF.title: "Рунический алтарь"
-	quest.E30333167928F7EF.quest_desc: [
+	quest.209E2BCA118DF944.title: "Рунический алтарь"
+	quest.209E2BCA118DF944.quest_desc: [
 		"Алтарь собирает руны из нескольких ингредиентов."
 	]
 	quest.2644D178AA47B4B9.title: "Руна маны"
 	quest.2644D178AA47B4B9.quest_desc: [
 		"Первая руна — базовая для большинства рецептов."
 	]
-	quest.BC8F4F3F20E31A89.title: "Террасталь"
-	quest.BC8F4F3F20E31A89.quest_desc: [
+	quest.1635774F1F2B5D74.title: "Террасталь"
+	quest.1635774F1F2B5D74.quest_desc: [
 		"Вершина главы: сплав маны, алмаза и жемчуга."
 	]
 	chapter.4F5660F36BEBD8DF.chapter_subtitle: [
@@ -59,122 +59,122 @@
 	quest.06367F430E1CD67E.quest_desc: [
 		"Янтарь тауматурга в мана-бассейне даёт мана-порошок — ботанику не нужно искать пыль."
 	]
-	quest.D22FF4F52802BE27.title: "Янтарь из душ"
-	quest.D22FF4F52802BE27.quest_desc: [
+	quest.21236DAD53D7A045.title: "Янтарь из душ"
+	quest.21236DAD53D7A045.quest_desc: [
 		"Очищенный душный камень под алхимическим катализатором отдаёт янтарь."
 	]
-	quest.908FA7196C8FB318.title: "Алюментум на алтаре"
-	quest.908FA7196C8FB318.quest_desc: [
+	quest.737844DFCEB4AA8C.title: "Алюментум на алтаре"
+	quest.737844DFCEB4AA8C.quest_desc: [
 		"Уголь, мана-порошок и огненный порошок на руническом алтаре дают топливо Thaumaturge."
 	]
-	quest.90345FD0C9B11EF4.title: "Манасталь на верстаке"
-	quest.90345FD0C9B11EF4.quest_desc: [
+	quest.585EDD1966362DDC.title: "Манасталь на верстаке"
+	quest.585EDD1966362DDC.quest_desc: [
 		"Железо, мана-порошок и соль мира под аспектом металла — вход тауматурга в ботанические сплавы."
 	]
-	quest.FDB919410D65613F.title: "Жемчуг без цветов"
-	quest.FDB919410D65613F.quest_desc: [
+	quest.526CD97B585DE6E8.title: "Жемчуг без цветов"
+	quest.526CD97B585DE6E8.quest_desc: [
 		"Эндер-жемчуг, три янтаря и два мана-порошка на арканном верстаке заменяют цветочную плантацию."
 	]
-	quest.A3FE74419E8797D8.title: "Душесталь из таумия"
-	quest.A3FE74419E8797D8.quest_desc: [
+	quest.35E453F263C83D66.title: "Душесталь из таумия"
+	quest.35E453F263C83D66.quest_desc: [
 		"Таумиевый слиток и три очищенных душных камня на алтаре духов — вход тауматурга в Malum."
 	]
-	quest.D78C88F816DA4B15.title: "Мастер трёх школ"
-	quest.D78C88F816DA4B15.quest_desc: [
+	quest.1DF040C06BB6DFC0.title: "Мастер трёх школ"
+	quest.1DF040C06BB6DFC0.quest_desc: [
 		"Соберите вершину каждой школы: террасталь, рунный верстак и матрицу инфузии. Дальше — только ваш путь."
 	]
-	quest.FAEB92B5CDBE0233.title: "Компас"
-	quest.FAEB92B5CDBE0233.quest_desc: [
+	quest.481710A4DE80306F.title: "Компас"
+	quest.481710A4DE80306F.quest_desc: [
 		"Терралит меняет карту — компас не помешает."
 	]
-	quest.9500F8B3293CA57B.title: "Жемчуг"
-	quest.9500F8B3293CA57B.quest_desc: [
+	quest.0AB2F38662C17153.title: "Жемчуг"
+	quest.0AB2F38662C17153.quest_desc: [
 		"Жемчуг нужен и для телепортов, и для рецептов школ."
 	]
 	quest.73CCB57A28F689DF.title: "Панцирь хранителя"
 	quest.73CCB57A28F689DF.quest_desc: [
 		"Трофей из Глубинной тьмы: докажите, что были внизу."
 	]
-	quest.D691165BD588BA9E.title: "Котёл для готовки"
-	quest.D691165BD588BA9E.quest_desc: [
+	quest.2554FBEA7055119C.title: "Котёл для готовки"
+	quest.2554FBEA7055119C.quest_desc: [
 		"Farmer's Delight: горячая еда даёт больше сытости."
 	]
 	quest.5A9A5C5BBEF31E7D.title: "Свой огород"
 	quest.5A9A5C5BBEF31E7D.quest_desc: [
 		"Croptopia добавляет десятки культур — начните с томатов."
 	]
-	quest.D803DC9AC11713F9.title: "Наковальня"
-	quest.D803DC9AC11713F9.quest_desc: [
+	quest.679F8DBA510245B3.title: "Наковальня"
+	quest.679F8DBA510245B3.quest_desc: [
 		"Починка и переименование предметов."
 	]
 	quest.345EB86C19F74892.title: "Стол зачарований"
 	quest.345EB86C19F74892.quest_desc: [
 		"Алмазы и обсидиан — и база готова к зачарованиям."
 	]
-	quest.B1E3C0DE00000002.title: "Карта BerryTrip"
-	quest.B1E3C0DE00000002.quest_desc: "JourneyMap рисует карту по мере ходьбы, а Shared Maps открывает всем игрокам уже изученные чанки. Вейпоинты ставьте вручную — они видны на карте и в мире."
-	quest.B1E3C0DE00000003.title: "Общий лут"
-	quest.B1E3C0DE00000003.quest_desc: "Lootr делает сундуки личными: каждый видит свой лут. С FTB Teams можно включить общий лут на команду в конфиге Lootr — тогда первым открытый сундук делят все."
-	quest.B1E3C0DE00000005.title: "Пасека"
-	quest.B1E3C0DE00000005.quest_desc: "Productive Bees превращает пчёл в производство: ульи, рамки, центрифуги. Centrifuge Tiers добавляет улучшения центрифуг — сота перестаёт быть рутиной."
-	quest.844D4EB42E1FB46A.title: "Воздушный слиток"
-	quest.844D4EB42E1FB46A.quest_desc: "Aerialite плавят на терра-плитке: бутылка воздуха Края, драконье стекло и мембрана фантома, 500 000 маны. Терра-плитка требует террастали, так что раньше не выйдет."
+	quest.3047F0D641921C9B.title: "Карта BerryTrip"
+	quest.3047F0D641921C9B.quest_desc: "JourneyMap рисует карту по мере ходьбы, а Shared Maps открывает всем игрокам уже изученные чанки. Вейпоинты ставьте вручную — они видны на карте и в мире."
+	quest.7D80A3C7A4DF03FD.title: "Общий лут"
+	quest.7D80A3C7A4DF03FD.quest_desc: "Lootr делает сундуки личными: каждый видит свой лут. С FTB Teams можно включить общий лут на команду в конфиге Lootr — тогда первым открытый сундук делят все."
+	quest.4505933F2AB9C247.title: "Пасека"
+	quest.4505933F2AB9C247.quest_desc: "Productive Bees превращает пчёл в производство: ульи, рамки, центрифуги. Centrifuge Tiers добавляет улучшения центрифуг — сота перестаёт быть рутиной."
+	quest.3AFD86836484E903.title: "Воздушный слиток"
+	quest.3AFD86836484E903.quest_desc: "Aerialite плавят на терра-плитке: бутылка воздуха Края, драконье стекло и мембрана фантома, 500 000 маны. Терра-плитка требует террастали, так что раньше не выйдет."
 	quest.3D32FEAECC788A6A.title: "Альфсталь"
 	quest.3D32FEAECC788A6A.quest_desc: "Альфсталь — не террасталь: инфьюзер Masterful Botany берёт элементиум, драконье стекло и пыльцу пикси, 1 500 000 маны. Из слитка куют броню и инструменты Alf."
-	quest.EE760783B603D703.title: "Пилон альфов"
-	quest.EE760783B603D703.quest_desc: "Пилон природы, обёрнутый альфсталью: слеза гаста, самородки альфстали и natura pylon — апгрейд обычного пилона."
-	quest.BEE47558C969B710.title: "Продвинутый улей"
-	quest.BEE47558C969B710.quest_desc: "Advanced Beehive собирается из досок, сот, костра, ножниц и любого улья. В интерфейсе есть клетки: пустая вынимает пчёл, полная — подсаживает."
+	quest.5D5BDBC6EBE1F17B.title: "Пилон альфов"
+	quest.5D5BDBC6EBE1F17B.quest_desc: "Пилон природы, обёрнутый альфсталью: слеза гаста, самородки альфстали и natura pylon — апгрейд обычного пилона."
+	quest.67447DA843CA8CD9.title: "Продвинутый улей"
+	quest.67447DA843CA8CD9.quest_desc: "Advanced Beehive собирается из досок, сот, костра, ножниц и любого улья. В интерфейсе есть клетки: пустая вынимает пчёл, полная — подсаживает."
 	quest.5E5D7688FA3D22FD.title: "Центрифуга"
 	quest.5E5D7688FA3D22FD.quest_desc: "Железный корпус и точильный камень. Крутит соты в мёд и ресурсы; heated и powered версии — отдельные улучшения."
-	quest.DCE0A29261CC7A02.title: "Пчелиная клетка"
-	quest.DCE0A29261CC7A02.quest_desc: "Две доски и бутылка мёда дают сразу четыре клетки: переносить пчёл и заселять улей, не теряя ни одной."
+	quest.54CDDB908645AADC.title: "Пчелиная клетка"
+	quest.54CDDB908645AADC.quest_desc: "Две доски и бутылка мёда дают сразу четыре клетки: переносить пчёл и заселять улей, не теряя ни одной."
 	quest.6D0332DEF2B1BC36.title: "Плита"
 	quest.6D0332DEF2B1BC36.quest_desc: "Три железа, пять булыжника и костёр. На плите готовят в кастрюле и на сковороде Candlelight."
 	quest.09357D345647A5D6.title: "Масло"
 	quest.09357D345647A5D6.quest_desc: "Взбивается в миске из молока: ведро даёт четыре куска масла. База для выпечки и жарки."
-	quest.DE09E712B72CEDC8.title: "Хлебный нож"
-	quest.DE09E712B72CEDC8.quest_desc: "Нож режет буханки и пироги на порции — без него Bakery-стол не собрать. Дальше — стойка для пирогов и витрины."
-	quest.B54C8566C72D928C.title: "Виноград"
-	quest.B54C8566C72D928C.quest_desc: "Мешок винограда разбирается на девять ягод. Сама лоза растёт на шпалере."
+	quest.54371043FE0D56A8.title: "Хлебный нож"
+	quest.54371043FE0D56A8.quest_desc: "Нож режет буханки и пироги на порции — без него Bakery-стол не собрать. Дальше — стойка для пирогов и витрины."
+	quest.51CE4B28575B5C5C.title: "Виноград"
+	quest.51CE4B28575B5C5C.quest_desc: "Мешок винограда разбирается на девять ягод. Сама лоза растёт на шпалере."
 	quest.748A45A502D49E81.title: "Виноградный горшок"
 	quest.748A45A502D49E81.quest_desc: "Горшок из досок и плит: в нём лоза растёт где угодно, хоть в каменном доме."
-	quest.93E43A87BC56A7DE.title: "Руна Имира"
-	quest.93E43A87BC56A7DE.quest_desc: "Gaze подключается к Malum: руны куются в рунной мастерской школы. Руна Имира — одна из восьми."
+	quest.787038BD4CE55112.title: "Руна Имира"
+	quest.787038BD4CE55112.quest_desc: "Gaze подключается к Malum: руны куются в рунной мастерской школы. Руна Имира — одна из восьми."
 	quest.36D68F694CFB93A5.title: "Кинжал Вуали"
 	quest.36D68F694CFB93A5.quest_desc: "Veil's Edge собирается на алтаре духов — оружие Gaze для тех, кто уже освоил рунный сплав."
-	quest.A73D544FD05F02E3.title: "Бутовый камень"
-	quest.A73D544FD05F02E3.quest_desc: "Dawn of Time начинает с камня: два на два дрипстоуна дают четыре бута — стены, колонны, фундамент."
-	quest.C4876333193D69A5.title: "Черепица"
-	quest.C4876333193D69A5.quest_desc: "Плоская черепица для крыш: из неё же делаются коньки, края и дымоходы."
+	quest.4B2F70FC31371F26.title: "Бутовый камень"
+	quest.4B2F70FC31371F26.quest_desc: "Dawn of Time начинает с камня: два на два дрипстоуна дают четыре бута — стены, колонны, фундамент."
+	quest.3F7665F727FC685D.title: "Черепица"
+	quest.3F7665F727FC685D.quest_desc: "Плоская черепица для крыш: из неё же делаются коньки, края и дымоходы."
 	quest.2158F935BB6C1B27.title: "Канделябр"
 	quest.2158F935BB6C1B27.quest_desc: "Свеча и железный слиток — маленькая деталь, которая держит весь японский интерьер."
-	quest.ACB7F2E5A65FEA27.title: "Тост с мёдом"
-	quest.ACB7F2E5A65FEA27.quest_desc: "More Delight: ломтик хлеба и бутылка мёда — простой завтрак, который не приедается."
+	quest.206A09447A39E9F4.title: "Тост с мёдом"
+	quest.206A09447A39E9F4.quest_desc: "More Delight: ломтик хлеба и бутылка мёда — простой завтрак, который не приедается."
 	quest.19FCA65E81EF8D70.title: "Чесночный хлеб"
 	quest.19FCA65E81EF8D70.quest_desc: "Veggies Delight добавляет грядки: чеснок, брокколи, цукини. Начать стоит с чесночного хлеба."
-	quest.F4669BED6A03A851.title: "Осенний урожай"
-	quest.F4669BED6A03A851.quest_desc: "Stardew Valley Food: сытное блюдо из тыквы и корнеплодов — под осень и долгие шахты."
+	quest.51ACA5B820941CB3.title: "Осенний урожай"
+	quest.51ACA5B820941CB3.quest_desc: "Stardew Valley Food: сытное блюдо из тыквы и корнеплодов — под осень и долгие шахты."
 	quest.4B96FD3329191207.title: "Стул для горничной"
 	quest.4B96FD3329191207.quest_desc: "Touhou Little Maid начинается с мебели: шерсть и доски дают стул, на котором горничная сможет сидеть."
-	quest.A56FE57347B2E1BA.title: "Горничная"
-	quest.A56FE57347B2E1BA.quest_desc: [
+	quest.4AFB3D4573891CEB.title: "Горничная"
+	quest.4AFB3D4573891CEB.quest_desc: [
 		"Постройте алтарь и активируйте его гоэем, затем выложите подношения: алмаз, лазурит, железо, золото, редстоун и уголь. Горничная поселится и будет носить вещи, готовить и охранять дом."
 	]
-	quest.8032194ACE1D21F1.title: "Лодка"
-	quest.8032194ACE1D21F1.quest_desc: [
+	quest.31CB7A76772F91A6.title: "Лодка"
+	quest.31CB7A76772F91A6.quest_desc: [
 		"По воде быстрее и безопаснее, чем через лес."
 	]
-	quest.CB93E56DCD7DEDA5.title: "Тёмный скалк"
-	quest.CB93E56DCD7DEDA5.quest_desc: [
+	quest.1D1BC0C4587F9B10.title: "Тёмный скалк"
+	quest.1D1BC0C4587F9B10.quest_desc: [
 		"Скалк ведёт в Глубокую тьму — туда, где тишина важнее брони."
 	]
-	quest.E4A25F4D051182F7.title: "Скалк-кость"
-	quest.E4A25F4D051182F7.quest_desc: [
+	quest.2671C74343B48E9B.title: "Скалк-кость"
+	quest.2671C74343B48E9B.quest_desc: [
 		"Кости стража пригодятся для резонария и эха."
 	]
-	quest.B452A57FDB4FDCF4.title: "Резонарий"
-	quest.B452A57FDB4FDCF4.quest_desc: [
+	quest.19AECD00E987A278.title: "Резонарий"
+	quest.19AECD00E987A278.quest_desc: [
 		"Резонарий — металл Глубокой тьмы, отзывается на звук и эхо."
 	]
 	quest.5041EEDF0A22EDB1.title: "Резонариевый клинок"
@@ -197,8 +197,8 @@
 	quest.5372FA3CE6A13553.quest_desc: [
 		"Компостер превращает урожай в костную муку для новых грядок."
 	]
-	quest.D6F2325C6710D9C4.title: "Пшеница"
-	quest.D6F2325C6710D9C4.quest_desc: [
+	quest.30C5987D0AAEA707.title: "Пшеница"
+	quest.30C5987D0AAEA707.quest_desc: [
 		"Пшеница — основа хлеба, а хлеб — основа всего."
 	]
 	quest.0D1ED78214E3ABDB.title: "Морковь и картофель"
@@ -217,8 +217,8 @@
 	quest.7B47FC6FD784D975.quest_desc: [
 		"Богатая почва сама подкармливает посадки."
 	]
-	quest.8B1E310B2548471B.title: "Куриный загон"
-	quest.8B1E310B2548471B.quest_desc: [
+	quest.21C9DB64319764E0.title: "Куриный загон"
+	quest.21C9DB64319764E0.quest_desc: [
 		"Курятник даёт яйца и перья без беготни по лесу."
 	]
 	quest.577EEDA40094217D.title: "Удобрение"
@@ -241,16 +241,16 @@
 	quest.5750D993519B1E8B.quest_desc: [
 		"Свой улей можно перенести в сад и собирать мёд рядом с домом."
 	]
-	quest.FE927E2B6303C9FB.title: "Разливочный аппарат"
-	quest.FE927E2B6303C9FB.quest_desc: [
+	quest.6E0DB58734BD6CF2.title: "Разливочный аппарат"
+	quest.6E0DB58734BD6CF2.quest_desc: [
 		"Боттлер разливает мёд по бутылкам без ручной работы."
 	]
 	quest.1B3413413F289D1F.title: "Ловец пчёл"
 	quest.1B3413413F289D1F.quest_desc: [
 		"Ловец переносит пчёл между ульями и на новые пасеки."
 	]
-	quest.93058108061AB6CA.title: "Расширение улья"
-	quest.93058108061AB6CA.quest_desc: [
+	quest.430F6B7AA8A0034C.title: "Расширение улья"
+	quest.430F6B7AA8A0034C.quest_desc: [
 		"Расширение вмещает больше пчёл и повышает выработку."
 	]
 	quest.33256456146CE222.title: "Петрифицированный мёд"
@@ -265,28 +265,28 @@
 	quest.3E20C29078D75A90.quest_desc: [
 		"На сковороде жарятся котлеты, стейки и овощи."
 	]
-	quest.E7A43562012000AA.title: "Кастрюля"
-	quest.E7A43562012000AA.quest_desc: [
+	quest.7B10A05553478E0C.title: "Кастрюля"
+	quest.7B10A05553478E0C.quest_desc: [
 		"Суп и рагу варятся только в кастрюле."
 	]
 	quest.759F2954E37E0753.title: "Томатный суп"
 	quest.759F2954E37E0753.quest_desc: [
 		"Первый горячий суп на новой кухне."
 	]
-	quest.ADEA96A1A26838EB.title: "Тесто"
-	quest.ADEA96A1A26838EB.quest_desc: [
+	quest.0245FE2F8CBFE235.title: "Тесто"
+	quest.0245FE2F8CBFE235.quest_desc: [
 		"Из теста получаются хлеб, пироги и булочки."
 	]
-	quest.90E7341B59B541CA.title: "Яблочный пирог"
-	quest.90E7341B59B541CA.quest_desc: [
+	quest.7B6E8ECE7079BA33.title: "Яблочный пирог"
+	quest.7B6E8ECE7079BA33.quest_desc: [
 		"Пирог — лучший десерт для всей команды."
 	]
 	quest.253382C90C83C6EE.title: "Пивоварня"
 	quest.253382C90C83C6EE.quest_desc: [
 		"Бочка открывает пивоварение и выдержку напитков."
 	]
-	quest.E571CB440D4E02F5.title: "Хмель"
-	quest.E571CB440D4E02F5.quest_desc: [
+	quest.13121E2B6C3A2C92.title: "Хмель"
+	quest.13121E2B6C3A2C92.quest_desc: [
 		"Без хмеля не сварить нормального пива."
 	]
 	quest.3D074F6FFC551F9D.title: "Пшеничное пиво"
@@ -297,8 +297,8 @@
 	quest.163381687CF52CCE.quest_desc: [
 		"Зёрна собирают с кофейного куста и обжаривают."
 	]
-	quest.F7B4D6A9105C0B80.title: "Чёрный кофе"
-	quest.F7B4D6A9105C0B80.quest_desc: [
+	quest.7330841899A5DDC5.title: "Чёрный кофе"
+	quest.7330841899A5DDC5.quest_desc: [
 		"Кружка кофе согревает в пещерах и на стройке."
 	]
 	quest.722B872C864DB4B0.title: "Деревянный каркас"
@@ -309,20 +309,20 @@
 	quest.3753092D64543F87.quest_desc: [
 		"Без подпорок крыша теряет форму."
 	]
-	quest.C031323037F58C2A.title: "Дверь из обожжённой ели"
-	quest.C031323037F58C2A.quest_desc: [
+	quest.51ED001A551F0201.title: "Дверь из обожжённой ели"
+	quest.51ED001A551F0201.quest_desc: [
 		"Дверь в стиле старинной усадьбы."
 	]
-	quest.E00081E83A1DC4BC.title: "Медная крыша"
-	quest.E00081E83A1DC4BC.quest_desc: [
+	quest.47B42683CF9F1F31.title: "Медная крыша"
+	quest.47B42683CF9F1F31.quest_desc: [
 		"Медная черепица патинирует и выглядит всё лучше со временем."
 	]
 	quest.147D6B850791A399.title: "Синяя решётка"
 	quest.147D6B850791A399.quest_desc: [
 		"Решётки задают силуэт восточного дома."
 	]
-	quest.FFFDB78B23525332.title: "Синий резной камень"
-	quest.FFFDB78B23525332.quest_desc: [
+	quest.0E76BB86FF9CC533.title: "Синий резной камень"
+	quest.0E76BB86FF9CC533.quest_desc: [
 		"Камень с росписью — для фасада и садовых стен."
 	]
 	quest.7F4E153B7B635815.title: "Рюкзак горничной"
@@ -333,40 +333,40 @@
 	quest.7F66E1D71604A0C2.quest_desc: [
 		"Горничная сможет носить больше вещей и чаще ходить за добычей."
 	]
-	quest.EB806B3DAD4BC524.title: "Шкаф для закусок"
-	quest.EB806B3DAD4BC524.quest_desc: [
+	quest.04E521779B02C69D.title: "Шкаф для закусок"
+	quest.04E521779B02C69D.quest_desc: [
 		"Шкаф хранит еду, чтобы горничная сама перекусывала."
 	]
 	quest.7371EA996A6F0FE6.title: "Настольная игра"
 	quest.7371EA996A6F0FE6.quest_desc: [
 		"Гомоку развлекает горничную, пока вы на вылазке."
 	]
-	quest.F48849664DBF4EB1.title: "Книжная полка"
-	quest.F48849664DBF4EB1.quest_desc: [
+	quest.775540DC0B04FE4E.title: "Книжная полка"
+	quest.775540DC0B04FE4E.quest_desc: [
 		"Полка повышает настроение и обучение помощницы."
 	]
 	quest.6922035345AF3B80.title: "Переключатель моделей"
 	quest.6922035345AF3B80.quest_desc: [
 		"Смена модели меняет облик горничной."
 	]
-	quest.9A7B1E3C659E8CDA.title: "Чистая маргаритка"
-	quest.9A7B1E3C659E8CDA.quest_desc: [
+	quest.494E54A06DFE6DA8.title: "Чистая маргаритка"
+	quest.494E54A06DFE6DA8.quest_desc: [
 		"Маргаритка очищает камень и землю от примесей."
 	]
 	quest.3CDA38F4189AEC5E.title: "Флоральная подкормка"
 	quest.3CDA38F4189AEC5E.quest_desc: [
 		"Подкормка мгновенно выращивает цветы и саженцы."
 	]
-	quest.AD992778B356E83D.title: "Эндер-воздух"
-	quest.AD992778B356E83D.quest_desc: [
+	quest.754C3469EE2BE502.title: "Эндер-воздух"
+	quest.754C3469EE2BE502.quest_desc: [
 		"Эндер-воздух нужен для продвинутых цветов и предметов."
 	]
-	quest.B9D326115CF3685D.title: "Мана-зеркало"
-	quest.B9D326115CF3685D.quest_desc: [
+	quest.07E31FBFE1E01C85.title: "Мана-зеркало"
+	quest.07E31FBFE1E01C85.quest_desc: [
 		"Зеркало возвращает домой из любой точки мира."
 	]
-	quest.D8A3B3D500AC22CF.title: "Кольцо маны"
-	quest.D8A3B3D500AC22CF.quest_desc: [
+	quest.5EA388291A192400.title: "Кольцо маны"
+	quest.5EA388291A192400.quest_desc: [
 		"Кольцо наполняет инструменты маной прямо в руке."
 	]
 	quest.6F989C6D76D83ED7.title: "Алхимический катализатор"
@@ -385,8 +385,8 @@
 	quest.5F64DB7F9116F202.quest_desc: [
 		"Руна Эйр исцеляет и снимает порчу."
 	]
-	quest.B0F1F9CF17959B9D.title: "Душевная рапира"
-	quest.B0F1F9CF17959B9D.quest_desc: [
+	quest.04584AFD61341268.title: "Душевная рапира"
+	quest.04584AFD61341268.quest_desc: [
 		"Рапира вытягивает души одним точным уколом."
 	]
 	quest.3196FC45B1EB61F5.title: "Руна за гранью покрова"
@@ -401,24 +401,24 @@
 	quest.4B7E55F1D9728301.quest_desc: [
 		"Мёд Квасира варится из редких ингредиентов трёх школ."
 	]
-	quest.F884B6BFE65CFC18.title: "Рунный жезл"
-	quest.F884B6BFE65CFC18.quest_desc: [
+	quest.6768196511685D75.title: "Рунный жезл"
+	quest.6768196511685D75.quest_desc: [
 		"Жезл, усиленный рунами Малума, открывает новые фокусы."
 	]
-	quest.E92D8072B3C36BFE.title: "Скромная удочка"
-	quest.E92D8072B3C36BFE.quest_desc: [
+	quest.0A6C792A1867EABE.title: "Скромная удочка"
+	quest.0A6C792A1867EABE.quest_desc: [
 		"Первая удочка Starcatcher: с неё начинается вся рыбалка."
 	]
-	quest.8971ADE562902B60.title: "Поплавок"
-	quest.8971ADE562902B60.quest_desc: [
+	quest.36F84CD819494B70.title: "Поплавок"
+	quest.36F84CD819494B70.quest_desc: [
 		"Поплавок показывает поклёвку и держит наживку на глубине."
 	]
 	quest.3B9D50E42DA4EC5F.title: "Крючок"
 	quest.3B9D50E42DA4EC5F.quest_desc: [
 		"Крючок можно улучшать: медный, железный, аметистовый."
 	]
-	quest.9CAC0AB42161B052.title: "Червь"
-	quest.9CAC0AB42161B052.quest_desc: [
+	quest.502DE808B6BE333E.title: "Червь"
+	quest.502DE808B6BE333E.quest_desc: [
 		"Универсальная наживка, которую любят почти все рыбы."
 	]
 	quest.3E602671E6E6EF7A.title: "Приманка"
@@ -433,344 +433,344 @@
 	quest.56B95AF5A64349E7.quest_desc: [
 		"Трофейная табличка для самой крупной рыбы."
 	]
-	quest.C1EECA04ADD4DC57.title: "Ящик снастей"
-	quest.C1EECA04ADD4DC57.quest_desc: [
+	quest.1C981B1963CFC12E.title: "Ящик снастей"
+	quest.1C981B1963CFC12E.quest_desc: [
 		"Лодка-ящик хранит снасти и перевозит улов."
 	]
 	quest.111C874E5713776E.title: "Светящийся поплавок"
 	quest.111C874E5713776E.quest_desc: [
 		"Светящийся поплавок видно ночью и под водой."
 	]
-	quest.D975A502F07BDD1E.title: "Рыба-звезда"
-	quest.D975A502F07BDD1E.quest_desc: [
+	quest.72CD44A4B31F235E.title: "Рыба-звезда"
+	quest.72CD44A4B31F235E.quest_desc: [
 		"Самая красивая рыба Starcatcher — северное сияние в ведре."
 	]
 	chapter.02D5430D1DDBF3DD.title: "Рыбалка"
 	quest.667DA54CC22C0812.title: "Дерево вручную"
 	quest.794678CE054F5C8C.title: "Верстак"
 	quest.2EA197E0D8BCBC90.title: "Деревянная кирка"
-	quest.C5178218E6063430.title: "В камень"
+	quest.248AA23DAAF2DFD2.title: "В камень"
 	quest.20A566185EEBB6F9.title: "Каменная кирка"
 	quest.4F812C2E32449821.title: "Печь"
-	quest.A3E280E0B2618E44.title: "Факел"
-	quest.D5A176C39B74CE79.title: "Стейк"
-	quest.B95C0E67D9F3552C.title: "Белая кровать"
-	quest.B792956CFDA59C68.title: "Пшеница"
+	quest.102DA4B494129672.title: "Факел"
+	quest.615C689F174CBAD1.title: "Стейк"
+	quest.412D89F208DD1637.title: "Белая кровать"
+	quest.6DFF240BFEAB51A7.title: "Пшеница"
 	quest.651C719723DA068B.title: "Железный слиток"
 	quest.464C5FE18A9EC9F2.title: "Железная кирка"
 	quest.4AB87025CDBBA558.title: "Железный комплект"
-	quest.E68ECCEBF9B7CA6C.title: "Щит"
-	quest.E29E9365488BD4E7.title: "Ведро"
+	quest.3BDC6E02C2CD5677.title: "Щит"
+	quest.6C68C0082AC40700.title: "Ведро"
 	quest.6C991219D86C0F20.title: "Соберите вещи"
-	quest.984C21F7F0502A88.title: "Больше места"
-	quest.E13CACD401A3602A.title: "Складская"
-	quest.FB96EE70E521A096.title: "Золотой слиток"
+	quest.679168411F69AA2E.title: "Больше места"
+	quest.30E80374BCEA2C84.title: "Складская"
+	quest.14B5E29FFFB1F155.title: "Золотой слиток"
 	quest.4502292C9A849213.title: "Редстоун"
 	quest.49F1E253A4D6FF56.title: "Алмаз"
-	quest.F50DAAE2AC83BA97.title: "Знать, куда идти"
+	quest.0C77BAED1915E1F3.title: "Знать, куда идти"
 	quest.5A8681A965CD4F51.title: "Книжная полка"
-	quest.A48843A3F44BA5F4.title: "Стол зачарований"
+	quest.1068993D910E7221.title: "Стол зачарований"
 	quest.162E06041B978A91.title: "Обсидиан"
 	quest.4DFEF94A3A8E5779.title: "В Нижний мир"
-	quest.B3E9ECFF2D77FFA1.title: "Огненный стержень"
+	quest.4E154E2E2E6CE17D.title: "Огненный стержень"
 	quest.4B8F5ADACD6B1FC3.title: "Варочная стойка"
-	quest.B24E07D41A6F6CDE.title: "Око Эндера"
-	quest.A3D3F73CDD74C4FF.title: "Убийца дракона"
+	quest.126A86E8CD5EFC8B.title: "Око Эндера"
+	quest.173BB397F7A4BA53.title: "Убийца дракона"
 	quest.1D63742B0C44DA3F.title: "Элитры"
-	quest.A09F2B9A711DEEC4.title: "Энциклопедия Арканы"
-	quest.AED16EFF2D93649B.title: "Рудный камень душ"
+	quest.29F1C3B086C139B2.title: "Энциклопедия Арканы"
+	quest.65F11AF72B71291F.title: "Рудный камень душ"
 	quest.7F91A8E47F423FA7.title: "Сырая блисталь"
-	quest.B727D602CE588CE0.title: "Природный кварц"
+	quest.63976D56761D7788.title: "Природный кварц"
 	quest.5386120830CD20D8.title: "Бревно рунного дерева"
-	quest.CD9335894C686747.title: "Грубая коса"
-	quest.F909E77BBA212DD4.title: "Чародейский дух"
-	quest.9C334CCBFA9BE17F.title: "Сакральный дух"
-	quest.E69DDB14E2F76302.title: "Скверный дух"
-	quest.FDB933350F2C535E.title: "Дух земли"
+	quest.451CD6237337D7F0.title: "Грубая коса"
+	quest.7AC434266129AB0A.title: "Чародейский дух"
+	quest.2F311F1556EB5F83.title: "Сакральный дух"
+	quest.730B6AC740191EA7.title: "Скверный дух"
+	quest.6CD3BA46F2F7F5C0.title: "Дух земли"
 	quest.0437EA7D1A58576D.title: "Дух воздуха"
-	quest.E61AE6707607540E.title: "Дух воды"
-	quest.D867C9F8771E1BC6.title: "Инфернальный дух"
+	quest.2CB01B23C74E629D.title: "Дух воды"
+	quest.1C007CDE3281B5F6.title: "Инфернальный дух"
 	quest.0C1985DAA99A6748.title: "Жуткий дух"
-	quest.E4DDD99E41C3CD94.title: "Алтарь духа"
-	quest.A0FF8AEAABEA1B2D.title: "Пьедестал из рунного дерева"
+	quest.1B1DFAEDA1ECDB99.title: "Алтарь духа"
+	quest.79879E3A9FB9E20F.title: "Пьедестал из рунного дерева"
 	quest.07BB189A8F380158.title: "Священный золотой слиток"
 	quest.2D1D801ACA9428EC.title: "Слиток духостали"
-	quest.AF937972BF2DD124.title: "Комплект из духостали"
-	quest.BBD2E0F4153FA1C1.title: "Комплект охотника за душами"
-	quest.B486D5BA9CFFF7F8.title: "Душетканый шёлк"
+	quest.254386154C47D983.title: "Комплект из духостали"
+	quest.3F499D47D8CC51CA.title: "Комплект охотника за душами"
+	quest.7B196C44E42AFF19.title: "Душетканый шёлк"
 	quest.2A7408F37629ABB8.title: "Банка для духов"
-	quest.E032F5C2B62101BA.title: "Душетканый мешочек"
+	quest.064D915F567CE0D4.title: "Душетканый мешочек"
 	quest.1FB91B4ED1591F02.title: "Эфир"
-	quest.908D1CB4980E2881.title: "Арканный древесный уголь"
+	quest.36826B90EAA21420.title: "Арканный древесный уголь"
 	quest.3C5E07C937D60EF0.title: "Алхимическая окалина"
 	quest.1304E68D018C88EF.title: "Колдовской пепел"
-	quest.D7ECD3E9BBEF628D.title: "Живая плоть"
+	quest.2C2B43F905F6EE18.title: "Живая плоть"
 	quest.7E87BDD7D46BE97D.title: "Позолоченное кольцо"
-	quest.EDAE43182CF0704E.title: "Позолоченный пояс"
+	quest.59AE0A760895D248.title: "Позолоченный пояс"
 	quest.43669C69DCA553B9.title: "Изысканное кольцо"
-	quest.F9C9A15A13E97A62.title: "Изысканное ожерелье"
-	quest.A857ACB9F3B7ECA6.title: "Рунная брошь"
+	quest.315132FF53110796.title: "Изысканное ожерелье"
+	quest.0E16926E143EFCE7.title: "Рунная брошь"
 	quest.76EFC354F6BF0481.title: "Кольцо исцеления"
-	quest.8A1A66E15EA48674.title: "Кольцо бесстрашия"
+	quest.30F56A07F179B691.title: "Кольцо бесстрашия"
 	quest.595BEC936753ABB3.title: "Кольцо алхимического дела"
-	quest.92FDC2B5864EA97B.title: "Кольцо плетения маны"
-	quest.84A1817E78D16A9A.title: "Кольцо собирателя"
-	quest.F126DE0AAA11299E.title: "Кольцо эзотерических трофеев"
+	quest.2F1F5F0F08A2586F.title: "Кольцо плетения маны"
+	quest.25CD19EA82E7C45B.title: "Кольцо собирателя"
+	quest.7B321FAA36A95B58.title: "Кольцо эзотерических трофеев"
 	quest.6AEC70FA1E1A1199.title: "Кольцо ненасытности"
 	quest.28BF3D5B7ADB8DF2.title: "Кольцо разрушителя"
 	quest.48C8B7733A7CDD5A.title: "Ожерелье тайного зеркала"
 	quest.473ACEC455D9CE74.title: "Ожерелье небольшого преимущества"
 	quest.368AEC8E49A6BF08.title: "Ожерелье блаженной гармонии"
 	quest.71DF74960B2DC664.title: "Пояс голода"
-	quest.988ED5DA2B03B3C9.title: "Пояс проклятья магов"
+	quest.356862FC00D8E76B.title: "Пояс проклятья магов"
 	quest.0B2B071F951690E6.title: "Стеклянная брошь"
 	quest.09D3C2D7A7014A8E.title: "Ядро ветра"
 	quest.4E549A88EBE38158.title: "Кольцо восходящей грани"
-	quest.F995371892267F96.title: "Кольцо воющего вихря"
-	quest.B234D21D4C3A0B0D.title: "Основание тотема из рунного дерева"
-	quest.F42463D78B39121A.title: "Тотемный посох"
-	quest.8DECB3C191CD00C3.title: "Бревно дерева души"
-	quest.A28E13FF66FB72F7.title: "Основание тотема из дерева души"
-	quest.DB1EA9C6DDB50316.title: "Тигель духа"
+	quest.7A450D0667694588.title: "Кольцо воющего вихря"
+	quest.03C8883BA78CCC3A.title: "Основание тотема из рунного дерева"
+	quest.573E20D7D4AE2195.title: "Тотемный посох"
+	quest.03EC020425612875.title: "Бревно дерева души"
+	quest.3B2342D2441BC831.title: "Основание тотема из дерева души"
+	quest.6B5A3639DC13033C.title: "Тигель духа"
 	quest.69293E0255BC278F.title: "Сущность железа"
-	quest.9DAF705471EF5243.title: "Железный узел"
-	quest.C3BA6F050FECA647.title: "Камертон"
-	quest.AB9E62D158A5A7AE.title: "Катализатор духов"
+	quest.4AFAB03B7BDE1EBF.title: "Железный узел"
+	quest.3F505CA4966A20AD.title: "Камертон"
+	quest.5CD141DF248372D3.title: "Катализатор духов"
 	quest.4EAEE5038B40AA1B.title: "Экранирующий аппарат"
 	quest.283EEE123E738CDC.title: "Искажающий механизм"
-	quest.B900E050E2A2DA3B.title: "Ускоряющая инкрустация"
+	quest.1801A0D962B5DF9C.title: "Ускоряющая инкрустация"
 	quest.113F3667355EA673.title: "Пылающий диод"
-	quest.EAF2221AED6963E9.title: "Стабилизатор примесей"
-	quest.D5AD32639FA98336.title: "Призматическая линза фокуса"
-	quest.8323349B431F1185.title: "Замысловатая сборка"
+	quest.4EAF71F1D2AA02DA.title: "Стабилизатор примесей"
+	quest.0A02AE964ABE9775.title: "Призматическая линза фокуса"
+	quest.11C8A99B5980A4FE.title: "Замысловатая сборка"
 	quest.456684A676227E85.title: "Починяющий рассеиватель"
 	quest.7A4383CC21BF3FD6.title: "Привод сочувствия"
 	quest.2F83A9779FC707C0.title: "Подозрительное устройство"
 	quest.5C09C38BC7ADFAA6.title: "Едкий катализатор"
-	quest.FFFFE0A74288966C.title: "Настройщик резонанса"
-	quest.9A3F473A9E807F84.title: "Пилон починки"
+	quest.51BC8316ACF9FED2.title: "Настройщик резонанса"
+	quest.574C4BF5983A5AEB.title: "Пилон починки"
 	quest.76318460B12CE3B0.title: "Обелиск из рунного дерева"
-	quest.D5C56E9762896000.title: "Обелиск мудрости"
+	quest.4233AD64FE3E37CA.title: "Обелиск мудрости"
 	quest.10522D9C96BC64BF.title: "Рунный верстак"
 	quest.2EA61A7B43E01D67.title: "Руна жизненности"
-	quest.D7147927CE7A81C1.title: "Руна защиты"
+	quest.5E6B2546F9E8B3F2.title: "Руна защиты"
 	quest.77F27EA537ECD67A.title: "Руна отбора"
-	quest.E7DB0342AA50197D.title: "Руна ловкости"
+	quest.69C580329C6CEE78.title: "Руна ловкости"
 	quest.7E9F1813EB832CB5.title: "Руна усиления"
-	quest.EFCC48E6593797FE.title: "Руна опаления"
-	quest.CE5EBE9928DD8F9B.title: "Руна очищения недугов"
-	quest.F41E5E133CF79D4C.title: "Руна нестойкого искажения"
-	quest.FEA824D0F9381C94.title: "Руна пылкого огня"
+	quest.34D735DEFDF52FD4.title: "Руна опаления"
+	quest.4DAE23610C519A8A.title: "Руна очищения недугов"
+	quest.4AF36FE527F9770B.title: "Руна нестойкого искажения"
+	quest.05B8203EDD2C5955.title: "Руна пылкого огня"
 	quest.3C4288F2D7761B5A.title: "Руна текучей хватки"
-	quest.90B27FC1291B0AF9.title: "Руна воющего шквала"
+	quest.3687CC68F680C524.title: "Руна воющего шквала"
 	quest.6BD8BC37985500B9.title: "Руна каменного оберега"
 	quest.3699D6EC1BAA0644.title: "Руна огненного объятия"
 	quest.5477AA890FC139CB.title: "Руна добрых приливов"
 	quest.6DC5AE93CC0935D9.title: "Руна дубовой мощи"
 	quest.00EFAB6E0A6FAE5F.title: "Руна небесной привязи"
-	quest.F92FCE591A52D7A4.title: "Жаровня привязки душ"
+	quest.4F9899631010BFAB.title: "Жаровня привязки душ"
 	quest.4FF37A733DEA8981.title: "Плачущий колодец"
-	quest.9FB1B8A406AA08CD.title: "Нулевая плита"
+	quest.62A1B2126D24AD8C.title: "Нулевая плита"
 	quest.13F6C8A1B7FF6B86.title: "Пустотная соль"
-	quest.FCB4DEEDBBC9CA7E.title: "Мнемонический фрагмент"
+	quest.1B516EE972A71899.title: "Мнемонический фрагмент"
 	quest.0627B372ABF088EC.title: "Энциклопедия эзотерики"
-	quest.F1154BF8333DF5AA.title: "Золотые угли"
-	quest.89457A5696927761.title: "Слиток злокачественного олова"
-	quest.8C6C0D1F02F16414.title: "Комплект злокачественной крепости"
-	quest.D54D2805EEEB3909.title: "Тирвинг"
+	quest.4A5F81FF438B444E.title: "Золотые угли"
+	quest.1DDD8AF93D699EC7.title: "Слиток злокачественного олова"
+	quest.39D3AFC36B19E234.title: "Комплект злокачественной крепости"
+	quest.0254DE0F0BC4BBAE.title: "Тирвинг"
 	quest.57D734106A832B2B.title: "Край избавления"
 	quest.672F0085AD0285E8.title: "Мистическая коробка"
 	quest.327789AA2F6A8DCC.title: "Злокачественный свинец"
 	quest.41DAD969E86F1D5F.title: "Ожерелье скрытого клинка"
 	quest.0B12131B01CEB9B6.title: "Кольцо отзвука тайных знаний"
-	quest.FC8256E2E8952186.title: "Кольцо растущей плоти"
-	quest.A863ABE9B228A0B4.title: "Кольцо жуткой сосредоточенности"
-	quest.F16890B70E4D222A.title: "Аномальный чертёж"
-	quest.AEB4CC6EE0236BE1.title: "Полный чертёж"
-	quest.E778E147689F2013.title: "Сплавленное сознание"
-	quest.BBADB747AAC3DC9E.title: "Пояс безграничных"
-	quest.F0F786086A3B8EDC.title: "Звёздный механизм"
-	quest.AB29AAAD4422C03C.title: "Руна поддержки"
+	quest.4A7CC34F6B66BAD6.title: "Кольцо растущей плоти"
+	quest.7DB018F9E7038267.title: "Кольцо жуткой сосредоточенности"
+	quest.1BCDFDE0617845EF.title: "Аномальный чертёж"
+	quest.39E1B77D1EC8A7AB.title: "Полный чертёж"
+	quest.06021822B088245D.title: "Сплавленное сознание"
+	quest.5EF75E9F93F1A2EE.title: "Пояс безграничных"
+	quest.5FA0EE61B52291D1.title: "Звёздный механизм"
+	quest.2D1D812F4815256B.title: "Руна поддержки"
 	quest.35BB3A62DFBDAB27.title: "Руна ереси"
-	quest.854254D10C670EC8.title: "Руна магматического утешения"
-	quest.E4933CA46776D585.title: "Руна несокрушимости"
+	quest.5871CB8900036C1F.title: "Руна магматического утешения"
+	quest.491655823A984770.title: "Руна несокрушимости"
 	quest.569782BC920B8F1B.title: "Руна кругового усиления"
-	quest.A343F40F6A953BBD.title: "Руна мастерства чар"
+	quest.2C076F661C5ADA76.title: "Руна мастерства чар"
 	quest.6BD294BE386F6B4F.title: "Руна удвоенной длительности"
 	quest.2621B2E3A1A84B4A.title: "Руна неестественной выносливости"
-	quest.853E5F25E34D440F.title: "Цилиндр"
+	quest.5F3E05DF215B90CA.title: "Цилиндр"
 	quest.7A91C956EB9835A1.title: "Энциклопедия без покрова"
-	quest.E7CAF721CBFB8411.title: "Мешочек духов"
-	quest.CFED632731AA02F6.title: "Руна Эйр"
+	quest.6A4C6C5666F832A5.title: "Мешочек духов"
+	quest.1D8388FAD6E49C65.title: "Руна Эйр"
 	quest.47A4268489E90F2A.title: "Руна Имира"
 	quest.364AE8F967087FCB.title: "Руна Гимира"
-	quest.BBB1FEA3E235A9B5.title: "Руна Фафнира"
+	quest.45DD9169DC8ED096.title: "Руна Фафнира"
 	quest.338C4289E15F87FE.title: "Руна Мимира"
 	quest.41A34DEC6511F32C.title: "Руна Свалинн"
 	quest.0C499E05524D38FE.title: "Руна Хёда"
-	quest.8B362F90D7CAE2CB.title: "Руна Нотт"
-	quest.8F0CE54C0336F464.title: "Брошь лени"
+	quest.430A53C1C3485BF7.title: "Руна Нотт"
+	quest.6F9A8191352417C5.title: "Брошь лени"
 	quest.20F1BFF6B9B9BF3C.title: "Кольцо праздной медитации"
 	quest.28E311089424A492.title: "Кольцо этики магов"
 	quest.3499B863CE740C75.title: "Ожерелье тайного заряда"
-	quest.B97769651CF260A1.title: "Верстак зачарований"
+	quest.252FCE424ADEDDEF.title: "Верстак зачарований"
 	quest.2F4DCB9B3EED221A.title: "Сабля духов"
-	quest.CC718261D12EC1F8.title: "Душевная рапира"
-	quest.8DD04EBF61DDD76F.title: "Сейд"
+	quest.6A5442BDD49B3655.title: "Душевная рапира"
+	quest.19C6872246ED8545.title: "Сейд"
 	quest.7FFAAEBF6D3E9063.title: "Край вуали"
 	quest.6DC3CD8967A2E36D.title: "Стремительная спираль"
 	quest.6CBE56564A7AFEE8.title: "Расколотый мир"
-	quest.B7FEF99FF1CA7B1C.title: "Копия дхармачакры"
+	quest.7AD3EEDDEB8C689C.title: "Копия дхармачакры"
 	quest.5D2431C0FA590E17.title: "Кристалл вис"
-	quest.997B2F49D30B7803.title: "Салис Мундус"
-	quest.8313E593AE233239.title: "Таумономикон"
+	quest.7B1E5FAC2156D8A4.title: "Салис Мундус"
+	quest.145F85D030FE9F55.title: "Таумономикон"
 	quest.758E790906F7E786.title: "Магический верстак"
-	quest.D7830A1BA62B8FDD.title: "Таумометр"
-	quest.D34F601A7E9559FD.title: "Деревянный стол"
+	quest.1B2C7E26DBF974FB.title: "Таумометр"
+	quest.758EF2AC5941A8C3.title: "Деревянный стол"
 	quest.2CED852BD333CD6E.title: "Письменные принадлежности"
 	quest.476FFF40753E0E7A.title: "Бумага"
 	quest.13049F49BAFDD0F2.title: "Стол деконструкции"
-	quest.F7B209F2D93B4D48.title: "Анализатор рассудка"
-	quest.80F5D1E7A7CA7902.title: "Бревно великого дерева"
+	quest.7CC47254B538796E.title: "Анализатор рассудка"
+	quest.06120FF2B4198662.title: "Бревно великого дерева"
 	quest.19B1357570494661.title: "Бревно серебряного дерева"
-	quest.D2A6DFCE422161F5.title: "Мерцающий лист"
-	quest.E1D7FFB482A636F2.title: "Тлеющая жемчужина"
+	quest.62F3E09D19D26124.title: "Мерцающий лист"
+	quest.5E4972869EDC3A98.title: "Тлеющая жемчужина"
 	quest.70621B1D41CE9F2E.title: "Висомор"
-	quest.D976D827671C73B1.title: "Ртуть"
-	quest.DF7356535B6A9B9C.title: "Тигель"
+	quest.2CAFD9A45E976A38.title: "Ртуть"
+	quest.01D69332C41FEA88.title: "Тигель"
 	quest.4EA7E1C874C8B6F4.title: "Жёлтый Нитор"
-	quest.8554EBDB1AD62D71.title: "Фиалы"
-	quest.FEE974239927D3BF.title: "Алюментум"
-	quest.C33E369F8FD2AC37.title: "Волшебный жир"
+	quest.666BAA22997BB0D5.title: "Фиалы"
+	quest.1E3520367B36E2A9.title: "Алюментум"
+	quest.2DBD5D2203325FC6.title: "Волшебный жир"
 	quest.0E4B8ECE8C8DEDFF.title: "Эфирный цветок"
 	quest.18A81973E33601DE.title: "Вечная урна"
 	quest.36D579B308A15CFF.title: "Соль для ванны"
-	quest.B835D608816F6345.title: "Мистический Спа"
+	quest.445C1C657DBD631E.title: "Мистический Спа"
 	quest.5C9B152816A119EC.title: "Распылитель для зелий"
 	quest.501E275863754FED.title: "Алхимический латунный слиток"
-	quest.CA9C8B86E6D8C6AD.title: "Таумиевый слиток"
+	quest.4C5BB4A737DCFE4E.title: "Таумиевый слиток"
 	quest.1FC5B7CB508130DA.title: "Таумиевая кирка"
 	quest.2C3DB33C0E002CC9.title: "Таумиевый меч"
 	quest.328BD696439FD08D.title: "Таумиевый нагрудник"
-	quest.8929B268CD0A81F3.title: "Кластер железа"
-	quest.948722C131F55CF1.title: "Плавильня эссенции"
-	quest.FBD2513A0C79E8C5.title: "Банка"
-	quest.D065E09C3C9B8840.title: "Банка пустоты"
+	quest.34E08EB9E0035FE7.title: "Кластер железа"
+	quest.434F6195C8A95ECC.title: "Плавильня эссенции"
+	quest.6C76471C76254079.title: "Банка"
+	quest.57FCDED99512DDF9.title: "Банка пустоты"
 	quest.013238B8D54A81AF.title: "Труба эссенции"
-	quest.9D7275214B415850.title: "Клапан Эссенции"
+	quest.3F9328880FEBE277.title: "Клапан Эссенции"
 	quest.143CDEE22F8A013E.title: "Резонатор Эссенции"
 	quest.66A75DD07D01F7B9.title: "Кристаллизатор эссенции"
 	quest.27331706220D63C0.title: "Очиститель флюкса"
-	quest.CE6E511A51531C98.title: "Мистические меха"
+	quest.3DE708B44144F61E.title: "Мистические меха"
 	quest.6E0C5F2C22623751.title: "Вспомогательный жидкостный насос"
-	quest.973FD2FFC9EBC13E.title: "Центрифуга Эссенции"
-	quest.964A3FA88D221997.title: "Плавильня эссенции из Таумиума"
+	quest.42FDC88F079A570B.title: "Центрифуга Эссенции"
+	quest.0DE74F6F0AC922B2.title: "Плавильня эссенции из Таумиума"
 	quest.7E17E4FA3C189272.title: "Талуматориум"
-	quest.8F992E6B64FFDAEA.title: "Впускной трансфузер эссенции"
+	quest.407E3F99E318366C.title: "Впускной трансфузер эссенции"
 	quest.77F9E32C9C5971CE.title: "Конденсатор потока"
-	quest.C5E415AC440FB74B.title: "Коллапс причинности"
+	quest.4F6AC4E2B7309815.title: "Коллапс причинности"
 	quest.044F81DA4F7B8F71.title: "Резонатор вис"
 	quest.68637C19F74E9057.title: "Посох"
 	quest.281F12917A82DFBB.title: "Пустая малая линза фокуса"
 	quest.7BA2B666789DCE4D.title: "Подсумок для линз фокуса"
 	quest.51899B56CDC2FAFF.title: "Каменный стол"
-	quest.E0F56C1727F20045.title: "Пьедестал зарядки"
-	quest.F86FA312645D1974.title: "Зарядное устройство для верстака"
+	quest.39A4C68091C148C5.title: "Пьедестал зарядки"
+	quest.26C838F71894FFF8.title: "Зарядное устройство для верстака"
 	quest.744717740F13B403.title: "вис Батарея"
 	quest.75703B5229F6E742.title: "Золотое навершие"
-	quest.D66E794925858434.title: "Медное навершие"
-	quest.FCC07126AF67F71A.title: "Заряженное серебряное навершие"
+	quest.6309D266EA3C61BD.title: "Медное навершие"
+	quest.53259750C884250D.title: "Заряженное серебряное навершие"
 	quest.20E61B5B125E5983.title: "Заряженное таумиевое навершие"
-	quest.C087902EDA5E8C0F.title: "Заряженное пустотное навершие"
-	quest.CAAA7DF023FD3B06.title: "Стержень из великого дерева"
-	quest.866DD97169A2524A.title: "Улучшенный жезл"
+	quest.6A7B60E17F1D6BB7.title: "Заряженное пустотное навершие"
+	quest.2F39C43654D40800.title: "Стержень из великого дерева"
+	quest.294216692F9AAFF9.title: "Улучшенный жезл"
 	quest.062FC5E4C9276C79.title: "Стержень серебряного дерева"
-	quest.ACD545F507E59BC4.title: "Обсидиановый стержень"
-	quest.FC2A785C69883AEB.title: "Пылающий стержень"
-	quest.CFE76600F6D40EAB.title: "Ледяной стержень"
-	quest.CD16047549C36E3D.title: "Кварцевый стержень"
+	quest.608DF513ECD2FD45.title: "Обсидиановый стержень"
+	quest.252EB53C13FB4932.title: "Пылающий стержень"
+	quest.74D4601BA57AEDA3.title: "Ледяной стержень"
+	quest.50FAE611091DFC38.title: "Кварцевый стержень"
 	quest.362B978862ACF541.title: "Тростниковый стержень"
-	quest.DE8BFF458EB44C06.title: "Костный стержень"
+	quest.51ACAC18907BB050.title: "Костный стержень"
 	quest.09972E74CBFCA556.title: "Первородный амулет"
 	quest.0D8045DA37309EC7.title: "Ядро посоха великого дерева"
 	quest.12657985BB2E0F7F.title: "Ядро посоха серебряного дерева"
-	quest.F88D26E6895960E0.title: "Первородная жемчужина"
+	quest.343352FC1FF923CA.title: "Первородная жемчужина"
 	quest.2ED27157A4F28252.title: "Первородное ядро посоха"
 	quest.3961220854F65DD9.title: "Пустая расширенная линза фокуса"
-	quest.EBB00C918F54A504.title: "Пустая улучшенная линза фокуса"
+	quest.22679D17CB8E9821.title: "Пустая улучшенная линза фокуса"
 	quest.4091E60FA3F47ADD.title: "Стабилизатор узлов"
 	quest.364E0DEF48F03A19.title: "Узел в банке"
 	quest.5AC79DAEAFAEABC1.title: "Усовершенствованный стабилизатор узлов"
 	quest.10869492E6F0BFFA.title: "Преобразователь узлов"
-	quest.C2BFF080B11A4486.title: "Ретранслятор вис"
-	quest.D08D6B7CB08824F8.title: "Очки откровения"
-	quest.845D67BC1439B0A7.title: "Решётка для предметов"
-	quest.DC71F69D97D0FFBA.title: "Латунный подсвечник"
-	quest.ACDE6110BA8307B5.title: "Тайная дверь"
+	quest.0386463F00686BDA.title: "Ретранслятор вис"
+	quest.7211F1886C3B2AFF.title: "Очки откровения"
+	quest.20A6B3922320747B.title: "Решётка для предметов"
+	quest.55ED7FA9334C7782.title: "Латунный подсвечник"
+	quest.10283D25DC6EBEB1.title: "Тайная дверь"
 	quest.297F34B8CE742080.title: "Защищённое стекло"
-	quest.BFCA72A6182C84AA.title: "Тайная нажимная плита"
-	quest.B811129FAC220C0D.title: "Железный ключ"
-	quest.8169F1F662222C17.title: "Золотой ключ"
+	quest.16B3FC471B0470EF.title: "Тайная нажимная плита"
+	quest.1F77D4A234966E7F.title: "Железный ключ"
+	quest.6A46690F65595AAB.title: "Золотой ключ"
 	quest.77544C63747E28A7.title: "Тайное точило"
-	quest.AD059EE81BCC79DE.title: "Простой мистический механизм"
+	quest.6A01757567EB6C5B.title: "Простой мистический механизм"
 	quest.061BBAC782A58AAF.title: "Сложный мистический механизм"
-	quest.A66DF4E8CCE291D4.title: "Зеркальное стекло"
+	quest.52CCBDFEE54E40E9.title: "Зеркальное стекло"
 	quest.204058444E71B213.title: "Мистическая лампа"
 	quest.709BD1ADB0E1A440.title: "Лампа роста"
-	quest.C599D9D805437603.title: "Лампа плодовитости"
-	quest.F923B6F4C7E7EF91.title: "Голодный сундук"
+	quest.2C552CAE7C4098C3.title: "Лампа плодовитости"
+	quest.26F6AC89E372E638.title: "Голодный сундук"
 	quest.586E9C79344A98D4.title: "Мистический Левитатор"
 	quest.061DB7F812F31DE1.title: "Адская печь"
 	quest.680B3F58B777B963.title: "Редстоун реле"
 	quest.0A7549ADCC855ADE.title: "Мистическое ухо"
 	quest.585C4AD2DB4FD1F1.title: "Генератор вис"
 	quest.0B97EDEF4B84F76C.title: "Таумическая Диоптра"
-	quest.836B8153244D7352.title: "Мистический шаблонный сборщик"
-	quest.C48EB2056645341B.title: "Волшебное зеркало"
+	quest.11FFAFC82FA1F799.title: "Мистический шаблонный сборщик"
+	quest.430E0013347D178E.title: "Волшебное зеркало"
 	quest.4BF09F6040719162.title: "Зеркало Эссенции"
-	quest.F63AA8FE4D3C22D1.title: "Волшебное ручное зеркало"
-	quest.A0FA7F44A2C0ED99.title: "Таумономикон обмена"
+	quest.2972CBB92C748480.title: "Волшебное ручное зеркало"
+	quest.4E2B9407B892FB28.title: "Таумономикон обмена"
 	quest.395F5F81D7B98C23.title: "Мистический крюк"
-	quest.9597AC66C4386605.title: "Автоматический арбалет"
+	quest.6F97355F755171E1.title: "Автоматический арбалет"
 	quest.7A2CF7A3DB790439.title: "Усовершенствованный автоматизированный арбалет"
-	quest.8C5892D25A546875.title: "Мистический бур"
+	quest.04454FD1A1224E37.title: "Мистический бур"
 	quest.2FB2C3A5C575B69E.title: "Пресс для големов"
-	quest.890799B0B636640B.title: "Голем"
+	quest.01B52120FF085CD3.title: "Голем"
 	quest.5770AE4F421D562E.title: "Колокол Големансера"
 	quest.01CA720F5BA0BD45.title: "Печать: Сбор"
-	quest.EAFCB20119F50A98.title: "Печать: Хранение"
-	quest.B97ECE6CD1D861EF.title: "Печать: Опустошение"
+	quest.5583E40E6F7E86D1.title: "Печать: Хранение"
+	quest.56C83D0EDC087BAC.title: "Печать: Опустошение"
 	quest.214122877D835DA1.title: "Печать: Снабжение"
 	quest.015EA2966399EE47.title: "Печать: Склад"
 	quest.310B8B02F2DD2D5E.title: "Печать: Защита"
 	quest.521700521A339B22.title: "Печать: Разрушение"
-	quest.85A56BB080850C4F.title: "Биотаумический разум"
-	quest.9F1E7728DBAF492E.title: "Путы голема"
+	quest.55415AB8C5B6B1CB.title: "Биотаумический разум"
+	quest.120A13B50B7CF6D7.title: "Путы голема"
 	quest.61A7A36DE88D3540.title: "Печать: Сбор урожая"
 	quest.29FD91AD02088C44.title: "Печать: Использование"
-	quest.F2886611E7822E9C.title: "Печать: Лесоруб"
-	quest.B8DF12217DAE935C.title: "Печать: Мясник"
+	quest.5FA5ECAC7035DEBA.title: "Печать: Лесоруб"
+	quest.2AE6D523C37EA9CC.title: "Печать: Мясник"
 	quest.003AA5CFEA4B60C1.title: "Модуль зрения"
 	quest.416FDA0DF3F6F567.title: "Аксессуар: Цилиндр"
-	quest.A0271BDDF349E6E0.title: "Мозг в банке"
+	quest.213E7A80CF2A3E5F.title: "Мозг в банке"
 	quest.1AE3CF170E393F2F.title: "Зачарованная ткань"
 	quest.447FD53D23D25162.title: "Ученические одеяния"
-	quest.EA260A98A0368E87.title: "Ученические поножи"
-	quest.830DCB5CF2667CC6.title: "Ученические ботинки"
+	quest.09462C1DBD70A97E.title: "Ученические поножи"
+	quest.787E0F6F92F637D5.title: "Ученические ботинки"
 	quest.662C7D87C5E22CD5.title: "Обычный амулет"
 	quest.759D36B620840566.title: "Обычное кольцо"
-	quest.F772357F7526A4E4.title: "Обычный пояс"
+	quest.03A09DCD3E85D83C.title: "Обычный пояс"
 	quest.17D071A93890B64F.title: "Руническая Матрица"
-	quest.8FAD1342DF487A15.title: "Камень скорости инфузии"
+	quest.7AADA5833793C486.title: "Камень скорости инфузии"
 	quest.55FF56EE33952F06.title: "Стабилизатор"
-	quest.8FFA0A7866C82824.title: "Потусторонний пьедестал"
+	quest.037F22DA3EC33F31.title: "Потусторонний пьедестал"
 	quest.36A110C17280080C.title: "Древний пьедестал"
-	quest.BB2AEF331651FF59.title: "Кристалл Аэр"
+	quest.0FD98043C7022CE3.title: "Кристалл Аэр"
 	quest.7A35AC4D39D6D3AB.title: "Кристалл Игнис"
 	quest.406606583E0063D3.title: "Кристалл Аква"
 	quest.6D32AC2914D565CF.title: "Кристалл Терра"
 	quest.7648FFB1464CAA3C.title: "Кристалл Ордо"
-	quest.F9F716BD95727618.title: "Кристалл Энтропии"
+	quest.48405B75165B840F.title: "Кристалл Энтропии"
 	quest.1ADD854C5E49EC42.title: "Сапоги Путешественника"
 	quest.7A27154B6B11AB03.title: "Таумостатическая упряжь"
 	quest.55A7EBBA25BA65D6.title: "Кольцо шагающего по облакам"
@@ -778,101 +778,101 @@
 	quest.48689BD3DBD98FDB.title: "Амулет «Зеленое сердце»"
 	quest.1BD2A0C1B5A6B456.title: "Амулет бессмертия"
 	quest.0372DBCF8209A12D.title: "Шлем крепости Таумиум"
-	quest.BD77B574363EBA6A.title: "Кираса крепости Таумиум"
+	quest.6B074B6245FDDFD7.title: "Кираса крепости Таумиум"
 	quest.4084152CD8C8875E.title: "Набедренные щитки «Крепость Таумиум»"
 	quest.77A85AF8E00AE549.title: "Кирка Ядра"
-	quest.BCFD60AF9349337F.title: "Топор Потока"
-	quest.F8F6D43AAD977ED1.title: "Меч Зефира"
+	quest.0357463A95B5F9AB.title: "Топор Потока"
+	quest.3D2BD26A9241AC2D.title: "Меч Зефира"
 	quest.376AABD9D7F5FD40.title: "Лопата землеройной машины"
-	quest.E7462E03E846C28B.title: "Тротуарный камень путешествий"
+	quest.51BA2AA618123070.title: "Тротуарный камень путешествий"
 	quest.7DEC11D469B6E7A2.title: "Багровый культ"
-	quest.CA426EF1199DA5E0.title: "Багровые обряды"
+	quest.1CDFCC5E2615803B.title: "Багровые обряды"
 	quest.6C37725AD9BD5059.title: "Лидер культа"
 	quest.7B1817A2041AB2DB.title: "Семя пустоты"
-	quest.882153A337B3184A.title: "Слиток металла пустоты"
-	quest.CB003CF5CAE126A9.title: "Пустотная кирка"
+	quest.08936C4771037DA5.title: "Слиток металла пустоты"
+	quest.47313695560905C3.title: "Пустотная кирка"
 	quest.3BC3AA8DD454A487.title: "Пустотный меч"
 	quest.5B425F9698CABB65.title: "Пустотный нагрудник"
 	quest.26A5AD5E45BB985B.title: "Пустотный капюшон тауматурга"
-	quest.E03B0207D7E31FDE.title: "Пустотная мантия тауматурга"
+	quest.7C70DC2C6B9F82B1.title: "Пустотная мантия тауматурга"
 	quest.42C2D5C038240376.title: "Пустотные поножи тауматурга"
-	quest.918C1F1DBF986951.title: "Плавильня эссенции из металла пустоты"
-	quest.A501526AD54BF2E3.title: "Продвинутая алхимическая печь"
+	quest.77BC5933A854A2C2.title: "Плавильня эссенции из металла пустоты"
+	quest.79DDFE8C2D9A7547.title: "Продвинутая алхимическая печь"
 	quest.207FC9053D26E0F0.title: "Резервуар эссенции"
 	quest.676C4ED1850F40E5.title: "Пустотный Сифон"
-	quest.CBA8BA8883808571.title: "Жемчужина Провидца Пустоты"
+	quest.32661BE3858D1A5D.title: "Жемчужина Провидца Пустоты"
 	quest.65B846737F9EC14E.title: "Таумономикон Связывания"
 	quest.54A0DB2172B6D451.title: "Первородный Дробитель"
-	quest.DF15C2ED0EF44605.title: "Зловещий Глаз"
-	quest.BC084F6EE3C715C1.title: "Запредельные стражи"
+	quest.1EA8F43BF31994F3.title: "Зловещий Глаз"
+	quest.4DD6611E53E060EC.title: "Запредельные стражи"
 	quest.6FA3871430EA6B2C.title: "Запредельный страж"
 	quest.584EB1CABF14EFEC.title: "Запредельный голем"
-	quest.EFEEA76F7231FB50.title: "Эндопламя"
-	quest.EFEEA76F7231FB50.quest_desc: [
+	quest.40872A342FEC763F.title: "Эндопламя"
+	quest.40872A342FEC763F.quest_desc: [
 		"Цветок сжигает уголь и топливо, отдавая ману. Первый источник энергии сада."
 	]
 	quest.292684D3119F1729.title: "Водогортензия"
 	quest.292684D3119F1729.quest_desc: [
 		"Пьёт воду из соседнего блока и капает маной. Дёшево, но источник нужно подводить."
 	]
-	quest.AD4DC88F763F4D7E.title: "Гурмарилис"
-	quest.AD4DC88F763F4D7E.quest_desc: [
+	quest.7A6FEECF91C4592A.title: "Гурмарилис"
+	quest.7A6FEECF91C4592A.quest_desc: [
 		"Ест готовую еду и возвращает ману пропорционально сытности блюда."
 	]
-	quest.FC2B0403AA2A9ED0.title: "Теплолилия"
-	quest.FC2B0403AA2A9ED0.quest_desc: [
+	quest.0D03A8BE25F87315.title: "Теплолилия"
+	quest.0D03A8BE25F87315.quest_desc: [
 		"Пьёт лаву и долго работает на одном ведре. Отличная пара к доменной печи."
 	]
 	quest.172320B5437A82C0.title: "Энтропиннум"
 	quest.172320B5437A82C0.quest_desc: [
 		"Поглощает взрыв и превращает его в ману. Незаменим рядом с пороховым складом."
 	]
-	quest.B3651A5114B72EB7.title: "Кекимурус"
-	quest.B3651A5114B72EB7.quest_desc: [
+	quest.09F30DAF2D328BDC.title: "Кекимурус"
+	quest.09F30DAF2D328BDC.quest_desc: [
 		"Ест торт: один торт даёт очень много маны — стройте ферму сахара и молока."
 	]
 	quest.29AD761FD3F0C549.title: "Росянка-листоед"
 	quest.29AD761FD3F0C549.quest_desc: [
 		"Объедает листья и перерабатывает их в ману. Работает без топлива, но ест сад."
 	]
-	quest.8F773527923A2271.title: "Гибислизь"
-	quest.8F773527923A2271.quest_desc: [
+	quest.14A3D8CD711910CE.title: "Гибислизь"
+	quest.14A3D8CD711910CE.quest_desc: [
 		"Ловит слизней на слизневом чанке и превращает их в ману."
 	]
 	quest.1054E559F480DF17.title: "Роза тайн"
 	quest.1054E559F480DF17.quest_desc: [
 		"Собирает ману с опыта игрока. Полезно, когда опыт девать некуда."
 	]
-	quest.FBC8B8569F5676D4.title: "Жизнеодуванчик"
-	quest.FBC8B8569F5676D4.quest_desc: [
+	quest.06DB3A3EBBA8E480.title: "Жизнеодуванчик"
+	quest.06DB3A3EBBA8E480.quest_desc: [
 		"Играет в «Жизнь» на клеточном блоке и выдаёт ману за поколения."
 	]
-	quest.C4EA96432B9B1254.title: "Дешалкерия"
-	quest.C4EA96432B9B1254.quest_desc: [
+	quest.47509814FFE3C9AF.title: "Дешалкерия"
+	quest.47509814FFE3C9AF.quest_desc: [
 		"Ловит шарик шалкера и получает ману. Работает на ферме шалкеров."
 	]
-	quest.9EB9EB63DDBFC453.title: "Спектролис"
-	quest.9EB9EB63DDBFC453.quest_desc: [
+	quest.5CDAF4F5B596137D.title: "Спектролис"
+	quest.5CDAF4F5B596137D.quest_desc: [
 		"Кормится шерстью всех шестнадцати цветов по порядку — самая капризная, но щедрая."
 	]
-	quest.F56DC312275713B0.title: "Глинатония"
-	quest.F56DC312275713B0.quest_desc: [
+	quest.5D04DABB19F44560.title: "Глинатония"
+	quest.5D04DABB19F44560.quest_desc: [
 		"Превращает песок под собой в глину. Автоматическая глина для кирпичей."
 	]
-	quest.FA020337D974FC37.title: "Агрогвоздика"
-	quest.FA020337D974FC37.quest_desc: [
+	quest.15386CD652BFC380.title: "Агрогвоздика"
+	quest.15386CD652BFC380.quest_desc: [
 		"Ускоряет рост посевов вокруг себя, тратя ману."
 	]
-	quest.EDA764E406BA4903.title: "Воронкальва"
-	quest.EDA764E406BA4903.quest_desc: [
+	quest.0A584633A3E21280.title: "Воронкальва"
+	quest.0A584633A3E21280.quest_desc: [
 		"Собирает предметы в радиусе и раскладывает их в инвентари."
 	]
 	quest.3EA3F3B8A871B40F.title: "Лютистрой"
 	quest.3EA3F3B8A871B40F.quest_desc: [
 		"Ставит блоки из ближайшего сундука — основа автофермы деревьев."
 	]
-	quest.CC46ED8142D1D95C.title: "Рудоцвет"
-	quest.CC46ED8142D1D95C.quest_desc: [
+	quest.475587354D94890A.title: "Рудоцвет"
+	quest.475587354D94890A.quest_desc: [
 		"Превращает камень в руду, тратя ману. Главный источник ресурсов главы."
 	]
 	quest.3D0C3E626D11977A.title: "Огненный рудоцвет"
@@ -891,24 +891,24 @@
 	quest.3C8A635BB2BC52ED.quest_desc: [
 		"Усиленная версия звоношипа: бьёт сильнее и дальше."
 	]
-	quest.DBA5F02B73F4A802.title: "Лутюльпан"
-	quest.DBA5F02B73F4A802.quest_desc: [
+	quest.382D9968787A54CD.title: "Лутюльпан"
+	quest.382D9968787A54CD.quest_desc: [
 		"Призывает мобов с лутом и роняет их добычу. Ферма сокровищ."
 	]
 	quest.1925AFEF4C58DD52.title: "Измученный амарант"
 	quest.1925AFEF4C58DD52.quest_desc: [
 		"Рассыпает цветы по округе, тратя ману. Быстрое озеленение."
 	]
-	quest.F3CC0BC9B1B4BB7A.title: "Экзопламя"
-	quest.F3CC0BC9B1B4BB7A.quest_desc: [
+	quest.7D5796B77D7B3EB7.title: "Экзопламя"
+	quest.7D5796B77D7B3EB7.quest_desc: [
 		"Ускоряет плавильные печи рядом, расходуя ману."
 	]
-	quest.9B7ABF5B008EC2AD.title: "Поллидизиак"
-	quest.9B7ABF5B008EC2AD.quest_desc: [
+	quest.0242451053558F7F.title: "Поллидизиак"
+	quest.0242451053558F7F.quest_desc: [
 		"Кормит животных рядом, чтобы они размножались сами."
 	]
-	quest.B283B20C086221D9.title: "Пузырис"
-	quest.B283B20C086221D9.quest_desc: [
+	quest.426F01C8801280A3.title: "Пузырис"
+	quest.426F01C8801280A3.quest_desc: [
 		"Создаёт купол из пузырей, который держит воду и не даёт ей вытечь."
 	]
 	quest.51A72EC4ECFF9BF2.title: "Нарцельница"
@@ -919,8 +919,8 @@
 	quest.5D93A5564D0B34BF.quest_desc: [
 		"Делит поток между несколькими бассейнами и распространителями."
 	]
-	quest.AA236925A3A7F9A5.title: "Искра"
-	quest.AA236925A3A7F9A5.quest_desc: [
+	quest.4FA07823B77CF038.title: "Искра"
+	quest.4FA07823B77CF038.quest_desc: [
 		"Переносит ману между бассейнами и механизмами на расстояние."
 	]
 	quest.3A9C64373FF374BA.title: "Мана-пилон"
@@ -935,12 +935,12 @@
 	quest.4DDF76AA2DDFF482.quest_desc: [
 		"Алмаз, закалённый маной: материал для продвинутых предметов."
 	]
-	quest.843B7CFC3A6A76DB.title: "Манажемчуг"
-	quest.843B7CFC3A6A76DB.quest_desc: [
+	quest.3B7417AB8EAECD97.title: "Манажемчуг"
+	quest.3B7417AB8EAECD97.quest_desc: [
 		"Жемчуг эндера с маной — нужен для телепортации и зеркал."
 	]
-	quest.88F241ED70F7C269.title: "Великое кольцо маны"
-	quest.88F241ED70F7C269.quest_desc: [
+	quest.3744DCF158D4B9BF.title: "Великое кольцо маны"
+	quest.3744DCF158D4B9BF.quest_desc: [
 		"Большой личный запас маны: без него не обойтись в дальних походах."
 	]
 	quest.00BA1CF257084143.title: "Пояс странника"
@@ -955,16 +955,16 @@
 	quest.430C849EBD92FD8B.quest_desc: [
 		"Руна для брони и прочных механизмов."
 	]
-	quest.CB358474C8D5771E.title: "Руна воды"
-	quest.CB358474C8D5771E.quest_desc: [
+	quest.46B24ED77B718C22.title: "Руна воды"
+	quest.46B24ED77B718C22.quest_desc: [
 		"Нужна для зеркал, бассейнов и алхимии."
 	]
-	quest.8603AC434D1B8F58.title: "Руна огня"
-	quest.8603AC434D1B8F58.quest_desc: [
+	quest.4D451FF660AFE437.title: "Руна огня"
+	quest.4D451FF660AFE437.quest_desc: [
 		"Основа оружия и всего, что жжёт."
 	]
-	quest.AEFF7B09E2E754BE.title: "Руна весны"
-	quest.AEFF7B09E2E754BE.quest_desc: [
+	quest.07C8F833EB1DCF08.title: "Руна весны"
+	quest.07C8F833EB1DCF08.quest_desc: [
 		"Сезонная руна для цветов и роста."
 	]
 	quest.02C9072430EDCB1B.title: "Руна лета"
@@ -975,24 +975,24 @@
 	quest.4156B7D401D9E5DC.quest_desc: [
 		"Сезонная руна для урожая и распада."
 	]
-	quest.C1710FA6567255DC.title: "Руна зимы"
-	quest.C1710FA6567255DC.quest_desc: [
+	quest.78D642CA79CD45F0.title: "Руна зимы"
+	quest.78D642CA79CD45F0.quest_desc: [
 		"Сезонная руна для холода и замедления."
 	]
-	quest.8678323C81AE6FE4.title: "Манастальной нагрудник"
-	quest.8678323C81AE6FE4.quest_desc: [
+	quest.18E5838C1B4D3E59.title: "Манастальной нагрудник"
+	quest.18E5838C1B4D3E59.quest_desc: [
 		"Броня, которая чинится маной и не боится долгих походов."
 	]
 	quest.6F484B397A58E3BC.title: "Элементиевый слиток"
 	quest.6F484B397A58E3BC.quest_desc: [
 		"Сплав манастали с манаалмазом — следующий уровень снаряжения."
 	]
-	quest.A40EA21D7FCC6537.title: "Элементиевый меч"
-	quest.A40EA21D7FCC6537.quest_desc: [
+	quest.1505E5CB139BFE5D.title: "Элементиевый меч"
+	quest.1505E5CB139BFE5D.quest_desc: [
 		"Бьёт быстро и вызывает пикси на помощь."
 	]
-	quest.979CFD6A60AB13CF.title: "Терра-крушитель"
-	quest.979CFD6A60AB13CF.quest_desc: [
+	quest.3B63C04FBE13FEBE.title: "Терра-крушитель"
+	quest.3B63C04FBE13FEBE.quest_desc: [
 		"Кирка, которая ломает целые жилы и работает от маны."
 	]
 	quest.2C5118160C1F5ED2.title: "Терра-лезвие"
@@ -1003,24 +1003,24 @@
 	quest.5D0894E34CCD296D.quest_desc: [
 		"Валит дерево целиком одним ударом."
 	]
-	quest.DD369C4617F40746.title: "Скипетр терраформиста"
-	quest.DD369C4617F40746.quest_desc: [
+	quest.123DD5E074396ED0.title: "Скипетр терраформиста"
+	quest.123DD5E074396ED0.quest_desc: [
 		"Сажает деревья и создаёт островки — инструмент для больших строек."
 	]
-	quest.86A27C0E95711ACF.title: "Ядро эльфийских врат"
-	quest.86A27C0E95711ACF.quest_desc: [
+	quest.087C8A86BB852858.title: "Ядро эльфийских врат"
+	quest.087C8A86BB852858.quest_desc: [
 		"Открывает портал в Альфхейм — там начинается настоящая магия."
 	]
-	quest.D89F1493E06CF181.title: "Древесина мечтаний"
-	quest.D89F1493E06CF181.quest_desc: [
+	quest.717F3251054BE752.title: "Древесина мечтаний"
+	quest.717F3251054BE752.quest_desc: [
 		"Эльфийское дерево для продвинутых механизмов и декора."
 	]
-	quest.D8C3670D6D503CA5.title: "Драконий камень"
-	quest.D8C3670D6D503CA5.quest_desc: [
+	quest.09852B58A0DCA077.title: "Драконий камень"
+	quest.09852B58A0DCA077.quest_desc: [
 		"Редкий минерал Альфхейма, нужен для пилонов и порталов."
 	]
-	quest.8F867C800722698E.title: "Пыльца феи"
-	quest.8F867C800722698E.quest_desc: [
+	quest.7A21753D50A252D7.title: "Пыльца феи"
+	quest.7A21753D50A252D7.quest_desc: [
 		"Добывается с пикси и открывает эльфийские рецепты."
 	]
 	quest.34C7063EB1BBB9F2.title: "Пилон духа Гайи"
@@ -1031,8 +1031,8 @@
 	quest.29B770DB89923559.quest_desc: [
 		"Награда за победу над стражем. Основа финального снаряжения."
 	]
-	quest.CE15CBFFD861740C.title: "Распространитель маны Гайи"
-	quest.CE15CBFFD861740C.quest_desc: [
+	quest.4FA128CDEDFDFB35.title: "Распространитель маны Гайи"
+	quest.4FA128CDEDFDFB35.quest_desc: [
 		"Самый мощный распространитель: поток маны для крупных ферм."
 	]
 	quest.2AE8CAB764AD3F8D.title: "Элементиевый молот"
@@ -1047,12 +1047,12 @@
 	quest.4558BCB45370DD8F.quest_desc: [
 		"Оружие из альфстали: бьёт больно и не требует починки."
 	]
-	quest.DD3B6D92E368CE4D.title: "Альф-разрушитель"
-	quest.DD3B6D92E368CE4D.quest_desc: [
+	quest.6244241000605ED9.title: "Альф-разрушитель"
+	quest.6244241000605ED9.quest_desc: [
 		"Кирка MasterfulBotany для самых твёрдых пород."
 	]
-	quest.E078B265EC2E3C03.title: "Мана-инфузер"
-	quest.E078B265EC2E3C03.quest_desc: [
+	quest.21C2D007AA567302.title: "Мана-инфузер"
+	quest.21C2D007AA567302.quest_desc: [
 		"Наполняет предметы маной — центральный механизм аддона."
 	]
 	quest.5D903155F564E6C0.title: "Мёд Квасира"
@@ -1071,8 +1071,8 @@
 	quest.3F8A165E639F8F86.quest_desc: [
 		"Панцирь и эхо сплавляются в осколок, который держит портал открытым."
 	]
-	quest.B82E6D9C6F2C2D3C.title: "Портал в Потусторонье"
-	quest.B82E6D9C6F2C2D3C.quest_desc: [
+	quest.0D4469E2F34214D5.title: "Портал в Потусторонье"
+	quest.0D4469E2F34214D5.quest_desc: [
 		"Портал открывается в древнем городе: победите Стража, заберите Сердце бездны и используйте его на пустой рамке из укреплённого глубинного сланца."
 	]
 	quest.3268F039431644CD.title: "Древний компас"
@@ -1087,16 +1087,16 @@
 	quest.6334F11A7A433AAD.quest_desc: [
 		"Грязь со скалковых блоков — сырьё для кирпичей."
 	]
-	quest.AAFDF599D59C2912.title: "Кирпич из скалковой грязи"
-	quest.AAFDF599D59C2912.quest_desc: [
+	quest.603D163D5A4B62B5.title: "Кирпич из скалковой грязи"
+	quest.603D163D5A4B62B5.quest_desc: [
 		"Обожжённая грязь держит форму и не боится вибраций."
 	]
 	quest.2CDC982849A53782.title: "Скалковая грязь"
 	quest.2CDC982849A53782.quest_desc: [
 		"Блок грязи для отделки и крафтов."
 	]
-	quest.90805FC36EB6C0BA.title: "Скалковая кость"
-	quest.90805FC36EB6C0BA.quest_desc: [
+	quest.20D3F239CF3BF2AF.title: "Скалковая кость"
+	quest.20D3F239CF3BF2AF.quest_desc: [
 		"Кость из глубин — основа прочных инструментов."
 	]
 	quest.48211CAF14917DC8.title: "Кристаллизованный янтарь"
@@ -1115,8 +1115,8 @@
 	quest.4B2AB4DA78027CAB.quest_desc: [
 		"Плита — основа всей резонариевой экипировки."
 	]
-	quest.8FFABE5D18F629A2.title: "Резонариевый комплект"
-	quest.8FFABE5D18F629A2.quest_desc: [
+	quest.30B5FFBE395DF7D1.title: "Резонариевый комплект"
+	quest.30B5FFBE395DF7D1.quest_desc: [
 		"Резонарий — металл Потусторонья: инструменты и броня из него гудят от эха. Соберите полный набор — кирку, топор, меч, лопату, мотыгу и четыре части брони. Броня глушит шёпот глубин, инструменты быстрее обычных."
 	]
 	quest.78E01FAE22EA30C1.title: "Шаблон резонариевого улучшения"
@@ -1127,40 +1127,40 @@
 	quest.1BC87216FA8A8E62.quest_desc: [
 		"Шаблон для усиления снаряжения панцирем стража."
 	]
-	quest.ABB4A422CD9846F2.title: "Звучный посох"
-	quest.ABB4A422CD9846F2.quest_desc: [
+	quest.4A9E22C3D0E98541.title: "Звучный посох"
+	quest.4A9E22C3D0E98541.quest_desc: [
 		"Посох бьёт звуковой волной и оглушает врагов."
 	]
-	quest.9471AB2F9C393508.title: "Скалковый передатчик"
-	quest.9471AB2F9C393508.quest_desc: [
+	quest.2F2F642138132229.title: "Скалковый передатчик"
+	quest.2F2F642138132229.quest_desc: [
 		"Передатчик разносит сигнал редстоуна через скалк."
 	]
-	quest.A2FC1BEC41E10157.title: "Кристалл душ"
-	quest.A2FC1BEC41E10157.quest_desc: [
+	quest.65D74704F521F487.title: "Кристалл душ"
+	quest.65D74704F521F487.quest_desc: [
 		"В кристалле держится душа, собранная в Потусторонье."
 	]
-	quest.D0554CEF8F23CFFB.title: "Пыль душ"
-	quest.D0554CEF8F23CFFB.quest_desc: [
+	quest.05F31E90227A2A76.title: "Пыль душ"
+	quest.05F31E90227A2A76.quest_desc: [
 		"Пыль душ — реагент для крыльев и редких крафтов."
 	]
-	quest.EFD45B4884210B50.title: "Элитры душ"
-	quest.EFD45B4884210B50.quest_desc: [
+	quest.0185EE410DF6BAC6.title: "Элитры душ"
+	quest.0185EE410DF6BAC6.quest_desc: [
 		"Крылья, которые держатся на душах из глубин."
 	]
-	quest.8C82D4B5BA9B3ADC.title: "Скалковая пасть"
-	quest.8C82D4B5BA9B3ADC.quest_desc: [
+	quest.50501EE04A1AF8EF.title: "Скалковая пасть"
+	quest.50501EE04A1AF8EF.quest_desc: [
 		"Ловушка, которая хватает неосторожных гостей."
 	]
-	quest.F986EB241BEE6712.title: "Эхо-саженец"
-	quest.F986EB241BEE6712.quest_desc: [
+	quest.13B09A9E310A89A0.title: "Эхо-саженец"
+	quest.13B09A9E310A89A0.quest_desc: [
 		"Дерево Потусторонья растёт даже на скалковой почве."
 	]
 	quest.5B5F38FD43CF9EDE.title: "Эхо-бревно"
 	quest.5B5F38FD43CF9EDE.quest_desc: [
 		"Древесина, которая отзывается на звук."
 	]
-	quest.EB958E233E2A36B5.title: "Цветущий стебель"
-	quest.EB958E233E2A36B5.quest_desc: [
+	quest.489A7C0E99E40C3B.title: "Цветущий стебель"
+	quest.489A7C0E99E40C3B.quest_desc: [
 		"Стебель с цветами, из которого делают цветущие доски."
 	]
 	quest.2D889E59080878F0.title: "Цветущие ягоды"
@@ -1171,24 +1171,24 @@
 	quest.28FE674870518A4F.quest_desc: [
 		"Лилия растёт на холоде глубин и не тает в руках."
 	]
-	quest.A83A81CCE21B9F62.title: "Цветок лилии"
-	quest.A83A81CCE21B9F62.quest_desc: [
+	quest.2082DFD6A19AF4E1.title: "Цветок лилии"
+	quest.2082DFD6A19AF4E1.quest_desc: [
 		"Цветок для декора и алхимии Потусторонья."
 	]
-	quest.CF3B9327F6285191.title: "Рыба-удильщик"
-	quest.CF3B9327F6285191.quest_desc: [
+	quest.0205E5020A77785E.title: "Рыба-удильщик"
+	quest.0205E5020A77785E.quest_desc: [
 		"В подземных водах водится рыба со светящейся приманкой."
 	]
-	quest.A39AD5D895BB5756.title: "Жареная рыба-удильщик"
-	quest.A39AD5D895BB5756.quest_desc: [
+	quest.7480CD336B43349A.title: "Жареная рыба-удильщик"
+	quest.7480CD336B43349A.quest_desc: [
 		"Приготовьте улов: в глубинах горячая еда дороже золота."
 	]
 	quest.50F365E0C9F8D828.title: "Скалковый камень"
 	quest.50F365E0C9F8D828.quest_desc: [
 		"Основной строительный камень Потусторонья."
 	]
-	quest.BC58013438630ECE.title: "Скалковые кирпичи"
-	quest.BC58013438630ECE.quest_desc: [
+	quest.2C78AFE4276FB0EF.title: "Скалковые кирпичи"
+	quest.2C78AFE4276FB0EF.quest_desc: [
 		"Кирпичи для стен, которые не выдают вас шорохом."
 	]
 	quest.2794707C29CC7CC3.title: "Резной скалковый камень"
@@ -1203,8 +1203,8 @@
 	quest.726A28B7EED0605C.quest_desc: [
 		"Тёмный камень нижних слоёв Потусторонья."
 	]
-	quest.E068A3343B7F4C28.title: "Мракосланцевые кирпичи"
-	quest.E068A3343B7F4C28.quest_desc: [
+	quest.695A4D69D542EA3C.title: "Мракосланцевые кирпичи"
+	quest.695A4D69D542EA3C.quest_desc: [
 		"Прочные кирпичи для крепости в глубинах."
 	]
 	quest.55444CC0FEBA8ED1.title: "Звуконепроницаемое стекло"
@@ -1215,20 +1215,20 @@
 	quest.0EBF8865303F9330.quest_desc: [
 		"С неё начинается любая кухня: доска, нож и свежие продукты. Поставьте её первой, остальные станции придут следом."
 	]
-	quest.8E5FC7E16D6FD228.title: "Кухонный котёл"
-	quest.8E5FC7E16D6FD228.quest_desc: [
+	quest.19189D0B03763005.title: "Кухонный котёл"
+	quest.19189D0B03763005.quest_desc: [
 		"Котёл на огне томит супы и рагу; главное — заложить продукты и дождаться бульканья."
 	]
-	quest.95E4401108BD9BA3.title: "Кухонная плита"
-	quest.95E4401108BD9BA3.quest_desc: [
+	quest.43A02AA9D7540213.title: "Кухонная плита"
+	quest.43A02AA9D7540213.quest_desc: [
 		"Плита жарит и коптит: на ней доводят до готовности стейки и подсушивают зерно."
 	]
 	quest.0A04B432994EABB4.title: "Сковорода"
 	quest.0A04B432994EABB4.quest_desc: [
 		"Сковорода на костре быстро обжаривает яйца, бекон и котлеты прямо на глазах."
 	]
-	quest.DF565CAD2DF8C960.title: "Ступка и пестик"
-	quest.DF565CAD2DF8C960.quest_desc: [
+	quest.3ACF723BFF3A501D.title: "Ступка и пестик"
+	quest.3ACF723BFF3A501D.quest_desc: [
 		"Ступка растирает зерно и специи в порошок — с неё начинаются соль и мука."
 	]
 	quest.5D0590726BB43835.title: "Универсальный пищевой пресс"
@@ -1239,8 +1239,8 @@
 	quest.0C090716CD200545.quest_desc: [
 		"Хлебный нож режет буханку ровными ломтями, не сминая мякиш."
 	]
-	quest.CB399F83AF0EB209.title: "Скалка"
-	quest.CB399F83AF0EB209.quest_desc: [
+	quest.3FF5804CB638AAB1.title: "Скалка"
+	quest.3FF5804CB638AAB1.quest_desc: [
 		"Скалка раскатывает тесто в тонкий пласт — без неё не собрать пирог."
 	]
 	quest.6FBE51F5C75B42A5.title: "Кондитерская станция"
@@ -1251,8 +1251,8 @@
 	quest.304539827D05B457.quest_desc: [
 		"Помидоры сажают семенами у воды и собирают красными — из них варят соус и борщ."
 	]
-	quest.90BEC5F691A88095.title: "Огурец"
-	quest.90BEC5F691A88095.quest_desc: [
+	quest.7AA33403ECE41C8F.title: "Огурец"
+	quest.7AA33403ECE41C8F.quest_desc: [
 		"Огурец растёт быстро на грядке у воды; в салат его режут свежим."
 	]
 	quest.44E717CEE610D7ED.title: "Лук"
@@ -1267,24 +1267,24 @@
 	quest.338926E1EFD6C8AA.quest_desc: [
 		"Сладкий перец даёт блюдам цвет и лёгкую сладость."
 	]
-	quest.CB0C2A47B11E01D4.title: "Перец-чили"
-	quest.CB0C2A47B11E01D4.quest_desc: [
+	quest.5D245D3B8EF03093.title: "Перец-чили"
+	quest.5D245D3B8EF03093.quest_desc: [
 		"Перец-чили жжёт язык и греет соусы; кладите по вкусу."
 	]
-	quest.C78705F031275DFE.title: "Баклажан"
-	quest.C78705F031275DFE.quest_desc: [
+	quest.0344E9529A986FF8.title: "Баклажан"
+	quest.0344E9529A986FF8.quest_desc: [
 		"Баклажан впитывает масло и соус, поэтому хорош в запеканках."
 	]
 	quest.517A616A6EB5E6A7.title: "Цукини"
 	quest.517A616A6EB5E6A7.quest_desc: [
 		"Цукини почти безвкусный — зато отлично держит форму в рагу."
 	]
-	quest.CD10BC4FC07F5A43.title: "Брокколи"
-	quest.CD10BC4FC07F5A43.quest_desc: [
+	quest.207A9B8C9BEA8F13.title: "Брокколи"
+	quest.207A9B8C9BEA8F13.quest_desc: [
 		"Брокколи полезнее всего, если её только слегка припустить."
 	]
-	quest.DD41A0BF6CD40A74.title: "Цветная капуста"
-	quest.DD41A0BF6CD40A74.quest_desc: [
+	quest.095B892E4EDC9867.title: "Цветная капуста"
+	quest.095B892E4EDC9867.quest_desc: [
 		"Цветная капуста разбирается на соцветия и запекается до золотистой корочки."
 	]
 	quest.58CADC840E6A5907.title: "Шпинат"
@@ -1315,12 +1315,12 @@
 	quest.363AED7BC119A3CF.quest_desc: [
 		"Лук-порей мягче репчатого, его белую часть кладут в бульон."
 	]
-	quest.FFF54459CA930791.title: "Кукуруза"
-	quest.FFF54459CA930791.quest_desc: [
+	quest.7A3DC6049D885A21.title: "Кукуруза"
+	quest.7A3DC6049D885A21.quest_desc: [
 		"Кукурузу варят в початках, а зерно сушат на муку и крупу."
 	]
-	quest.D95F93F54A0CD66F.title: "Соевые бобы"
-	quest.D95F93F54A0CD66F.quest_desc: [
+	quest.376FDD8C681574F6.title: "Соевые бобы"
+	quest.376FDD8C681574F6.quest_desc: [
 		"Соевые бобы — сырьё для тофу и соевого соуса."
 	]
 	quest.4E555644AC00610B.title: "Арахис"
@@ -1331,48 +1331,48 @@
 	quest.1E2F296DFB469C97.quest_desc: [
 		"Мука получается из молотого зерна — мера всех пекарен."
 	]
-	quest.B761228B0B726162.title: "Тесто"
-	quest.B761228B0B726162.quest_desc: [
+	quest.70113E8AAA0ACAF9.title: "Тесто"
+	quest.70113E8AAA0ACAF9.quest_desc: [
 		"Тесто — мука, вода и время: из него выходят хлеб, пицца и пельмени."
 	]
 	quest.02B82543B96DA932.title: "Масло"
 	quest.02B82543B96DA932.quest_desc: [
 		"Масло сбивают из молока; на нём жарят и замешивают сдобу."
 	]
-	quest.C37811AF86DC3E41.title: "Сыр"
-	quest.C37811AF86DC3E41.quest_desc: [
+	quest.5010E5E93E911CE7.title: "Сыр"
+	quest.5010E5E93E911CE7.quest_desc: [
 		"Сыр свёртывается из молока и бродит в прохладе — без него нет лазаньи."
 	]
-	quest.8F717A090A2156B8.title: "Соль"
-	quest.8F717A090A2156B8.quest_desc: [
+	quest.6A6E86248FA61714.title: "Соль"
+	quest.6A6E86248FA61714.quest_desc: [
 		"Соль добывают из рассола и растирают в ступке; без щепотки блюдо пресное."
 	]
-	quest.ED377CDFBEA22794.title: "Оливковое масло"
-	quest.ED377CDFBEA22794.quest_desc: [
+	quest.5F9A9A8610BE322C.title: "Оливковое масло"
+	quest.5F9A9A8610BE322C.quest_desc: [
 		"Оливковое масло отжимают из оливок — основа средиземноморских блюд."
 	]
-	quest.A6A73EE2CA9E291F.title: "Дрожжи"
-	quest.A6A73EE2CA9E291F.quest_desc: [
+	quest.50B93125E701852D.title: "Дрожжи"
+	quest.50B93125E701852D.quest_desc: [
 		"Дрожжи поднимают тесто: без них хлеб останется плоской лепёшкой."
 	]
 	quest.5A850ACFA189A6C3.title: "Томатный соус"
 	quest.5A850ACFA189A6C3.quest_desc: [
 		"Соус варят из помидоров с солью и травами — база для пасты и пиццы."
 	]
-	quest.963CA796830D2221.title: "Арахисовое масло"
-	quest.963CA796830D2221.quest_desc: [
+	quest.16D02353CD97B713.title: "Арахисовое масло"
+	quest.16D02353CD97B713.quest_desc: [
 		"Арахисовую пасту перетирают из жареных орехов до гладкости."
 	]
-	quest.8FB0C31DFFF92C17.title: "Шоколад"
-	quest.8FB0C31DFFF92C17.quest_desc: [
+	quest.6F56ABBAF5928D2D.title: "Шоколад"
+	quest.6F56ABBAF5928D2D.quest_desc: [
 		"Шоколад плавят из какао с сахаром; он идёт в тарты и муссы."
 	]
 	quest.62B31626CF77F913.title: "Карамель"
 	quest.62B31626CF77F913.quest_desc: [
 		"Карамель — переплавленный сахар с молоком, тянется и пахнет детством."
 	]
-	quest.D6E117634AD56776.title: "Йогурт"
-	quest.D6E117634AD56776.quest_desc: [
+	quest.24C93F6EEE215612.title: "Йогурт"
+	quest.24C93F6EEE215612.quest_desc: [
 		"Йогурт сквашивают из молока; едят с ягодами и кладут в соусы."
 	]
 	quest.5DC03C55EC481CC9.title: "Тофу"
@@ -1387,32 +1387,32 @@
 	quest.0A750C9A9DE049F6.quest_desc: [
 		"Борщ варят из свёклы, капусты и картошки; цвет и сытость — в одной тарелке."
 	]
-	quest.F59203C1DAB50047.title: "Гуляш"
-	quest.F59203C1DAB50047.quest_desc: [
+	quest.084E4E992B26419A.title: "Гуляш"
+	quest.084E4E992B26419A.quest_desc: [
 		"Гуляш — мясо, томлённое с паприкой и луком до мягкости."
 	]
 	quest.725EBF2F96EFEE2B.title: "Пицца"
 	quest.725EBF2F96EFEE2B.quest_desc: [
 		"Пицца — тонкое тесто, томатный соус и сыр, запечённые вместе."
 	]
-	quest.8284998E8B3BD891.title: "Чизбургер"
-	quest.8284998E8B3BD891.quest_desc: [
+	quest.66759D81ADAF8845.title: "Чизбургер"
+	quest.66759D81ADAF8845.quest_desc: [
 		"Чизбургер собирают из булочки, котлеты и расплавленного сыра."
 	]
-	quest.F119FFD344D88551.title: "Суши"
-	quest.F119FFD344D88551.quest_desc: [
+	quest.2C3C7011C1CC8C8A.title: "Суши"
+	quest.2C3C7011C1CC8C8A.quest_desc: [
 		"Суши — рис с рыбой и водорослями, свёрнутые в рулет."
 	]
-	quest.D92F98C8C58B399F.title: "Жареная курица"
-	quest.D92F98C8C58B399F.quest_desc: [
+	quest.78ADFF2D1014ED02.title: "Жареная курица"
+	quest.78ADFF2D1014ED02.quest_desc: [
 		"Курицу обваливают в муке и жарят во фритюре до хруста."
 	]
 	quest.0BD05C30BC541A61.title: "Рыба с картошкой фри"
 	quest.0BD05C30BC541A61.quest_desc: [
 		"Рыба с картошкой фри — уличная классика: хрустящая корочка и соль."
 	]
-	quest.E0954549A70E00E6.title: "Тушёная говядина"
-	quest.E0954549A70E00E6.quest_desc: [
+	quest.5464168BD3626994.title: "Тушёная говядина"
+	quest.5464168BD3626994.quest_desc: [
 		"Тушёная говядина томится с овощами, пока мясо не станет мягким."
 	]
 	quest.753B1CFCF5EB314B.title: "Рататуй"
@@ -1427,36 +1427,36 @@
 	quest.3642AED781208EFA.quest_desc: [
 		"Буррито плотно сворачивают из лепёшки с рисом, мясом и фасолью."
 	]
-	quest.EA0884E96D61ECE3.title: "Овощной суп"
-	quest.EA0884E96D61ECE3.quest_desc: [
+	quest.32CD905559A1E774.title: "Овощной суп"
+	quest.32CD905559A1E774.quest_desc: [
 		"Овощной суп варят из всего, что нашлось на грядке."
 	]
 	quest.147B25EEB636B16B.title: "Пельмени"
 	quest.147B25EEB636B16B.quest_desc: [
 		"Пельмени лепят из теста с мясной начинкой и бросают в кипяток."
 	]
-	quest.A39A6286A4E6E3C0.title: "Паста с фрикадельками"
-	quest.A39A6286A4E6E3C0.quest_desc: [
+	quest.1027727A37C533CD.title: "Паста с фрикадельками"
+	quest.1027727A37C533CD.quest_desc: [
 		"Паста с фрикадельками: макароны в томатном соусе и мясные шарики."
 	]
 	quest.385D843CFCA89CE1.title: "Болоньезе"
 	quest.385D843CFCA89CE1.quest_desc: [
 		"Болоньезе — мясной соус с томатами, который томится часами."
 	]
-	quest.EC52E6BD0B2F623F.title: "Яблочный сок"
-	quest.EC52E6BD0B2F623F.quest_desc: [
+	quest.4B95BDD441874DBF.title: "Яблочный сок"
+	quest.4B95BDD441874DBF.quest_desc: [
 		"Яблочный сок отжимают из спелых яблок — самый простой напиток."
 	]
 	quest.2511FE44607FC863.title: "Апельсиновый сок"
 	quest.2511FE44607FC863.quest_desc: [
 		"Апельсиновый сок бодрит; апельсины привозят из тёплых краёв."
 	]
-	quest.DA886E08998B7F9E.title: "Лимонад"
-	quest.DA886E08998B7F9E.quest_desc: [
+	quest.7257FEDBE4DC8BB2.title: "Лимонад"
+	quest.7257FEDBE4DC8BB2.quest_desc: [
 		"Лимонад — лимонный сок с сахаром и водой, лучше всего со льдом."
 	]
-	quest.C1F0C4C55A6F458F.title: "Чай"
-	quest.C1F0C4C55A6F458F.quest_desc: [
+	quest.527F83DC2E208812.title: "Чай"
+	quest.527F83DC2E208812.quest_desc: [
 		"Чай заваривают из листьев — согревает и не даёт уснуть."
 	]
 	quest.2E9B80D197C630D9.title: "Кофе"
@@ -1471,12 +1471,12 @@
 	quest.16E558301F93BBAD.quest_desc: [
 		"Сидр — яблочный сок, перебродивший до лёгкой кислинки."
 	]
-	quest.DFC85CA48D108ED3.title: "Медовуха"
-	quest.DFC85CA48D108ED3.quest_desc: [
+	quest.641599AB52B34DCD.title: "Медовуха"
+	quest.641599AB52B34DCD.quest_desc: [
 		"Медовуху ставят на меду и воде; напиток древних пиров."
 	]
-	quest.A06F4BD523974D3B.title: "Вино"
-	quest.A06F4BD523974D3B.quest_desc: [
+	quest.7FE9B1D2F5DA529C.title: "Вино"
+	quest.7FE9B1D2F5DA529C.quest_desc: [
 		"Вино выдерживают из виноградного сока, пока не появится букет."
 	]
 	quest.4902C0A162774F51.title: "Пиво"
@@ -1491,24 +1491,24 @@
 	quest.12C2A37E64ECB793.quest_desc: [
 		"Бутылочку молока наливают из ведра — так удобнее нести до кухни."
 	]
-	quest.FD8277FE6EB71B78.title: "Тесто"
-	quest.FD8277FE6EB71B78.quest_desc: [
+	quest.6F822FDDBF45BD09.title: "Тесто"
+	quest.6F822FDDBF45BD09.quest_desc: [
 		"Простое тесто для хлеба: мука, вода и дрожжи."
 	]
-	quest.E76E86D015F2A20C.title: "Сладкое тесто"
-	quest.E76E86D015F2A20C.quest_desc: [
+	quest.43FB90AD0E48897A.title: "Сладкое тесто"
+	quest.43FB90AD0E48897A.quest_desc: [
 		"Сладкое тесто замешивают с сахаром и маслом — для булочек и пирогов."
 	]
-	quest.95E8ECCD10F48D35.title: "Тесто для торта"
-	quest.95E8ECCD10F48D35.quest_desc: [
+	quest.03519D267AB6BA1E.title: "Тесто для торта"
+	quest.03519D267AB6BA1E.quest_desc: [
 		"Тесто для торта с яйцами и молоком даёт пышный корж."
 	]
 	quest.4C7490350ECE251E.title: "Круассан"
 	quest.4C7490350ECE251E.quest_desc: [
 		"Круассан слоится маслом и сворачивается полумесяцем."
 	]
-	quest.CD230100FD691C6B.title: "Яблочный пирог"
-	quest.CD230100FD691C6B.quest_desc: [
+	quest.0D573320815BA88C.title: "Яблочный пирог"
+	quest.0D573320815BA88C.quest_desc: [
 		"Яблочный пирог — сладкое тесто с яблоками и сахаром."
 	]
 	quest.6073B22554C065B1.title: "Пудинг"
@@ -1519,16 +1519,16 @@
 	quest.326FCC641D0692BA.quest_desc: [
 		"Красный виноград собирают гроздьями; часть идёт на вино, часть — на стол."
 	]
-	quest.EF56804758358D45.title: "Белый виноград"
-	quest.EF56804758358D45.quest_desc: [
+	quest.4D2623448ED0D003.title: "Белый виноград"
+	quest.4D2623448ED0D003.quest_desc: [
 		"Белый виноград слаще красного и даёт лёгкое вино."
 	]
-	quest.9FA376F50902AE7A.title: "Бродильная бочка"
-	quest.9FA376F50902AE7A.quest_desc: [
+	quest.4EA4457C13C3D666.title: "Бродильная бочка"
+	quest.4EA4457C13C3D666.quest_desc: [
 		"В бродильной бочке сок превращается в вино; чем дольше, тем крепче."
 	]
-	quest.EF4066D2ECC70E51.title: "Яблочный пресс"
-	quest.EF4066D2ECC70E51.quest_desc: [
+	quest.7CAB28841A4AA383.title: "Яблочный пресс"
+	quest.7CAB28841A4AA383.quest_desc: [
 		"Яблочный пресс давит фрукты в мезгу — первый шаг винодела."
 	]
 	quest.63569533141D367C.title: "Красное вино"
@@ -1539,8 +1539,8 @@
 	quest.147AE86B0AD5DF8C.quest_desc: [
 		"Винную бутылку разливают, чтобы хранить вино и ставить на стол."
 	]
-	quest.FE7EC073E4C2554A.title: "Виноградная ванна"
-	quest.FE7EC073E4C2554A.quest_desc: [
+	quest.1C47C9673012C0FC.title: "Виноградная ванна"
+	quest.1C47C9673012C0FC.quest_desc: [
 		"В виноградной ванне лоза растёт прямо в доме или теплице."
 	]
 	quest.12D2FEBE17EC17C2.title: "Контейнер для хранения"
@@ -1563,20 +1563,20 @@
 	quest.67538D145FA56DB7.quest_desc: [
 		"Ячменное пиво гуще пшеничного и горчит сильнее."
 	]
-	quest.F9A4CD9673F399FC.title: "Овсяное пиво"
-	quest.F9A4CD9673F399FC.quest_desc: [
+	quest.45182AABE9A65478.title: "Овсяное пиво"
+	quest.45182AABE9A65478.quest_desc: [
 		"Овсяное пиво мягкое и сытное — хорошая замена еде в дороге."
 	]
 	quest.5BC45F16F21A1BAA.title: "Пиво с хмелем"
 	quest.5BC45F16F21A1BAA.quest_desc: [
 		"Пиво с хмелем отличается травяной горечью; хмель бросают в чан дважды."
 	]
-	quest.AEF43C7E84F51F8E.title: "Пивная кружка"
-	quest.AEF43C7E84F51F8E.quest_desc: [
+	quest.2C5CEDF23C854CF5.title: "Пивная кружка"
+	quest.2C5CEDF23C854CF5.quest_desc: [
 		"Пивную кружку делают из досок: без неё пиво не подать."
 	]
-	quest.915B1F1BF3BCBC36.title: "Брецель"
-	quest.915B1F1BF3BCBC36.quest_desc: [
+	quest.12391558EF099750.title: "Брецель"
+	quest.12391558EF099750.quest_desc: [
 		"Брецель пекут из теста с маслом и дрожжами, посыпая солью."
 	]
 	quest.1C91723CF8636564.title: "Бутылочка виски «Горный очаг»"
@@ -1587,16 +1587,16 @@
 	quest.19C36FF775004E54.quest_desc: [
 		"Булыжная печь — сердце ресторана: на ней жарят и кипятят."
 	]
-	quest.BE12D80CB273228F.title: "Сковорода"
-	quest.BE12D80CB273228F.quest_desc: [
+	quest.54119FCFDDD9F8E3.title: "Сковорода"
+	quest.54119FCFDDD9F8E3.quest_desc: [
 		"Медная сковорода нагревается быстро и держит жар."
 	]
 	quest.49D555C1E54B5E3E.title: "Тарелка"
 	quest.49D555C1E54B5E3E.quest_desc: [
 		"Тарелку лепят из кирпича и глазуруют — еду подают на ней."
 	]
-	quest.8B45AB33D382575D.title: "Бокал"
-	quest.8B45AB33D382575D.quest_desc: [
+	quest.565F7BCBF0067C2E.title: "Бокал"
+	quest.565F7BCBF0067C2E.quest_desc: [
 		"Бокал на тонкой ножке — вино пьют из стекла, а не из кружки."
 	]
 	quest.12C23A35A450E85C.title: "Омлет"
@@ -1615,20 +1615,20 @@
 	quest.0F41990A16FA69F6.quest_desc: [
 		"Шоколадный мусс взбивают с молоком и маслом до воздушности."
 	]
-	quest.86AD74385620A4A2.title: "Колпак"
-	quest.86AD74385620A4A2.quest_desc: [
+	quest.2AD8A9EBB08E2D1A.title: "Колпак"
+	quest.2AD8A9EBB08E2D1A.quest_desc: [
 		"Колпак из белой шерсти — форма повара, без неё на кухню не пускают."
 	]
-	quest.BDBAE514A74D236B.title: "Пастуший пирог"
-	quest.BDBAE514A74D236B.quest_desc: [
+	quest.7C7B106475F4D56D.title: "Пастуший пирог"
+	quest.7C7B106475F4D56D.quest_desc: [
 		"Пастуший пирог собирают из картошки, мяса и лука прямо в котле."
 	]
-	quest.B400CA34E3468871.title: "Обжареная курица"
-	quest.B400CA34E3468871.quest_desc: [
+	quest.0A6102901F2D670A.title: "Обжареная курица"
+	quest.0A6102901F2D670A.quest_desc: [
 		"Курицу с овощами запекают целиком в котле — на праздничный стол."
 	]
-	quest.F18EC56F83B29168.title: "Шоколадный тарт"
-	quest.F18EC56F83B29168.quest_desc: [
+	quest.4BABDD308242C406.title: "Шоколадный тарт"
+	quest.4BABDD308242C406.quest_desc: [
 		"Шоколадный тарт заливают шоколадом в песочной основе."
 	]
 	quest.3BBE8D9C403BBA0D.title: "Линцский торт"
@@ -1643,16 +1643,16 @@
 	quest.3BA68535CFEA4B89.quest_desc: [
 		"Яблочную мезгу отжимают в прессе — из неё потом делают сок и сидр."
 	]
-	quest.E1364C3F178F4FC9.title: "Сидр"
-	quest.E1364C3F178F4FC9.quest_desc: [
+	quest.403B44614D158B00.title: "Сидр"
+	quest.403B44614D158B00.quest_desc: [
 		"Яблочный сидр сбраживают из мезги в бочке."
 	]
-	quest.C3200392B03291E0.title: "Семена белого винограда"
-	quest.C3200392B03291E0.quest_desc: [
+	quest.0D9974A34D0F2BFC.title: "Семена белого винограда"
+	quest.0D9974A34D0F2BFC.quest_desc: [
 		"Из белой грозди достают семена, чтобы посадить новую лозу."
 	]
-	quest.8B8309D8090614FA.title: "Мешок сухой пшеницы"
-	quest.8B8309D8090614FA.quest_desc: [
+	quest.1C1DC06F65E3A793.title: "Мешок сухой пшеницы"
+	quest.1C1DC06F65E3A793.quest_desc: [
 		"Пшеницу сушат в мешке — сухое зерно лучше хранится и мелится."
 	]
 	quest.497C85B0FF977B66.title: "Баранчик"
@@ -1679,7 +1679,7 @@
 	quest.0E5D5A097C6542A0.quest_desc: [
 		"Вафлю запекают в решётке, пока не станет хрустящей."
 	]
-	quest.866DD97169A2524A.quest_desc: [
+	quest.294216692F9AAFF9.quest_desc: [
 		"Зачаруйте на матрице таумиевое навершие и поставьте его на жезл — он даст больше вис."
 	]
 	quest.364E0DEF48F03A19.quest_desc: [
@@ -1691,10 +1691,10 @@
 	quest.6C37725AD9BD5059.quest_desc: [
 		"Победите претора культистов — с него падает редкий лут."
 	]
-	quest.A501526AD54BF2E3.quest_desc: [
+	quest.79DDFE8C2D9A7547.quest_desc: [
 		"Соберите продвинутую алхимическую печь: она плавит эссенцию быстрее и экономичнее."
 	]
-	quest.BC084F6EE3C715C1.quest_desc: [
+	quest.4DD6611E53E060EC.quest_desc: [
 		"Во Внешних землях победите Потусторонних Стражей и заберите их глаз."
 	]
 	quest.6FA3871430EA6B2C.quest_desc: [
@@ -1706,25 +1706,25 @@
 	quest.667DA54CC22C0812.quest_desc: [
 		"Срубите дерево голыми руками — брёвна понадобятся для верстака и инструментов."
 	]
-	quest.C5178218E6063430.quest_desc: [
+	quest.248AA23DAAF2DFD2.quest_desc: [
 		"Наройте булыжник деревянной киркой: из него делают каменные инструменты и печь."
 	]
 	quest.6C991219D86C0F20.quest_desc: [
 		"Сшейте из кроличьей шкуры и нити мешок — в нём удобно носить мелочь."
 	]
-	quest.984C21F7F0502A88.quest_desc: [
+	quest.679168411F69AA2E.quest_desc: [
 		"Поставьте сундук: в него сложите запас, который не носите с собой."
 	]
-	quest.E13CACD401A3602A.quest_desc: [
+	quest.30E80374BCEA2C84.quest_desc: [
 		"Соберите бочку — компактный склад, который открывается и без верстака."
 	]
-	quest.F50DAAE2AC83BA97.quest_desc: [
+	quest.0C77BAED1915E1F3.quest_desc: [
 		"Скрафтите компас: он всегда покажет на точку появления."
 	]
 	quest.4DFEF94A3A8E5779.quest_desc: [
 		"Сделайте огниво и подожгите обсидиановую рамку портала."
 	]
-	quest.A3D3F73CDD74C4FF.quest_desc: [
+	quest.173BB397F7A4BA53.quest_desc: [
 		"Победите дракона Края и доберитесь до внешних островов: там растёт хорус."
 	]
 	quest.4FF37A733DEA8981.quest_desc: [
@@ -1734,16 +1734,16 @@
 	quest.19ABBE43DA319FA3.quest_desc: [
 		"Протоклей, душевная форма и чарующая ткань — с них начинается любая поделка Thaumic Tinkerer."
 	]
-	quest.97B56161AF60D2B4.title: "Тёмный кварц"
-	quest.97B56161AF60D2B4.quest_desc: [
+	quest.000224ED222D5389.title: "Тёмный кварц"
+	quest.000224ED222D5389.quest_desc: [
 		"Дымчатый кварц добывают из обычного кварца и флюкса. Он нужен почти во всех механизмах мода."
 	]
-	quest.C0376493559C8C56.title: "Кварцевая кладка"
-	quest.C0376493559C8C56.quest_desc: [
+	quest.0A34E83186A5F891.title: "Кварцевая кладка"
+	quest.0A34E83186A5F891.quest_desc: [
 		"Из тёмного кварца строят прочные декоративные блоки, ступени и плиты."
 	]
-	quest.C6AA8379C3349262.title: "Ихор"
-	quest.C6AA8379C3349262.quest_desc: [
+	quest.1ACB1FC9961B2CEB.title: "Ихор"
+	quest.1ACB1FC9961B2CEB.quest_desc: [
 		"Ихор — сгусток чистой жизненной силы. Ради него придётся хорошо потрудиться."
 	]
 	quest.43C388A0AEC63078.title: "Ихориевые материалы"
@@ -1754,12 +1754,12 @@
 	quest.074A8F96F3D9146B.quest_desc: [
 		"Ихорий прочнее таумия: кирка, топор, лопата и меч из него служат очень долго."
 	]
-	quest.9BD8CCCF4DF7A198.title: "Пробуждённый ихорий"
-	quest.9BD8CCCF4DF7A198.quest_desc: [
+	quest.672229EDF2EF45CC.title: "Пробуждённый ихорий"
+	quest.672229EDF2EF45CC.quest_desc: [
 		"Пробуждённые инструменты сами чинятся и работают быстрее обычных."
 	]
-	quest.AFE9D2576788E6C3.title: "Ихоровая броня"
-	quest.AFE9D2576788E6C3.quest_desc: [
+	quest.746E2AC7289AAF16.title: "Ихоровая броня"
+	quest.746E2AC7289AAF16.quest_desc: [
 		"Мантия, штаны, сапоги и капюшон из ихора дают защиту и запас вис."
 	]
 	quest.700B4D8BE92C73F1.title: "Ихориевые мелочи"
@@ -1770,8 +1770,8 @@
 	quest.38F530DE688EE02B.quest_desc: [
 		"Дислокация, полёт и возвращение домой — три фокуса, которые меняют путешествия."
 	]
-	quest.BAA2FAFC6E5AE4A3.title: "Боевые фокусы"
-	quest.BAA2FAFC6E5AE4A3.quest_desc: [
+	quest.0C55095D7C2CAEF5.title: "Боевые фокусы"
+	quest.0C55095D7C2CAEF5.quest_desc: [
 		"Теневое копьё, пламя ифрита, исцеление и искажение — арсенал на любой бой."
 	]
 	quest.0B1035574BBB8775.title: "Полезные фокусы"
@@ -1782,8 +1782,8 @@
 	quest.35E1B420C86F1782.quest_desc: [
 		"Связыватель, дислокатор и интерфейс переносят блоки и предметы на расстоянии."
 	]
-	quest.AF0871A022DA569E.title: "Небесные врата"
-	quest.AF0871A022DA569E.quest_desc: [
+	quest.37F4E9DD2DCD7D96.title: "Небесные врата"
+	quest.37F4E9DD2DCD7D96.quest_desc: [
 		"Врата и зеркало-создатель позволяют мгновенно попасть в заранее отмеченное место."
 	]
 	quest.6702E91618A3D38D.title: "Приборы тауматурга"
@@ -1798,8 +1798,8 @@
 	quest.495A761FA7A5669B.quest_desc: [
 		"Локомотив и его ретранслятор перевозят вагонетки по воздуху."
 	]
-	quest.BDA5EE6D1D79934A.title: "Эссенция без потерь"
-	quest.BDA5EE6D1D79934A.quest_desc: [
+	quest.75B01DF0F41F3BC4.title: "Эссенция без потерь"
+	quest.75B01DF0F41F3BC4.quest_desc: [
 		"Воронка и рассеиватель пара собирают и чистят эссенцию."
 	]
 	quest.53BE6898991E92AD.title: "Распространение знаний"
@@ -1810,52 +1810,52 @@
 	quest.2B73AEE70BDC42A1.quest_desc: [
 		"Небесная жемчужина — редкий кристалл, который ценят коллекционеры."
 	]
-	quest.F1EBDB05D94FF578.title: "Талисманы"
-	quest.F1EBDB05D94FF578.quest_desc: [
+	quest.6B91636ACF85C3D2.title: "Талисманы"
+	quest.6B91636ACF85C3D2.quest_desc: [
 		"Кольцо-поглотитель, очищающий талисман, талисман опыта и кошачий амулет."
 	]
-	quest.BB64F4CFF8042A75.title: "Свет и тьма"
-	quest.BB64F4CFF8042A75.quest_desc: [
+	quest.5B49B71549BCDA1A.title: "Свет и тьма"
+	quest.5B49B71549BCDA1A.quest_desc: [
 		"Гиперэнергетический нитор и газообразные свет с тенью освещают даже самые тёмные углы."
 	]
-	quest.9F1349EFEB52B742.title: "Стихийные огни"
-	quest.9F1349EFEB52B742.quest_desc: [
+	quest.01A0457B6AF8B33E.title: "Стихийные огни"
+	quest.01A0457B6AF8B33E.quest_desc: [
 		"Шесть стихийных огней — аэр, аква, игнис, ордо, пердицио и терра."
 	]
 	quest.0FE03F373696E6FB.title: "Стихийные зелья"
 	quest.0FE03F373696E6FB.quest_desc: [
 		"Из стихийных огней варят зелья аэра, аквы, игниса и терры."
 	]
-	quest.B433325F100D1558.title: "Дороги тауматурга"
-	quest.B433325F100D1558.quest_desc: [
+	quest.6D33242F36666C40.title: "Дороги тауматурга"
+	quest.6D33242F36666C40.quest_desc: [
 		"Эфирная платформа и дорожные плиты позволяют строить парящие тропы."
 	]
-	quest.D95A0EC223B8AC39.title: "Одушевлённые семена"
-	quest.D95A0EC223B8AC39.quest_desc: [
+	quest.706C6F5A355DA92A.title: "Одушевлённые семена"
+	quest.706C6F5A355DA92A.quest_desc: [
 		"Семена и сгущённый аспект урожая превращают ферму в источник эссенции."
 	]
-	quest.E7FE9404A539A9ED.title: "Сгущённые аспекты I"
-	quest.E7FE9404A539A9ED.quest_desc: [
+	quest.165FE9D36EF42D51.title: "Сгущённые аспекты I"
+	quest.165FE9D36EF42D51.quest_desc: [
 		"Первая половина сгущённых аспектов: аэр, аква, игнис, терра, алиенис, волатус, бестия, гуманус и корпус."
 	]
-	quest.E157CA1C401D6316.title: "Сгущённые аспекты II"
-	quest.E157CA1C401D6316.quest_desc: [
+	quest.5B61E2A9CD60EFED.title: "Сгущённые аспекты II"
+	quest.5B61E2A9CD60EFED.quest_desc: [
 		"Вторая половина: экзанимис, итер, лимус, мессис, металлум, паннус, праэкантацио и вененум."
 	]
-	quest.9088CB9D63FF250F.title: "Снаряжение из другого мира"
-	quest.9088CB9D63FF250F.quest_desc: [
+	quest.33E2DBC2FF90A134.title: "Снаряжение из другого мира"
+	quest.33E2DBC2FF90A134.quest_desc: [
 		"Проклятый клинок, сапоги горизонтального щита, штаны горящей мантии, мантия стратосферы и капюшон бездны."
 	]
 	quest.4AB87025CDBBA558.quest_desc: [
 		"Полный сет железной брони: шлем, нагрудник, поножи и ботинки. Надевайте всё сразу — каждая часть добавляет защиту, а вместе они держат удар моба и падение в шахту."
 	]
-	quest.AF937972BF2DD124.quest_desc: [
+	quest.254386154C47D983.quest_desc: [
 		"Духосталь — сплав духа и стали. Из слитков куют косу, кирку, топор, меч и полный сет брони; всё это открывается сразу после Слитка духостали, так что собирайте комплект целиком."
 	]
-	quest.BBD2E0F4153FA1C1.quest_desc: [
+	quest.3F499D47D8CC51CA.quest_desc: [
 		"Одежда охотника за душами: капюшон, роба, штаны и ботинки. В полном сете она защищает и помогает работать с духами — надевайте все четыре части."
 	]
-	quest.8C6C0D1F02F16414.quest_desc: [
+	quest.39D3AFC36B19E234.quest_desc: [
 		"Броня злокачественной крепости — тяжёлый сет позднего Малума: шлем, нагрудник, поножи и ботинки. Собирайте все четыре части, иначе сет не даёт полной защиты."
 	]
 	quest.794678CE054F5C8C.quest_desc: [
@@ -1870,16 +1870,16 @@
 	quest.4F812C2E32449821.quest_desc: [
 		"Постройте &eпечь&r. Если угля пока нет, пережгите брёвна в древесный уголь."
 	]
-	quest.A3E280E0B2618E44.quest_desc: [
+	quest.102DA4B494129672.quest_desc: [
 		"Факелы не дают враждебным мобам появляться вокруг базы. Не жалейте их."
 	]
-	quest.D5A176C39B74CE79.quest_desc: [
+	quest.615C689F174CBAD1.quest_desc: [
 		"Поохотьтесь и приготовьте мясо. &eSolCarrot&r награждает разнообразное питание дополнительными сердцами — пробуйте разную еду!"
 	]
-	quest.B95C0E67D9F3552C.quest_desc: [
+	quest.412D89F208DD1637.quest_desc: [
 		"Добудьте шерсть с овец и сделайте кровать. Сон пропускает ночь и задаёт точку возрождения. Подойдёт кровать любого цвета."
 	]
-	quest.B792956CFDA59C68.quest_desc: [
+	quest.6DFF240BFEAB51A7.quest_desc: [
 		"Вспашите землю мотыгой у воды и посадите семена. &eRightClickHarvest&r позволяет собирать и пересаживать урожай правым кликом."
 	]
 	quest.651C719723DA068B.quest_desc: [
@@ -1888,13 +1888,13 @@
 	quest.464C5FE18A9EC9F2.quest_desc: [
 		"Железная кирка добывает алмазы, золото и редстоун."
 	]
-	quest.E68ECCEBF9B7CA6C.quest_desc: [
+	quest.3BDC6E02C2CD5677.quest_desc: [
 		"Щит блокирует большинство атак и взрывов спереди."
 	]
-	quest.E29E9365488BD4E7.quest_desc: [
+	quest.6C68C0082AC40700.quest_desc: [
 		"Ведро позволяет переносить воду и лаву, тушить огонь и доить коров."
 	]
-	quest.FB96EE70E521A096.quest_desc: [
+	quest.14B5E29FFFB1F155.quest_desc: [
 		"Золото активно используется в магических рецептах: наконечники жезлов, алтари, освящённое золото."
 	]
 	quest.4502292C9A849213.quest_desc: [
@@ -1906,59 +1906,59 @@
 	quest.5A8681A965CD4F51.quest_desc: [
 		"Сделайте несколько книжных полок. Они усиливают стол зачарований, а одна из них скоро может стать чем-то гораздо более интересным."
 	]
-	quest.A48843A3F44BA5F4.quest_desc: [
+	quest.1068993D910E7221.quest_desc: [
 		"Сделайте &eстол зачарований&r и окружите его книжными полками (через один блок) для лучших чар. &eApotheosis&r переделывает зачарование: разные полки меняют Eterna, Quanta и Arcana."
 	]
 	quest.162E06041B978A91.quest_desc: [
 		"Залейте стоячую лаву водой, чтобы получить обсидиан, и добудьте его алмазной киркой. Десяти блоков хватит на портал в Незер."
 	]
-	quest.B3E9ECFF2D77FFA1.quest_desc: [
+	quest.4E154E2E2E6CE17D.quest_desc: [
 		"Ифриты живут в адских крепостях. Из их стержней делают зельеварки и Око Края."
 	]
 	quest.4B8F5ADACD6B1FC3.quest_desc: [
 		"Варите зелья из адского нароста на зельеварке. Огнестойкость не раз спасёт вам жизнь."
 	]
-	quest.B24E07D41A6F6CDE.quest_desc: [
+	quest.126A86E8CD5EFC8B.quest_desc: [
 		"Соедините огненный порошок с жемчугом Края. Бросьте око, чтобы узнать, где крепость. Многие поисковые глаза Cataclysm тоже делаются из Ока Края."
 	]
 	quest.1D63742B0C44DA3F.quest_desc: [
 		"Ищите в городах Края корабли с &eэлитрами&r."
 	]
-	quest.A09F2B9A711DEEC4.quest_desc: [
+	quest.29F1C3B086C139B2.quest_desc: [
 		"&5Malum&r — тёмная магия, построенная на &eдухах&r живых существ. Создайте &eEncyclopedia Arcana&r. В ней описаны все механики мода, а квесты здесь следуют её главам."
 	]
-	quest.AED16EFF2D93649B.quest_desc: [
+	quest.65F11AF72B71291F.quest_desc: [
 		"&eРуда камня душ&r часто встречается под землёй. Переплавьте сырой камень душ в &eОчищенный камень душ&r."
 	]
 	quest.7F91A8E47F423FA7.quest_desc: [
 		"Руда &eБлеска&r хранит опыт. Очищенный блеск можно превратить в пузырьки опыта."
 	]
-	quest.B727D602CE588CE0.quest_desc: [
+	quest.63976D56761D7788.quest_desc: [
 		"&eПриродный кварц&r встречается в пещерах, &eПылающий кварц&r — в Незере. Оба нужны для ранней работы с духами."
 	]
 	quest.5386120830CD20D8.quest_desc: [
 		"Деревья &eРунного дерева&r растут на равнинах и в лесах. Их брёвна, сок и доски используются в Malum повсюду."
 	]
-	quest.CD9335894C686747.quest_desc: [
+	quest.451CD6237337D7F0.quest_desc: [
 		"&6Зачем:&r вся магия Malum оплачивается &eдухами&r — кристаллами порывов души. Меч просто убивает, а &eкоса&r раскалывает душу и высвобождает духов."
 		"&6Как собирать&r &e1.&r Убивайте существ косой (&e1&r). Кристаллы духов летят к вам. &e2.&r Каждое существо даёт свои виды: Тайных — почти все, Священных — мирные животные, Злых — монстры, стихийных — подходящие мобы. &e3.&r Храните их в &eБанках духов&r (&e2&r): по одному виду в банку, почти без предела."
 		"&6Советы&r - У косы широкий взмах: бейте по группам. - &eГрабёж духов&r даёт больше духов, но быстрее изнашивает косу. - &eДушетканый мешочек&r сам подбирает духов. - В Энциклопедии видно, каких духов несёт моб."
 	]
-	quest.F909E77BBA212DD4.quest_desc: [
+	quest.7AC434266129AB0A.quest_desc: [
 		"Убивайте существ косой и собирайте их духов. &eТаинственные&r духи падают почти со всех, &eСвященные&r — с мирных животных, &eЗлые&r — с враждебных монстров."
 	]
-	quest.FDB933350F2C535E.quest_desc: [
+	quest.6CD3BA46F2F7F5C0.quest_desc: [
 		"Разные существа несут разных духов: &eЗемляные&r (зомби, пауки), &eВоздушные&r (фантомы, куры), &eВодные&r (утопленники, рыбы), &eАдские&r (ифриты, мобы Незера)."
 	]
 	quest.0C1985DAA99A6748.quest_desc: [
 		"&5Потусторонние&r духи падают с эндерменов, ведьм и других существ не от мира сего."
 	]
-	quest.E4DDD99E41C3CD94.quest_desc: [
+	quest.1B1DFAEDA1ECDB99.quest_desc: [
 		"&6Зачем:&r &eАлтарь духов&r — главная станция крафта Malum. Он вливает духов в предмет и сплавляет с ним побочные ингредиенты: освящённое золото, душезапятнанную сталь, украшения, руны — почти весь мод. &e(1)&r алтарь, &e(2)&r пьедесталы, &e(3)&r обелиски."
 		"&6Как пользоваться&r &e1.&r ПКМ по алтарю основным предметом. &e2.&r Положите в алтарь нужных духов. &e3.&r Каждый побочный ингредиент — на &eПьедестал&r из рунического или душевного дерева не дальше &e4 блоков&r от алтаря. &e4.&r Ждите. Духи втекают в предмет, предметы с пьедесталов втягиваются, и результат появляется на алтаре. Духи и предметы для пьедесталов видны в рецепте EMI."
 		"&6Ускорение&r Вселение медленное. Каждый &eРунический обелиск&r рядом с алтарём ускоряет его &eна четверть&r, до четырёх штук. &6Советы&r - Пьедесталов может быть много, так что одно место подходит под все рецепты. - &eСверкающий обелиск&r алтарю не помогает, зато считается за пять книжных полок для стола зачарований."
 	]
-	quest.A0FF8AEAABEA1B2D.quest_desc: [
+	quest.79879E3A9FB9E20F.quest_desc: [
 		"Пьедесталы вокруг алтаря держат дополнительные ингредиенты рецептов вселения."
 	]
 	quest.07BB189A8F380158.quest_desc: [
@@ -1967,19 +1967,19 @@
 	quest.2D1D801ACA9428EC.quest_desc: [
 		"Вселите в железо злых и таинственных духов, чтобы получить &eДушезапятнанную сталь&r — основной металл Malum."
 	]
-	quest.B486D5BA9CFFF7F8.quest_desc: [
+	quest.7B196C44E42AFF19.quest_desc: [
 		"Шёлк, сотканный с духами, для брони и сумок."
 	]
 	quest.2A7408F37629ABB8.quest_desc: [
 		"Каждый &eКувшин духов&r хранит много духов одного типа."
 	]
-	quest.E032F5C2B62101BA.quest_desc: [
+	quest.064D915F567CE0D4.quest_desc: [
 		"Сам подбирает духов."
 	]
 	quest.1FB91B4ED1591F02.quest_desc: [
 		"Цветное магическое пламя. Используйте как свет или превращайте в эфирные факелы и жаровни."
 	]
-	quest.908D1CB4980E2881.quest_desc: [
+	quest.36826B90EAA21420.quest_desc: [
 		"Горит вдвое дольше обычного угля."
 	]
 	quest.3C5E07C937D60EF0.quest_desc: [
@@ -1988,13 +1988,13 @@
 	quest.7E87BDD7D46BE97D.quest_desc: [
 		"Каждый аксессуар Malum начинается с простой основы. &eПозолоченные&r делаются из освящённого золота, &eизысканные&r — из душезапятнанной стали. На алтаре духов духи и материалы превращают основы в аксессуары с настоящими эффектами."
 	]
-	quest.A857ACB9F3B7ECA6.quest_desc: [
+	quest.0E16926E143EFCE7.quest_desc: [
 		"Броши занимают собственный слот. &eРуническая брошь&r куётся из освящённого золота, &eИскусная брошь&r — из душезапятнанной стали. Обе служат основой для более тонких брошей."
 	]
 	quest.76EFC354F6BF0481.quest_desc: [
 		"Наполните духами &eПозолоченное кольцо&r. Большинство этих колец срабатывает каждый раз, когда вы подбираете духа: &eКольцо исцеления&r лечит, &eАлхимическое дело&r укорачивает плохие эффекты зелий и продлевает хорошие, &eМаноплетение&r ускоряет восстановление оберега души. &eКольцо собирателя&r отправляет обломки и добычу от взрывов прямо в инвентарь."
 	]
-	quest.F126DE0AAA11299E.quest_desc: [
+	quest.7B321FAA36A95B58.quest_desc: [
 		"&eИзысканное кольцо&r принимает более суровые вливания: &eЭзотерические трофеи&r дают больше духов, &eНенасытность&r позволяет жить на гнилой еде, &eРазрушитель&r усиливает взрывы."
 	]
 	quest.48C8B7733A7CDD5A.quest_desc: [
@@ -2003,7 +2003,7 @@
 	quest.71DF74960B2DC664.quest_desc: [
 		"Улучшите &eПозолоченный пояс&r. &eПояс голода&r черпает силу из голода, &eПояс искателя&r накладывает удачу на ваши взрывы."
 	]
-	quest.988ED5DA2B03B3C9.quest_desc: [
+	quest.356862FC00D8E76B.quest_desc: [
 		"Скрученный камень, душевное дерево и пластины духостали превращают позолоченный пояс в &eПояс проклятья магов&r — для схваток с магами. Он же основа Пояса безграничности."
 	]
 	quest.0B2B071F951690E6.quest_desc: [
@@ -2012,21 +2012,21 @@
 	quest.09D3C2D7A7014A8E.quest_desc: [
 		"Сфокусируйте &eимпульс Зефира&r в тигле духов, чтобы высвободить &eЯдро ветра&r. Вплетённое в изысканное кольцо, оно меняет чары ветра: &eВосходящее лезвие&r — Вознесение, &eВоющий вихрь&r — Отскок."
 	]
-	quest.B234D21D4C3A0B0D.quest_desc: [
+	quest.03C8883BA78CCC3A.quest_desc: [
 		"&6Зачем:&r тотемы действуют на мир вокруг: лечат, ускоряют рост, мгновенно плавят выпавшую руду, усиливают, ранят или прореживают мобов. Это &eобряды&r."
 		"&6Как построить&r &e1.&r Вырежьте духа на &eРуническом бревне&r (&e1&r): на нём появится руна этого духа. Топор снимает её обратно. &e2.&r Поставьте вырезанные брёвна на &eРуническое основание тотема&r (&e2&r). Набор рун определяет обряд; все обряды и их руны есть в Энциклопедии. &e3.&r Активируйте основание. Обряд работает, пока течёт сила."
 		"&6Советы&r - Держите в руке &eТотемный посох&r (&e3&r), чтобы видеть область каждого тотема. - Основание из &eдушевного дерева&r проводит искажённую версию обряда — обычно обратный эффект. - &eВолновое&r основание копит силу и срабатывает только от импульса редстоуна, так что несколько обрядов можно синхронизировать."
 	]
-	quest.F42463D78B39121A.quest_desc: [
+	quest.573E20D7D4AE2195.quest_desc: [
 		"Посох для настройки тотемов и управления ими."
 	]
-	quest.8DECB3C191CD00C3.quest_desc: [
+	quest.03EC020425612875.quest_desc: [
 		"Скверна превращает рунное дерево в &eДушевное дерево&r. Его сок проклят."
 	]
-	quest.A28E13FF66FB72F7.quest_desc: [
+	quest.3B2342D2441BC831.quest_desc: [
 		"Тотем из душевного дерева проводит осквернённую версию каждого обряда."
 	]
-	quest.DB1EA9C6DDB50316.quest_desc: [
+	quest.6B5A3639DC13033C.quest_desc: [
 		"&6Зачем:&r &eТигель духов&r фокусирует духов в катализатор. С металлическим &eИмпульсом&r он делает &eузлы руды&r, и одна руда даёт гораздо больше слитков. Ещё он создаёт редкие материалы мода."
 		"&6Как пользоваться&r &e1.&r Положите в тигель катализатор (&e1&r) и духов. &e2.&r Каждый цикл фокусировки даёт продукт и чуть изнашивает импульс. Изношенный импульс надо чинить. &e3.&r Переплавляйте узлы в слитки. &6Катализаторы&r (&e2&r) Каждый заправленный &eКатализатор духов&r рядом с тиглем ускоряет его, до 8 штук. Но чем их больше, тем сильнее износ импульса."
 		"&6Аугменты&r Аугменты из &eАлхимической извести&r меняют тигель: скорость, экономию, выход, износ. Кладите их в катализатор или до четырёх прямо в тигель. Одинаковые аугменты складываются. &6Камертон&r (&e3&r) Держите его в руке, чтобы видеть параметры тигля. Примените его к тиглю, чтобы поднять один параметр за счёт остальных."
@@ -2034,31 +2034,31 @@
 	quest.69293E0255BC278F.quest_desc: [
 		"Фокусировка с металлическим импульсом даёт &eУзлы&r, которые переплавляются в дополнительные слитки. Изношенный импульс можно починить."
 	]
-	quest.9DAF705471EF5243.quest_desc: [
+	quest.4AFAB03B7BDE1EBF.quest_desc: [
 		"Создайте узлы железа и золота и переплавьте их."
 	]
-	quest.C3BA6F050FECA647.quest_desc: [
+	quest.3F505CA4966A20AD.quest_desc: [
 		"Позволяет настраивать характеристики тигля."
 	]
-	quest.AB9E62D158A5A7AE.quest_desc: [
+	quest.5CD141DF248372D3.quest_desc: [
 		"Катализаторы и дополнения вокруг тигля повышают скорость, эффективность и выход."
 	]
 	quest.4EAEE5038B40AA1B.quest_desc: [
 		"&eАлхимическая окалина&r — основа каждого аугмента. Вставляйте аугменты в &eКатализатор духов&r или до четырёх прямо в &eТигель духов&r: каждый меняет его показатели — скорость, расход топлива, нестабильность, дополнительный выход. Одинаковые аугменты складываются. Держите &eКамертон&r, чтобы видеть итоговые показатели."
 	]
-	quest.EAF2221AED6963E9.quest_desc: [
+	quest.4EAF71F1D2AA02DA.quest_desc: [
 		"Колдовской пепел, призмарин, изумруд и живая плоть дают аугменты для точной настройки: стабилизация примесей, фокусировка выхода, починка тигля."
 	]
 	quest.2F83A9779FC707C0.quest_desc: [
 		"Варп-поток, пылающий кварц с призмарином и очищенная мудрость дают аугменты с необычными компромиссами. Проверьте их камертоном."
 	]
-	quest.9A3F473A9E807F84.quest_desc: [
+	quest.574C4BF5983A5AEB.quest_desc: [
 		"Чинит предметы на ближайших пьедесталах, расходуя духов."
 	]
 	quest.76318460B12CE3B0.quest_desc: [
 		"Обелиски работают как мощные книжные полки для зачарования."
 	]
-	quest.D5C56E9762896000.quest_desc: [
+	quest.4233AD64FE3E37CA.quest_desc: [
 		"Улучшенный обелиск."
 	]
 	quest.10522D9C96BC64BF.quest_desc: [
@@ -2067,30 +2067,30 @@
 	quest.2EA61A7B43E01D67.quest_desc: [
 		"На &eРуническом верстаке&r осквернённый камень и духи становятся рунами. Руны занимают отдельные слоты аксессуаров и дают постоянные бонусы: здоровье, броню, скорость атаки, огонь, очищение от дурных эффектов и другое."
 	]
-	quest.FEA824D0F9381C94.quest_desc: [
+	quest.05B8203EDD2C5955.quest_desc: [
 		"Доски рунного дерева несут другой набор рун — огня, воды, ветра и камня."
 	]
 	quest.3699D6EC1BAA0644.quest_desc: [
 		"В досках душевного дерева живут руны огненных объятий, добрых волн, дубовой мощи и небесной привязи."
 	]
-	quest.F92FCE591A52D7A4.quest_desc: [
+	quest.4F9899631010BFAB.quest_desc: [
 		"&6Зачем:&r &eЖаровня связывания&r привязывает к душе &eгейс&r — клятву. Гейс даёт сильный постоянный бонус и берёт постоянную цену. Все пакты и клятвы описаны в Энциклопедии."
 		"&6Как связать&r &e1.&r Положите центральный предмет, дополнительные ингредиенты и духов прямо в жаровню (&e1&r). &e2.&r Зажгите её &eЭфиром&r (&e2&r). &e3.&r Взаимодействуйте с горящей жаровней, чтобы отдать кровь и скрепить договор. Кровь могут отдать сразу несколько игроков. Связать можно и существо: наложите на него &eСлабость&r перед поджогом."
 		"&6Ограничения&r - Душа вмещает только &eдва&r гейса. Третий не ляжет. - Просто снять гейс нельзя. Чтобы отречься, соберите тот же договор на жаровне, но зажгите её &eПаракаузальным пламенем&r: договор сгорит. Выбирайте с умом: минус остаётся с вами так же долго, как и плюс."
 	]
-	quest.9FB1B8A406AA08CD.quest_desc: [
+	quest.62A1B2126D24AD8C.quest_desc: [
 		"Приносите предметы в колодец, чтобы получить &eНулевую пластину&r, &eСоли пустоты&r и &eМнемонические осколки&r."
 	]
 	quest.0627B372ABF088EC.quest_desc: [
 		"Колодец выдаёт вторую книгу — запретные знания о пустоте."
 	]
-	quest.F1154BF8333DF5AA.quest_desc: [
+	quest.4A5F81FF438B444E.quest_desc: [
 		"Ещё один дар колодца для самых продвинутых вселений."
 	]
-	quest.89457A5696927761.quest_desc: [
+	quest.1DDD8AF93D699EC7.quest_desc: [
 		"Очистите &eЗлокачественный свинец&r из колодца в &eЗлокачественное олово&r — металл позднего этапа Malum."
 	]
-	quest.D54D2805EEEB3909.quest_desc: [
+	quest.0254DE0F0BC4BBAE.quest_desc: [
 		"Меч, наносящий дополнительный магический урон в зависимости от духов цели."
 	]
 	quest.57D734106A832B2B.quest_desc: [
@@ -2105,67 +2105,67 @@
 	quest.41DAD969E86F1D5F.quest_desc: [
 		"Пустотный сланец и злокачественный свинец усиливают ожерелья. &eСкрытый клинок&r отказывается от размашистого удара и отвечает на полученную боль градом ответных ударов. &eНаблюдатель&r запускает эффекты сбора духов каждый раз, когда вы бьёте врага с полным здоровьем."
 	]
-	quest.F16890B70E4D222A.quest_desc: [
+	quest.1BCDFDE0617845EF.quest_desc: [
 		"Бросьте железный блок в Плачущий колодец — получите &eАномальный чертёж&r. Доведите его на алтаре духов, затем отдайте &eЗавершённый чертёж&r колодцу: он вернёт &eСлитое сознание&r, сильнейший материал пустоты."
 	]
-	quest.BBADB747AAC3DC9E.quest_desc: [
+	quest.5EF75E9F93F1A2EE.quest_desc: [
 		"Слитое сознание, пустотная соль, пустотный сланец и фрагмент памяти превращают Пояс проклятья магов в &eПояс безграничности&r — вершину украшений Malum."
 	]
-	quest.F0F786086A3B8EDC.quest_desc: [
+	quest.5FA0EE61B52291D1.quest_desc: [
 		"Слитое сознание и пустотный сланец образуют &eядровой аугмент&r. Он вставляется в ядро тигля духов и меняет работу всей машины."
 	]
-	quest.AB29AAAD4422C03C.quest_desc: [
+	quest.2D1D812F4815256B.quest_desc: [
 		"Пустотный сланец несёт сильнейшие руны: Несгибаемость, Ересь, Мастерство заклинаний, Удвоенную длительность и другие."
 	]
-	quest.853E5F25E34D440F.quest_desc: [
+	quest.5F3E05DF215B90CA.quest_desc: [
 		"Бросьте чёрную шерсть в Плачущий колодец — пустота вернёт &eЦилиндр&r."
 	]
 	quest.7A91C956EB9835A1.quest_desc: [
 		"&3Gaze&r продолжает изучение пустоты Malum. Наполните &eEncyclopedia Esoterica&r на алтаре духов, чтобы раскрыть её: новая книга описывает сабли, руны и украшения аддона."
 	]
-	quest.E7CAF721CBFB8411.quest_desc: [
+	quest.6A4C6C5666F832A5.quest_desc: [
 		"Освящённое золото превращает душетканый мешочек в &eМешочек канала духов&r."
 	]
-	quest.CFED632731AA02F6.quest_desc: [
+	quest.1D8388FAD6E49C65.quest_desc: [
 		"Gaze добавляет руны, названные в честь персонажей скандинавских мифов: Эйр, Имир, Гюмир, Фафнир, Мимир, Свалинн, Хёд и Нотт. Вырезайте их на руническом верстаке из зарядов ветра, светящихся чернил, гнилой слизи, душевного дерева, астрального полотна и пустотной соли."
 	]
-	quest.8F0CE54C0336F464.quest_desc: [
+	quest.6F9A8191352417C5.quest_desc: [
 		"Концентрированное обжорство и пластины духостали превращают руническую брошь в &eБрошь лени&r."
 	]
 	quest.20F1BFF6B9B9BF3C.quest_desc: [
 		"Слитое сознание питает три украшения: &eКольцо праздной медитации&r, &eКольцо этики магов&r (нужна звезда Незера) и &eОжерелье арканного заряда&r."
 	]
-	quest.B97769651CF260A1.quest_desc: [
+	quest.252FCE424ADEDDEF.quest_desc: [
 		"Душевное дерево, душетканый шёлк, освящённое золото и пластины злокачественного олова собирают &eВерстак зачарований&r Gaze."
 	]
 	quest.2F4DCB9B3EED221A.quest_desc: [
 		"Завершённый чертёж, призмарин, аметист и злокачественное олово выковывают &eСаблю духа&r — главное оружие аддона."
 	]
-	quest.CC718261D12EC1F8.quest_desc: [
+	quest.6A5442BDD49B3655.quest_desc: [
 		"&eДушевная рапира&r вырастает из меча духостали, &eСейд&r — из Тюрвинга, &eКрай Завесы&r — из бревна душевного дерева и проклятого сока, а &eСтремительная спираль&r — из трезубца и импульса Зефира."
 	]
 	quest.6CBE56564A7AFEE8.quest_desc: [
 		"Редчайшая реликвия Gaze поглощает само &eЯйцо дракона&r вместе с завершённым чертежом и золотыми углями."
 	]
-	quest.B7FEF99FF1CA7B1C.quest_desc: [
+	quest.7AD3EEDDEB8C689C.quest_desc: [
 		"Слитое сознание, золотые угли и большой странный кристалл дают &eКопию Дхармачакры&r."
 	]
 	quest.5D2431C0FA590E17.quest_desc: [
 		"&dThaumaturge&r — главный магический мод сборки. Всё начинается с &eкристаллов Vis&r: небольших светящихся друз, растущих на камне в пещерах. Каждый несёт первичный аспект (Воздух, Огонь, Вода, Земля, Порядок или Энтропия).  Добудьте несколько штук, желательно разных цветов."
 	]
-	quest.997B2F49D30B7803.quest_desc: [
+	quest.7B1E5FAC2156D8A4.quest_desc: [
 		"Соедините в сетке крафта кристаллы Vis &eразных аспектов&r, чтобы получить &eSalis Mundus&r. Точный рецепт есть в EMI и в Таумономиконе. Эта магическая пыль — ключ к ранней тауматургии."
 	]
-	quest.8313E593AE233239.quest_desc: [
+	quest.145F85D030FE9F55.quest_desc: [
 		"Кликните правой кнопкой по &eкнижной полке&r с Salis Mundus в руке. Полка превратится в &eТаумономикон&r — книгу исследований, которая будет вести вас всю дорогу.  Квесты этой ветки повторяют дерево исследований. Если не знаете, что делать, читайте соответствующую статью в книге."
 	]
 	quest.758E790906F7E786.quest_desc: [
 		"Посыпьте Salis Mundus обычный &eверстак&r, чтобы превратить его в &eМагический верстак&r. Магические рецепты черпают &dVis&r из ауры чанка и часто требуют кристаллы Vis в боковых слотах."
 	]
-	quest.D7830A1BA62B8FDD.quest_desc: [
+	quest.1B2C7E26DBF974FB.quest_desc: [
 		"Создайте &eТаумометр&r на магическом верстаке. Смотрите через него на блоки, предметы и существ, чтобы их &eсканировать&r: каждое новое сканирование даёт знания и открывает аспекты. Сканируйте всё подряд!"
 	]
-	quest.D34F601A7E9559FD.quest_desc: [
+	quest.758EF2AC5941A8C3.quest_desc: [
 		"&6Зачем:&r любой рецепт Thaumaturge закрыт исследованием. Исследования оплачиваются &eочками аспектов&r, а очки вы получаете, изучая мир."
 		"&6Как это работает&r &e1.&r Удерживайте ПКМ с &eТаумометром&r на блоках, предметах и существах. Каждое новое сканирование даёт очки его аспектов. За первую находку аспекта — 2 очка сверху. &e2.&r Поставьте два &eДеревянных стола&r рядом и кликните по одному &eПисьменными принадлежностями&r — это &eСтол исследований&r. В нём два аспекта объединяются в составной (фиолетовая кнопка). Части тратятся, даже если сочетание неверное."
 		"&e3.&r Откройте Таумономикон, имея в инвентаре принадлежности и бумагу, и кликните теорию на странице требований статьи. Вы получите &eЗаписку исследования&r. &e4.&r Положите записку в стол. Перетаскивайте аспекты на шестиугольное поле так, чтобы соседи совпадали или складывались, пока все внешние аспекты не соединятся. Каждый аспект стоит 1 очко и немного чернил. Готовая записка становится открытием — используйте её, чтобы выучить статью. &7Простые статьи обходятся без записки и просто списывают очки.&r"
@@ -2174,22 +2174,22 @@
 	quest.13049F49BAFDD0F2.quest_desc: [
 		"Исследование «Знаток» открывает &eСтол разбора&r. Он уничтожает предмет и превращает его в знания. Полезно, когда не хватает теорий."
 	]
-	quest.F7B209F2D93B4D48.quest_desc: [
+	quest.7CC47254B538796E.quest_desc: [
 		"Некоторые исследования и предметы дают &5Искажение&r. При большом искажении вы будете слышать шёпот, видеть странное и страдать от необычных событий. &eПроверка рассудка&r показывает, сколько искажения у вас накопилось."
 	]
-	quest.80F5D1E7A7CA7902.quest_desc: [
+	quest.06120FF2B4198662.quest_desc: [
 		"Деревья &eВеликого дерева&r растут в лесах и магических биомах. Их древесина идёт на стержни жезлов, мебель и многое другое. Не забудьте саженец."
 	]
 	quest.19B1357570494661.quest_desc: [
 		"&eСеребряное дерево&r редкое и обычно растёт рядом с узлами ауры. Отличный материал для стержней жезлов."
 	]
-	quest.D2A6DFCE422161F5.quest_desc: [
+	quest.62F3E09D19D26124.quest_desc: [
 		"Найдите три магических растения: &eМерцающий лист&r (у серебряных деревьев), &eПеплоцвет&r (пустыни) и &eВисгриб&r (тёмные пещеры). Они богаты аспектами."
 	]
-	quest.D976D827671C73B1.quest_desc: [
+	quest.2CAFD9A45E976A38.quest_desc: [
 		"Добудьте &eкиноварную руду&r и переплавьте её в &eРтуть&r. Разбейте &eянтароносный камень&r, чтобы получить &eЯнтарь&r. Оба — частые алхимические ингредиенты."
 	]
-	quest.DF7356535B6A9B9C.quest_desc: [
+	quest.01D69332C41FEA88.quest_desc: [
 		"&6Зачем:&r &eТигель&r — сердце алхимии. Он растворяет предметы в эссенцию и тратит её на превращение катализатора: таумиум, латунь, нитор, алюментум и многое другое."
 		"&6Как пользоваться&r &e1.&r Посыпьте котёл Salis Mundus. Поставьте тигель над огнём, лавой или нитором. &e2.&r Налейте воду и дождитесь кипения. &e3.&r Бросайте предметы с нужными аспектами или кликайте ими по верху тигля. &e4.&r Бросьте &eкатализатор&r (для таумиума — железный слиток). Нужная эссенция видна в рецепте EMI."
 		"&6Осторожно&r - Каждый крафт тратит воду: доливайте или поставьте Неиссякаемую урну. - Хватит эссенции и катализаторов — сделаете несколько предметов сразу. - Эссенция постепенно растворяется. &5Фиолетовые клубы&r — это ушедший в ауру &5флюкс&r. Кладите столько, сколько нужно, и крафтите сразу. - Shift + ПКМ пустой рукой опустошает тигель."
@@ -2197,13 +2197,13 @@
 	quest.4EA7E1C874C8B6F4.quest_desc: [
 		"&eНитор&r — парящее пламя, отличный источник света и ингредиент многих рецептов."
 	]
-	quest.8554EBDB1AD62D71.quest_desc: [
+	quest.666BAA22997BB0D5.quest_desc: [
 		"&eФлаконы эссенции&r вмещают немного эссенции. Кликните по тигелю или банке, чтобы наполнить флакон."
 	]
-	quest.FEE974239927D3BF.quest_desc: [
+	quest.1E3520367B36E2A9.quest_desc: [
 		"&eАлюментум&r горит очень жарко и долго. Его также можно бросать как взрывчатку."
 	]
-	quest.C33E369F8FD2AC37.quest_desc: [
+	quest.2DBD5D2203325FC6.quest_desc: [
 		"Бытовая алхимия позволяет делать в тигле полезные материалы: &eМагический жир&r, кожу, нити, слизь, порох и многое другое."
 	]
 	quest.0E4B8ECE8C8DEDFF.quest_desc: [
@@ -2215,7 +2215,7 @@
 	quest.36D579B308A15CFF.quest_desc: [
 		"&eМыло рассудка&r снимает временное искажение. &eСоли для ванн&r превращают воду в очищающую жидкость, которая убирает его ещё быстрее."
 	]
-	quest.B835D608816F6345.quest_desc: [
+	quest.445C1C657DBD631E.quest_desc: [
 		"&eМагическая купальня&r сама наполняет бассейн очищающей жидкостью."
 	]
 	quest.5C9B152816A119EC.quest_desc: [
@@ -2224,24 +2224,24 @@
 	quest.501E275863754FED.quest_desc: [
 		"Превратите железо в тигле в &eАлхимическую латунь&r. Она нужна для устройств, механизмов и жезлов."
 	]
-	quest.CA9C8B86E6D8C6AD.quest_desc: [
+	quest.4C5BB4A737DCFE4E.quest_desc: [
 		"&eТаумий&r — железо, пропитанное аспектами Praecantatio и Terra в тигле. Это основной металл тауматургии среднего уровня: инструменты, броня, устройства и наконечники жезлов."
 	]
 	quest.1FC5B7CB508130DA.quest_desc: [
 		"Таумиевые инструменты и броня прочнее железных и хорошо зачаровываются."
 	]
-	quest.8929B268CD0A81F3.quest_desc: [
+	quest.34E08EB9E0035FE7.quest_desc: [
 		"Бросайте руду в тигель с Salis Mundus, чтобы получить &eСамородные кластеры&r. Кластер переплавляется в два слитка."
 	]
-	quest.948722C131F55CF1.quest_desc: [
+	quest.434F6195C8A95ECC.quest_desc: [
 		"&6Зачем:&r инфузия и многие устройства расходуют &eэссенцию&r сотнями. &eПлавильня эссенции&r превращает любой лишний предмет в чистую рассортированную эссенцию."
 		"&6Цепочка&r &e1.&r Плавильня жжёт топливо, как печь, и плавит положенные предметы в сырую смесь. Примерно в одном случае из пяти часть уходит во &5флюкс&r. &e2.&r &eАлембики&r сверху перегоняют смесь в отдельные аспекты. Их можно ставить друг на друга ради объёма. Алюментум как топливо сильно ускоряет процесс. &e3.&r &eТрубы эссенции&r уносят её туда, где её тянут: в банки, к алтарю инфузии, в Тауматориум. &e4.&r &eЗащищённые банки&r хранят эссенцию. &eЭтикетка&r закрепляет банку за одним аспектом."
 		"&6Правила труб&r - Труба несёт только один аспект за раз, побеждает самая сильная тяга. Ставьте &eклапаны&r и фильтры, иначе сеть засорится. - Газ из трубы — значит, две тяги мешают друг другу. - &eБанка пустоты&r в конце уничтожает излишки, и линия не встаёт. - Банкой по алембику можно набрать вручную; Shift-клик пустой рукой опустошает."
 	]
-	quest.FBD2513A0C79E8C5.quest_desc: [
+	quest.6C76471C76254079.quest_desc: [
 		"&eЗащищённые банки&r хранят эссенцию. Наклейте на банку &eЭтикетку&r, чтобы она принимала только один аспект."
 	]
-	quest.D065E09C3C9B8840.quest_desc: [
+	quest.57FCDED99512DDF9.quest_desc: [
 		"&eПустотная банка&r уничтожает лишнюю эссенцию вместо того, чтобы блокировать линию."
 	]
 	quest.013238B8D54A81AF.quest_desc: [
@@ -2253,28 +2253,28 @@
 	quest.27331706220D63C0.quest_desc: [
 		"Питаясь вис &eAer&r от вис-ретранслятора или заряженного узла, &eОчиститель флюкса&r убирает флюксовую слизь и газ в радиусе 16 блоков и даже возвращает часть эссенции."
 	]
-	quest.CE6E511A51531C98.quest_desc: [
+	quest.3DE708B44144F61E.quest_desc: [
 		"Мехи ускоряют работу печей и плавилен."
 	]
 	quest.6E0C5F2C22623751.quest_desc: [
 		"&eВспомогательный насос&r и &eВентиляционный порт&r присоединяются к плавильне, ускоряя её и снижая флюкс."
 	]
-	quest.973FD2FFC9EBC13E.quest_desc: [
+	quest.42FDC88F079A570B.quest_desc: [
 		"&eЦентрифуга&r разделяет составную эссенцию на два аспекта, из которых она состоит."
 	]
-	quest.964A3FA88D221997.quest_desc: [
+	quest.0DE74F6F0AC922B2.quest_desc: [
 		"Улучшенная плавильня из таумия."
 	]
 	quest.7E17E4FA3C189272.quest_desc: [
 		"&eТауматорий&r — автоматический тигель: он берёт эссенцию из труб и выполняет изученные алхимические рецепты. Поставьте его над тиглем и добавьте мозговой блок."
 	]
-	quest.8F992E6B64FFDAEA.quest_desc: [
+	quest.407E3F99E318366C.quest_desc: [
 		"&eТрансфузеры&r наполнения и опустошения переносят эссенцию между сетями и устройствами на расстоянии."
 	]
 	quest.77F9E32C9C5971CE.quest_desc: [
 		"Избыток флюкса в ауре порождает порчу, разломы флюкса и опасные эффекты. &eКонденсатор флюкса&r с решётками вытягивает флюкс из ауры."
 	]
-	quest.C5E415AC440FB74B.quest_desc: [
+	quest.4F6AC4E2B7309815.quest_desc: [
 		"&eКоллапсар причинности&r, брошенный в разлом флюкса, закрывает его навсегда."
 	]
 	quest.044F81DA4F7B8F71.quest_desc: [
@@ -2296,10 +2296,10 @@
 	quest.51899B56CDC2FAFF.quest_desc: [
 		"Используется как основа для нескольких устройств ауромантии."
 	]
-	quest.E0F56C1727F20045.quest_desc: [
+	quest.39A4C68091C148C5.quest_desc: [
 		"Положите жезл на &eПодзаряжающий пьедестал&r, и он будет медленно наполняться Vis из ауры."
 	]
-	quest.F86FA312645D1974.quest_desc: [
+	quest.26C838F71894FFF8.quest_desc: [
 		"Поставьте его на магический верстак, чтобы тот собирал Vis с большей площади."
 	]
 	quest.744717740F13B403.quest_desc: [
@@ -2308,28 +2308,28 @@
 	quest.75703B5229F6E742.quest_desc: [
 		"&eЗолотые наконечники&r снижают затраты Vis на всё, что вы применяете."
 	]
-	quest.D66E794925858434.quest_desc: [
+	quest.6309D266EA3C61BD.quest_desc: [
 		"Медные наконечники дешёвы и неплохи для раннего жезла."
 	]
-	quest.FCC07126AF67F71A.quest_desc: [
+	quest.53259750C884250D.quest_desc: [
 		"Серебряные наконечники делаются инертными на магическом верстаке, а затем пробуждаются солью мира на алтаре инфузии."
 	]
 	quest.20E61B5B125E5983.quest_desc: [
 		"Инертные таумиевые наконечники делаются на магическом верстаке; заряженные на алтаре инфузии, они заметно повышают эффективность жезла."
 	]
-	quest.C087902EDA5E8C0F.quest_desc: [
+	quest.6A7B60E17F1D6BB7.quest_desc: [
 		"Лучшие наконечники мода. Нужен войд-металл из потусторонних исследований."
 	]
-	quest.CAAA7DF023FD3B06.quest_desc: [
+	quest.2F39C43654D40800.quest_desc: [
 		"&eСтержень из великого дерева&r вмещает гораздо больше Vis, чем простая палка."
 	]
 	quest.062FC5E4C9276C79.quest_desc: [
 		"&eСтержень из серебряного дерева&r очень ёмкий и нужен для посохов."
 	]
-	quest.ACD545F507E59BC4.quest_desc: [
+	quest.608DF513ECD2FD45.quest_desc: [
 		"Стихийные стержни сами медленно восстанавливают один первичный аспект."
 	]
-	quest.CD16047549C36E3D.quest_desc: [
+	quest.50FAE611091DFC38.quest_desc: [
 		"Ещё стержни со своими аспектами восстановления. Соберите все!"
 	]
 	quest.09972E74CBFCA556.quest_desc: [
@@ -2341,7 +2341,7 @@
 	quest.12657985BB2E0F7F.quest_desc: [
 		"Сердцевина из серебряного дерева — лучшая среди не-первичных."
 	]
-	quest.F88D26E6895960E0.quest_desc: [
+	quest.343352FC1FF923CA.quest_desc: [
 		"&eПервичная жемчужина&r хранит все первичные аспекты в идеальном равновесии. Это редкое сокровище потусторонних мест мира. Где её найти, подскажет Таумономикон."
 	]
 	quest.2ED27157A4F28252.quest_desc: [
@@ -2350,7 +2350,7 @@
 	quest.3961220854F65DD9.quest_desc: [
 		"&eУлучшенный фокус&r вмещает более сложные заклинания. Создаётся инфузией."
 	]
-	quest.EBB00C918F54A504.quest_desc: [
+	quest.22679D17CB8E9821.quest_desc: [
 		"&eВеликий фокус&r позволяет сочетать множество эффектов и модификаторов в одном разрушительном заклинании."
 	]
 	quest.4091E60FA3F47ADD.quest_desc: [
@@ -2362,31 +2362,31 @@
 	quest.10869492E6F0BFFA.quest_desc: [
 		"&eПреобразователь узла&r управляемо вытягивает Vis из узла и передаёт её через ретрансляторы."
 	]
-	quest.C2BFF080B11A4486.quest_desc: [
+	quest.0386463F00686BDA.quest_desc: [
 		"&eРетрансляторы Vis&r передают Vis от преобразователя к устройствам и другим ретрансляторам."
 	]
-	quest.D08D6B7CB08824F8.quest_desc: [
+	quest.7211F1886C3B2AFF.quest_desc: [
 		"Изучите &eОткрытие артефакторики&r и создайте &eОчки откровения&r. Они показывают узлы ауры, содержимое эссенции и аспекты без Таумометра в руке."
 	]
-	quest.845D67BC1439B0A7.quest_desc: [
+	quest.20A6B3922320747B.quest_desc: [
 		"Переключайте &eРешётку для предметов&r рукой или редстоуном. Открытая, она пропускает упавшие предметы, а загруженные сверху выбрасывает снизу."
 	]
-	quest.DC71F69D97D0FFBA.quest_desc: [
+	quest.55ED7FA9334C7782.quest_desc: [
 		"Подсвечники из латуни, таумия и металла пустоты держат сальные свечи. Металл значит больше, чем подумал бы обычный кузнец."
 	]
-	quest.ACDE6110BA8307B5.quest_desc: [
+	quest.10283D25DC6EBEB1.quest_desc: [
 		"Блоки с запечатлённой памятью — &eАрканная дверь&r, &eЗащищённое стекло&r и &eАрканная нажимная плита&r — подчиняются только тому, кто их поставил, и снять их можно лишь его жезлом. Железные и золотые &eключи&r дают доступ друзьям."
 	]
 	quest.77544C63747E28A7.quest_desc: [
 		"Точило, укреплённое таумием, собирается на арканном верстаке."
 	]
-	quest.AD059EE81BCC79DE.quest_desc: [
+	quest.6A01757567EB6C5B.quest_desc: [
 		"&eПростые магические механизмы&r и &eЖелезные пластины&r — детали почти всех устройств этой главы."
 	]
 	quest.061BBAC782A58AAF.quest_desc: [
 		"&eСложные магические механизмы&r нужны для големов, турелей и продвинутых машин."
 	]
-	quest.A66DF4E8CCE291D4.quest_desc: [
+	quest.52CCBDFEE54E40E9.quest_desc: [
 		"Ингредиент для зеркал и магических линз."
 	]
 	quest.204058444E71B213.quest_desc: [
@@ -2395,10 +2395,10 @@
 	quest.709BD1ADB0E1A440.quest_desc: [
 		"Ускоряет рост растений рядом. Расходует эссенцию Herba."
 	]
-	quest.C599D9D805437603.quest_desc: [
+	quest.2C552CAE7C4098C3.quest_desc: [
 		"Заставляет животных рядом размножаться. Расходует эссенцию Victus."
 	]
-	quest.F923B6F4C7E7EF91.quest_desc: [
+	quest.26F6AC89E372E638.quest_desc: [
 		"Сундук, проглатывающий предметы, брошенные на него сверху. Отлично подходит для сбора дропа."
 	]
 	quest.586E9C79344A98D4.quest_desc: [
@@ -2419,37 +2419,37 @@
 	quest.0B97EDEF4B84F76C.quest_desc: [
 		"&eДиоптра&r показывает уровни Vis и флюкса в окрестных чанках."
 	]
-	quest.836B8153244D7352.quest_desc: [
+	quest.11FFAFC82FA1F799.quest_desc: [
 		"Автоматически крафтит по шаблону, когда получает ингредиенты."
 	]
-	quest.C48EB2056645341B.quest_desc: [
+	quest.430E0013347D178E.quest_desc: [
 		"Два связанных &eМагических зеркала&r переносят брошенные в одно предметы в другое на любое расстояние."
 	]
 	quest.4BF09F6040719162.quest_desc: [
 		"Связанные зеркала, переносящие эссенцию вместо предметов."
 	]
-	quest.F63AA8FE4D3C22D1.quest_desc: [
+	quest.2972CBB92C748480.quest_desc: [
 		"Свяжите ручное зеркало с магическим, чтобы отправлять предметы домой откуда угодно."
 	]
-	quest.A0FA7F44A2C0ED99.quest_desc: [
+	quest.4E2B9407B892FB28.quest_desc: [
 		"Позволяет другим игрокам скопировать завершённые вами исследования."
 	]
 	quest.395F5F81D7B98C23.quest_desc: [
 		"Крюк-кошка, работающий на Vis."
 	]
-	quest.9597AC66C4386605.quest_desc: [
+	quest.6F97355F755171E1.quest_desc: [
 		"Турель, стреляющая стрелами во враждебных существ."
 	]
 	quest.7A2CF7A3DB790439.quest_desc: [
 		"Можно настроить на определённые цели."
 	]
-	quest.8C5892D25A546875.quest_desc: [
+	quest.04454FD1A1224E37.quest_desc: [
 		"Переделайте турель, чтобы она целилась в землю, а не во врагов. &eМистический бур&r несёт упрощённый жезл с эффектом фокуса разрушения и сам выкапывает большие области."
 	]
 	quest.2FB2C3A5C575B69E.quest_desc: [
 		"Постройте &eПресс големов&r и создайте &eМеханический разум&r. В прессе вы сочетаете материал, голову, руки, ноги и дополнения в голема."
 	]
-	quest.890799B0B636640B.quest_desc: [
+	quest.01B52120FF085CD3.quest_desc: [
 		"Спрессуйте первого &eГолема&r. Изучение материалов (дерево, глина, железо, латунь, таумий, войд-металл) открывает более прочные тела."
 	]
 	quest.5770AE4F421D562E.quest_desc: [
@@ -2460,10 +2460,10 @@
 	quest.01CA720F5BA0BD45.quest_desc: [
 		"Големы подбирают предметы в области печати и относят домой."
 	]
-	quest.EAFCB20119F50A98.quest_desc: [
+	quest.5583E40E6F7E86D1.quest_desc: [
 		"Големы складывают то, что несут, в отмеченный контейнер."
 	]
-	quest.B97ECE6CD1D861EF.quest_desc: [
+	quest.56C83D0EDC087BAC.quest_desc: [
 		"Големы забирают предметы из отмеченного контейнера."
 	]
 	quest.214122877D835DA1.quest_desc: [
@@ -2478,10 +2478,10 @@
 	quest.521700521A339B22.quest_desc: [
 		"Големы с руками-разрушителями ломают блоки в области печати."
 	]
-	quest.85A56BB080850C4F.quest_desc: [
+	quest.55415AB8C5B6B1CB.quest_desc: [
 		"Мозг, пропитанный магией. Големы с ним выполняют сложные задачи и работают с фильтрами."
 	]
-	quest.9F1E7728DBAF492E.quest_desc: [
+	quest.120A13B50B7CF6D7.quest_desc: [
 		"Под редстоун-сигналом &eКандалы голема&r останавливают каждого голема, прошедшего по ним, пока сигнал не исчезнет."
 	]
 	quest.61A7A36DE88D3540.quest_desc: [
@@ -2490,10 +2490,10 @@
 	quest.29FD91AD02088C44.quest_desc: [
 		"Големы используют предмет из рук на отмеченном блоке."
 	]
-	quest.F2886611E7822E9C.quest_desc: [
+	quest.5FA5ECAC7035DEBA.quest_desc: [
 		"Големы рубят деревья и сажают саженцы."
 	]
-	quest.B8DF12217DAE935C.quest_desc: [
+	quest.2AE6D523C37EA9CC.quest_desc: [
 		"Големы забивают лишних животных, оставляя пары для размножения."
 	]
 	quest.003AA5CFEA4B60C1.quest_desc: [
@@ -2502,7 +2502,7 @@
 	quest.416FDA0DF3F6F567.quest_desc: [
 		"Цилиндры, фески, бабочки, очки. Ваши големы заслуживают хорошо выглядеть."
 	]
-	quest.A0271BDDF349E6E0.quest_desc: [
+	quest.213E7A80CF2A3E5F.quest_desc: [
 		"Мозг в защищённой банке, поглощающий сферы опыта вокруг."
 	]
 	quest.1AE3CF170E393F2F.quest_desc: [
@@ -2519,19 +2519,19 @@
 		"&6Как пользоваться&r &e1.&r Постройте алтарь по странице Таумономикона и завершите его Salis Mundus: вокруг &eРунической матрицы&r образуются столбы. &e2.&r Положите целевой предмет на центральный пьедестал под матрицей. &e3.&r Остальные ингредиенты — на &eМагические пьедесталы&r вокруг. &e4.&r Рядом держите &eЗащищённые банки&r с нужной эссенцией. &e5.&r Кликните жезлом по матрице. Сначала уходит эссенция, затем предметы."
 		"&6Нестабильность&r Если эссенция кончилась или нет предмета, крафт встаёт, и риск растёт: предметы слетают с пьедесталов, появляется флюкс, бывает и хуже. - Ставьте пьедесталы &eсимметрично&r: у каждого должна быть пара напротив. - Свечи, черепа и подобный декор, расставленные симметрично, снижают нестабильность. - &eСтабилизаторы&r, соединённые с пьедесталами &eРедстоун-инкрустацией&r, принимают разряды на себя (на защищённых пьедесталах светятся руны). - Камни скорости или экономии ставятся под четыре столба."
 	]
-	quest.8FAD1342DF487A15.quest_desc: [
+	quest.7AADA5833793C486.quest_desc: [
 		"Поставьте эти камни у матрицы, чтобы инфузия шла быстрее или дешевле."
 	]
 	quest.55FF56EE33952F06.quest_desc: [
 		"&eСтабилизаторы&r и &eРедстоун-инкрустации&r вокруг алтаря сильно снижают нестабильность."
 	]
-	quest.8FFA0A7866C82824.quest_desc: [
+	quest.037F22DA3EC33F31.quest_desc: [
 		"Алтарь инфузии из потустороннего камня работает иначе. Отсканируйте потусторонний камень, чтобы открыть рецепт."
 	]
 	quest.36A110C17280080C.quest_desc: [
 		"Алтарь инфузии из древнего камня. Отсканируйте древний камень, чтобы открыть рецепт."
 	]
-	quest.BB2AEF331651FF59.quest_desc: [
+	quest.0FD98043C7022CE3.quest_desc: [
 		"Пропитайте кристаллы Vis вместе с семенами, чтобы получить &eкристаллические семена&r, растущие на камне. Соберите все шесть первичных типов."
 	]
 	quest.1ADD854C5E49EC42.quest_desc: [
@@ -2558,25 +2558,25 @@
 	quest.77A85AF8E00AE549.quest_desc: [
 		"У каждого стихийного инструмента своя способность: кирка подсвечивает руды, топор притягивает предметы, меч создаёт восходящий поток, лопата копает 3×3."
 	]
-	quest.E7462E03E846C28B.quest_desc: [
+	quest.51BA2AA618123070.quest_desc: [
 		"Камни путешествия ускоряют, барьерные камни не пускают мобов."
 	]
-	quest.CA426EF1199DA5E0.quest_desc: [
+	quest.1CDFCC5E2615803B.quest_desc: [
 		"Найдите книгу, которую культисты называют &eБагровые обряды&r, и изучите её. Она откроет &5Погружение в потустороннее&r."
 	]
 	quest.7B1817A2041AB2DB.quest_desc: [
 		"Странные &5Семена пустоты&r морфически нестабильны. Если связать их с металлом, из них может выйти толк."
 	]
-	quest.882153A337B3184A.quest_desc: [
+	quest.08936C4771037DA5.quest_desc: [
 		"&5Войд-металл&r — таумий, связанный с семенем пустоты. Чинит себя сам, но даёт искажение."
 	]
-	quest.CB003CF5CAE126A9.quest_desc: [
+	quest.47313695560905C3.quest_desc: [
 		"Инструменты и броня из войд-металла со временем чинят себя сами."
 	]
 	quest.26A5AD5E45BB985B.quest_desc: [
 		"Сочетает защиту крепостной брони со скидкой Vis одеяния."
 	]
-	quest.918C1F1DBF986951.quest_desc: [
+	quest.77BC5933A854A2C2.quest_desc: [
 		"Самая быстрая и эффективная плавильня эссенции."
 	]
 	quest.207FC9053D26E0F0.quest_desc: [
@@ -2585,7 +2585,7 @@
 	quest.676C4ED1850F40E5.quest_desc: [
 		"Вытягивает флюкс из ауры и конденсирует его в новые семена пустоты."
 	]
-	quest.CBA8BA8883808571.quest_desc: [
+	quest.32661BE3858D1A5D.quest_desc: [
 		"Оберег, дарующий знания о потустороннем ценой вашего рассудка."
 	]
 	quest.65B846737F9EC14E.quest_desc: [
@@ -2594,7 +2594,7 @@
 	quest.54A0DB2172B6D451.quest_desc: [
 		"Кирка и лопата в одном, копает область 3×3 и облагораживает руды."
 	]
-	quest.DF15C2ED0EF44605.quest_desc: [
+	quest.1EA8F43BF31994F3.quest_desc: [
 		"Обелиски — это двери, а глаза — ключи. Создайте &5Потусторонние глаза&r и вставьте четыре в замковый камень потустороннего алтаря."
 	]
 }

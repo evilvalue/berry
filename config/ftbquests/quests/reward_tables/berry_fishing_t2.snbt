@@ -1,11 +1,11 @@
 {
-	id: "B8ACBAAB5B25C242"
+	id: "48F52E5EA7B3AC81"
 	title: "Рыбалка — глубина"
 	loot_size: 1
 	order_index: 17
 	rewards: [
 		{
-			id: "A1B4F96ACB8EE381"
+			id: "4D1AB5EE5CA44A80"
 			item: {
 				count: 1
 				id: "starcatcher:bobber"
@@ -25,7 +25,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "A2027592F14697CD"
+			id: "77F002AEE9102177"
 			item: {
 				count: 1
 				id: "starcatcher:almighty_worm"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8588354FB47D2240"
+			id: "65AD153C4FD9702E"
 			item: {
 				count: 1
 				id: "starcatcher:hook"

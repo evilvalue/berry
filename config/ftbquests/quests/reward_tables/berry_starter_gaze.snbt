@@ -5,7 +5,7 @@
 	order_index: 35
 	rewards: [
 		{
-			id: "C694659B05E9ED95"
+			id: "5BF61BFCE3B05B2C"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "B505E72284DCBAEF"
+			id: "2A727C84F1D902BC"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "CF80DDBB66547841"
+			id: "70E752B96D7A7C55"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -75,7 +75,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "95DFEFFCCE87CD71"
+			id: "162B4E8866DE49D4"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"
@@ -104,7 +104,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "B606A7931447B0AC"
+			id: "116C91D5ADB79A46"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"

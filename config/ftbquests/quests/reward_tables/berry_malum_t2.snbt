@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "DB0D001E0926F958"
+			id: "468E28FBA8B4FF71"
 			item: {
 				count: 1
 				id: "malum:rune_of_dexterity"
@@ -25,7 +25,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "D2C463EC3EB74F9F"
+			id: "6F950426D682FA15"
 			item: {
 				count: 1
 				id: "malum:soul_stained_steel_chestplate"
@@ -34,7 +34,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "FEC0C7E927D6BF4A"
+			id: "342DF438876454BB"
 			item: {
 				count: 1
 				id: "malum:runewood_obelisk"
@@ -44,7 +44,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "FF58B3D02EFD40D9"
+			id: "740093689BCB05A1"
 			item: {
 				count: 1
 				id: "malum:totemic_staff"
@@ -92,7 +92,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "B955F4968C11E637"
+			id: "363A69A6A51A6EBD"
 			item: {
 				count: 1
 				id: "malum:repair_pylon"
@@ -102,7 +102,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "C8D7C6E97AA08E91"
+			id: "674C30B019478CB4"
 			item: {
 				count: 1
 				id: "malum:alchemical_calx"
@@ -121,7 +121,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "A303CDFD239ED359"
+			id: "7C8321417D461D02"
 			item: {
 				count: 1
 				id: "malum:rune_of_bolstering"
@@ -130,7 +130,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "DD52CD10122F38EE"
+			id: "2E3E81FA12239751"
 			item: {
 				count: 1
 				id: "malum:rune_of_ailment_cleansing"
@@ -150,7 +150,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "9A1E542601FD1E70"
+			id: "6CD7308018D149C8"
 			item: {
 				count: 1
 				id: "malum:blazing_diode"
@@ -160,7 +160,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "D456BC32B3BE8C6F"
+			id: "5F16EC947F706D45"
 			item: {
 				count: 1
 				id: "malum:spirit_catalyzer"

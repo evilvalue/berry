@@ -1,5 +1,5 @@
 {
-	id: "A5BFB2C629139441"
+	id: "03D5C826A8641925"
 	title: "Ботаника — глубина"
 	loot_size: 1
 	order_index: 3
@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "DEAB812313FD8609"
+			id: "22EBB544AC4C26BE"
 			item: {
 				count: 1
 				id: "botania:loonium"
@@ -35,7 +35,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "9A87ADE6280D0B47"
+			id: "5D8641183AA087FF"
 			item: {
 				count: 1
 				id: "botania:pollidisiac"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "A142CAE31BD9792E"
+			id: "5F0A1C7A3AC69872"
 			item: {
 				count: 1
 				id: "botania:hopperhock"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8C988D7AD495F723"
+			id: "52B9402B3DF5B448"
 			item: {
 				count: 1
 				id: "botania:rune_earth"
@@ -65,7 +65,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B7DFE1E708AF81FE"
+			id: "0389F544F8E00CD5"
 			item: {
 				count: 1
 				id: "botania:rannuncarpus"
@@ -85,7 +85,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F6D4F763D6E798AE"
+			id: "4EDE47E7FAD5D8CA"
 			item: {
 				count: 1
 				id: "botania:mana_tablet"
@@ -104,7 +104,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "BFF88CFF2D00E42F"
+			id: "232C2357E8BFA5BC"
 			item: {
 				count: 1
 				id: "botania:thermalily"
@@ -114,7 +114,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "AAA075C21A1F9743"
+			id: "324D5176A2F47AAF"
 			item: {
 				count: 1
 				id: "botania:elementium_sword"
@@ -123,7 +123,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "DABD5423DC23AF40"
+			id: "285BF4B69FB3C236"
 			item: {
 				count: 1
 				id: "botania:gaia_pylon"
@@ -173,7 +173,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "AD11F544C47E321A"
+			id: "0B86958A8F982ED2"
 			item: {
 				count: 1
 				id: "botania:mana_spreader"
@@ -183,7 +183,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F5A3BB9FBC4C4542"
+			id: "420F484903D37744"
 			item: {
 				count: 1
 				id: "botania:lexicon"

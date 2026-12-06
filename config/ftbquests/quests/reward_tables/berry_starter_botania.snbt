@@ -5,7 +5,7 @@
 	order_index: 27
 	rewards: [
 		{
-			id: "F54629CE780AD679"
+			id: "6E26E55A4D4D3D80"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -25,7 +25,7 @@
 			random_bonus: 8
 		}
 		{
-			id: "89AB10DD26BF0616"
+			id: "59FD371690831485"
 			item: {
 				count: 1
 				id: "minecraft:coal"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "F63DE2B266830862"
+			id: "3A4831B528F01C44"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "991A097FAA2F972A"
+			id: "0FA1DB3652C1AA62"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "FF94E248766A1E88"
+			id: "24C9215522F2D57F"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
@@ -75,7 +75,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "C1E7457E7E843593"
+			id: "4D13CC7EBF37F177"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"
@@ -85,7 +85,7 @@
 			random_bonus: 1
 		}
 		{
-			id: "A462F47B11466002"
+			id: "5F017ACE88D00D7F"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
@@ -104,7 +104,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "F7DEA95D123B909D"
+			id: "0351D5F5069BF7C1"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"

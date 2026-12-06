@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A016"
+			id: "1BE2C1B9CAD55063"
 			image: "berrytrip:textures/gui/chapters/crossover.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A017"
+			id: "460D911A5789569A"
 			image: "berrytrip:textures/gui/chapters/crossover_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -32,19 +32,19 @@
 		{
 			id: "06367F430E1CD67E"
 			dependencies: [
-				"D22FF4F52802BE27"
+				"21236DAD53D7A045"
 			]
 			shape: "diamond"
 			rewards: [
 				{
-					id: "F4A325C77EFD8D22"
+					id: "587821FD9006C8D1"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F56517B23EDBFC03"
-					table_id: -7737784628401983989L
+					id: "13873354644FFD7E"
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -64,7 +64,7 @@
 			y: 1.04d
 		}
 		{
-			id: "D22FF4F52802BE27"
+			id: "21236DAD53D7A045"
 			shape: "diamond"
 			rewards: [
 				{
@@ -75,7 +75,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0E81F112A8A8782F"
-					table_id: -7737784628401983989L
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -95,7 +95,7 @@
 			y: 1.47d
 		}
 		{
-			id: "908FA7196C8FB318"
+			id: "737844DFCEB4AA8C"
 			dependencies: [
 				"06367F430E1CD67E"
 			]
@@ -108,8 +108,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "87FFC935C6C16CF0"
-					table_id: -7737784628401983989L
+					id: "7807516952F4B322"
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -117,7 +117,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "8273B6CF3E090259"
+					id: "6D98DFDF8A8D3E9F"
 					item: {
 						count: 1
 						id: "thaumaturge:alumentum"
@@ -129,7 +129,7 @@
 			y: 2.51d
 		}
 		{
-			id: "90345FD0C9B11EF4"
+			id: "585EDD1966362DDC"
 			dependencies: [
 				"06367F430E1CD67E"
 			]
@@ -143,7 +143,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "03EAFFA671E248ED"
-					table_id: -7737784628401983989L
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -163,7 +163,7 @@
 			y: 1.04d
 		}
 		{
-			id: "FDB919410D65613F"
+			id: "526CD97B585DE6E8"
 			dependencies: [
 				"06367F430E1CD67E"
 			]
@@ -176,8 +176,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F844F2040BF74F26"
-					table_id: -7737784628401983989L
+					id: "2087D5EC5A376EF9"
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -197,7 +197,7 @@
 			y: -0.43d
 		}
 		{
-			id: "A3FE74419E8797D8"
+			id: "35E453F263C83D66"
 			shape: "diamond"
 			rewards: [
 				{
@@ -208,7 +208,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1B61391A412EB5E8"
-					table_id: -7737784628401983989L
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -228,11 +228,11 @@
 			y: 0.00d
 		}
 		{
-			id: "D78C88F816DA4B15"
+			id: "1DF040C06BB6DFC0"
 			dependencies: [
-				"A3FE74419E8797D8"
-				"90345FD0C9B11EF4"
-				"FDB919410D65613F"
+				"35E453F263C83D66"
+				"585EDD1966362DDC"
+				"526CD97B585DE6E8"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -244,7 +244,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2ACA9BFD79DCDCCE"
-					table_id: -7737784628401983989L
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -252,7 +252,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8AF728BC4E45717F"
+					id: "69C4A2E18DA6300F"
 					item: {
 						count: 1
 						id: "botania:terrasteel_ingot"
@@ -270,7 +270,7 @@
 				}
 				{
 					count: 1L
-					id: "BF87F624582394A2"
+					id: "67049ADAD017BF2F"
 					item: {
 						count: 1
 						id: "thaumaturge:infusion_matrix"
@@ -284,18 +284,18 @@
 		{
 			id: "366E97505BE1C63D"
 			dependencies: [
-				"90345FD0C9B11EF4"
+				"585EDD1966362DDC"
 			]
 			rewards: [
 				{
-					id: "CE23FB9010285771"
+					id: "7342CBD9E5C6742B"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "03C60A8CD18F3F46"
-					table_id: -7737784628401983989L
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -303,7 +303,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "DFC3DA94D80D455B"
+					id: "6616337D67E4F492"
 					item: {
 						count: 1
 						id: "malum:refined_soulstone"
@@ -317,18 +317,18 @@
 		{
 			id: "4B7E55F1D9728301"
 			dependencies: [
-				"D22FF4F52802BE27"
+				"21236DAD53D7A045"
 			]
 			rewards: [
 				{
-					id: "CE93CA1B450803B5"
+					id: "40F855AA77362774"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "69A1A3BE9C9D06AF"
-					table_id: -7737784628401983989L
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]
@@ -348,20 +348,20 @@
 			y: 2.39d
 		}
 		{
-			id: "F884B6BFE65CFC18"
+			id: "6768196511685D75"
 			dependencies: [
-				"A3FE74419E8797D8"
+				"35E453F263C83D66"
 			]
 			rewards: [
 				{
-					id: "C13C3E9EEAC85463"
+					id: "1188CC664142D009"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D3015AC50706A4CD"
-					table_id: -7737784628401983989L
+					id: "7DF33CEC0AF8B954"
+					table_id: 7280376899629866741L
 					type: "random"
 				}
 			]

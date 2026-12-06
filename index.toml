@@ -254,63 +254,63 @@ hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "e6516c27a759c1c44fdedca5bd6cf0dc1cdcaf4aa1eaeda8590393b30a5b2bb1"
+hash = "0434cdfcb88995b88c57bfe871ef62de05909ef8e47418739d201a62f1d27f14"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
-hash = "74ae751071fd14d79bb1137da3eeec5b4d4c7b977c498debe0df13b8c4f27058"
+hash = "1996865bce7bd4dcf99f426a5d0c840afb04ae7a7ae440c62eae3ced856b8460"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "1c029be8d6065f34418b0e40070e7d1b1719cfbb4bbfcce6befe2855841325af"
+hash = "7821387db87d67248b47951c75f77a9bbad2f8c9bc0051481503f7cc48724667"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dawnoftime.snbt"
-hash = "2ef8c08852dcf6e8f9a209cd20bda5ea8aa01d96bc6b2736578ebf1f925bd07d"
+hash = "b015bf0eac04de0a691424499aa9e3d3e17a5f5fb4bc31c7ddaa4036d454fd2c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "de94ed2902a22c65bdb4e44f52e700bfd1cbf591a963f47688d41ccfd496255f"
+hash = "8bcdc616fea60f42e1f6645cb25b52ded96494cbd4a1981c86333fd3415c0922"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "1a391ac19c0576a7434c97e099e38295e40d690ae7bd61319b65ca051bce10ab"
+hash = "a414b394fd30e439d5917690a7d4815dd02f55352ff6431df4b0bcfa75396084"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farming.snbt"
-hash = "e902813e224984f5e7d186b3c13f14c67319b0238694c7721eca48f209a2b50b"
+hash = "a909854612ef063000f383d9a2ca8813feb2f3efa7e80680043ee1999e585f71"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "601b30f738676b67cf33c005c53a0f556dc395951c25d8a12fd1280b425fdb3e"
+hash = "7f9e0796f9c774f6776227feb6bab9f4f081a7135e926f2c96f7ca5cf2c56291"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "56e44560302440000263f052b6713a5f029e3b1abd57e252909a3ffc41996626"
+hash = "bc7b8b6049a60c9b381de740fd2244ea8e1b7dd05311c53b4223fe34a0f2ce0d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gaze.snbt"
-hash = "7a792529158ab693a1a86d270231755986904291ba4b9d63f530a53939114cf1"
+hash = "aa7fd161d1dab1283e0c4182d7d96241770120524ee3183553b68552a35d8412"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "1f24596bc483c5db536a8cc1704c6664fd323f544bff2e0da973c5c350c18dab"
+hash = "6f440fcb306a8dde73c8b792d9dd28af53a08efc97a43c8d3c4257a52547a393"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "144ca94ce41d0fd167bc77072a7ee4a44948ffe84ccd2e1e073e3bb32eae82b3"
+hash = "8ae86de4f67718c28cb0e1e39482b1405ef0c65ca288be8e1b02783d898664a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "dd0d5d002c3886cdc85de0f805509266458d28a6a45165df22d2d9ab498eb62c"
+hash = "261ded4f680ab03157eefc00530d4994e55fbca75dac83549d182f6db8e5600c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "45ba3bba0f5070c55c0f2bc5d1889573505e7e92bb938e587746f955edddd9d5"
+hash = "9a91ba586faecdea8e55de8e2cec738563946bd3d4174c9b0ad6a69860a03f46"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "1e61f12a16364ff564c30b606350683bcaf5369aab43cf500623c8570164bc01"
+hash = "291e7f71bbd58a676123ed18a06f57dd6c4be17ffa6f0786d6f773c9d7f92feb"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -318,183 +318,183 @@ hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bc0b4be953c9bdc2453fda902563c3adcc5fdefc8fa09b9977c852c98381e17b"
+hash = "de7d99bde7744cc483529428693852d7de583fa01ea1bf33b0b746b717e7d462"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "8a1807fe78554e895df8dc7ae0f3f96184dbcbfed5785482a0866bccb63be799"
+hash = "9a291cd47ea6cda7a7b89ec39bc2b30bbac76869272779ad47e07556d0794370"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_bees_t1.snbt"
-hash = "f4cb7e4c83e721b9567e6f4e1f9b0bacdf76cb6a61d3ade1e4b833bd8912df6c"
+hash = "32dc47ba95ba2edfa2232a6906e9467226891da0608cf1936e7cc5a2ae7741f7"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_bees_t2.snbt"
-hash = "e0d4604974f3c8900ea436fdcc5865cd4280dff8a1c418d984712a6c47bef0e0"
+hash = "59a269eb2266346ab016e0eaed3e6c42cd6821e91eb5f4c2e438647dca5282f2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_t1.snbt"
-hash = "eb5b5488e47a6be8fe4967afe8e1eb3b2f61a1bda53d0c775defebad9c12da31"
+hash = "818e501de774dbcff0503bb5753fdb1348b5a5b8f6a77916dfa828b947ee0997"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_t2.snbt"
-hash = "b9bfde0d3d613a1e764a5240447f707ff2395d0a7083bb7c84f4417bd2d69971"
+hash = "5460ba3e2538b16c5098e6ac7500d36427cc4e77d6a504d07697bf9349b680d6"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_crossover_t1.snbt"
-hash = "2c29e407e093e4a126e8604816103a1f4d9ccc324cf1b7c93e0ed1a82718495b"
+hash = "9368f2f387358e68ed12cba341fda8663c294d37fa08e6a178311452221127e5"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_crossover_t2.snbt"
-hash = "52f1aff21903a02d683db24d6f99dc485fee33071708d55f1fa1e04a4946beb7"
+hash = "56932c7d5fe3be420fa013e720751e7216f3ca1debd43e4c899514dbafa03cf4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_dawnoftime_t1.snbt"
-hash = "a1935ef53ddbd90631cd6c28c3944467cf516d75bf3ab3bbb6216761c128baa3"
+hash = "d435dfa6a557fe1b1a926e9f96c731c891930872752eff44a5c0d20db2e3ac3a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_dawnoftime_t2.snbt"
-hash = "93e33f7b01b659f6c8a8dc0aa4c6df9f87f363da2cbb48bb49fcbffeff1c7774"
+hash = "4399909cfd2ba05414a1b340d39664c06eb53e2793d29b1e57861c4e95da9ec9"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_deeperdarker_t1.snbt"
-hash = "f1fb3704cd46be384d345abcad2955431cd82f2b7296bcded6b995b559ab7cd7"
+hash = "9787ceab6689633f30f6580893c3caf13e6aaa3b2813786b7ea2cd30e683615c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_deeperdarker_t2.snbt"
-hash = "1f952de630aa3d44fd6b5830d376016d047656e661d4e5a42157335e130275d0"
+hash = "e0e575c01579a1eeef9c77acd202beda7fea25cba80599a6cd0c160e7d085d3b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_exploration_t1.snbt"
-hash = "6dabd24e2560e0e6e638950aeb7cec071296055ae7dc6b0eb2f5fdeae2164ea7"
+hash = "fe31154d2268cde1db546b8d83b07848a80347fb8f7a74b1e20dd17ecec33110"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_exploration_t2.snbt"
-hash = "255b5ae7e6747b0176c60c66672cf89381124a55722aed503724e72966fd2f9b"
+hash = "f5c3025b051de83f2e63c362f1050377158b1a720f1aae95419fefeada66463a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_farming_t1.snbt"
-hash = "94278ec48d04e8b9dda5d00235aa96ee38b8049842ab3111cc3b305b3985d9ef"
+hash = "4cbdc87c7af3fcb2d438804f1d0dcdf8426013773ee68f2c8b937260d57c07ab"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_farming_t2.snbt"
-hash = "4759154052ac618a086ebb7b294c23edaf2bcff8c002a96f8eb8c6250d148ff2"
+hash = "12cc195867a6062aa29ce43976f6367765bcb3dd13ab7dafe6fe6fc851fc16cc"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_first_steps_t1.snbt"
-hash = "c4bf4ccacc2970bd11494fe864e364d6654d00613ba910d6d937b6cf0660e2e1"
+hash = "3a811346ec8e83c44d62eb1d9592b025cca8e9134aeb3444785dd258d01f6955"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_first_steps_t2.snbt"
-hash = "f02eedab070a6b398bb34f6a8865574759557f0bc2fe96085a7742389d052672"
+hash = "a0c5fb9b5ad2c37c8f9dea394267fc678a1045069f9201690162e1f08e5fc466"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_fishing_t1.snbt"
-hash = "d33ed3c2f68a96144791b44115aa6931afb292d0e78a0bf6a86caf7e73343c4c"
+hash = "04a71790aebfa540bcf8e0c2a03d590b52a05ef4354fe4e96c6ec9836a42b12a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_fishing_t2.snbt"
-hash = "43313392055617b25c0f95366551a7471759c5440c76ccd4567f23f4b12f908e"
+hash = "dfa5a4f7c88f174d0523f416d366df19f728b2849dad93fdb9821c1770608da9"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchen_t1.snbt"
-hash = "b622f22638fd49c7139412b064922e547bc373cfb96770413264e1b628a3c872"
+hash = "e5a77fe92ad8b409fdc3c325c8461b7c77d01090a1d84d4f249ca59a49de8595"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchen_t2.snbt"
-hash = "a992f33506bbbb53cc758eda766512f6804a0f42ae9a62cd1ce082c5802e7188"
+hash = "6e8b6b290321bd7c6d74f5bf5da6b57a666ba8695c81e6792daf0a4b826332f9"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_t1.snbt"
-hash = "5c21c718c55e674aa201fb224fa907d8d3ac618ee5bf5d867a55b496e4d94d11"
+hash = "741d02cb8ba67b263ab35af8a510800d5f9f9545673c9f17f062d56bec80d596"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_t2.snbt"
-hash = "7a0fe089ac8737b07e3918b66d0174819744d13c1e257a179f85b05032779905"
+hash = "43d7f711ddfe746b41e6f6bea5b699991af2d618a2e877cea3ff21048248755b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_maid_t1.snbt"
-hash = "23a49489dcd3fd6298ff7c12782177ee8bd7a96db5ece28f58e627d74681dcef"
+hash = "228b32b2bc2f92a4ba20db60e187e3d3e97edb5e83ef5425474196a39ff38fc2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_maid_t2.snbt"
-hash = "ade62b3ac88c86aea0f11b08f0eef017e723ced63cf7fb8946b5f2a21ab9a59c"
+hash = "5a1476e4cb7879ab1c18782b3c019964c031bdacfeae01da6d2788f06888ff62"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_malum_t1.snbt"
-hash = "79c0d9f1b9b86f5dac0ca33ba125cdb25231584d70cd37b692b7eced050bfdde"
+hash = "4e83fe67a8bccb6e1a235e4f391847d5a09d3f2f86a7f8c290c68526275efe30"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_malum_t2.snbt"
-hash = "5d21d87cd0530f1732d73f83a2dd95e3b8e36a4edda32d71aff5047abbfc8722"
+hash = "f8fee183e0bac16cf91c5ee926b0b003ea279277d79b2afac67f9e05ce72c429"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_bees.snbt"
-hash = "30d27f7e6e0ed49b02102d983044a073901ae3b0932ff30008255f97b298e067"
+hash = "46662dad665bb83564e3663fc792354c414b3e67065499776b697eb3ad56a835"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_botania.snbt"
-hash = "445199002a990e572d6c03d5f7020df477f87d308dac480378d25f1259f45fa5"
+hash = "6d146704263449cef40e2dc39bb2d2f8be41ccec9ef255265273cfb06b5b9e76"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_crossover.snbt"
-hash = "bf1755f7b94c37617eb06621a4d2de3d3672becf9afdddc350d76e3a7e3269a2"
+hash = "6914c0646f38fde66ba6bd3d4c5fa0eb9e63095e960408c94ad9ccacf08957f3"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_dawnoftime.snbt"
-hash = "be9fd93909fb7c7d92002c097661952a260343b5f05c01e1d49a01dff8818c93"
+hash = "5156be83bbcb7e40457c403dc6d675f06e6349fd1466c6bd49eb72e01b7fbcd4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_deeperdarker.snbt"
-hash = "e05109001d469c67b771a71460314865b2fcb388eca40dc56eb5ef43b1f68ac6"
+hash = "5124cf4e7458ebb7fcf21d048fb718a9ad088450be052d59c3a5172cfddaae68"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_exploration.snbt"
-hash = "84cd1a82a24ffaca5617f3ad94d2ccfff80c773d5dec4a723f5eb2b634299788"
+hash = "9028c3100b8307753eb594b8fbf330b855f99457dc9b7cb25f664a0f6ef43a37"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_farming.snbt"
-hash = "969e567ff580739f5d57ff68e36a23f9db9122b5c1c20dcf073b276f1797f393"
+hash = "6024176bec2ab73d282da52f311ffd23e7e8de226871f26f0af2ee45308fee9b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_first_steps.snbt"
-hash = "823b0b745eba3c1091196e897bd5919eaf6e72338a6cfdf6e00ed276e42d576c"
+hash = "d0f313f5477d8e650aa975df42e65b5fce49ec614982e7f3de26e12b912f6141"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_fishing.snbt"
-hash = "6e4e50c2ab409030b14f24eff9df44569f0331bffb9686b3583d7f65625b1888"
+hash = "86ac09b5405a6a32618e938f12157db723fda563b380176a6b9bfd16db652b71"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_gaze.snbt"
-hash = "851f23c0c2d58629dafef5ff6ebe036081353b420d63ee91b5768f8016162102"
+hash = "2dee4ce467ceed9ce6b17a043b1d6b9cb3b493f385ebc52415bb1ffc2107c81d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_kitchen.snbt"
-hash = "1c971b8396306a933800084b7e9564670e0bc02c94f108b00244ce339a50fb0e"
+hash = "72115ff5181bd82bf984940e5f33bcfd2e814e9c5897824a6e524f88dd4ab06c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_kitchenpeoples.snbt"
-hash = "0eac89cac26b1ab3e066f3875242baa0691ff536d6c2c25427e0282ce3081ca6"
+hash = "e642986a0cf7fd0867803fd7bb9c395e449941c7fc8340ee70e4acb5a1cbe3d8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_maid.snbt"
-hash = "868e60f49f857655c20cde0b8dc5b14638c957101df90222f489e62c88b5cc65"
+hash = "6c1bd301357a41f53cc3be92ee8c9f8fb09f0cfa3b2cafaf83f27d1e6d27e2d4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_malum.snbt"
-hash = "938429a2873a295dca937770d57852295182c5f7ee77d854d000706a1b446900"
+hash = "6a38d70fccf0ff69f34bb1eb8349ac530b4fbc777d66db56ecbda3b892489124"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_starter_thaumaturge.snbt"
-hash = "0b8ffad1b50578f37c53204189f90ddb2644deadd80037d01cc7ba2bf0c0f2d5"
+hash = "e418dd38177dfa6d31a875e675ae5d1ce7857d4258dbfee8effb30e7e6d6802b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_t1.snbt"
-hash = "1533d11a0179fd6ce7a233cb3f4193e8e31b1f14448162e7044b45766a4c4d31"
+hash = "2afd5d35611e648e1abef30f12c0a019b392c0c9c455e01d99a96a11082527f2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_t2.snbt"
-hash = "d20c793640ab2ce61b18be575c8bddcde023f9ab2cec8c3346636c05fd87fc84"
+hash = "5f08b2411cd5aee780c1db790570e4896eb928dc0bd147769eab66e82bbc020a"
 
 [[files]]
 file = "config/furniture-common.toml"

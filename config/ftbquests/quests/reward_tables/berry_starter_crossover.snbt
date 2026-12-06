@@ -1,11 +1,11 @@
 {
-	id: "949DDDE0839F2E0B"
+	id: "650918379565DEF5"
 	title: "Кросс-мод — стартовый пул"
 	loot_size: 1
 	order_index: 28
 	rewards: [
 		{
-			id: "CC8A99BB877E0E8D"
+			id: "2EBEEDA05D4E9526"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -25,7 +25,7 @@
 			random_bonus: 8
 		}
 		{
-			id: "F739846DDCCDC41C"
+			id: "76BA19602A52D503"
 			item: {
 				count: 1
 				id: "minecraft:coal"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "F66186F22962D13F"
+			id: "72C2A542C7A1C758"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F0C26D4C06663916"
+			id: "391B4A69D51D6A30"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
@@ -65,7 +65,7 @@
 			random_bonus: 4
 		}
 		{
-			id: "B29375FA8A2302D2"
+			id: "038CCF21A49C4A2A"
 			item: {
 				count: 1
 				id: "minecraft:redstone"
@@ -75,7 +75,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "8D1B50A947E1EC6A"
+			id: "47D4C50F930F5E32"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"
@@ -104,7 +104,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "CDFCCD3FB09F3D34"
+			id: "6AA7F571C7659969"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"

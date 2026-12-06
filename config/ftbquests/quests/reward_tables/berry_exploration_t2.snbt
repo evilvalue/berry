@@ -1,11 +1,11 @@
 {
-	id: "BAE7AE6F3BF76252"
+	id: "745D3A07EA1011EC"
 	title: "Исследование — глубина"
 	loot_size: 1
 	order_index: 11
 	rewards: [
 		{
-			id: "807DA8581CCF4147"
+			id: "1BCD0546A66877A6"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium"
@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "93F16EDF4F14D4B0"
+			id: "1C424ABBF84AADC0"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_bone"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "98BFE7792185D08A"
+			id: "3C86FCA33346EFB1"
 			item: {
 				count: 1
 				id: "minecraft:oak_boat"
@@ -64,7 +64,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "ED14B93BD27E7A9F"
+			id: "7FD10453CE2DF495"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_sword"

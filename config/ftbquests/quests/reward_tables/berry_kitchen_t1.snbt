@@ -15,7 +15,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "FF45BA4548643221"
+			id: "46CAC67354C61C19"
 			item: {
 				count: 1
 				id: "vinery:grapevine_pot"
@@ -45,7 +45,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "CE69A0BDC712C1EC"
+			id: "3212E8A5E97328CC"
 			item: {
 				count: 1
 				id: "coffee_delight:cap_black_coffee"
@@ -65,7 +65,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "F7B63B23CB93DCBD"
+			id: "1C7BBF3A8FD36B4D"
 			item: {
 				count: 1
 				id: "coffee_delight:coffee_beans"
@@ -85,7 +85,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "918017F04C2237E4"
+			id: "1D64175DE1F1027A"
 			item: {
 				count: 1
 				id: "vinery:red_grape"
@@ -95,7 +95,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "F61B9A5C5767758F"
+			id: "24563F2EDA513978"
 			item: {
 				count: 1
 				id: "candlelight:cobblestone_stove"
@@ -114,7 +114,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "9421D89535666D5B"
+			id: "2E5E6A76FC7162F6"
 			item: {
 				count: 1
 				id: "brewery:beer_wheat"
@@ -124,7 +124,7 @@
 			random_bonus: 3
 		}
 		{
-			id: "D8B9A045EAA766C3"
+			id: "2120D60F1D18C777"
 			item: {
 				count: 1
 				id: "bakery:bread_knife"

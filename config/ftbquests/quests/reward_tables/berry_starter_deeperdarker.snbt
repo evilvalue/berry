@@ -5,7 +5,7 @@
 	order_index: 30
 	rewards: [
 		{
-			id: "D63E3A7027196322"
+			id: "204A1319D9FF32AB"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -15,7 +15,7 @@
 			random_bonus: 4
 		}
 		{
-			id: "F638E6C184E360B7"
+			id: "1D3096F60958FE0D"
 			item: {
 				count: 1
 				id: "minecraft:torch"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "8A2C86F9E6167EAF"
+			id: "7190D319ACEBE821"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "823108FD89838B10"
+			id: "79474D5C9C00C85F"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "EAFD74F9D14DACEC"
+			id: "57FBEC20FBE9EB23"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
@@ -95,7 +95,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "8B46D49800C89DC2"
+			id: "52AEF9A5CACB6F38"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

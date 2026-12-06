@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F935D34F23327D49"
+			id: "058C069EEAE336F2"
 			item: {
 				count: 1
 				id: "productivebees:centrifuge"
@@ -25,7 +25,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "9FC033FC0EA22FA2"
+			id: "4DA8005EB8A4B6BF"
 			item: {
 				count: 1
 				id: "productivebees:catcher"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "FD5A85C7F3E57FB3"
+			id: "6602F2F23F88DBFC"
 			item: {
 				count: 1
 				id: "minecraft:beehive"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E8232CD5FA31FFF9"
+			id: "136278C76F98F548"
 			item: {
 				count: 1
 				id: "productivebees:configurable_honeycomb"
@@ -75,7 +75,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "F95541A147EA0BAB"
+			id: "117F40E05DC668BD"
 			item: {
 				count: 1
 				id: "productivebees:expansion_box_oak"
@@ -85,7 +85,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "B189CE9C55421023"
+			id: "7166821028FCB399"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"

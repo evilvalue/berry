@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A002"
+			id: "340EFDA6861A49A0"
 			image: "berrytrip:textures/gui/chapters/exploration.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A003"
+			id: "2FC0FB97A074D857"
 			image: "berrytrip:textures/gui/chapters/exploration_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -30,16 +30,16 @@
 	]
 	quests: [
 		{
-			id: "FAEB92B5CDBE0233"
+			id: "481710A4DE80306F"
 			rewards: [
 				{
-					id: "96DA3356848F8DCA"
+					id: "53AB31CBD949139F"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EE1E66DDDF68B5D5"
+					id: "6B092553A0C70032"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -48,7 +48,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "E8E86A58428EFF28"
+					id: "26BCFA0B42F932C2"
 					item: {
 						count: 1
 						id: "minecraft:compass"
@@ -60,9 +60,9 @@
 			y: 0.00d
 		}
 		{
-			id: "9500F8B3293CA57B"
+			id: "0AB2F38662C17153"
 			dependencies: [
-				"FAEB92B5CDBE0233"
+				"481710A4DE80306F"
 			]
 			shape: "rsquare"
 			rewards: [
@@ -96,7 +96,7 @@
 		{
 			id: "73CCB57A28F689DF"
 			dependencies: [
-				"FAEB92B5CDBE0233"
+				"481710A4DE80306F"
 			]
 			shape: "rsquare"
 			rewards: [
@@ -128,20 +128,20 @@
 			y: 0.12d
 		}
 		{
-			id: "D803DC9AC11713F9"
+			id: "679F8DBA510245B3"
 			dependencies: [
-				"9500F8B3293CA57B"
+				"0AB2F38662C17153"
 			]
 			shape: "rsquare"
 			rewards: [
 				{
-					id: "C30EEC047E521927"
+					id: "6D76DC135FC73C6D"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "DF91DC008C697B64"
+					id: "5130884C92E62EB8"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -164,7 +164,7 @@
 		{
 			id: "345EB86C19F74892"
 			dependencies: [
-				"D803DC9AC11713F9"
+				"679F8DBA510245B3"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -175,7 +175,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B6E24459C91375A3"
+					id: "46248C07C5EA14AF"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -184,7 +184,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "DCEE9B68B7EA9A2F"
+					id: "12E60FB5DFEC3ECC"
 					item: {
 						count: 1
 						id: "minecraft:enchanting_table"
@@ -196,22 +196,22 @@
 			y: 1.52d
 		}
 		{
-			id: "B1E3C0DE00000002"
+			id: "3047F0D641921C9B"
 			dependencies: [
-				"FAEB92B5CDBE0233"
+				"481710A4DE80306F"
 			]
 			icon: {
 				id: "minecraft:filled_map"
 			}
 			rewards: [
 				{
-					id: "B1E3C0DE00000022"
+					id: "65E198B083037BFA"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9D4E3C819CFF94A6"
+					id: "1C9E0DFF853337D3"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -221,7 +221,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "B1E3C0DE00000012"
+					id: "2ADC6AF6682F0D49"
 					item: {
 						count: 1
 						id: "minecraft:filled_map"
@@ -233,22 +233,22 @@
 			y: -1.34d
 		}
 		{
-			id: "B1E3C0DE00000003"
+			id: "7D80A3C7A4DF03FD"
 			dependencies: [
-				"B1E3C0DE00000002"
+				"3047F0D641921C9B"
 			]
 			icon: {
 				id: "lootr:lootr_chest"
 			}
 			rewards: [
 				{
-					id: "B1E3C0DE00000023"
+					id: "3FC7D71836DDB93C"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8510CAB759E6057F"
+					id: "770BC20CDAFF7408"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -258,7 +258,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "B1E3C0DE00000013"
+					id: "4A61A6DEA6B81D32"
 					item: {
 						count: 1
 						id: "minecraft:chest"
@@ -270,19 +270,19 @@
 			y: -1.54d
 		}
 		{
-			id: "8032194ACE1D21F1"
+			id: "31CB7A76772F91A6"
 			dependencies: [
-				"FAEB92B5CDBE0233"
+				"481710A4DE80306F"
 			]
 			rewards: [
 				{
-					id: "BB0D6C0E5C273B44"
+					id: "6025E40C87143C14"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E53FC4920B37C70F"
+					id: "459A168DE76E2E78"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -291,7 +291,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "A6E9B07C74605766"
+					id: "599D223EB49AF130"
 					item: {
 						count: 1
 						id: "minecraft:oak_boat"
@@ -303,13 +303,13 @@
 			y: 2.69d
 		}
 		{
-			id: "CB93E56DCD7DEDA5"
+			id: "1D1BC0C4587F9B10"
 			dependencies: [
-				"FAEB92B5CDBE0233"
+				"481710A4DE80306F"
 			]
 			rewards: [
 				{
-					id: "A100937EC6472768"
+					id: "6DCDB0CAF45F7CA3"
 					type: "xp"
 					xp: 10
 				}
@@ -336,19 +336,19 @@
 			y: -2.69d
 		}
 		{
-			id: "E4A25F4D051182F7"
+			id: "2671C74343B48E9B"
 			dependencies: [
-				"CB93E56DCD7DEDA5"
+				"1D1BC0C4587F9B10"
 			]
 			rewards: [
 				{
-					id: "AAF1136C340E311F"
+					id: "04327B9FF2D36179"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "C5A521A633AE7171"
+					id: "390534C4013B7481"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -369,9 +369,9 @@
 			y: -2.88d
 		}
 		{
-			id: "B452A57FDB4FDCF4"
+			id: "19AECD00E987A278"
 			dependencies: [
-				"E4A25F4D051182F7"
+				"2671C74343B48E9B"
 			]
 			rewards: [
 				{
@@ -381,7 +381,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F296F6F2100469CE"
+					id: "772352A4206F780F"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -390,7 +390,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "A1850986E39296D0"
+					id: "64D01C6F884D48D0"
 					item: {
 						count: 1
 						id: "deeperdarker:resonarium"
@@ -404,7 +404,7 @@
 		{
 			id: "5041EEDF0A22EDB1"
 			dependencies: [
-				"B452A57FDB4FDCF4"
+				"19AECD00E987A278"
 			]
 			rewards: [
 				{
@@ -414,8 +414,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "86D2856FFECDC8B3"
-					table_id: -8774715043826228470L
+					id: "4F989B9EE00E632B"
+					table_id: 7097665436886648936L
 					type: "random"
 				}
 			]
@@ -423,7 +423,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "AD09516615782243"
+					id: "50399C0FA8C296A0"
 					item: {
 						count: 1
 						id: "deeperdarker:resonarium_sword"
@@ -441,7 +441,7 @@
 			]
 			rewards: [
 				{
-					id: "B2F0D59E600FE5EB"
+					id: "0CD23BC7A55FE28F"
 					type: "xp"
 					xp: 10
 				}
@@ -456,7 +456,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "E003430ECE927327"
+					id: "6E930AABD5974F0C"
 					item: {
 						count: 1
 						id: "deeperdarker:heart_of_the_deep"
@@ -489,7 +489,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "E85BFE41E5F38C6E"
+					id: "25CA61A6D6F10C77"
 					item: {
 						count: 1
 						id: "deeperdarker:ancient_compass"
@@ -503,17 +503,17 @@
 		{
 			id: "63CC391188E7B1D9"
 			dependencies: [
-				"9500F8B3293CA57B"
+				"0AB2F38662C17153"
 			]
 			rewards: [
 				{
-					id: "8F1C2F07F5F341AF"
+					id: "35B635B1DC68F97A"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "997DA38ABB0C2E03"
+					id: "7CE0E8879D57BCCE"
 					table_id: 1962073386803161184L
 					type: "random"
 				}
@@ -522,7 +522,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "E0294F434663C957"
+					id: "7C1FEA73ED5781F3"
 					item: {
 						count: 1
 						id: "minecraft:ender_eye"

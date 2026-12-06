@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A008"
+			id: "7B8D5D3D0C2E3D77"
 			image: "berrytrip:textures/gui/chapters/kitchen.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A009"
+			id: "5FF3013CDA89D052"
 			image: "berrytrip:textures/gui/chapters/kitchen_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -34,14 +34,14 @@
 			shape: "square"
 			rewards: [
 				{
-					id: "B14743F9448C7075"
+					id: "38205CC1890AD61C"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8DC9C14299F89FC0"
-					table_id: -3347830736832131595L
+					id: "32E65279FBAFE396"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -74,8 +74,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D9F37EDDAE50703D"
-					table_id: -3347830736832131595L
+					id: "536B4CE31AEA4652"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -95,7 +95,7 @@
 			y: 1.95d
 		}
 		{
-			id: "DE09E712B72CEDC8"
+			id: "54371043FE0D56A8"
 			dependencies: [
 				"09357D345647A5D6"
 			]
@@ -108,8 +108,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "AD62E59CB55B545A"
-					table_id: -3347830736832131595L
+					id: "225D93571D429ABD"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -117,7 +117,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "C46236C06C0BE480"
+					id: "64127444A7575176"
 					item: {
 						count: 1
 						id: "bakery:bread_knife"
@@ -129,18 +129,18 @@
 			y: 1.46d
 		}
 		{
-			id: "B54C8566C72D928C"
+			id: "51CE4B28575B5C5C"
 			shape: "square"
 			rewards: [
 				{
-					id: "DCA02F076B4C5A5E"
+					id: "1D502DBDA31F81C4"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E0D985908F6B9F7A"
-					table_id: -3347830736832131595L
+					id: "18A8ADF057B3FF14"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -148,7 +148,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "A1BB33EE5965643D"
+					id: "5A5967B105991C24"
 					item: {
 						count: 1
 						id: "vinery:red_grape"
@@ -162,7 +162,7 @@
 		{
 			id: "748A45A502D49E81"
 			dependencies: [
-				"B54C8566C72D928C"
+				"51CE4B28575B5C5C"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -173,8 +173,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "879686253F0EBF24"
-					table_id: -3347830736832131595L
+					id: "1A00D38A34754A4A"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -194,9 +194,9 @@
 			y: -1.71d
 		}
 		{
-			id: "ACB7F2E5A65FEA27"
+			id: "206A09447A39E9F4"
 			dependencies: [
-				"DE09E712B72CEDC8"
+				"54371043FE0D56A8"
 			]
 			shape: "square"
 			rewards: [
@@ -208,7 +208,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4A65763DB6132931"
-					table_id: -3347830736832131595L
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -216,7 +216,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8C7230A7AD093EFD"
+					id: "764E16E47ABC8C3F"
 					item: {
 						count: 1
 						id: "moredelight:toast_with_honey"
@@ -230,7 +230,7 @@
 		{
 			id: "19FCA65E81EF8D70"
 			dependencies: [
-				"DE09E712B72CEDC8"
+				"54371043FE0D56A8"
 			]
 			shape: "square"
 			rewards: [
@@ -242,7 +242,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "283646B195676C87"
-					table_id: -3347830736832131595L
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -250,7 +250,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8F06B38D2A7B221C"
+					id: "157ED378F6E778C5"
 					item: {
 						count: 1
 						id: "veggiesdelight:garlic_bread"
@@ -262,14 +262,14 @@
 			y: 2.20d
 		}
 		{
-			id: "F4669BED6A03A851"
+			id: "51ACA5B820941CB3"
 			dependencies: [
-				"ACB7F2E5A65FEA27"
+				"206A09447A39E9F4"
 			]
 			shape: "diamond"
 			rewards: [
 				{
-					id: "AC7987CC7691ED5B"
+					id: "31EEA5CFD52476FB"
 					type: "xp"
 					xp: 15
 				}
@@ -284,7 +284,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "84AD13B7E6248C46"
+					id: "79E5FE16F6409626"
 					item: {
 						count: 1
 						id: "sdvf:autumns_bounty"
@@ -302,14 +302,14 @@
 			]
 			rewards: [
 				{
-					id: "D71499BF85E740FA"
+					id: "41F2220F3C91D049"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E9CBF84702343B54"
-					table_id: -3347830736832131595L
+					id: "111726E0D065A6D0"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -317,7 +317,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "9CDD1FC9A6F54646"
+					id: "2EBF2B9051685350"
 					item: {
 						count: 1
 						id: "candlelight:cooking_pan"
@@ -329,20 +329,20 @@
 			y: 0.73d
 		}
 		{
-			id: "E7A43562012000AA"
+			id: "7B10A05553478E0C"
 			dependencies: [
 				"3E20C29078D75A90"
 			]
 			rewards: [
 				{
-					id: "FEB427ED78806041"
+					id: "266F2AB22A13233D"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A3BF7F1A24E34BA8"
-					table_id: -3347830736832131595L
+					id: "4C0897E77DB922B6"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -350,7 +350,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8281AFB88623199D"
+					id: "1BEA2A10FEC9AB4F"
 					item: {
 						count: 1
 						id: "candlelight:cooking_pot"
@@ -364,18 +364,18 @@
 		{
 			id: "759F2954E37E0753"
 			dependencies: [
-				"E7A43562012000AA"
+				"7B10A05553478E0C"
 			]
 			rewards: [
 				{
-					id: "B957FEE5DE9E765A"
+					id: "7B48DF1309059926"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "251A02CFEE0F704A"
-					table_id: -3347830736832131595L
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -383,7 +383,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "FE6CB8FA0694069E"
+					id: "69CDEBAF8406B4BB"
 					item: {
 						count: 1
 						id: "candlelight:tomato_soup"
@@ -395,7 +395,7 @@
 			y: -0.24d
 		}
 		{
-			id: "ADEA96A1A26838EB"
+			id: "0245FE2F8CBFE235"
 			dependencies: [
 				"09357D345647A5D6"
 			]
@@ -408,7 +408,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "69F89D3C0AB2EBC4"
-					table_id: -3347830736832131595L
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -416,7 +416,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "B78938744D0AB26C"
+					id: "7719055F020D883C"
 					item: {
 						count: 1
 						id: "farm_and_charm:dough"
@@ -428,9 +428,9 @@
 			y: 2.68d
 		}
 		{
-			id: "90E7341B59B541CA"
+			id: "7B6E8ECE7079BA33"
 			dependencies: [
-				"ADEA96A1A26838EB"
+				"0245FE2F8CBFE235"
 			]
 			rewards: [
 				{
@@ -440,8 +440,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EAE5D4226221580F"
-					table_id: -3347830736832131595L
+					id: "1905071B8134F045"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -463,18 +463,18 @@
 		{
 			id: "253382C90C83C6EE"
 			dependencies: [
-				"B54C8566C72D928C"
+				"51CE4B28575B5C5C"
 			]
 			rewards: [
 				{
-					id: "93FE2070FE47A564"
+					id: "6FB756990DA1ED5C"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
 					id: "65020AAFBCCAF0FD"
-					table_id: -3347830736832131595L
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -494,7 +494,7 @@
 			y: -0.49d
 		}
 		{
-			id: "E571CB440D4E02F5"
+			id: "13121E2B6C3A2C92"
 			dependencies: [
 				"253382C90C83C6EE"
 			]
@@ -507,7 +507,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4CC339D218139950"
-					table_id: -3347830736832131595L
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -515,7 +515,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "B8F102E922113A4B"
+					id: "61476F1DFF4B292C"
 					item: {
 						count: 1
 						id: "brewery:hops"
@@ -529,7 +529,7 @@
 		{
 			id: "3D074F6FFC551F9D"
 			dependencies: [
-				"E571CB440D4E02F5"
+				"13121E2B6C3A2C92"
 			]
 			rewards: [
 				{
@@ -540,7 +540,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "70673C9C2BB5DF82"
-					table_id: -3347830736832131595L
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -572,8 +572,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CBCC67A53CB35936"
-					table_id: -3347830736832131595L
+					id: "605D67C7F93D3C88"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -581,7 +581,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "C4F95225126B410E"
+					id: "7386D226A63C1711"
 					item: {
 						count: 1
 						id: "coffee_delight:coffee_beans"
@@ -593,20 +593,20 @@
 			y: 3.17d
 		}
 		{
-			id: "F7B4D6A9105C0B80"
+			id: "7330841899A5DDC5"
 			dependencies: [
 				"163381687CF52CCE"
 			]
 			rewards: [
 				{
-					id: "908BD99DED4754AF"
+					id: "2E4DEEE886C5E541"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A885228E6E285703"
-					table_id: -3347830736832131595L
+					id: "54FC3267B82A7260"
+					table_id: 2176680736701918505L
 					type: "random"
 				}
 			]
@@ -614,7 +614,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "C2A8E1CC33B68C5E"
+					id: "3EEB0313BCFD87FF"
 					item: {
 						count: 1
 						id: "coffee_delight:cap_black_coffee"

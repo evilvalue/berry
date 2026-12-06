@@ -1,11 +1,11 @@
 {
-	id: "C1FE0912814AC385"
+	id: "7E64D9898E0C5AB6"
 	title: "Пчёлы — глубина"
 	loot_size: 1
 	order_index: 1
 	rewards: [
 		{
-			id: "B23A0FF6F94B01D4"
+			id: "326F6A1716BC5A4F"
 			item: {
 				count: 1
 				id: "productivebees:black_petrified_honey"
@@ -15,7 +15,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "C41B858ECC9D4213"
+			id: "5FC1BFD7A8576810"
 			item: {
 				count: 1
 				id: "minecraft:beehive"
@@ -25,7 +25,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "82157BEBB7AED8DA"
+			id: "08E34D49F93E2796"
 			item: {
 				count: 1
 				id: "productivebees:bottler"
@@ -45,7 +45,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "AC68DF4C904D9916"
+			id: "1C337790B32F2B42"
 			item: {
 				count: 1
 				id: "productivebees:expansion_box_oak"
@@ -55,7 +55,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "D6862B4BB5D01836"
+			id: "1D2F04AFC017852D"
 			item: {
 				count: 1
 				id: "productivebees:bee_cage"
@@ -65,7 +65,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "FBD87ACF0F99EFFC"
+			id: "4044104B332F7656"
 			item: {
 				count: 1
 				id: "productivebees:catcher"
@@ -85,7 +85,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "E8BE9C627CBEBEEF"
+			id: "1607EF0A2C8E5695"
 			item: {
 				count: 1
 				id: "productivebees:centrifuge"
@@ -95,7 +95,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "FCB079235AFBE529"
+			id: "60471E1383AD2D7E"
 			item: {
 				count: 1
 				id: "productivebees:advanced_oak_beehive"
@@ -105,7 +105,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "846465411BFF4C38"
+			id: "4D0353D37F8721D3"
 			item: {
 				count: 1
 				id: "minecraft:honeycomb"

@@ -9,7 +9,7 @@
 	images: [
 		{
 			height: 4.0d
-			id: "B3E7C0DE0000A006"
+			id: "1D4A041049FB6E08"
 			image: "berrytrip:textures/gui/chapters/bees.png"
 			order: 2
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		}
 		{
 			height: 7.0d
-			id: "B3E7C0DE0000A007"
+			id: "2B465BA0DFEE8408"
 			image: "berrytrip:textures/gui/chapters/bees_mark.png"
 			order: 0
 			rotation: 0.0d
@@ -30,20 +30,20 @@
 	]
 	quests: [
 		{
-			id: "B1E3C0DE00000005"
+			id: "4505933F2AB9C247"
 			icon: {
 				id: "minecraft:honeycomb"
 			}
 			rewards: [
 				{
-					id: "B1E3C0DE00000025"
+					id: "73FC2D823E35585F"
 					type: "xp"
 					xp: 15
 				}
 				{
 					exclude_from_claim_all: true
 					id: "340EA445F55674FB"
-					table_id: -2640023524086556836L
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -52,7 +52,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "B1E3C0DE00000015"
+					id: "776B74847BF5CB8E"
 					item: {
 						count: 1
 						id: "minecraft:honeycomb"
@@ -64,21 +64,21 @@
 			y: 0.00d
 		}
 		{
-			id: "BEE47558C969B710"
+			id: "67447DA843CA8CD9"
 			dependencies: [
-				"B1E3C0DE00000005"
+				"4505933F2AB9C247"
 			]
 			shape: "gear"
 			rewards: [
 				{
-					id: "938385E6984B51C3"
+					id: "2DB1EBEA4AE468CC"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "53B5118806304999"
-					table_id: -2640023524086556836L
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -100,7 +100,7 @@
 		{
 			id: "5E5D7688FA3D22FD"
 			dependencies: [
-				"BEE47558C969B710"
+				"67447DA843CA8CD9"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -112,7 +112,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1E1820F9A96FF164"
-					table_id: -2640023524086556836L
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -120,7 +120,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "C34D180BDE2619D8"
+					id: "39FD18DDA2B44C82"
 					item: {
 						count: 1
 						id: "productivebees:centrifuge"
@@ -132,9 +132,9 @@
 			y: 0.00d
 		}
 		{
-			id: "DCE0A29261CC7A02"
+			id: "54CDDB908645AADC"
 			dependencies: [
-				"BEE47558C969B710"
+				"67447DA843CA8CD9"
 			]
 			shape: "square"
 			rewards: [
@@ -145,8 +145,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9408348160697D54"
-					table_id: -2640023524086556836L
+					id: "1B57A09EB8A13A98"
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -168,7 +168,7 @@
 		{
 			id: "37728B79FB1A161C"
 			dependencies: [
-				"B1E3C0DE00000005"
+				"4505933F2AB9C247"
 			]
 			rewards: [
 				{
@@ -179,7 +179,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3AF537A555365DD4"
-					table_id: -2640023524086556836L
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -187,7 +187,7 @@
 			tasks: [
 				{
 					count: 3L
-					id: "8686BED7ECAAF99E"
+					id: "5C213D80010E0E30"
 					item: {
 						count: 1
 						id: "minecraft:honey_bottle"
@@ -201,18 +201,18 @@
 		{
 			id: "5750D993519B1E8B"
 			dependencies: [
-				"B1E3C0DE00000005"
+				"4505933F2AB9C247"
 			]
 			rewards: [
 				{
-					id: "D6B11EA49F97A00A"
+					id: "650029E7F1F277D6"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A1E44062E22F477C"
-					table_id: -2640023524086556836L
+					id: "5D48C9236DC6529F"
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -220,7 +220,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "AE00DD364ED5B42D"
+					id: "1E4FDABE4DFC6241"
 					item: {
 						count: 1
 						id: "minecraft:beehive"
@@ -232,7 +232,7 @@
 			y: -1.22d
 		}
 		{
-			id: "FE927E2B6303C9FB"
+			id: "6E0DB58734BD6CF2"
 			dependencies: [
 				"5E5D7688FA3D22FD"
 			]
@@ -245,7 +245,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1CB208290A51EBE4"
-					table_id: -2640023524086556836L
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -253,7 +253,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8B98B64CF4A694E7"
+					id: "3FB89BA2884BC08D"
 					item: {
 						count: 1
 						id: "productivebees:bottler"
@@ -267,7 +267,7 @@
 		{
 			id: "1B3413413F289D1F"
 			dependencies: [
-				"DCE0A29261CC7A02"
+				"54CDDB908645AADC"
 			]
 			rewards: [
 				{
@@ -277,8 +277,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8D077160BE7E06BD"
-					table_id: -2640023524086556836L
+					id: "4C6D2EB86420BD8D"
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -286,7 +286,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "C1F539D967D1C6F1"
+					id: "7F38B47A615C85F1"
 					item: {
 						count: 1
 						id: "productivebees:catcher"
@@ -298,9 +298,9 @@
 			y: -2.13d
 		}
 		{
-			id: "93058108061AB6CA"
+			id: "430F6B7AA8A0034C"
 			dependencies: [
-				"BEE47558C969B710"
+				"67447DA843CA8CD9"
 			]
 			rewards: [
 				{
@@ -310,8 +310,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E316DAFA1B6AF432"
-					table_id: -2640023524086556836L
+					id: "568253873648FF2A"
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -337,14 +337,14 @@
 			]
 			rewards: [
 				{
-					id: "AE19DBD3C138E00A"
+					id: "3D5A0A366D1E7AAC"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9F06FE6DF4E9EE21"
-					table_id: -2640023524086556836L
+					id: "4DD988730D1A4A5D"
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]
@@ -370,14 +370,14 @@
 			]
 			rewards: [
 				{
-					id: "9852277B2181E3FD"
+					id: "2107D6DB90623430"
 					type: "xp"
 					xp: 10
 				}
 				{
 					exclude_from_claim_all: true
-					id: "81B50E43BFC493B4"
-					table_id: -2640023524086556836L
+					id: "3784519EDF7BFA41"
+					table_id: 6471566075664200485L
 					type: "random"
 				}
 			]

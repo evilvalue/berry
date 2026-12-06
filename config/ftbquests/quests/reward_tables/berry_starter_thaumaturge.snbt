@@ -5,7 +5,7 @@
 	order_index: 40
 	rewards: [
 		{
-			id: "A42715ECB2F01C8D"
+			id: "7ADB4613F6242D69"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -25,7 +25,7 @@
 			random_bonus: 8
 		}
 		{
-			id: "D9A6CF28E449D288"
+			id: "25C905368F427D3F"
 			item: {
 				count: 1
 				id: "minecraft:coal"
@@ -35,7 +35,7 @@
 			random_bonus: 6
 		}
 		{
-			id: "D4478E4CEC937E1A"
+			id: "2F9EFB05C6B17618"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -85,7 +85,7 @@
 			random_bonus: 1
 		}
 		{
-			id: "AA9D23972AA75C01"
+			id: "796EEBDD50634258"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
@@ -95,7 +95,7 @@
 			random_bonus: 2
 		}
 		{
-			id: "C8C478A2910A8C21"
+			id: "51D0496BF76A8C4E"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
@@ -104,7 +104,7 @@
 			weight: 1.0f
 		}
 		{
-			id: "E0F1940355808DEF"
+			id: "09321B552CF9089E"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"

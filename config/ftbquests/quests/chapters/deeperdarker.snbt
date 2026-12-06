@@ -3,7 +3,7 @@
 	icon: {
 		id: "deeperdarker:heart_of_the_deep"
 	}
-	id: "A7D3C1E5B904F2A6"
+	id: "1C4F5B2103833AC5"
 	title: "Глубины"
 	order_index: 13
 	quests: [
@@ -12,13 +12,13 @@
 			dependencies: [ ]
 			rewards: [
 				{
-					id: "FBDAB995B2317BE1"
+					id: "77DACA8CF844937A"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F8D778E971728CD9"
+					id: "05EACDE85BEDB639"
 					table_id: 4821260334496843359L
 					type: "random"
 				}
@@ -27,7 +27,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "DAEF003B2B0ACBD3"
+					id: "53FEFAC9E4AEEA79"
 					item: {
 						count: 1
 						id: "minecraft:echo_shard"
@@ -51,7 +51,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8878F634509C0A14"
+					id: "3D3338D405E8253D"
 					table_id: 4821260334496843359L
 					type: "random"
 				}
@@ -60,7 +60,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "DF00FFA0743BCE48"
+					id: "173D4DCD92687434"
 					item: {
 						count: 1
 						id: "deeperdarker:warden_carapace"
@@ -79,13 +79,13 @@
 			]
 			rewards: [
 				{
-					id: "982D38EF42629BA2"
+					id: "1AC561285CE19AD6"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B4D5F89DDDD6CC74"
+					id: "28B11AF7A8446CAB"
 					table_id: 4821260334496843359L
 					type: "random"
 				}
@@ -94,7 +94,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "B01DCEE65C4F1E19"
+					id: "0E5F36151BF37211"
 					item: {
 						count: 1
 						id: "deeperdarker:reinforced_echo_shard"
@@ -106,7 +106,7 @@
 			y: -0.61d
 		}
 		{
-			id: "B82E6D9C6F2C2D3C"
+			id: "0D4469E2F34214D5"
 			dependencies: [
 				"3F8A165E639F8F86"
 			]
@@ -141,7 +141,7 @@
 		{
 			id: "3268F039431644CD"
 			dependencies: [
-				"B82E6D9C6F2C2D3C"
+				"0D4469E2F34214D5"
 			]
 			rewards: [
 				{
@@ -174,7 +174,7 @@
 		{
 			id: "783C94EC28FAD758"
 			dependencies: [
-				"B82E6D9C6F2C2D3C"
+				"0D4469E2F34214D5"
 			]
 			rewards: [
 				{
@@ -193,7 +193,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "DE96FE847094ADDF"
+					id: "3337B4C5DDA76CE5"
 					item: {
 						count: 1
 						id: "deeperdarker:sculk_gleam"
@@ -211,14 +211,14 @@
 			]
 			rewards: [
 				{
-					id: "AC44660BB340265B"
+					id: "62B1AA4E50D7F4E0"
 					type: "xp"
 					xp: 30
 				}
 				{
 					exclude_from_claim_all: true
-					id: "9BE34BF3A65D8FD7"
-					table_id: -3737037879722751097L
+					id: "0AC9F3EEE870F9AF"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -238,7 +238,7 @@
 			y: -3.20d
 		}
 		{
-			id: "AAFDF599D59C2912"
+			id: "603D163D5A4B62B5"
 			dependencies: [
 				"6334F11A7A433AAD"
 			]
@@ -251,7 +251,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4FEAB742C8828821"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -259,7 +259,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "D36A005CD4E5426F"
+					id: "300FF1CDF68B3587"
 					item: {
 						count: 1
 						id: "deeperdarker:grime_brick"
@@ -273,7 +273,7 @@
 		{
 			id: "2CDC982849A53782"
 			dependencies: [
-				"AAFDF599D59C2912"
+				"603D163D5A4B62B5"
 			]
 			rewards: [
 				{
@@ -284,7 +284,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "538B5508350910F4"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -304,7 +304,7 @@
 			y: -3.75d
 		}
 		{
-			id: "90805FC36EB6C0BA"
+			id: "20D3F239CF3BF2AF"
 			dependencies: [
 				"2CDC982849A53782"
 			]
@@ -339,11 +339,11 @@
 		{
 			id: "48211CAF14917DC8"
 			dependencies: [
-				"90805FC36EB6C0BA"
+				"20D3F239CF3BF2AF"
 			]
 			rewards: [
 				{
-					id: "B7AFD5BDEC56B1BD"
+					id: "69F650A7187B5B97"
 					type: "xp"
 					xp: 30
 				}
@@ -382,7 +382,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8857BE3F4BA104AF"
+					id: "6C03FE5334E5A463"
 					table_id: 2430725990768267629L
 					type: "random"
 				}
@@ -416,7 +416,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "646B6CD2650149E0"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -442,14 +442,14 @@
 			]
 			rewards: [
 				{
-					id: "85EADDBFF53FE9B5"
+					id: "23270EB9DC2B47FF"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "CF7EBB3A7345252C"
-					table_id: -3737037879722751097L
+					id: "65817BF25790253D"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -469,20 +469,20 @@
 			y: -1.36d
 		}
 		{
-			id: "8FFABE5D18F629A2"
+			id: "30B5FFBE395DF7D1"
 			dependencies: [
 				"4B2AB4DA78027CAB"
 			]
 			rewards: [
 				{
-					id: "E3E26A1ADCE84AA4"
+					id: "0D5DC7413C8984D9"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8063752B6197285A"
-					table_id: -3737037879722751097L
+					id: "1C54359E2931E34B"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -490,7 +490,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "CD1BDD6A9AC207F8"
+					id: "06FF87A8D8C1E310"
 					item: {
 						count: 1
 						id: "deeperdarker:resonarium_sword"
@@ -544,7 +544,7 @@
 				}
 				{
 					count: 1L
-					id: "A9266DB5CAC30437"
+					id: "6DD872E4568423F3"
 					item: {
 						count: 1
 						id: "deeperdarker:resonarium_chestplate"
@@ -553,7 +553,7 @@
 				}
 				{
 					count: 1L
-					id: "9721E47921EB1BA6"
+					id: "12C46B3B99F210C1"
 					item: {
 						count: 1
 						id: "deeperdarker:resonarium_leggings"
@@ -580,14 +580,14 @@
 			]
 			rewards: [
 				{
-					id: "84C78F80F55C80A3"
+					id: "092E63691E394C06"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
 					id: "454C4AFB412986E0"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -595,7 +595,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "9F626E50E20DEAAE"
+					id: "7BB19C4F7DABF8BF"
 					item: {
 						count: 1
 						id: "deeperdarker:resonarium_upgrade_smithing_template"
@@ -613,7 +613,7 @@
 			]
 			rewards: [
 				{
-					id: "F5EBA6649C8A02FA"
+					id: "5E3E64793732DE73"
 					type: "xp"
 					xp: 20
 				}
@@ -640,7 +640,7 @@
 			y: 0.61d
 		}
 		{
-			id: "ABB4A422CD9846F2"
+			id: "4A9E22C3D0E98541"
 			dependencies: [
 				"43238E42F76BAF32"
 				"783C94EC28FAD758"
@@ -654,7 +654,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "797684B289B25A5C"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -674,7 +674,7 @@
 			y: -0.14d
 		}
 		{
-			id: "9471AB2F9C393508"
+			id: "2F2F642138132229"
 			dependencies: [
 				"783C94EC28FAD758"
 			]
@@ -686,8 +686,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "D02991F05F985203"
-					table_id: -3737037879722751097L
+					id: "5CB88DA96B5F482A"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -707,20 +707,20 @@
 			y: -0.76d
 		}
 		{
-			id: "A2FC1BEC41E10157"
+			id: "65D74704F521F487"
 			dependencies: [
-				"ABB4A422CD9846F2"
+				"4A9E22C3D0E98541"
 			]
 			rewards: [
 				{
-					id: "E406C9A4346B88AE"
+					id: "43551A21805BC3B8"
 					type: "xp"
 					xp: 30
 				}
 				{
 					exclude_from_claim_all: true
-					id: "EB31E1E406374153"
-					table_id: -3737037879722751097L
+					id: "1AAD73E294FB7812"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -740,20 +740,20 @@
 			y: 0.41d
 		}
 		{
-			id: "D0554CEF8F23CFFB"
+			id: "05F31E90227A2A76"
 			dependencies: [
-				"A2FC1BEC41E10157"
+				"65D74704F521F487"
 			]
 			rewards: [
 				{
-					id: "C3AEA0F31CF959BF"
+					id: "32B17F34621C88D9"
 					type: "xp"
 					xp: 30
 				}
 				{
 					exclude_from_claim_all: true
 					id: "0023D5A97F396C3D"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -761,7 +761,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "EDABBF2B21EC2B47"
+					id: "5245E7B63A952FB2"
 					item: {
 						count: 1
 						id: "deeperdarker:soul_dust"
@@ -773,9 +773,9 @@
 			y: 0.13d
 		}
 		{
-			id: "EFD45B4884210B50"
+			id: "0185EE410DF6BAC6"
 			dependencies: [
-				"D0554CEF8F23CFFB"
+				"05F31E90227A2A76"
 			]
 			rewards: [
 				{
@@ -794,7 +794,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "CE5ABF13FC5C79FC"
+					id: "122C4511A55A6AE1"
 					item: {
 						count: 1
 						id: "deeperdarker:soul_elytra"
@@ -806,19 +806,19 @@
 			y: -0.30d
 		}
 		{
-			id: "8C82D4B5BA9B3ADC"
+			id: "50501EE04A1AF8EF"
 			dependencies: [
-				"90805FC36EB6C0BA"
+				"20D3F239CF3BF2AF"
 			]
 			rewards: [
 				{
-					id: "EDD7EF4C1D751307"
+					id: "03ACCBCFC73976A0"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "E568A3B4AF934574"
+					id: "710C2A2FFF8F2B63"
 					table_id: 2430725990768267629L
 					type: "random"
 				}
@@ -827,7 +827,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "928199AE8FA71F15"
+					id: "40487010E69C4C7A"
 					item: {
 						count: 1
 						id: "deeperdarker:sculk_jaw"
@@ -839,19 +839,19 @@
 			y: -3.24d
 		}
 		{
-			id: "F986EB241BEE6712"
+			id: "13B09A9E310A89A0"
 			dependencies: [
-				"B82E6D9C6F2C2D3C"
+				"0D4469E2F34214D5"
 			]
 			rewards: [
 				{
-					id: "EC47FA8360587DC1"
+					id: "45024BE363D3365B"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "FF7A9440F40E06A4"
+					id: "7A77A4D0D68851BC"
 					table_id: 4821260334496843359L
 					type: "random"
 				}
@@ -874,7 +874,7 @@
 		{
 			id: "5B5F38FD43CF9EDE"
 			dependencies: [
-				"F986EB241BEE6712"
+				"13B09A9E310A89A0"
 			]
 			rewards: [
 				{
@@ -885,7 +885,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "52CC67BAF8750038"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -905,20 +905,20 @@
 			y: -5.64d
 		}
 		{
-			id: "EB958E233E2A36B5"
+			id: "489A7C0E99E40C3B"
 			dependencies: [
 				"5B5F38FD43CF9EDE"
 			]
 			rewards: [
 				{
-					id: "D265A1C479C9EB38"
+					id: "6E6752E458C292C3"
 					type: "xp"
 					xp: 30
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3B43EAEB66785752"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -940,7 +940,7 @@
 		{
 			id: "2D889E59080878F0"
 			dependencies: [
-				"EB958E233E2A36B5"
+				"489A7C0E99E40C3B"
 			]
 			rewards: [
 				{
@@ -951,7 +951,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "03B26C909CE62100"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -959,7 +959,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "DF8A76BF051D7C7D"
+					id: "7E27235BB9152BA7"
 					item: {
 						count: 1
 						id: "deeperdarker:bloom_berries"
@@ -977,13 +977,13 @@
 			]
 			rewards: [
 				{
-					id: "B04F20D988AD3CEE"
+					id: "0F917187151A127E"
 					type: "xp"
 					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
-					id: "8C9941FA04689BDE"
+					id: "45589FE2B2133589"
 					table_id: 2430725990768267629L
 					type: "random"
 				}
@@ -992,7 +992,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "CED25D6B5DA23DEB"
+					id: "1BD31B26E61855F3"
 					item: {
 						count: 1
 						id: "deeperdarker:ice_lily"
@@ -1004,7 +1004,7 @@
 			y: -6.47d
 		}
 		{
-			id: "A83A81CCE21B9F62"
+			id: "2082DFD6A19AF4E1"
 			dependencies: [
 				"28FE674870518A4F"
 			]
@@ -1037,9 +1037,9 @@
 			y: -6.90d
 		}
 		{
-			id: "CF3B9327F6285191"
+			id: "0205E5020A77785E"
 			dependencies: [
-				"B82E6D9C6F2C2D3C"
+				"0D4469E2F34214D5"
 			]
 			rewards: [
 				{
@@ -1049,7 +1049,7 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "93C4416649D937E5"
+					id: "6A3FFFE10B2C4286"
 					table_id: 4821260334496843359L
 					type: "random"
 				}
@@ -1058,7 +1058,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8048AAD3139FD33E"
+					id: "4D958B10138E5863"
 					item: {
 						count: 1
 						id: "deeperdarker:angler_fish"
@@ -1070,9 +1070,9 @@
 			y: 0.61d
 		}
 		{
-			id: "A39AD5D895BB5756"
+			id: "7480CD336B43349A"
 			dependencies: [
-				"CF3B9327F6285191"
+				"0205E5020A77785E"
 			]
 			rewards: [
 				{
@@ -1082,8 +1082,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B9F0C0C587F495B5"
-					table_id: -3737037879722751097L
+					id: "6CD66B6F6E784AFD"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -1105,7 +1105,7 @@
 		{
 			id: "50F365E0C9F8D828"
 			dependencies: [
-				"B82E6D9C6F2C2D3C"
+				"0D4469E2F34214D5"
 			]
 			rewards: [
 				{
@@ -1136,7 +1136,7 @@
 			y: -0.61d
 		}
 		{
-			id: "BC58013438630ECE"
+			id: "2C78AFE4276FB0EF"
 			dependencies: [
 				"50F365E0C9F8D828"
 			]
@@ -1149,7 +1149,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2AD12BC6E22638D9"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -1157,7 +1157,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "B338AE3A8182BB6A"
+					id: "27BB5EAB26E88273"
 					item: {
 						count: 1
 						id: "deeperdarker:sculk_stone_bricks"
@@ -1171,18 +1171,18 @@
 		{
 			id: "2794707C29CC7CC3"
 			dependencies: [
-				"BC58013438630ECE"
+				"2C78AFE4276FB0EF"
 			]
 			rewards: [
 				{
-					id: "C3C8C4D03DD0D05E"
+					id: "4DAEC75D494F4CD9"
 					type: "xp"
 					xp: 30
 				}
 				{
 					exclude_from_claim_all: true
-					id: "823662D7CF49CFE0"
-					table_id: -3737037879722751097L
+					id: "572091DE1E28CE1B"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -1190,7 +1190,7 @@
 			tasks: [
 				{
 					count: 2L
-					id: "D1A6932BF281F188"
+					id: "1A993FAFE405FC49"
 					item: {
 						count: 1
 						id: "deeperdarker:chiseled_sculk_stone"
@@ -1204,18 +1204,18 @@
 		{
 			id: "78170AF2A6AC4FAA"
 			dependencies: [
-				"BC58013438630ECE"
+				"2C78AFE4276FB0EF"
 			]
 			rewards: [
 				{
-					id: "D568270680CFFF7F"
+					id: "2BEFB9472E6E1DF8"
 					type: "xp"
 					xp: 30
 				}
 				{
 					exclude_from_claim_all: true
-					id: "F651500A0D58AD9E"
-					table_id: -3737037879722751097L
+					id: "06AFDDF8925A8DCA"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -1223,7 +1223,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "9E7137F87DD1D360"
+					id: "0AC69BC13CBF0F15"
 					item: {
 						count: 1
 						id: "deeperdarker:polished_sculk_stone"
@@ -1247,8 +1247,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "B83B2BEC0BF4312D"
-					table_id: -3737037879722751097L
+					id: "4E2CCFB2D280D668"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -1268,20 +1268,20 @@
 			y: 0.46d
 		}
 		{
-			id: "E068A3343B7F4C28"
+			id: "695A4D69D542EA3C"
 			dependencies: [
 				"726A28B7EED0605C"
 			]
 			rewards: [
 				{
-					id: "BC6D3FF77E6D8697"
+					id: "062590ABA70ADE28"
 					type: "xp"
 					xp: 30
 				}
 				{
 					exclude_from_claim_all: true
 					id: "47CCA12B817C0A8D"
-					table_id: -3737037879722751097L
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -1289,7 +1289,7 @@
 			tasks: [
 				{
 					count: 8L
-					id: "CD754D688B27EF41"
+					id: "57C49C70288984AF"
 					item: {
 						count: 1
 						id: "deeperdarker:gloomslate_bricks"
@@ -1313,8 +1313,8 @@
 				}
 				{
 					exclude_from_claim_all: true
-					id: "A66FF7F9DEAA3B21"
-					table_id: -3737037879722751097L
+					id: "383DBA2D41646125"
+					table_id: 4250715628423751918L
 					type: "random"
 				}
 			]
@@ -1322,7 +1322,7 @@
 			tasks: [
 				{
 					count: 4L
-					id: "B2BAD7FF03ADCBFA"
+					id: "06C727D1A542DDDD"
 					item: {
 						count: 1
 						id: "deeperdarker:soundproof_glass"
