@@ -262,7 +262,7 @@ hash = "b65be3fa5f1c6bdcc95c1cbd3b044e6cf2c8f748f19bc40641f0528c3afd71f0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "7b5f46ce4206a654cc47e9de1e4b620b064631f459b644dff53e0156c6c196d3"
+hash = "cdfcb70f5a4fcd5a51d0efbd5882b5b89bbef0dc924ba9a5d099d325beded79f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dawnoftime.snbt"
@@ -270,7 +270,7 @@ hash = "c227b4160408c33705934313d13e7741c28ece9d6a4b38d94a4cf61cb3525bcf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "e16492686b06e6a276f3ddc75edb412ace8ccab78297246ff507b501a070f23f"
+hash = "18636209f27276ad92b3441085c0c179372e257a79f0c088449b6b74475b8e97"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
@@ -286,11 +286,7 @@ hash = "a97663fa24c58daba1a54cbe56e1a7916598a0f1deb221791fe05878d576fde8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "eb219ddd1f0e659c4a78a540cad0663d556345a1d79cbf839c0e79db62976734"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/gaze.snbt"
-hash = "4be0ca13eb9a54b287da201d14d0929ff935d3514ef47b94645875b09d0f03fa"
+hash = "9ffad4e5788d81a3ab8f85f630683f6c19e7b62620adab61d01c8f38cbe4b820"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
@@ -306,7 +302,7 @@ hash = "b0df8579eacfcefd1d0a75c24f03ac994aea3c3ed397384d0e6065080357915e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "f310acd3a6adfeba48841023cb7272f69486b11995ad5f5f837a4c256f276ad4"
+hash = "766b0a4228352d6316c4e12a41c67d5d678d43339928bc70d0b10f43d0126122"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
@@ -318,11 +314,11 @@ hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "63152565bc47fdd3cb1855d9e68ca4e744afec796303a519fb7fed35d9d624a8"
+hash = "47b258e655f8afe9a917b38a0ca48ab48a617ee005383492a8a1c3b112e0f889"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "3540d7d534090392b744001776a4d80dd012a03308fcd16b1ec17dfc32901a2c"
+hash = "d6e6c1ff2b098c095b6ac136f9bacfb4c8ef5966f0d9d1905b4c9453a56429ff"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_bees_t1.snbt"

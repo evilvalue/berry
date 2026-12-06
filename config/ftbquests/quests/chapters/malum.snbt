@@ -5126,5 +5126,72 @@
 			x: 20.4d
 			y: 16.0d
 		}
+		{
+			id: "36D68F694CFB93A5"
+			dependencies: [
+				"47A4268489E90F2A"
+			]
+			shape: "square"
+			rewards: [
+				{
+					id: "58B1507D331211B9"
+					type: "xp"
+					xp: 35
+				}
+				{
+					exclude_from_claim_all: true
+					id: "29DAA47A455147EF"
+					table_id: 151961456615674422L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "7BFBC2CEB235356B"
+					item: {
+						count: 1
+						id: "gaze:veil_dagger"
+					}
+					type: "item"
+				}
+			]
+			x: 23.3d
+			y: 5.0d
+		}
+		{
+			id: "3196FC45B1EB61F5"
+			dependencies: [
+				"1D8388FAD6E49C65"
+			]
+			rewards: [
+				{
+					id: "015AAAD4A77C65A7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					exclude_from_claim_all: true
+					id: "053F6545BFBAF1D6"
+					table_id: 151961456615674422L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "76C3D7D8C448D644"
+					item: {
+						count: 1
+						id: "gaze:rune_of_beyond_the_veil"
+					}
+					type: "item"
+				}
+			]
+			x: 22.6d
+			y: 7.4d
+		}
 	]
 }
