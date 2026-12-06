@@ -68,7 +68,7 @@
 					type: "item"
 				}
 			]
-			x: 4.20d
+			x: 1.45d
 			y: 0.00d
 		}
 		{
@@ -102,8 +102,8 @@
 					type: "item"
 				}
 			]
-			x: 8.40d
-			y: -1.50d
+			x: 2.90d
+			y: -0.61d
 		}
 		{
 			id: "B82E6D9C6F2C2D3C"
@@ -135,8 +135,8 @@
 					type: "item"
 				}
 			]
-			x: 12.60d
-			y: 0.00d
+			x: 4.35d
+			y: -0.61d
 		}
 		{
 			id: "3268F039431644CD"
@@ -168,42 +168,8 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: 6.00d
-		}
-		{
-			id: "A20D285C66D65A54"
-			dependencies: [
-				"3268F039431644CD"
-				"098256A85F30AC53"
-			]
-			rewards: [
-				{
-					id: "83B6A4BB3CC9B98B"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "942ADEAD519F0F98"
-					table_id: 4821260334496843359L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "8DF2684958B0E891"
-					item: {
-						count: 1
-						id: "deeperdarker:heart_of_the_deep"
-					}
-					type: "item"
-				}
-			]
-			x: 21.00d
-			y: 12.00d
+			x: 5.80d
+			y: 1.83d
 		}
 		{
 			id: "783C94EC28FAD758"
@@ -235,8 +201,8 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: -3.00d
+			x: 5.80d
+			y: -1.83d
 		}
 		{
 			id: "6334F11A7A433AAD"
@@ -268,8 +234,8 @@
 					type: "item"
 				}
 			]
-			x: 21.00d
-			y: -6.00d
+			x: 7.25d
+			y: -3.20d
 		}
 		{
 			id: "AAFDF599D59C2912"
@@ -301,8 +267,8 @@
 					type: "item"
 				}
 			]
-			x: 25.20d
-			y: -7.50d
+			x: 8.70d
+			y: -3.80d
 		}
 		{
 			id: "2CDC982849A53782"
@@ -334,8 +300,8 @@
 					type: "item"
 				}
 			]
-			x: 29.40d
-			y: -13.50d
+			x: 10.50d
+			y: -3.75d
 		}
 		{
 			id: "90805FC36EB6C0BA"
@@ -367,8 +333,8 @@
 					type: "item"
 				}
 			]
-			x: 33.60d
-			y: 0.00d
+			x: 12.30d
+			y: -4.03d
 		}
 		{
 			id: "48211CAF14917DC8"
@@ -400,8 +366,8 @@
 					type: "item"
 				}
 			]
-			x: 37.80d
-			y: -1.50d
+			x: 13.75d
+			y: -4.46d
 		}
 		{
 			id: "545BF7A40B17248F"
@@ -433,8 +399,8 @@
 					type: "item"
 				}
 			]
-			x: 42.00d
-			y: 0.00d
+			x: 15.20d
+			y: -4.46d
 		}
 		{
 			id: "43238E42F76BAF32"
@@ -466,8 +432,8 @@
 					type: "item"
 				}
 			]
-			x: 21.00d
-			y: -3.00d
+			x: 7.25d
+			y: -1.98d
 		}
 		{
 			id: "4B2AB4DA78027CAB"
@@ -499,8 +465,8 @@
 					type: "item"
 				}
 			]
-			x: 25.20d
-			y: 4.50d
+			x: 8.70d
+			y: -1.36d
 		}
 		{
 			id: "8FFABE5D18F629A2"
@@ -520,7 +486,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 2.0d
 			tasks: [
 				{
 					count: 1L
@@ -531,30 +497,6 @@
 					}
 					type: "item"
 				}
-			]
-			x: 29.40d
-			y: 13.50d
-		}
-		{
-			id: "51D1BF0C7919FD0A"
-			dependencies: [
-				"4B2AB4DA78027CAB"
-			]
-			rewards: [
-				{
-					id: "2971BDED14AE9C43"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "F0F2A613FD132D5A"
-					table_id: -3737037879722751097L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
 				{
 					count: 1L
 					id: "3F06BB359D48E404"
@@ -564,30 +506,6 @@
 					}
 					type: "item"
 				}
-			]
-			x: 29.40d
-			y: 10.50d
-		}
-		{
-			id: "9D71A875CBBDA24A"
-			dependencies: [
-				"4B2AB4DA78027CAB"
-			]
-			rewards: [
-				{
-					id: "27529436DAB5B5EF"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "A216961C64C49DB5"
-					table_id: -3737037879722751097L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
 				{
 					count: 1L
 					id: "4840E052E886D598"
@@ -597,30 +515,6 @@
 					}
 					type: "item"
 				}
-			]
-			x: 29.40d
-			y: 7.50d
-		}
-		{
-			id: "A99442790132BCBF"
-			dependencies: [
-				"4B2AB4DA78027CAB"
-			]
-			rewards: [
-				{
-					id: "D4CBB83FCF812E3E"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "06AF53B2EFDDF29A"
-					table_id: -3737037879722751097L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
 				{
 					count: 1L
 					id: "357133C9CFF96508"
@@ -630,30 +524,6 @@
 					}
 					type: "item"
 				}
-			]
-			x: 29.40d
-			y: 4.50d
-		}
-		{
-			id: "A0484F7AF1D053B1"
-			dependencies: [
-				"4B2AB4DA78027CAB"
-			]
-			rewards: [
-				{
-					id: "DC043AA00162E2B7"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "6E7BBDDB787F5D39"
-					table_id: -3737037879722751097L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
 				{
 					count: 1L
 					id: "1F2ED9CF93E3F19E"
@@ -663,30 +533,6 @@
 					}
 					type: "item"
 				}
-			]
-			x: 29.40d
-			y: 1.50d
-		}
-		{
-			id: "F77F4F48A42AEAFE"
-			dependencies: [
-				"4B2AB4DA78027CAB"
-			]
-			rewards: [
-				{
-					id: "8391E788427390CF"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "5D9D063533B4B02F"
-					table_id: -3737037879722751097L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
 				{
 					count: 1L
 					id: "6DFCB7D0F9B7E8B3"
@@ -696,30 +542,6 @@
 					}
 					type: "item"
 				}
-			]
-			x: 29.40d
-			y: -7.50d
-		}
-		{
-			id: "18D7F83268A05D62"
-			dependencies: [
-				"4B2AB4DA78027CAB"
-			]
-			rewards: [
-				{
-					id: "D1DBA84AEA3A6CFD"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "606D405342067D56"
-					table_id: -3737037879722751097L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
 				{
 					count: 1L
 					id: "A9266DB5CAC30437"
@@ -729,30 +551,6 @@
 					}
 					type: "item"
 				}
-			]
-			x: 29.40d
-			y: -4.50d
-		}
-		{
-			id: "BDD19321FA6F8D1F"
-			dependencies: [
-				"4B2AB4DA78027CAB"
-			]
-			rewards: [
-				{
-					id: "E71B6F70B834E02D"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "C3D7C21B3CAD3838"
-					table_id: -3737037879722751097L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
 				{
 					count: 1L
 					id: "9721E47921EB1BA6"
@@ -762,30 +560,6 @@
 					}
 					type: "item"
 				}
-			]
-			x: 29.40d
-			y: 16.50d
-		}
-		{
-			id: "A26B19183093074D"
-			dependencies: [
-				"4B2AB4DA78027CAB"
-			]
-			rewards: [
-				{
-					id: "BAFF0067A22C00E3"
-					type: "xp"
-					xp: 20
-				}
-				{
-					exclude_from_claim_all: true
-					id: "FD7A5C18C1A25491"
-					table_id: -3737037879722751097L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
 				{
 					count: 1L
 					id: "529AE4FFE9E386CE"
@@ -796,8 +570,8 @@
 					type: "item"
 				}
 			]
-			x: 29.40d
-			y: -1.50d
+			x: 10.50d
+			y: -1.31d
 		}
 		{
 			id: "78E01FAE22EA30C1"
@@ -829,8 +603,8 @@
 					type: "item"
 				}
 			]
-			x: 25.20d
-			y: -1.50d
+			x: 8.70d
+			y: -2.58d
 		}
 		{
 			id: "1BC87216FA8A8E62"
@@ -862,8 +636,8 @@
 					type: "item"
 				}
 			]
-			x: 8.40d
-			y: 1.50d
+			x: 2.90d
+			y: 0.61d
 		}
 		{
 			id: "ABB4A422CD9846F2"
@@ -896,8 +670,8 @@
 					type: "item"
 				}
 			]
-			x: 25.20d
-			y: -4.50d
+			x: 8.70d
+			y: -0.14d
 		}
 		{
 			id: "9471AB2F9C393508"
@@ -929,8 +703,8 @@
 					type: "item"
 				}
 			]
-			x: 21.00d
-			y: 0.00d
+			x: 7.25d
+			y: -0.76d
 		}
 		{
 			id: "A2FC1BEC41E10157"
@@ -962,8 +736,8 @@
 					type: "item"
 				}
 			]
-			x: 29.40d
-			y: -10.50d
+			x: 10.50d
+			y: 0.41d
 		}
 		{
 			id: "D0554CEF8F23CFFB"
@@ -995,8 +769,8 @@
 					type: "item"
 				}
 			]
-			x: 33.60d
-			y: 3.00d
+			x: 12.30d
+			y: 0.13d
 		}
 		{
 			id: "EFD45B4884210B50"
@@ -1028,8 +802,8 @@
 					type: "item"
 				}
 			]
-			x: 37.80d
-			y: 4.50d
+			x: 13.75d
+			y: -0.30d
 		}
 		{
 			id: "8C82D4B5BA9B3ADC"
@@ -1061,8 +835,8 @@
 					type: "item"
 				}
 			]
-			x: 37.80d
-			y: 1.50d
+			x: 13.75d
+			y: -3.24d
 		}
 		{
 			id: "F986EB241BEE6712"
@@ -1094,8 +868,8 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: -6.00d
+			x: 5.80d
+			y: -3.05d
 		}
 		{
 			id: "5B5F38FD43CF9EDE"
@@ -1127,8 +901,8 @@
 					type: "item"
 				}
 			]
-			x: 21.00d
-			y: -12.00d
+			x: 7.25d
+			y: -5.64d
 		}
 		{
 			id: "EB958E233E2A36B5"
@@ -1160,8 +934,8 @@
 					type: "item"
 				}
 			]
-			x: 25.20d
-			y: -10.50d
+			x: 8.70d
+			y: -6.24d
 		}
 		{
 			id: "2D889E59080878F0"
@@ -1193,8 +967,8 @@
 					type: "item"
 				}
 			]
-			x: 29.40d
-			y: -16.50d
+			x: 10.50d
+			y: -6.19d
 		}
 		{
 			id: "28FE674870518A4F"
@@ -1226,8 +1000,8 @@
 					type: "item"
 				}
 			]
-			x: 33.60d
-			y: -3.00d
+			x: 12.30d
+			y: -6.47d
 		}
 		{
 			id: "A83A81CCE21B9F62"
@@ -1259,8 +1033,8 @@
 					type: "item"
 				}
 			]
-			x: 37.80d
-			y: -4.50d
+			x: 13.75d
+			y: -6.90d
 		}
 		{
 			id: "CF3B9327F6285191"
@@ -1292,8 +1066,8 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: 3.00d
+			x: 5.80d
+			y: 0.61d
 		}
 		{
 			id: "A39AD5D895BB5756"
@@ -1325,8 +1099,8 @@
 					type: "item"
 				}
 			]
-			x: 21.00d
-			y: 9.00d
+			x: 7.25d
+			y: 2.90d
 		}
 		{
 			id: "50F365E0C9F8D828"
@@ -1358,8 +1132,8 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: 0.00d
+			x: 5.80d
+			y: -0.61d
 		}
 		{
 			id: "BC58013438630ECE"
@@ -1391,8 +1165,8 @@
 					type: "item"
 				}
 			]
-			x: 21.00d
-			y: 6.00d
+			x: 7.25d
+			y: 1.68d
 		}
 		{
 			id: "2794707C29CC7CC3"
@@ -1424,8 +1198,8 @@
 					type: "item"
 				}
 			]
-			x: 25.20d
-			y: 7.50d
+			x: 8.70d
+			y: 2.30d
 		}
 		{
 			id: "78170AF2A6AC4FAA"
@@ -1457,8 +1231,8 @@
 					type: "item"
 				}
 			]
-			x: 25.20d
-			y: 10.50d
+			x: 8.70d
+			y: 3.52d
 		}
 		{
 			id: "726A28B7EED0605C"
@@ -1490,8 +1264,8 @@
 					type: "item"
 				}
 			]
-			x: 21.00d
-			y: 3.00d
+			x: 7.25d
+			y: 0.46d
 		}
 		{
 			id: "E068A3343B7F4C28"
@@ -1523,8 +1297,8 @@
 					type: "item"
 				}
 			]
-			x: 25.20d
-			y: 1.50d
+			x: 8.70d
+			y: 1.08d
 		}
 		{
 			id: "55444CC0FEBA8ED1"
@@ -1556,8 +1330,8 @@
 					type: "item"
 				}
 			]
-			x: 21.00d
-			y: -9.00d
+			x: 7.25d
+			y: -4.42d
 		}
 	]
 }

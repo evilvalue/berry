@@ -254,63 +254,63 @@ hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "1777cd0b074e05a5148dec39a6959fb617db4ab834b9dd0584be97a2ec284726"
+hash = "e6516c27a759c1c44fdedca5bd6cf0dc1cdcaf4aa1eaeda8590393b30a5b2bb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
-hash = "bcfb8320a6474e16839b02da3dc882a321ad450424b255893ecdb190665168a2"
+hash = "74ae751071fd14d79bb1137da3eeec5b4d4c7b977c498debe0df13b8c4f27058"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "309e5f9ce7716331ca1737a9035935e68d1a5f73086678e638fdfb22201383c5"
+hash = "1c029be8d6065f34418b0e40070e7d1b1719cfbb4bbfcce6befe2855841325af"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dawnoftime.snbt"
-hash = "bdfe5a9bed9f1f472518ffd2acb743df333beb3120284144bd6c31ada420b4a3"
+hash = "2ef8c08852dcf6e8f9a209cd20bda5ea8aa01d96bc6b2736578ebf1f925bd07d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "caeb0263cfd7531b94128283fb55e14a140b11d0a21622ca83ba0571e843d076"
+hash = "de94ed2902a22c65bdb4e44f52e700bfd1cbf591a963f47688d41ccfd496255f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "deb51f7dd063a8ebbfbe3f99c2cfc580501bd271520daf54d51827e2585b2dae"
+hash = "1a391ac19c0576a7434c97e099e38295e40d690ae7bd61319b65ca051bce10ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farming.snbt"
-hash = "28fde835ef310c60bd0064b834bfefe09b741011cdaf6bafe82482f679369fe3"
+hash = "e902813e224984f5e7d186b3c13f14c67319b0238694c7721eca48f209a2b50b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "097a6a98a462911732e577aede942f9cd477b2be486be599af550e7223874fe3"
+hash = "601b30f738676b67cf33c005c53a0f556dc395951c25d8a12fd1280b425fdb3e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "329cd8fd4042a25d8b48378c69cb4122d873bf2f8acf857d65f35bee10fc075e"
+hash = "56e44560302440000263f052b6713a5f029e3b1abd57e252909a3ffc41996626"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gaze.snbt"
-hash = "25039471593534db9b7a6724a3e2eec19ebfecd29e5a9a1b44f333ca7160b9a0"
+hash = "7a792529158ab693a1a86d270231755986904291ba4b9d63f530a53939114cf1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "350a3b6572cb071f76a2feeb1cd369afc197b772160de910707ed98c6459c6e8"
+hash = "1f24596bc483c5db536a8cc1704c6664fd323f544bff2e0da973c5c350c18dab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "98be11e1d653a00fc829a5c2b8ee8ec363a8d326928b933678eea346f2927c7a"
+hash = "144ca94ce41d0fd167bc77072a7ee4a44948ffe84ccd2e1e073e3bb32eae82b3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "28453d805c43120e632225e78a1b9e75846ef027f5f37aeed14c49acca3014bf"
+hash = "dd0d5d002c3886cdc85de0f805509266458d28a6a45165df22d2d9ab498eb62c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "796eb5e0cac2fdd347ee17b367c91816a8aafb5e48006e290b3bbdf55a2e32da"
+hash = "45ba3bba0f5070c55c0f2bc5d1889573505e7e92bb938e587746f955edddd9d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "f7c394561917a0e7842e812d4fc4dbfeb8342e5173623a87719a0f87a6f07ea9"
+hash = "1e61f12a16364ff564c30b606350683bcaf5369aab43cf500623c8570164bc01"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -318,11 +318,11 @@ hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c4cbc788103eb839cdc691cd3358f5fa49be2aa12d477f1d3715ffde9415142f"
+hash = "bc0b4be953c9bdc2453fda902563c3adcc5fdefc8fa09b9977c852c98381e17b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "1c033ac39c77e442dc5e4b99ad457d4897618a38a0c3bf890886bed4d94afc19"
+hash = "8a1807fe78554e895df8dc7ae0f3f96184dbcbfed5785482a0866bccb63be799"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_bees_t1.snbt"
@@ -9062,6 +9062,11 @@ hash = "c4fb5bf78ad912a20ff50767f4e5cb64fd84f04d58db0c79bc728b643acc4038"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "e4a42fe2d0e80389b4730ef4c02f354613b4aa23083b955cf0fcbaaf79d5b15c"
+metafile = true
+
+[[files]]
 file = "mods/dotbv-neoforge-1.21.1-0.2.0.pw.toml"
 hash = "b339522e7ca80424446834c4ec31e7fa167d4de8a9cd585189d54a070316f888"
 metafile = true
@@ -9184,6 +9189,26 @@ metafile = true
 [[files]]
 file = "mods/handcrafted-neoforge-1.21.1-4.0.3.pw.toml"
 hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "52f2b661103d82d008a16db140cb14d777b218cb7632a5cd249753c151fd774e"
+metafile = true
+
+[[files]]
+file = "mods/handson-furniture.pw.toml"
+hash = "0980f28ee9c1fed66f445340b5887e79fb78f838ba38e8ef3b934a0b12b67c7a"
+metafile = true
+
+[[files]]
+file = "mods/handson-letsdo.pw.toml"
+hash = "565f17d572627f2121122ac7f080066720da207dcb8447dbb55514e408e12eb3"
+metafile = true
+
+[[files]]
+file = "mods/handson-vanilla.pw.toml"
+hash = "8f9e6ed8a19ad49df15f6b9506a45b6cd5a49adde10b9cf941840d4b423ee5bf"
 metafile = true
 
 [[files]]

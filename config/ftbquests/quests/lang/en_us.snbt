@@ -458,10 +458,7 @@
 	quest.B792956CFDA59C68.title: "Пшеница"
 	quest.651C719723DA068B.title: "Железный слиток"
 	quest.464C5FE18A9EC9F2.title: "Железная кирка"
-	quest.484B37B8EDFC4CB1.title: "Железный шлем"
-	quest.4AB87025CDBBA558.title: "Железный нагрудник"
-	quest.60F29BB95E481B11.title: "Железные поножи"
-	quest.4B02EF9EEC8DBC6B.title: "Железные ботинки"
+	quest.4AB87025CDBBA558.title: "Железный комплект"
 	quest.E68ECCEBF9B7CA6C.title: "Щит"
 	quest.E29E9365488BD4E7.title: "Ведро"
 	quest.6C991219D86C0F20.title: "Соберите вещи"
@@ -498,18 +495,8 @@
 	quest.A0FF8AEAABEA1B2D.title: "Пьедестал из рунного дерева"
 	quest.07BB189A8F380158.title: "Священный золотой слиток"
 	quest.2D1D801ACA9428EC.title: "Слиток духостали"
-	quest.4C9798C48DA325DD.title: "Коса из духостали"
-	quest.A9DED0CEEA10D6D4.title: "Шлем из духостали"
-	quest.AF937972BF2DD124.title: "Нагрудник из духостали"
-	quest.33963AC3C2798BE9.title: "Поножи из духостали"
-	quest.AACF482157B93E1A.title: "Ботинки из духостали"
-	quest.D1BE2819D79684DD.title: "Кирка из духостали"
-	quest.D3396487A708201A.title: "Топор из духостали"
-	quest.B63088D1F4190A33.title: "Меч из духостали"
-	quest.36C4775249271D29.title: "Капюшон охотника за душами"
-	quest.BBD2E0F4153FA1C1.title: "Роба охотника за душами"
-	quest.2D5711C838D5ECE2.title: "Штаны охотника за душами"
-	quest.FA9E89F4A0E4F883.title: "Ботинки охотника за душами"
+	quest.AF937972BF2DD124.title: "Комплект из духостали"
+	quest.BBD2E0F4153FA1C1.title: "Комплект охотника за душами"
 	quest.B486D5BA9CFFF7F8.title: "Душетканый шёлк"
 	quest.2A7408F37629ABB8.title: "Банка для духов"
 	quest.E032F5C2B62101BA.title: "Душетканый мешочек"
@@ -589,16 +576,12 @@
 	quest.0627B372ABF088EC.title: "Энциклопедия эзотерики"
 	quest.F1154BF8333DF5AA.title: "Золотые угли"
 	quest.89457A5696927761.title: "Слиток злокачественного олова"
-	quest.2B2BF123F436DF14.title: "Шлем злокачественной крепости"
-	quest.8C6C0D1F02F16414.title: "Нагрудник злокачественной крепости"
-	quest.F90B71FF4F78CE48.title: "Поножи злокачественной крепости"
-	quest.DE57BF44E9D4A9E3.title: "Ботинки злокачественной крепости"
+	quest.8C6C0D1F02F16414.title: "Комплект злокачественной крепости"
 	quest.D54D2805EEEB3909.title: "Тирвинг"
 	quest.57D734106A832B2B.title: "Край избавления"
 	quest.672F0085AD0285E8.title: "Мистическая коробка"
 	quest.327789AA2F6A8DCC.title: "Злокачественный свинец"
 	quest.41DAD969E86F1D5F.title: "Ожерелье скрытого клинка"
-	quest.C4B72407F138C206.title: "Кольцо бесконечного колодца"
 	quest.0B12131B01CEB9B6.title: "Кольцо отзвука тайных знаний"
 	quest.FC8256E2E8952186.title: "Кольцо растущей плоти"
 	quest.A863ABE9B228A0B4.title: "Кольцо жуткой сосредоточенности"
@@ -892,7 +875,6 @@
 	quest.3F8A165E639F8F86.title: "Reinforced Echo Shard"
 	quest.B82E6D9C6F2C2D3C.title: "Otherside Portal"
 	quest.3268F039431644CD.title: "Ancient Compass"
-	quest.A20D285C66D65A54.title: "Heart of the Deep"
 	quest.783C94EC28FAD758.title: "Sculk Gleam"
 	quest.6334F11A7A433AAD.title: "Grime Ball"
 	quest.AAFDF599D59C2912.title: "Grime Brick"
@@ -902,15 +884,7 @@
 	quest.545BF7A40B17248F.title: "Lite"
 	quest.43238E42F76BAF32.title: "Resonarium"
 	quest.4B2AB4DA78027CAB.title: "Resonarium Plate"
-	quest.8FFABE5D18F629A2.title: "Resonarium Sword"
-	quest.51D1BF0C7919FD0A.title: "Resonarium Pickaxe"
-	quest.9D71A875CBBDA24A.title: "Resonarium Axe"
-	quest.A99442790132BCBF.title: "Resonarium Shovel"
-	quest.A0484F7AF1D053B1.title: "Resonarium Hoe"
-	quest.F77F4F48A42AEAFE.title: "Resonarium Helmet"
-	quest.18D7F83268A05D62.title: "Resonarium Chestplate"
-	quest.BDD19321FA6F8D1F.title: "Resonarium Leggings"
-	quest.A26B19183093074D.title: "Resonarium Boots"
+	quest.8FFABE5D18F629A2.title: "Резонариевый комплект"
 	quest.78E01FAE22EA30C1.title: "Resonarium Upgrade Smithing Template"
 	quest.1BC87216FA8A8E62.title: "Warden Upgrade Smithing Template"
 	quest.ABB4A422CD9846F2.title: "Sonorous Staff"
@@ -935,7 +909,6 @@
 	quest.E068A3343B7F4C28.title: "Gloomslate Bricks"
 	quest.55444CC0FEBA8ED1.title: "Soundproof Glass"
 	quest.0EBF8865303F9330.title: "Cutting Board"
-	quest.8FB592B8BD02C263.title: "Cutting Board"
 	quest.8E5FC7E16D6FD228.title: "Cooking Pot"
 	quest.95E4401108BD9BA3.title: "Stove"
 	quest.0A04B432994EABB4.title: "Skillet"
@@ -1221,5 +1194,759 @@
 	quest.9088CB9D63FF250F.title: "Снаряжение из другого мира"
 	quest.9088CB9D63FF250F.quest_desc: [
 		"Проклятый клинок, сапоги горизонтального щита, штаны горящей мантии, мантия стратосферы и капюшон бездны."
+	]
+	quest.4AB87025CDBBA558.quest_desc: [
+		"Полный сет железной брони: шлем, нагрудник, поножи и ботинки. Надевайте всё сразу — каждая часть добавляет защиту, а вместе они держат удар моба и падение в шахту."
+	]
+	quest.8FFABE5D18F629A2.quest_desc: [
+		"Резонарий — металл Потусторонья: инструменты и броня из него гудят от эха. Соберите полный набор — кирку, топор, меч, лопату, мотыгу и четыре части брони. Броня глушит шёпот глубин, инструменты быстрее обычных."
+	]
+	quest.AF937972BF2DD124.quest_desc: [
+		"Духосталь — сплав духа и стали. Из слитков куют косу, кирку, топор, меч и полный сет брони; всё это открывается сразу после Слитка духостали, так что собирайте комплект целиком."
+	]
+	quest.BBD2E0F4153FA1C1.quest_desc: [
+		"Одежда охотника за душами: капюшон, роба, штаны и ботинки. В полном сете она защищает и помогает работать с духами — надевайте все четыре части."
+	]
+	quest.8C6C0D1F02F16414.quest_desc: [
+		"Броня злокачественной крепости — тяжёлый сет позднего Малума: шлем, нагрудник, поножи и ботинки. Собирайте все четыре части, иначе сет не даёт полной защиты."
+	]
+	quest.794678CE054F5C8C.quest_desc: [
+		"Craft a &eCrafting Table&r. It unlocks the full 3×3 crafting grid. Use &eEMI&r (the item list on the right) to look up any recipe: press &eR&r on an item to see how it is made, &eU&r to see what it is used in."
+	]
+	quest.2EA197E0D8BCBC90.quest_desc: [
+		"A wooden pickaxe is enough to mine stone. Do not invest in more wooden tools, stone ones are just a few blocks away."
+	]
+	quest.20A566185EEBB6F9.quest_desc: [
+		"Make a stone pickaxe. It can mine iron ore, and stone tools are cheap enough to make a spare axe and sword as well."
+	]
+	quest.4F812C2E32449821.quest_desc: [
+		"Build a &eFurnace&r. Smelt logs into charcoal if you cannot find coal yet."
+	]
+	quest.A3E280E0B2618E44.quest_desc: [
+		"Torches keep hostile mobs from spawning around your base. Place them generously."
+	]
+	quest.D5A176C39B74CE79.quest_desc: [
+		"Hunt some animals and cook the meat. &eSolCarrot&r rewards a varied diet with extra hearts, so try many different foods!"
+	]
+	quest.B95C0E67D9F3552C.quest_desc: [
+		"Shear or hunt sheep for wool and craft a bed. Sleeping skips the night and sets your respawn point. Any colour counts."
+	]
+	quest.B792956CFDA59C68.quest_desc: [
+		"Till dirt with a hoe near water and plant seeds. &eRightClickHarvest&r lets you harvest and replant crops with a right click."
+	]
+	quest.651C719723DA068B.quest_desc: [
+		"Find iron ore in caves or on mountain sides and smelt it. Iron is the key to almost every mod in the pack."
+	]
+	quest.464C5FE18A9EC9F2.quest_desc: [
+		"An iron pickaxe can mine diamonds, gold and redstone."
+	]
+	quest.E68ECCEBF9B7CA6C.quest_desc: [
+		"A shield blocks most attacks and explosions from the front."
+	]
+	quest.E29E9365488BD4E7.quest_desc: [
+		"A bucket lets you move water and lava, put out fires and milk cows."
+	]
+	quest.FB96EE70E521A096.quest_desc: [
+		"Gold is used heavily in magical recipes: wand caps, altars and hallowed gold."
+	]
+	quest.4502292C9A849213.quest_desc: [
+		"Redstone is found deep underground. Both tech and magic mods consume a lot of it."
+	]
+	quest.49F1E253A4D6FF56.quest_desc: [
+		"Diamonds are found deep in the world, below Y=0. Take water with you, there is a lot of lava down there."
+	]
+	quest.5A8681A965CD4F51.quest_desc: [
+		"Craft some bookshelves. They power the enchanting table, and one of them may soon become something far more interesting."
+	]
+	quest.A48843A3F44BA5F4.quest_desc: [
+		"Craft an &eEnchanting Table&r and surround it with bookshelves (one block gap) for the best enchantments. &eApotheosis&r reworks enchanting: more bookshelf types change Eterna, Quanta and Arcana."
+	]
+	quest.162E06041B978A91.quest_desc: [
+		"Pour water over still lava to create obsidian and mine it with a diamond pickaxe. Ten blocks are enough for a Nether portal."
+	]
+	quest.B3E9ECFF2D77FFA1.quest_desc: [
+		"Blazes live in Nether fortresses. Their rods make brewing stands and Eyes of Ender."
+	]
+	quest.4B8F5ADACD6B1FC3.quest_desc: [
+		"Brew potions with nether wart and a brewing stand. Fire resistance will save your life more than once."
+	]
+	quest.B24E07D41A6F6CDE.quest_desc: [
+		"Combine blaze powder with ender pearls. Throw an eye to see which way the stronghold lies. Many Cataclysm locator eyes are also built from Eyes of Ender."
+	]
+	quest.1D63742B0C44DA3F.quest_desc: [
+		"Search End cities for ships carrying an &eElytra&r."
+	]
+	quest.A09F2B9A711DEEC4.quest_desc: [
+		"&5Malum&r is dark magic built around the &espirits&r of living things. Craft the &eEncyclopedia Arcana&r. It explains every mechanic of the mod, and the quests here follow its chapters."
+	]
+	quest.AED16EFF2D93649B.quest_desc: [
+		"&eSoulstone Ore&r is common underground. Smelt raw soulstone into &eRefined Soulstone&r."
+	]
+	quest.7F91A8E47F423FA7.quest_desc: [
+		"&eBrilliance&r ore holds experience. Refined brilliance can be turned into bottles of enchanting."
+	]
+	quest.B727D602CE588CE0.quest_desc: [
+		"&eNatural Quartz&r is found in caves, &eBlazing Quartz&r in the Nether. Both are used in early spirit work."
+	]
+	quest.5386120830CD20D8.quest_desc: [
+		"&eRunewood&r trees grow in plains and forests. Their logs, sap and planks are used everywhere in Malum."
+	]
+	quest.CD9335894C686747.quest_desc: [
+		"&6Why:&r all Malum magic is paid in &espirits&r: crystals of a soul's impulses. A sword just kills; a &escythe&r shatters the soul and releases its spirits."
+		"&6How to collect&r &e1.&r Kill creatures with the scythe (&e1&r). Spirit crystals fly to you. &e2.&r Each creature gives its own kinds: Arcane from nearly all, Sacred from peaceful animals, Wicked from monsters, elemental ones from matching mobs. &e3.&r Store them in &eSpirit Jars&r (&e2&r): one kind per jar, almost no limit."
+		"&6Tips&r - The scythe has a wide sweep: hit groups. - &eSpirit Plunder&r gives more spirits but wears the scythe faster. - A &eSoulwoven Pouch&r picks spirits up for you. - Hover over a mob in the Encyclopedia to see which spirits it holds."
+	]
+	quest.F909E77BBA212DD4.quest_desc: [
+		"Kill creatures with the scythe and collect their spirits. &eArcane&r spirits come from almost everything, &eSacred&r from peaceful animals, &eWicked&r from hostile monsters."
+	]
+	quest.FDB933350F2C535E.quest_desc: [
+		"Different creatures carry different spirits: &eEarthen&r (zombies, spiders), &eAerial&r (phantoms, chickens), &eAqueous&r (drowned, fish), &eInfernal&r (blazes, Nether mobs)."
+	]
+	quest.0C1985DAA99A6748.quest_desc: [
+		"&5Eldritch&r spirits come from endermen, witches and other otherworldly creatures."
+	]
+	quest.E4DDD99E41C3CD94.quest_desc: [
+		"&6Why:&r the &eSpirit Altar&r is Malum's main crafting station. It pours spirits into an item and fuses side ingredients into it: hallowed gold, soulstained steel, trinkets, runes, most of the mod. &e(1)&r altar, &e(2)&r item pedestals, &e(3)&r obelisks."
+		"&6How to use&r &e1.&r Right-click the altar with the main item. &e2.&r Put the required spirits into the altar. &e3.&r Put every side ingredient on a runewood or soulwood &eItem Pedestal&r no farther than &e4 blocks&r from the altar. &e4.&r Wait. Spirits flow into the item, pedestal items are pulled in, and the result appears on the altar. The recipe in EMI shows the spirits and the pedestal items."
+		"&6Speeding it up&r Infusion is slow. Each &eRunewood Obelisk&r near the altar makes it &ea quarter faster&r, up to four of them. &6Tips&r - Several pedestals can be used at once, so one place works for every recipe. - A &eBrilliant Obelisk&r does nothing for the altar, but counts as five bookshelves for an enchanting table."
+	]
+	quest.A0FF8AEAABEA1B2D.quest_desc: [
+		"Pedestals around the altar hold the side ingredients of infusion recipes."
+	]
+	quest.07BB189A8F380158.quest_desc: [
+		"Infuse gold with sacred and arcane spirits to make &eHallowed Gold&r. It is used in spirit jars, totems and logistics."
+	]
+	quest.2D1D801ACA9428EC.quest_desc: [
+		"Infuse iron with wicked and arcane spirits to make &eSoulstained Steel&r: the main metal of Malum."
+	]
+	quest.B486D5BA9CFFF7F8.quest_desc: [
+		"Silk woven with spirits, for armour and pouches."
+	]
+	quest.2A7408F37629ABB8.quest_desc: [
+		"Each &eSpirit Jar&r stores a large amount of one spirit type."
+	]
+	quest.E032F5C2B62101BA.quest_desc: [
+		"Picks up spirits automatically."
+	]
+	quest.1FB91B4ED1591F02.quest_desc: [
+		"A coloured magical flame. Place it as a light or turn it into ether torches and braziers."
+	]
+	quest.908D1CB4980E2881.quest_desc: [
+		"Burns twice as long as regular charcoal."
+	]
+	quest.3C5E07C937D60EF0.quest_desc: [
+		"Infusion turns mundane drops into &eAlchemical Calx&r, &eHex Ash&r and &eLiving Flesh&r, ingredients for curios and rites."
+	]
+	quest.7E87BDD7D46BE97D.quest_desc: [
+		"Every Malum curio starts as a plain base. &eGilded&r trinkets are made of hallowed gold, &eornate&r ones of soul-stained steel. At the Spirit Altar spirits and materials turn these bases into curios with real effects."
+	]
+	quest.A857ACB9F3B7ECA6.quest_desc: [
+		"Brooches sit in their own curio slot. The &eRunic Brooch&r is forged from hallowed gold, the &eElaborate Brooch&r from soul-stained steel. Both are the bases for finer brooches."
+	]
+	quest.76EFC354F6BF0481.quest_desc: [
+		"Infuse the &eGilded Ring&r. Most of these rings react each time you collect a spirit: &eCurative Talent&r heals you, &eAlchemical Mastery&r cuts bad potion effects short and stretches good ones, &eManaweaving&r speeds up Soul Ward recovery. The &eRing of the Hoarder&r pulls blast debris and loot straight into your inventory."
+	]
+	quest.F126DE0AAA11299E.quest_desc: [
+		"The &eOrnate Ring&r takes harsher infusions: &eEsoteric Spoils&r for richer spirit loot, &eDesperate Voracity&r for living off rotten food, &eDemolitionist&r for bigger explosions."
+	]
+	quest.48C8B7733A7CDD5A.quest_desc: [
+		"Infuse the &eOrnate Necklace&r. The &eNarrow Edge&r concentrates your scythe into single heavy strikes; the &eMystic Mirror&r and &eBlissful Harmony&r work with spirits and magic."
+	]
+	quest.71DF74960B2DC664.quest_desc: [
+		"Upgrade the &eGilded Belt&r. The &eBelt of the Starved&r draws power from hunger; the &eBelt of the Prospector&r applies fortune to the explosions you cause."
+	]
+	quest.988ED5DA2B03B3C9.quest_desc: [
+		"Twisted rock, soulwood and soul-stained plating turn a gilded belt into the &eBelt of the Magebane&r, made for fighting mages. It is also the base of the Belt of the Limitless."
+	]
+	quest.0B2B071F951690E6.quest_desc: [
+		"Astral weave and a diamond make the &eGlass Brooch&r; rotting essence and grim talc make the &eGluttonous Brooch&r."
+	]
+	quest.09D3C2D7A7014A8E.quest_desc: [
+		"Focus a &eZephyr Impetus&r in the Spirit Crucible to free a &eWind Nucleus&r. Bound into an ornate ring it reshapes wind enchantments: &eRising Edge&r alters Ascension, &eHowling Maelstrom&r alters Rebound."
+	]
+	quest.B234D21D4C3A0B0D.quest_desc: [
+		"&6Why:&r totems work on the world around them: healing, growth, faster smelting of dropped ores, buffs, hurting or culling mobs. These are &erites&r."
+		"&6How to build&r &e1.&r Engrave a spirit into a &eRunewood Log&r (&e1&r): it gets that spirit's rune. An axe strips it off again. &e2.&r Stack the engraved logs on top of a &eRunewood Totem Base&r (&e2&r). The set of runes decides the rite; the Encyclopedia lists every rite and its runes. &e3.&r Activate the base. The rite works while the arcana keeps flowing."
+		"&6Tips&r - Hold the &eTotemic Staff&r (&e3&r) to see each totem's area. - A &eSoulwood&r base performs the corrupted version of a rite: usually the opposite effect. - A &eWaveform&r base saves its energy and fires only on a redstone pulse, so several rites can be timed together."
+	]
+	quest.F42463D78B39121A.quest_desc: [
+		"A staff for configuring and controlling totems."
+	]
+	quest.8DECB3C191CD00C3.quest_desc: [
+		"Blight corrupts runewood into &eSoulwood&r. Its sap is cursed."
+	]
+	quest.A28E13FF66FB72F7.quest_desc: [
+		"A soulwood totem performs the corrupted version of every rite."
+	]
+	quest.DB1EA9C6DDB50316.quest_desc: [
+		"&6Why:&r the &eSpirit Crucible&r focuses spirits into a catalyst. With a metal &eImpetus&r it makes &eore nodes&r, so one ore gives far more ingots. It also makes rare materials of the mod."
+		"&6How to use&r &e1.&r Put the catalyst (&e1&r) and the spirits into the crucible. &e2.&r Each focusing cycle makes a product and wears the impetus a little. A worn impetus must be repaired. &e3.&r Smelt the nodes into ingots. &6Catalyzers&r (&e2&r) Each fueled &eSpirit Catalyzer&r near the crucible speeds it up, up to 8. More catalyzers also mean more wear on the impetus."
+		"&6Augments&r Augments made from &eAlchemical Calx&r change the crucible: speed, efficiency, output, durability use. Put them into a catalyzer, or up to four straight into the crucible. Copies of one augment stack. &6Tuning Fork&r (&e3&r) Hold it to see the crucible's stats. Use it on the crucible to raise one stat at the cost of the others."
+	]
+	quest.69293E0255BC278F.quest_desc: [
+		"Focusing with a metal impetus produces &eNodes&r that smelt into extra ingots. A worn impetus can be repaired."
+	]
+	quest.9DAF705471EF5243.quest_desc: [
+		"Produce iron and gold nodes and smelt them."
+	]
+	quest.C3BA6F050FECA647.quest_desc: [
+		"Lets you tune the crucible's attributes."
+	]
+	quest.AB9E62D158A5A7AE.quest_desc: [
+		"Catalyzers and augments placed around the crucible boost speed, efficiency and output."
+	]
+	quest.4EAEE5038B40AA1B.quest_desc: [
+		"&eAlchemical Calx&r is the focus of every augment. Put augments into the &eSpirit Catalyzer&r, or up to four straight into the &eSpirit Crucible&r: each shifts its stats — speed, fuel use, instability, bonus output. Augments of the same kind stack. Hold the &eTuning Fork&r to read the resulting stats."
+	]
+	quest.EAF2221AED6963E9.quest_desc: [
+		"Hex ash, prismarine, emerald and living flesh give augments for precise tuning: stabilising impurities, focusing output, mending the crucible."
+	]
+	quest.2F83A9779FC707C0.quest_desc: [
+		"Warp flux, blazing quartz with prismarine, and refined brilliance make augments with unusual trade-offs. Test them with the Tuning Fork."
+	]
+	quest.9A3F473A9E807F84.quest_desc: [
+		"Repairs items on nearby pedestals using spirits."
+	]
+	quest.76318460B12CE3B0.quest_desc: [
+		"Obelisks work as powerful bookshelves for enchanting."
+	]
+	quest.D5C56E9762896000.quest_desc: [
+		"An upgraded obelisk."
+	]
+	quest.10522D9C96BC64BF.quest_desc: [
+		"Runes are carved here and worn as curios for permanent bonuses."
+	]
+	quest.2EA61A7B43E01D67.quest_desc: [
+		"At the &eRunic Workbench&r tainted rock and spirits become runes. Runes take their own curio slots and give constant bonuses: health, armour, attack speed, fire, cleansing of bad effects and more."
+	]
+	quest.FEA824D0F9381C94.quest_desc: [
+		"Runewood planks carry another set of runes, tied to fire, water, wind and stone."
+	]
+	quest.3699D6EC1BAA0644.quest_desc: [
+		"Soulwood planks hold runes of fiery embrace, good tides, oaken might and the sky tether."
+	]
+	quest.F92FCE591A52D7A4.quest_desc: [
+		"&6Why:&r the &eSoulbinding Brazier&r binds a &egeas&r (an oath) to your soul. A geas gives a strong lasting bonus and asks a lasting price. The Encyclopedia lists every pact and oath."
+		"&6How to bind&r &e1.&r Put the central item, the extra ingredients and the spirits straight into the brazier (&e1&r). &e2.&r Light it with &eEther&r (&e2&r). &e3.&r Interact with the lit brazier to offer your blood and seal the pact. Several players can offer blood together. A creature can be bound too: give it &eWeakness&r before lighting the brazier."
+		"&6Limits&r - A soul holds only &etwo&r geasa at once. A third one fails. - A geas cannot simply be taken off. To forswear it, assemble the same pact on the brazier but light it with &eParacausal Flame&r: the contract burns away. Choose carefully: the downside stays with you as long as the bonus."
+	]
+	quest.9FB1B8A406AA08CD.quest_desc: [
+		"Offer items to the well to receive &eNull Slate&r, &eVoid Salts&r and &eMnemonic Fragments&r."
+	]
+	quest.0627B372ABF088EC.quest_desc: [
+		"The well hands out the second book: forbidden void knowledge."
+	]
+	quest.F1154BF8333DF5AA.quest_desc: [
+		"Another gift of the well, used for the most advanced infusions."
+	]
+	quest.89457A5696927761.quest_desc: [
+		"Refine &eMalignant Lead&r from the well into &eMalignant Pewter&r, the endgame metal of Malum."
+	]
+	quest.D54D2805EEEB3909.quest_desc: [
+		"A sword that deals extra magic damage based on the spirits of its target."
+	]
+	quest.57D734106A832B2B.quest_desc: [
+		"The &eEdge of Deliverance&r and the &eWeight of Worlds&r: two of the deadliest weapons in Malum."
+	]
+	quest.672F0085AD0285E8.quest_desc: [
+		"One of the rarest gifts of the Weeping Well."
+	]
+	quest.327789AA2F6A8DCC.quest_desc: [
+		"Throw &eCthonic Gold&r into the Weeping Well: the void gives it back as &eMalignant Lead&r, the metal of void trinkets."
+	]
+	quest.41DAD969E86F1D5F.quest_desc: [
+		"Null slate and malignant lead push necklaces further. The &eHidden Blade&r gives up the sweeping attack and answers the pain you take with a flurry of counter-strikes. The &eWatcher&r triggers your spirit-collection effects whenever you hit an enemy at full health."
+	]
+	quest.F16890B70E4D222A.quest_desc: [
+		"Throw an iron block into the Weeping Well to receive an &eAnomalous Design&r. Complete it at the Spirit Altar, then give the &eComplete Design&r back to the well: it returns &eFused Consciousness&r, the strongest void material."
+	]
+	quest.BBADB747AAC3DC9E.quest_desc: [
+		"Fused Consciousness, void salts, null slate and a mnemonic fragment turn the Belt of the Magebane into the &eBelt of the Limitless&r, the peak of Malum trinkets."
+	]
+	quest.F0F786086A3B8EDC.quest_desc: [
+		"Fused Consciousness and null slate form a &eCore Augment&r. It goes into the core of the Spirit Crucible and changes how the whole machine works."
+	]
+	quest.AB29AAAD4422C03C.quest_desc: [
+		"Null slate carries the strongest runes: Indomitability, Heresy, Spell Mastery, Twinned Duration and others."
+	]
+	quest.853E5F25E34D440F.quest_desc: [
+		"Throw black wool into the Weeping Well. The void returns a &eTop Hat&r."
+	]
+	quest.7A91C956EB9835A1.quest_desc: [
+		"&3Gaze&r continues Malum's study of the void. Infuse the &eEncyclopedia Esoterica&r at the Spirit Altar to unveil it: the new book documents the sabers, runes and trinkets of the addon."
+	]
+	quest.E7CAF721CBFB8411.quest_desc: [
+		"Hallowed gold upgrades the Soulwoven Pouch into the &eSpirit-Channel Pouch&r."
+	]
+	quest.CFED632731AA02F6.quest_desc: [
+		"Gaze adds runes named after figures of Norse myth: Eir, Ymir, Gymir, Fafnir, Mimir, Svalinn, Hodr and Nott. Carve them on the Runic Workbench from wind charges, glow ink, blighted gunk, soulwood, astral weave and void salts."
+	]
+	quest.8F0CE54C0336F464.quest_desc: [
+		"Concentrated Gluttony and soul-stained plating turn the Runic Brooch into the &eSloth Brooch&r."
+	]
+	quest.20F1BFF6B9B9BF3C.quest_desc: [
+		"Fused Consciousness feeds three trinkets: the &eRing of Idle Meditation&r, the &eRing of Mage Ethics&r (it needs a Nether Star) and the &eNecklace of Arcane Charge&r."
+	]
+	quest.B97769651CF260A1.quest_desc: [
+		"Soulwood, soulwoven silk, hallowed gold and malignant pewter plating build the &eEnchantment Workbench&r of Gaze."
+	]
+	quest.2F4DCB9B3EED221A.quest_desc: [
+		"A Complete Design, prismarine, amethyst and malignant pewter forge the &eSpirit Saber&r, the main weapon of the addon."
+	]
+	quest.CC718261D12EC1F8.quest_desc: [
+		"The &eSoul Rapier&r grows from a soul-stained sword, the &eSeidhr&r from a Tyrving, &eVeil's Edge&r from a soulwood log and cursed sap, and the &eSwift Spiral&r from a trident and a zephyr impetus."
+	]
+	quest.6CBE56564A7AFEE8.quest_desc: [
+		"The rarest relic of Gaze consumes the &eDragon Egg&r itself, together with a Complete Design and auric embers."
+	]
+	quest.B7FEF99FF1CA7B1C.quest_desc: [
+		"Fused Consciousness, auric embers and a large strange crystal make the &eReplica Dharmachakra&r."
+	]
+	quest.5D2431C0FA590E17.quest_desc: [
+		"&dThaumaturge&r is the core magic mod of the pack. Everything starts with &eVis Crystals&r: small glowing crystal clusters that grow on stone in caves. Each one carries a primal aspect (Air, Fire, Water, Earth, Order or Entropy).  Mine a few of them, ideally of different colours."
+	]
+	quest.997B2F49D30B7803.quest_desc: [
+		"Combine vis crystals of &edifferent aspects&r in a crafting grid to make &eSalis Mundus&r. The exact recipe is shown in EMI and in the Thaumonomicon. This magical dust is the key to all early thaumaturgy."
+	]
+	quest.8313E593AE233239.quest_desc: [
+		"Right-click a &ebookshelf&r while holding Salis Mundus. The shelf turns into the &eThaumonomicon&r, the research book that guides your whole journey.  The quests in this branch follow its research tree. If you are unsure what to do, read the matching entry in the book."
+	]
+	quest.758E790906F7E786.quest_desc: [
+		"Sprinkle Salis Mundus on an ordinary &ecrafting table&r to turn it into an &eArcane Workbench&r. Arcane recipes draw &dVis&r from the aura of the chunk and often need vis crystals in the side slots."
+	]
+	quest.D7830A1BA62B8FDD.quest_desc: [
+		"Craft a &eThaumometer&r on the Arcane Workbench. Look through it at blocks, items and creatures to &escan&r them: every new scan gives you research knowledge and reveals aspects. Scan everything you meet!"
+	]
+	quest.D34F601A7E9559FD.quest_desc: [
+		"&6Why:&r every Thaumaturge recipe is locked behind research. Research is paid for with &eresearch points&r of aspects, and you get them by studying the world."
+		"&6How it works&r &e1.&r Hold right-click with the &eThaumometer&r on blocks, items and creatures. Each new scan gives points of its aspects. The first find of an aspect gives 2 extra. &e2.&r Put two &eWooden Tables&r side by side and click one with &eScribing Tools&r: this is the &eResearch Table&r. In it you combine two aspects into a compound one (purple button). The parts are spent even if the mix is wrong."
+		"&e3.&r Open the Thaumonomicon with scribing tools and paper in your inventory and click a theory on the entry's requirement page. You get a &eResearch Note&r. &e4.&r Put the note into the table. Drag aspects onto the hex grid so that neighbours match or combine, until all outer aspects are joined. Each placed aspect costs 1 point and some ink. The finished note becomes a discovery: use it to learn the entry. &7Simple entries skip the note and just take points from your pool.&r"
+		"&6Tips&r - Hold Shift over a scanned item to see its aspects. - Keep paper and spare ink: an empty tool stops research. - Stuck on points? Scan everything new around you, or break items in the &eDeconstruction Table&r."
+	]
+	quest.13049F49BAFDD0F2.quest_desc: [
+		"Research Expertise unlocks the &eDeconstruction Table&r. It destroys an item and turns it into raw knowledge. Useful when you are stuck on theories."
+	]
+	quest.F7B209F2D93B4D48.quest_desc: [
+		"Some research and items give you &5Warp&r. With enough warp you will hear whispers, see things and suffer strange events. The &eSanity Checker&r shows how much warp you carry."
+	]
+	quest.80F5D1E7A7CA7902.quest_desc: [
+		"&eGreatwood&r trees grow in forests and magical biomes. Their wood is used for wand cores, furniture and much more. Grab a sapling too."
+	]
+	quest.19B1357570494661.quest_desc: [
+		"&eSilverwood&r is rare and usually grows near aura nodes. It is a superb wand core material."
+	]
+	quest.D2A6DFCE422161F5.quest_desc: [
+		"Find the three magical plants: &eShimmerleaf&r (near silverwood), &eCinderpearl&r (deserts) and &eVishroom&r (dark caves). They are rich in aspects."
+	]
+	quest.D976D827671C73B1.quest_desc: [
+		"Mine &eCinnabar Ore&r and smelt it into &eQuicksilver&r. Break &eAmber Bearing Stone&r for &eAmber&r. Both are common alchemical ingredients."
+	]
+	quest.DF7356535B6A9B9C.quest_desc: [
+		"&6Why:&r the &eCrucible&r is the heart of alchemy. It melts items into essentia and spends that essentia to transmute a catalyst: thaumium, brass, nitor, alumentum and more."
+		"&6How to use&r &e1.&r Sprinkle Salis Mundus on a cauldron. Put the crucible over heat: fire, lava or nitor. &e2.&r Fill it with water and wait until it boils. &e3.&r Throw in items that carry the aspects you need, or click the top with them. &e4.&r Throw in the &ecatalyst&r (for thaumium: an iron ingot). The recipe in EMI shows the essentia it needs."
+		"&6Watch out&r - Each craft uses some water: refill it, or let an Everfull Urn do it. - Enough essentia and several catalysts craft several items at once. - Essentia slowly dissolves. &5Purple puffs&r mean it escaped into the aura as &5flux&r. Add only what you need and craft soon. - Shift + right-click with an empty hand empties the crucible."
+	]
+	quest.4EA7E1C874C8B6F4.quest_desc: [
+		"&eNitor&r is a floating flame, an excellent light source and an ingredient in many recipes."
+	]
+	quest.8554EBDB1AD62D71.quest_desc: [
+		"&eEssentia Phials&r can hold a small amount of essentia. Right-click a filled crucible or jar to fill one."
+	]
+	quest.FEE974239927D3BF.quest_desc: [
+		"&eAlumentum&r burns very hot and long. It can also be thrown like an explosive."
+	]
+	quest.C33E369F8FD2AC37.quest_desc: [
+		"Hedge alchemy lets you make useful everyday materials in the crucible: &eMagic Tallow&r, leather, string, slime, gunpowder and more."
+	]
+	quest.0E4B8ECE8C8DEDFF.quest_desc: [
+		"Transmute a &eShimmerleaf&r in the crucible into an &eEthereal Bloom&r. Planted, it slowly restores land corrupted by magic, including taint."
+	]
+	quest.18A81973E33601DE.quest_desc: [
+		"The &eEverfull Urn&r slowly produces water and fills nearby crucibles automatically."
+	]
+	quest.36D579B308A15CFF.quest_desc: [
+		"&eSanity Soap&r reduces temporary warp. &eBath Salts&r turn water into purifying fluid that removes it even faster."
+	]
+	quest.B835D608816F6345.quest_desc: [
+		"The &eArcane Spa&r pumps purifying fluid into a pool for you."
+	]
+	quest.5C9B152816A119EC.quest_desc: [
+		"The &ePotion Sprayer&r applies potion effects in an area using essentia."
+	]
+	quest.501E275863754FED.quest_desc: [
+		"Transmute iron in the crucible to get &eAlchemical Brass&r. It is used for devices, mechanisms and gold-capped wands."
+	]
+	quest.CA9C8B86E6D8C6AD.quest_desc: [
+		"&eThaumium&r is iron infused with Praecantatio and Terra in the crucible. It is the backbone metal of intermediate thaumaturgy: tools, armour, devices and wand caps."
+	]
+	quest.1FC5B7CB508130DA.quest_desc: [
+		"Thaumium tools and armour are tougher than iron and very enchantable."
+	]
+	quest.8929B268CD0A81F3.quest_desc: [
+		"Throw ores into the crucible with Salis Mundus to get &eNative Clusters&r. A cluster smelts into two ingots."
+	]
+	quest.948722C131F55CF1.quest_desc: [
+		"&6Why:&r infusion and many devices eat &eessentia&r by the hundred. The &eEssentia Smeltery&r turns any spare item into pure, sorted essentia."
+		"&6The chain&r &e1.&r The smeltery burns fuel like a furnace and melts the items you put in into raw slurry. About one time in five a bit of it becomes &5flux&r. &e2.&r &eAlembics&r on top distil the slurry into separate aspects. Stack several for more storage. Alumentum as fuel makes it much faster. &e3.&r &eEssentia Tubes&r carry it away. Essentia flows to whatever pulls it: jars, the infusion altar, the Thaumatorium. &e4.&r &eWarded Jars&r store it. A &eLabel&r locks a jar to one aspect."
+		"&6Tube rules&r - A tube carries only one aspect at a time, and the strongest pull wins. Use &evalves&r and filters, or the network jams. - Gas venting from a tube means two pulls fight each other. - A &eVoid Jar&r at the end destroys leftovers so the line never blocks. - Click a jar on an alembic to fill it by hand; Shift-click with an empty hand empties it."
+	]
+	quest.FBD2513A0C79E8C5.quest_desc: [
+		"&eWarded Jars&r store essentia. Put a &eLabel&r on a jar to make it accept only one aspect."
+	]
+	quest.D065E09C3C9B8840.quest_desc: [
+		"A &eVoid Jar&r destroys excess essentia instead of blocking the line."
+	]
+	quest.013238B8D54A81AF.quest_desc: [
+		"&eEssentia Tubes&r move essentia by suction. Valves, filters, one-way and restricted tubes let you control the flow. The &eEssentia Resonator&r shows what is inside a tube."
+	]
+	quest.66A75DD07D01F7B9.quest_desc: [
+		"The &eEssentia Crystallizer&r draws essentia from your pipes and slowly turns it into stable essentia crystals, dropping them into the world or into a container. Redstone switches it off."
+	]
+	quest.27331706220D63C0.quest_desc: [
+		"Powered by &eaer&r vis from a vis relay or an energised node, the &eFlux Scrubber&r removes flux goo and gas within 16 blocks and even reclaims a little essentia from it."
+	]
+	quest.CE6E511A51531C98.quest_desc: [
+		"Bellows make furnaces and smelteries work faster."
+	]
+	quest.6E0C5F2C22623751.quest_desc: [
+		"The &eAuxiliary Slurry Pump&r and &eVenting Port&r attach to a smeltery to speed it up and reduce flux."
+	]
+	quest.973FD2FFC9EBC13E.quest_desc: [
+		"The &eCentrifuge&r breaks compound essentia into its two component aspects."
+	]
+	quest.964A3FA88D221997.quest_desc: [
+		"An improved smeltery made of thaumium."
+	]
+	quest.7E17E4FA3C189272.quest_desc: [
+		"The &eThaumatorium&r is an automated crucible: it pulls essentia from tubes and crafts alchemy recipes it has been taught. Place it above a crucible and add a brain box."
+	]
+	quest.8F992E6B64FFDAEA.quest_desc: [
+		"Filling and emptying &eTransfusers&r move essentia between networks and devices over distance."
+	]
+	quest.77F9E32C9C5971CE.quest_desc: [
+		"Too much flux in the aura spawns taint, flux rifts and dangerous effects. The &eFlux Condenser&r with lattices pulls flux out of the aura."
+	]
+	quest.C5E415AC440FB74B.quest_desc: [
+		"A &eCausality Collapser&r thrown into a flux rift closes it for good."
+	]
+	quest.044F81DA4F7B8F71.quest_desc: [
+		"Auromancy is the art of drawing Vis from the aura and shaping it. Research &eDiscovering Auromancy&r and craft a &eVis Resonator&r."
+	]
+	quest.68637C19F74E9057.quest_desc: [
+		"&6Why:&r the wand is your main tool. It holds &dVis&r of the six primal aspects, pays for arcane crafting, activates altars and casts foci."
+		"&6Rod and caps&r - The &erod&r sets how much Vis the wand holds. Greatwood and silverwood hold far more than a stick. - The &ecaps&r set the cost. Better caps (gold, then thaumium, then void) make every spell and craft cheaper. - Build the new wand on the Arcane Workbench; the old one can be scrapped."
+		"&6Refilling Vis&r - &eAura nodes&r: look at one through the Thaumometer or Goggles and hold right-click with the wand. Never drain an aspect to zero: the node withers and may vanish. - Nodes refill slowly from the aura of their chunk. &5Flux&r clogs that aura and starves them. - The &eRecharge Pedestal&r refills a wand from the local aura while you work."
+	]
+	quest.281F12917A82DFBB.quest_desc: [
+		"&6Why:&r a &efocus&r turns your wand into a weapon or a tool. You design the spell yourself in the &eFocal Manipulator&r."
+		"&6Building a spell&r - &eRoot&r (the eye icon) is you, the caster. It gives a direction: where you look. - A &emedium&r (Touch, Projectile, Bolt...) links to the root and finds a target in that direction. - An &eeffect&r (Fire, Frost, Earth...) links to the medium and acts on its target. Example: Root, then Touch, then Fire sets on fire whatever you touch. &cLink an effect straight to Root and it targets you.&r"
+		"&6Tips&r - Each part has settings (damage, duration) in the corner of the screen. Stronger settings cost more Vis per cast. - Lesser foci hold few parts; Advanced and Greater foci hold complex chains. - Keep several foci in a &eFocus Pouch&r and switch with the focus key."
+	]
+	quest.7BA2B666789DCE4D.quest_desc: [
+		"Keeps your foci at hand. Press the focus key to switch between them."
+	]
+	quest.51899B56CDC2FAFF.quest_desc: [
+		"Used as a base for several auromancy devices."
+	]
+	quest.E0F56C1727F20045.quest_desc: [
+		"Place a wand on the &eRecharge Pedestal&r to slowly refill it with Vis from the local aura."
+	]
+	quest.F86FA312645D1974.quest_desc: [
+		"Put it on top of the Arcane Workbench so it can pull Vis from a wider area."
+	]
+	quest.744717740F13B403.quest_desc: [
+		"The &eVis Battery&r stores Vis and releases it back into the aura when it runs low."
+	]
+	quest.75703B5229F6E742.quest_desc: [
+		"&eGold Caps&r reduce the Vis cost of everything you cast."
+	]
+	quest.D66E794925858434.quest_desc: [
+		"Copper caps are cheap and decent for an early wand."
+	]
+	quest.FCC07126AF67F71A.quest_desc: [
+		"Silver caps are made inert on the arcane workbench and then awakened with salis mundus on the infusion altar."
+	]
+	quest.20E61B5B125E5983.quest_desc: [
+		"Inert thaumium caps come from the arcane workbench; charged on the infusion altar, they greatly improve wand efficiency."
+	]
+	quest.C087902EDA5E8C0F.quest_desc: [
+		"The best caps in the mod. Requires Void Metal from the eldritch research."
+	]
+	quest.CAAA7DF023FD3B06.quest_desc: [
+		"The &eGreatwood Rod&r holds much more Vis than a plain wooden stick."
+	]
+	quest.062FC5E4C9276C79.quest_desc: [
+		"The &eSilverwood Rod&r has a large capacity and is required for staves."
+	]
+	quest.ACD545F507E59BC4.quest_desc: [
+		"Elemental rods slowly regenerate one primal aspect on their own."
+	]
+	quest.CD16047549C36E3D.quest_desc: [
+		"More rods with their own regeneration aspects. Collect them all!"
+	]
+	quest.09972E74CBFCA556.quest_desc: [
+		"A &eSceptre&r cannot cast foci, but it holds more Vis and reduces arcane crafting costs."
+	]
+	quest.0D8045DA37309EC7.quest_desc: [
+		"A &eStaff&r is a long wand with much larger capacity. Craft a staff core and assemble a staff."
+	]
+	quest.12657985BB2E0F7F.quest_desc: [
+		"The silverwood staff core is the best non-primal staff."
+	]
+	quest.F88D26E6895960E0.quest_desc: [
+		"A &ePrimordial Pearl&r holds all primal aspects in perfect balance. It is a rare treasure of the eldritch places of the world. Read the Thaumonomicon entry to learn where to find it."
+	]
+	quest.2ED27157A4F28252.quest_desc: [
+		"The &eStaff Core of the Primal&r regenerates all six primal aspects. The pinnacle of auromancy."
+	]
+	quest.3961220854F65DD9.quest_desc: [
+		"An &eAdvanced Focus&r can hold more complex spells. Made by infusion."
+	]
+	quest.EBB00C918F54A504.quest_desc: [
+		"A &eGreater Focus&r lets you combine many effects and modifiers into one devastating spell."
+	]
+	quest.4091E60FA3F47ADD.quest_desc: [
+		"A &eNode Stabilizer&r below a node protects it from degrading and slowly heals it."
+	]
+	quest.5AC79DAEAFAEABC1.quest_desc: [
+		"An improved stabilizer that can also be used to grow a node."
+	]
+	quest.10869492E6F0BFFA.quest_desc: [
+		"The &eNode Transducer&r pulls Vis out of a node in a controlled way and sends it through relays."
+	]
+	quest.C2BFF080B11A4486.quest_desc: [
+		"&eVis Relays&r carry Vis from a transducer to devices and other relays."
+	]
+	quest.D08D6B7CB08824F8.quest_desc: [
+		"Research &eDiscovering Artifice&r and craft &eGoggles of Revealing&r. They show aura nodes, essentia contents and aspects without holding a Thaumometer."
+	]
+	quest.845D67BC1439B0A7.quest_desc: [
+		"Toggle the &eItem Grate&r by hand or with redstone. When open, dropped items fall through it and items piped in from above come out below."
+	]
+	quest.DC71F69D97D0FFBA.quest_desc: [
+		"Brass, thaumium and void metal candle holders keep your tallow candles upright. The metal matters more than a mundane smith would guess."
+	]
+	quest.ACDE6110BA8307B5.quest_desc: [
+		"Imprinted with memory, the &eArcane Door&r, &eWarded Glass&r and &eArcane Pressure Plate&r obey only the one who placed them, and only a wand of the owner removes them. Iron and gold &ekeys&r share access with friends."
+	]
+	quest.77544C63747E28A7.quest_desc: [
+		"A grindstone reinforced with thaumium, built on the arcane workbench."
+	]
+	quest.AD059EE81BCC79DE.quest_desc: [
+		"&eSimple Arcane Mechanisms&r and &eIron Plates&r are components for almost every device in this chapter."
+	]
+	quest.061BBAC782A58AAF.quest_desc: [
+		"&eComplex Arcane Mechanisms&r are needed for golems, turrets and advanced machines."
+	]
+	quest.A66DF4E8CCE291D4.quest_desc: [
+		"An ingredient for mirrors and arcane lenses."
+	]
+	quest.204058444E71B213.quest_desc: [
+		"The &eArcane Lamp&r places invisible light sources in dark spots around it."
+	]
+	quest.709BD1ADB0E1A440.quest_desc: [
+		"Speeds up the growth of nearby plants. Consumes Herba essentia."
+	]
+	quest.C599D9D805437603.quest_desc: [
+		"Makes nearby animals breed. Consumes Victus essentia."
+	]
+	quest.F923B6F4C7E7EF91.quest_desc: [
+		"A chest that swallows items dropped on top of it. Great for collecting drops."
+	]
+	quest.586E9C79344A98D4.quest_desc: [
+		"Pushes entities and items upward or in the direction it faces."
+	]
+	quest.061DB7F812F31DE1.quest_desc: [
+		"A multiblock furnace built from nether bricks and obsidian around lava. It smelts quickly and sometimes gives bonus nuggets. Check the Thaumonomicon for the layout."
+	]
+	quest.680B3F58B777B963.quest_desc: [
+		"A configurable redstone repeater and comparator in one."
+	]
+	quest.0A7549ADCC855ADE.quest_desc: [
+		"Emits a redstone signal when it hears a specific note block tone."
+	]
+	quest.585C4AD2DB4FD1F1.quest_desc: [
+		"Converts Vis from the aura into Forge Energy. A bridge between magic and tech."
+	]
+	quest.0B97EDEF4B84F76C.quest_desc: [
+		"The &eDioptra&r displays the Vis and flux levels of the chunks around it."
+	]
+	quest.836B8153244D7352.quest_desc: [
+		"Crafts items from a pattern automatically when fed ingredients."
+	]
+	quest.C48EB2056645341B.quest_desc: [
+		"Two linked &eMagic Mirrors&r teleport items thrown into one out of the other, over any distance."
+	]
+	quest.4BF09F6040719162.quest_desc: [
+		"Linked mirrors that transport essentia instead of items."
+	]
+	quest.F63AA8FE4D3C22D1.quest_desc: [
+		"Link a hand mirror to a magic mirror to send items home from anywhere."
+	]
+	quest.A0FA7F44A2C0ED99.quest_desc: [
+		"Lets other players copy research you have completed."
+	]
+	quest.395F5F81D7B98C23.quest_desc: [
+		"A Vis-powered grappling hook."
+	]
+	quest.9597AC66C4386605.quest_desc: [
+		"A turret that shoots arrows at hostile creatures."
+	]
+	quest.7A2CF7A3DB790439.quest_desc: [
+		"Can be configured to target only certain creatures."
+	]
+	quest.8C5892D25A546875.quest_desc: [
+		"Redesign a turret to target the ground instead of enemies. The &eArcane Bore&r carries a limited wand with the breaker focus effect and digs large areas on its own."
+	]
+	quest.2FB2C3A5C575B69E.quest_desc: [
+		"Build the &eGolem Press&r and craft a &eClockwork Mind&r. In the press you combine a material, head, arms, legs and addons into a golem."
+	]
+	quest.890799B0B636640B.quest_desc: [
+		"Press your first &eGolem&r. Material studies (wood, clay, iron, brass, thaumium, void metal) unlock stronger golem bodies."
+	]
+	quest.5770AE4F421D562E.quest_desc: [
+		"&6Why:&r golems do your chores: carry items, farm, chop, guard, run a whole logistics net. They only act through &eControl Seals&r."
+		"&6How to use&r &e1.&r Press a golem in the &eGolem Press&r (&e1&r): material, head, arms, legs and addons decide what it can do. &e2.&r Place a &eseal&r (&e2&r) on a block face. It turns invisible; you see it while holding a golem, a seal or the bell. Several seals fit on different faces of one block. &e3.&r Click a seal with the &eGolemancer's Bell&r (&e3&r) to set its area, filter and priority (-5 to +5, higher goes first). Shift + right-click with the bell picks a seal up."
+		"&6First setup&r - &eCollect&r on the floor area, &eStore&r on a chest: golems bring drops home. - &eProvide&r on a storage chest and &eStock&r on a work chest: golems keep it filled. - Each seal lists the traits a golem needs (for example Deft). A golem without them ignores the seal."
+	]
+	quest.01CA720F5BA0BD45.quest_desc: [
+		"Golems pick up items in the seal area and bring them home."
+	]
+	quest.EAFCB20119F50A98.quest_desc: [
+		"Golems put what they carry into the marked container."
+	]
+	quest.B97ECE6CD1D861EF.quest_desc: [
+		"Golems take items out of the marked container."
+	]
+	quest.214122877D835DA1.quest_desc: [
+		"Golems deliver requested items from this container. The base of golem logistics."
+	]
+	quest.015EA2966399EE47.quest_desc: [
+		"The &eStock&r seal requests items to keep a container stocked. With provide and stock seals your golems run a full logistics network."
+	]
+	quest.310B8B02F2DD2D5E.quest_desc: [
+		"Golems with the aggression module attack hostile creatures in the seal area."
+	]
+	quest.521700521A339B22.quest_desc: [
+		"Golems with breaker arms break blocks in the seal area."
+	]
+	quest.85A56BB080850C4F.quest_desc: [
+		"A brain infused with magic. Golems with it can handle complex tasks and filters."
+	]
+	quest.9F1E7728DBAF492E.quest_desc: [
+		"Powered by redstone, the &eGolem Fetter&r stops every golem that walks over it until the signal is gone."
+	]
+	quest.61A7A36DE88D3540.quest_desc: [
+		"Golems harvest and replant crops."
+	]
+	quest.29FD91AD02088C44.quest_desc: [
+		"Golems use the item they hold on the marked block."
+	]
+	quest.F2886611E7822E9C.quest_desc: [
+		"Golems chop down trees and replant saplings."
+	]
+	quest.B8DF12217DAE935C.quest_desc: [
+		"Golems cull excess animals, keeping breeding pairs alive."
+	]
+	quest.003AA5CFEA4B60C1.quest_desc: [
+		"Lets golems spot targets and items at a range."
+	]
+	quest.416FDA0DF3F6F567.quest_desc: [
+		"Top hats, fezzes, bowties, spectacles. Your golems deserve to look good."
+	]
+	quest.A0271BDDF349E6E0.quest_desc: [
+		"A brain in a warded jar that absorbs experience orbs around it."
+	]
+	quest.1AE3CF170E393F2F.quest_desc: [
+		"Research &eDiscovering Infusion&r and make &eEnchanted Fabric&r in the crucible."
+	]
+	quest.447FD53D23D25162.quest_desc: [
+		"Robes reduce the Vis cost of wands and arcane crafting."
+	]
+	quest.662C7D87C5E22CD5.quest_desc: [
+		"Mundane amulets, rings and belts are the base for infused curios."
+	]
+	quest.17D071A93890B64F.quest_desc: [
+		"&6Why:&r infusion makes the strongest items of the mod: boots, harness, charms, advanced foci, caps. It forces essentia and side items into one central item. &e(1)&r matrix over the central pedestal, &e(2)&r pedestals with ingredients, &e(3)&r jars with essentia, plus stabilizers."
+		"&6How to use&r &e1.&r Build the altar from the Thaumonomicon page and complete it with Salis Mundus: the pillars form around the &eRunic Matrix&r. &e2.&r Put the target item on the central pedestal under the matrix. &e3.&r Put the other ingredients on &eArcane Pedestals&r around it. &e4.&r Keep &eWarded Jars&r with the needed essentia nearby. &e5.&r Click the matrix with your wand. It drains essentia first, then the items."
+		"&6Instability&r If essentia runs out or an item is missing, the craft stalls and the risk grows: items fly off pedestals, flux appears, worse things happen. - Keep pedestals &esymmetric&r: every pedestal needs a twin on the opposite side. - Candles, skulls and similar decor placed symmetrically lower instability. - &eStabilizers&r connected to pedestals by &eRedstone Inlay&r catch discharges (runes glow on protected pedestals). - Speed or cost stones go under the four pillars."
+	]
+	quest.8FAD1342DF487A15.quest_desc: [
+		"Place these stones near the matrix to make infusions faster or cheaper."
+	]
+	quest.55FF56EE33952F06.quest_desc: [
+		"&eStabilizers&r and &eRedstone Inlays&r around the altar greatly reduce instability."
+	]
+	quest.8FFA0A7866C82824.quest_desc: [
+		"An infusion altar made of eldritch stone behaves differently. Scan eldritch stone to unlock it."
+	]
+	quest.36A110C17280080C.quest_desc: [
+		"An infusion altar made of ancient stone. Scan ancient stone to unlock it."
+	]
+	quest.BB2AEF331651FF59.quest_desc: [
+		"Infuse vis crystals with seeds to make &eCrystal Seeds&r that grow new crystals on stone. Collect all six primal types."
+	]
+	quest.1ADD854C5E49EC42.quest_desc: [
+		"The famous &eBoots of the Traveller&r: run faster, jump higher and step up full blocks. Recharge them with Vis."
+	]
+	quest.7A27154B6B11AB03.quest_desc: [
+		"Infuse a leather chestplate into the &eThaumostatic Harness&r: it anchors itself to the thaumic field and lets you fly. It burns raw &ePotentia&r as fuel."
+	]
+	quest.55A7EBBA25BA65D6.quest_desc: [
+		"Lets you jump again in mid-air."
+	]
+	quest.38DC2C82A699E60D.quest_desc: [
+		"You gain extra research knowledge, but also more warp."
+	]
+	quest.48689BD3DBD98FDB.quest_desc: [
+		"Charms that cure poison and wither and can be upgraded to heal or feed you."
+	]
+	quest.1BD2A0C1B5A6B456.quest_desc: [
+		"Saves you from death like a totem, then recharges with Vis. Scan a Totem of Undying first."
+	]
+	quest.0372DBCF8209A12D.quest_desc: [
+		"The &eFortress Armour&r is the best protective armour of thaumaturgy. The helmet can be upgraded with goggles or masks."
+	]
+	quest.77A85AF8E00AE549.quest_desc: [
+		"Each elemental tool has a special ability: the pickaxe reveals ores, the axe pulls items in, the sword creates updrafts, the shovel digs 3×3."
+	]
+	quest.E7462E03E846C28B.quest_desc: [
+		"Paving stones of travel speed you up, barrier stones block mobs."
+	]
+	quest.CA426EF1199DA5E0.quest_desc: [
+		"Find the book the cultists call &eThe Crimson Rites&r and study it. It unlocks &5Delving into the Eldritch&r."
+	]
+	quest.7B1817A2041AB2DB.quest_desc: [
+		"Strange &5Void Seeds&r are morphically unstable. Binding them with metal might make them useful."
+	]
+	quest.882153A337B3184A.quest_desc: [
+		"&5Void Metal&r is thaumium bound to a void seed. It self-repairs but gives warp."
+	]
+	quest.CB003CF5CAE126A9.quest_desc: [
+		"Void metal tools and armour repair themselves over time."
+	]
+	quest.26A5AD5E45BB985B.quest_desc: [
+		"Combines the protection of fortress armour with the Vis discount of robes."
+	]
+	quest.918C1F1DBF986951.quest_desc: [
+		"The fastest and most efficient essentia smeltery."
+	]
+	quest.207FC9053D26E0F0.quest_desc: [
+		"Void metal lets the &eEssentia Reservoir&r hold up to 256 essentia of any aspects together, without the danger of mixing."
+	]
+	quest.676C4ED1850F40E5.quest_desc: [
+		"Draws flux from the aura and condenses it into new void seeds."
+	]
+	quest.CBA8BA8883808571.quest_desc: [
+		"A charm that grants knowledge of the eldritch, at the price of your sanity."
+	]
+	quest.65B846737F9EC14E.quest_desc: [
+		"Binds research progress between players."
+	]
+	quest.54A0DB2172B6D451.quest_desc: [
+		"A pickaxe and shovel in one, mining a 3×3 area and refining ores."
+	]
+	quest.DF15C2ED0EF44605.quest_desc: [
+		"The obelisks are doors and the eyes are keys. Craft &5Eldritch Eyes&r and seat four of them in the keystone of an eldritch altar."
 	]
 }
