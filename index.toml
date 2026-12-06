@@ -9127,6 +9127,11 @@ hash = "e937517aca4968decca4550ea9f436bcf371892fb6bd9dcd0d6b06d0beb350a4"
 metafile = true
 
 [[files]]
+file = "mods/framework-neoforge-1.21.1-0.13.11.pw.toml"
+hash = "9903d7590d657259889460c0a051040a19752eb5226fc7ed99512747b72c88e4"
+metafile = true
+
+[[files]]
 file = "mods/friendsandfoes-neoforge-5.0.5_mc1.21.1.pw.toml"
 hash = "222486a7dc5c6f8443d1520f36d6da41e74bfa191263c5188c4db7a999043bc8"
 metafile = true
@@ -9564,6 +9569,11 @@ metafile = true
 [[files]]
 file = "mods/reddensstonelantern-1.0.4-neoforge-1.21.1.pw.toml"
 hash = "e01829e4b2a1ff9f8dc54a5e818d570ea3420b2992aff3af6ca8c57d9ea0b57a"
+metafile = true
+
+[[files]]
+file = "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.pw.toml"
+hash = "f5cce71046d82432136116d7ecab117b3d80dce7d15927007f164d03124619dc"
 metafile = true
 
 [[files]]
