@@ -4,8 +4,8 @@
 		id: "productivebees:advanced_oak_beehive"
 	}
 	id: "2D199FCC366459F9"
-	title: "Пчёлы"
-	order_index: 5
+	title: "Пчеловодство"
+	order_index: 2
 	images: [
 		{
 			height: 4.0d
@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 0.00d
-			y: 8.53d
+			x: 3.00d
+			y: 14.50d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 13.00d
-			y: 10.03d
+			x: 16.00d
+			y: 16.00d
 		}
 	]
 	quests: [
@@ -60,8 +60,8 @@
 					type: "item"
 				}
 			]
-			x: -0.0d
-			y: 0.0d
+			x: 4.00d
+			y: 0.00d
 			dependencies: [ ]
 		}
 		{
@@ -95,8 +95,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -0.0d
+			x: 10.00d
+			y: 0.00d
 		}
 		{
 			id: "5E5D7688FA3D22FD"
@@ -129,8 +129,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: -0.0d
+			x: 16.00d
+			y: 0.00d
 		}
 		{
 			id: "54CDDB908645AADC"
@@ -163,8 +163,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: -1.4d
+			x: 16.00d
+			y: -6.00d
 		}
 		{
 			id: "37728B79FB1A161C"
@@ -196,8 +196,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: 1.3d
+			x: 10.00d
+			y: 9.00d
 		}
 		{
 			id: "5750D993519B1E8B"
@@ -229,8 +229,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: -1.3d
+			x: 10.00d
+			y: -9.00d
 		}
 		{
 			id: "6E0DB58734BD6CF2"
@@ -262,8 +262,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: 1.7d
+			x: 22.00d
+			y: 3.00d
 		}
 		{
 			id: "1B3413413F289D1F"
@@ -295,8 +295,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: -2.3d
+			x: 22.00d
+			y: -6.00d
 		}
 		{
 			id: "430F6B7AA8A0034C"
@@ -328,8 +328,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: 1.4d
+			x: 16.00d
+			y: 6.00d
 		}
 		{
 			id: "33256456146CE222"
@@ -361,8 +361,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: 0.4d
+			x: 22.00d
+			y: 0.00d
 		}
 		{
 			id: "5A059C975615E811"
@@ -394,8 +394,9 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: -1.0d
+			x: 22.00d
+			y: -3.00d
 		}
 	]
+	group: "65B288939F3A00D3"
 }

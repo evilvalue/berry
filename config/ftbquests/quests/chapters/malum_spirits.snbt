@@ -1,0 +1,517 @@
+{
+	filename: "malum_spirits"
+	group: "31DE0D05866A3E72"
+	icon: {
+		id: "malum:crude_scythe"
+	}
+	id: "6EEBAF377473D2ED"
+	title: "Малум: духи"
+	order_index: 6
+	images: [
+		{
+			height: 4.0d
+			id: "06E44B0F13E10994"
+			image: "berrytrip:textures/gui/chapters/malum.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
+			x: 6.00d
+			y: 19.00d
+		}
+		{
+			height: 7.0d
+			id: "2A8422232F0E423B"
+			image: "berrytrip:textures/gui/chapters/malum_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 19.00d
+			y: 20.50d
+		}
+	]
+	quests: [
+		{
+			id: "29F1C3B086C139B2"
+			dependencies: [ ]
+			rewards: [
+				{
+					id: "5502A93FD7986704"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "275D2F52365D3E01"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					count: 1
+					id: "7EAAE16DD5E6FA0E"
+					item: {
+						count: 1
+						id: "malum:encyclopedia_arcana"
+					}
+					type: "item"
+				}
+			]
+			x: 4.00d
+			y: -2.62d
+		}
+		{
+			id: "65F11AF72B71291F"
+			dependencies: [
+				"29F1C3B086C139B2"
+			]
+			rewards: [
+				{
+					id: "152124316C7B3B72"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0D34D58B3D29896B"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "59C98EE9FE7C425F"
+					item: {
+						count: 1
+						id: "malum:raw_soulstone"
+					}
+					type: "item"
+				}
+			]
+			x: 10.00d
+			y: -13.50d
+		}
+		{
+			id: "7F91A8E47F423FA7"
+			dependencies: [
+				"29F1C3B086C139B2"
+			]
+			rewards: [
+				{
+					id: "7A75BBED82F7F6E9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C015F5CFB9A2B7C"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "44FC4019E9860529"
+					item: {
+						count: 1
+						id: "malum:raw_brilliance"
+					}
+					type: "item"
+				}
+			]
+			x: 10.00d
+			y: -7.50d
+		}
+		{
+			id: "63976D56761D7788"
+			dependencies: [
+				"29F1C3B086C139B2"
+			]
+			rewards: [
+				{
+					id: "6435EA42902705BC"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B13B817E62FE1AF"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "066EBB0A5E3D6BF6"
+					item: {
+						count: 1
+						id: "malum:natural_quartz"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "69106405E3D10FD8"
+					item: {
+						count: 1
+						id: "malum:blazing_quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 10.00d
+			y: -4.50d
+		}
+		{
+			id: "5386120830CD20D8"
+			dependencies: [
+				"29F1C3B086C139B2"
+			]
+			rewards: [
+				{
+					id: "3CB4492D69B6235A"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31641709AE0D40E4"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "5CE73901FAA3D248"
+					item: {
+						count: 1
+						id: "malum:runewood_log"
+					}
+					type: "item"
+				}
+			]
+			x: 10.00d
+			y: -10.50d
+		}
+		{
+			id: "451CD6237337D7F0"
+			dependencies: [
+				"29F1C3B086C139B2"
+			]
+			rewards: [
+				{
+					id: "3E6EF812FC959BB7"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2190215B50FA7134"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1
+					id: "1812F26E0CCA52C8"
+					item: {
+						count: 1
+						id: "malum:crude_scythe"
+					}
+					type: "item"
+				}
+			]
+			x: 10.00d
+			y: 8.25d
+		}
+		{
+			id: "7AC434266129AB0A"
+			dependencies: [
+				"451CD6237337D7F0"
+			]
+			rewards: [
+				{
+					id: "12195D90C0DC9059"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "08593BE4C2F8C322"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.875d
+			tasks: [
+				{
+					count: 8L
+					id: "1CBA452969934B36"
+					item: {
+						count: 1
+						id: "malum:arcane_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 16.00d
+			y: 8.25d
+		}
+		{
+			id: "2F311F1556EB5F83"
+			dependencies: [
+				"7AC434266129AB0A"
+			]
+			rewards: [
+				{
+					id: "294D6A1F8C63C796"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C0D1E9AC1603167"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "314D8FB9490E6BB0"
+					item: {
+						count: 1
+						id: "malum:sacred_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 22.00d
+			y: 13.50d
+		}
+		{
+			id: "730B6AC740191EA7"
+			dependencies: [
+				"7AC434266129AB0A"
+			]
+			rewards: [
+				{
+					id: "0A0FE2039904EAB3"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "29BF7F1923869E7F"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "4D07D85F12525A52"
+					item: {
+						count: 1
+						id: "malum:wicked_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 22.00d
+			y: 10.50d
+		}
+		{
+			id: "6CD3BA46F2F7F5C0"
+			dependencies: [
+				"7AC434266129AB0A"
+			]
+			rewards: [
+				{
+					id: "675F09A38A4F8EF0"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26A95F6490031F2E"
+					table_id: 467034640534027536L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "6E192ED9092C60B7"
+					item: {
+						count: 1
+						id: "malum:earthen_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 22.00d
+			y: 3.00d
+		}
+		{
+			id: "0437EA7D1A58576D"
+			dependencies: [
+				"6CD3BA46F2F7F5C0"
+			]
+			rewards: [
+				{
+					id: "406C1E5D17899151"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "579FCCD6EC947E82"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "47A9C68FDD1F4A55"
+					item: {
+						count: 1
+						id: "malum:aerial_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 28.00d
+			y: 1.50d
+		}
+		{
+			id: "2CB01B23C74E629D"
+			dependencies: [
+				"6CD3BA46F2F7F5C0"
+			]
+			rewards: [
+				{
+					id: "498C5A7D3154F58E"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "16EA0D7A03F0B29E"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "664CAB17AB76A236"
+					item: {
+						count: 1
+						id: "malum:aqueous_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 28.00d
+			y: -1.50d
+		}
+		{
+			id: "1C007CDE3281B5F6"
+			dependencies: [
+				"6CD3BA46F2F7F5C0"
+			]
+			rewards: [
+				{
+					id: "73926FAF1984A4E7"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2028852747F219BA"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					count: 4L
+					id: "7288762368CD2535"
+					item: {
+						count: 1
+						id: "malum:infernal_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 28.00d
+			y: 4.50d
+		}
+		{
+			id: "0C1985DAA99A6748"
+			dependencies: [
+				"6CD3BA46F2F7F5C0"
+			]
+			rewards: [
+				{
+					id: "41A3F7AE35F47ABA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54EFC20D2057E2B9"
+					table_id: 8454148463008822991L
+					type: "random"
+				}
+			]
+			shape: "circle"
+			size: 1.25d
+			tasks: [
+				{
+					count: 2L
+					id: "27D6EFF50429B15F"
+					item: {
+						count: 1
+						id: "malum:eldritch_spirit"
+					}
+					type: "item"
+				}
+			]
+			x: 28.00d
+			y: 7.50d
+		}
+	]
+}

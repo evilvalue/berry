@@ -1,0 +1,20 @@
+{
+	chapter_groups: [
+		{
+			id: "204C74E21BFD3C5E"
+			title: "Начало пути"
+		}
+		{
+			id: "65B288939F3A00D3"
+			title: "Дом и кухня"
+		}
+		{
+			id: "31DE0D05866A3E72"
+			title: "Магия"
+		}
+		{
+			id: "5ACFB93F9C2A7E9B"
+			title: "Приключения"
+		}
+	]
+}

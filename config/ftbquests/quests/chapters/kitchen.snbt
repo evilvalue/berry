@@ -4,8 +4,8 @@
 		id: "candlelight:cobblestone_stove"
 	}
 	id: "7FCC78DB976BC3BD"
-	title: "Кухня"
-	order_index: 4
+	title: "Кухня и погреб"
+	order_index: 1
 	images: [
 		{
 			height: 4.0d
@@ -15,7 +15,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 0.00d
-			y: 10.90d
+			y: 14.50d
 		}
 		{
 			height: 7.0d
@@ -25,7 +25,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 13.00d
-			y: 12.40d
+			y: 16.00d
 		}
 	]
 	quests: [
@@ -57,8 +57,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.3d
+			x: 4.00d
+			y: 4.50d
 			dependencies: [ ]
 		}
 		{
@@ -92,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: 1.9d
+			x: 10.00d
+			y: 3.00d
 		}
 		{
 			id: "51CE4B28575B5C5C"
@@ -123,8 +123,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -0.1d
+			x: 4.00d
+			y: -7.50d
 			dependencies: [ ]
 		}
 		{
@@ -158,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: -1.8d
+			x: 10.00d
+			y: -9.00d
 		}
 		{
 			id: "206A09447A39E9F4"
@@ -192,8 +192,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: 0.9d
+			x: 4.00d
+			y: 0.00d
 		}
 		{
 			id: "19FCA65E81EF8D70"
@@ -226,8 +226,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: 2.3d
+			x: 4.00d
+			y: 9.00d
 		}
 		{
 			id: "51ACA5B820941CB3"
@@ -260,8 +260,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: 1.0d
+			x: 10.00d
+			y: 0.00d
 		}
 		{
 			id: "7B10A05553478E0C"
@@ -293,8 +293,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: 0.3d
+			x: 4.00d
+			y: -3.00d
 		}
 		{
 			id: "253382C90C83C6EE"
@@ -326,8 +326,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: -0.4d
+			x: 10.00d
+			y: -6.00d
 		}
 		{
 			id: "13121E2B6C3A2C92"
@@ -359,8 +359,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: -1.0d
+			x: 16.00d
+			y: -6.00d
 		}
 		{
 			id: "163381687CF52CCE"
@@ -392,8 +392,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: 3.2d
+			x: 10.00d
+			y: 6.00d
 		}
 		{
 			id: "7330841899A5DDC5"
@@ -425,8 +425,9 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: 3.9d
+			x: 16.00d
+			y: 6.00d
 		}
 	]
+	group: "65B288939F3A00D3"
 }

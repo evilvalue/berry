@@ -4,7 +4,7 @@
 		id: "minecraft:sweet_berries"
 	}
 	id: "5D145EF72236D4E4"
-	title: "Начало"
+	title: "Первые шаги"
 	order_index: 0
 	images: [
 		{
@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 0.00d
-			y: 13.56d
+			x: 46.00d
+			y: 28.12d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 13.00d
-			y: 15.06d
+			x: 59.00d
+			y: 29.62d
 		}
 	]
 	quests: [
@@ -58,8 +58,8 @@
 					type: "item"
 				}
 			]
-			x: -0.0d
-			y: 0.0d
+			x: 4.00d
+			y: -7.31d
 		}
 		{
 			id: "794678CE054F5C8C"
@@ -92,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 1.8d
-			y: 1.6d
+			x: 12.00d
+			y: 7.88d
 		}
 		{
 			id: "2EA197E0D8BCBC90"
@@ -126,8 +126,8 @@
 					type: "item"
 				}
 			]
-			x: 3.4d
-			y: 1.5d
+			x: 20.00d
+			y: 7.88d
 		}
 		{
 			id: "248AA23DAAF2DFD2"
@@ -160,8 +160,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 1.5d
+			x: 28.00d
+			y: 7.88d
 		}
 		{
 			id: "20A566185EEBB6F9"
@@ -194,8 +194,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: 2.3d
+			x: 36.00d
+			y: 22.50d
 		}
 		{
 			id: "4F812C2E32449821"
@@ -228,8 +228,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: 0.7d
+			x: 36.00d
+			y: -6.75d
 		}
 		{
 			id: "102DA4B494129672"
@@ -262,8 +262,8 @@
 					type: "item"
 				}
 			]
-			x: 8.1d
-			y: 0.3d
+			x: 44.00d
+			y: -16.50d
 		}
 		{
 			id: "615C689F174CBAD1"
@@ -296,8 +296,8 @@
 					type: "item"
 				}
 			]
-			x: 1.9d
-			y: 0.0d
+			x: 12.00d
+			y: -19.50d
 		}
 		{
 			id: "412D89F208DD1637"
@@ -330,13 +330,12 @@
 					type: "item"
 				}
 			]
-			x: 1.9d
-			y: -1.6d
+			x: 12.00d
+			y: -22.50d
 		}
 		{
 			id: "651C719723DA068B"
 			dependencies: [
-				"20A566185EEBB6F9"
 				"4F812C2E32449821"
 			]
 			rewards: [
@@ -365,8 +364,8 @@
 					type: "item"
 				}
 			]
-			x: 8.1d
-			y: 1.9d
+			x: 44.00d
+			y: 3.00d
 		}
 		{
 			id: "464C5FE18A9EC9F2"
@@ -408,8 +407,8 @@
 					type: "item"
 				}
 			]
-			x: 9.9d
-			y: -1.7d
+			x: 52.00d
+			y: -1.69d
 		}
 		{
 			id: "4AB87025CDBBA558"
@@ -469,8 +468,8 @@
 					type: "item"
 				}
 			]
-			x: 9.9d
-			y: 3.4d
+			x: 52.00d
+			y: 13.50d
 		}
 		{
 			id: "3BDC6E02C2CD5677"
@@ -503,8 +502,8 @@
 					type: "item"
 				}
 			]
-			x: 9.9d
-			y: 6.9d
+			x: 52.00d
+			y: 19.50d
 		}
 		{
 			id: "6C68C0082AC40700"
@@ -537,8 +536,8 @@
 					type: "item"
 				}
 			]
-			x: 9.9d
-			y: -0.1d
+			x: 52.00d
+			y: 7.50d
 		}
 		{
 			id: "6C991219D86C0F20"
@@ -571,8 +570,8 @@
 					type: "item"
 				}
 			]
-			x: 9.9d
-			y: 5.3d
+			x: 52.00d
+			y: 16.50d
 		}
 		{
 			id: "679168411F69AA2E"
@@ -605,8 +604,8 @@
 					type: "item"
 				}
 			]
-			x: 12.2d
-			y: 3.5d
+			x: 60.00d
+			y: 16.50d
 		}
 		{
 			id: "30E80374BCEA2C84"
@@ -639,8 +638,8 @@
 					type: "item"
 				}
 			]
-			x: 9.9d
-			y: -3.3d
+			x: 52.00d
+			y: -13.50d
 		}
 		{
 			id: "14B5E29FFFB1F155"
@@ -673,8 +672,8 @@
 					type: "item"
 				}
 			]
-			x: 12.2d
-			y: -1.2d
+			x: 60.00d
+			y: 1.50d
 		}
 		{
 			id: "4502292C9A849213"
@@ -707,8 +706,8 @@
 					type: "item"
 				}
 			]
-			x: 12.2d
-			y: 0.4d
+			x: 60.00d
+			y: 4.50d
 		}
 		{
 			id: "49F1E253A4D6FF56"
@@ -741,8 +740,8 @@
 					type: "item"
 				}
 			]
-			x: 12.1d
-			y: -3.2d
+			x: 60.00d
+			y: -7.88d
 		}
 		{
 			id: "0C77BAED1915E1F3"
@@ -775,8 +774,8 @@
 					type: "item"
 				}
 			]
-			x: 9.9d
-			y: 1.5d
+			x: 52.00d
+			y: 10.50d
 		}
 		{
 			id: "5A8681A965CD4F51"
@@ -809,13 +808,12 @@
 					type: "item"
 				}
 			]
-			x: 14.1d
-			y: -3.1d
+			x: 68.00d
+			y: -10.50d
 		}
 		{
 			id: "1068993D910E7221"
 			dependencies: [
-				"5A8681A965CD4F51"
 				"162E06041B978A91"
 			]
 			rewards: [
@@ -844,14 +842,13 @@
 					type: "item"
 				}
 			]
-			x: 15.9d
-			y: -2.8d
+			x: 76.00d
+			y: -7.50d
 		}
 		{
 			id: "162E06041B978A91"
 			dependencies: [
 				"49F1E253A4D6FF56"
-				"6C68C0082AC40700"
 			]
 			rewards: [
 				{
@@ -879,8 +876,8 @@
 					type: "item"
 				}
 			]
-			x: 14.1d
-			y: -1.5d
+			x: 68.00d
+			y: -5.25d
 		}
 		{
 			id: "4DFEF94A3A8E5779"
@@ -913,8 +910,8 @@
 					type: "item"
 				}
 			]
-			x: 15.9d
-			y: -0.9d
+			x: 76.00d
+			y: -3.00d
 		}
 		{
 			id: "4E154E2E2E6CE17D"
@@ -947,8 +944,8 @@
 					type: "item"
 				}
 			]
-			x: 17.8d
-			y: -1.0d
+			x: 84.00d
+			y: -3.00d
 		}
 		{
 			id: "4B8F5ADACD6B1FC3"
@@ -981,8 +978,8 @@
 					type: "item"
 				}
 			]
-			x: 19.4d
-			y: -1.8d
+			x: 92.00d
+			y: -4.50d
 		}
 		{
 			id: "126A86E8CD5EFC8B"
@@ -1015,8 +1012,8 @@
 					type: "item"
 				}
 			]
-			x: 19.3d
-			y: -0.2d
+			x: 92.00d
+			y: -1.50d
 		}
 		{
 			id: "173BB397F7A4BA53"
@@ -1049,8 +1046,8 @@
 					type: "item"
 				}
 			]
-			x: 21.3d
-			y: -0.3d
+			x: 100.00d
+			y: -1.50d
 		}
 		{
 			id: "1D63742B0C44DA3F"
@@ -1083,8 +1080,9 @@
 					type: "item"
 				}
 			]
-			x: 23.3d
-			y: -0.2d
+			x: 108.00d
+			y: -1.50d
 		}
 	]
+	group: "204C74E21BFD3C5E"
 }

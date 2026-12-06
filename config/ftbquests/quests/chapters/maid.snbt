@@ -4,8 +4,8 @@
 		id: "touhou_little_maid:chair"
 	}
 	id: "7C901C2AB87EEDDF"
-	title: "Горничные"
-	order_index: 8
+	title: "Горничные Touhou"
+	order_index: 4
 	images: [
 		{
 			height: 4.0d
@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 0.00d
-			y: 8.83d
+			x: 3.00d
+			y: 10.00d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 13.00d
-			y: 10.33d
+			x: 16.00d
+			y: 11.50d
 		}
 	]
 	quests: [
@@ -57,8 +57,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 4.00d
+			y: 0.00d
 			dependencies: [ ]
 		}
 		{
@@ -92,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: 0.0d
+			x: 10.00d
+			y: 0.00d
 		}
 		{
 			id: "7F4E153B7B635815"
@@ -125,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: -0.7d
+			x: 16.00d
+			y: -1.50d
 		}
 		{
 			id: "7F66E1D71604A0C2"
@@ -158,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: -0.5d
+			x: 22.00d
+			y: -1.50d
 		}
 		{
 			id: "04E521779B02C69D"
@@ -191,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: -2.0d
+			x: 16.00d
+			y: -4.50d
 		}
 		{
 			id: "7371EA996A6F0FE6"
@@ -224,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: 2.0d
+			x: 16.00d
+			y: 4.50d
 		}
 		{
 			id: "775540DC0B04FE4E"
@@ -257,8 +257,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: 0.7d
+			x: 16.00d
+			y: 1.50d
 		}
 		{
 			id: "6922035345AF3B80"
@@ -290,8 +290,9 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: -1.9d
+			x: 22.00d
+			y: -4.50d
 		}
 	]
+	group: "65B288939F3A00D3"
 }

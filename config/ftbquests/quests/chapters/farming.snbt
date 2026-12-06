@@ -4,8 +4,8 @@
 		id: "croptopia:tomato"
 	}
 	id: "6B2A87EC56D911C8"
-	title: "Сад и урожай"
-	order_index: 1
+	title: "Сад и огород"
+	order_index: 2
 	images: [
 		{
 			height: 4.0d
@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 0.00d
-			y: 8.42d
+			x: 12.00d
+			y: 11.50d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 13.00d
-			y: 9.92d
+			x: 25.00d
+			y: 13.00d
 		}
 	]
 	quests: [
@@ -57,8 +57,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 4.00d
+			y: 0.38d
 			dependencies: [ ]
 		}
 		{
@@ -92,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: 0.7d
+			x: 10.00d
+			y: 3.75d
 		}
 		{
 			id: "5372FA3CE6A13553"
@@ -125,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 1.4d
-			y: -0.7d
+			x: 10.00d
+			y: -3.00d
 		}
 		{
 			id: "30C5987D0AAEA707"
@@ -158,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: 0.1d
+			x: 16.00d
+			y: 1.50d
 		}
 		{
 			id: "0D1ED78214E3ABDB"
@@ -191,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: 1.1d
+			x: 22.00d
+			y: 3.00d
 		}
 		{
 			id: "73B5EA46A9CC4DC3"
@@ -224,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: -1.6d
+			x: 4.00d
+			y: -6.00d
 		}
 		{
 			id: "7B47FC6FD784D975"
@@ -257,8 +257,8 @@
 					type: "item"
 				}
 			]
-			x: 4.3d
-			y: -0.2d
+			x: 22.00d
+			y: 0.00d
 		}
 		{
 			id: "21C9DB64319764E0"
@@ -290,8 +290,8 @@
 					type: "item"
 				}
 			]
-			x: 5.8d
-			y: -0.2d
+			x: 28.00d
+			y: 0.00d
 		}
 		{
 			id: "577EEDA40094217D"
@@ -323,8 +323,8 @@
 					type: "item"
 				}
 			]
-			x: 7.2d
-			y: -0.2d
+			x: 34.00d
+			y: 0.00d
 		}
 		{
 			id: "53BF6DAD2B58691C"
@@ -356,8 +356,8 @@
 					type: "item"
 				}
 			]
-			x: 8.7d
-			y: -0.2d
+			x: 40.00d
+			y: 0.00d
 		}
 		{
 			id: "4D60346D419FDA9D"
@@ -389,8 +389,9 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: 1.5d
+			x: 16.00d
+			y: 6.00d
 		}
 	]
+	group: "204C74E21BFD3C5E"
 }
