@@ -9779,7 +9779,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "77a5d01e212a7d6d39f8aa5dfe983e2de30ebf37ad175f296766a607f02031a5"
+hash = "7e7bc2fc3640c6e3ba7fefdc810e46bf0400a647a9a10af93f902537a9852992"
 
 [[files]]
 file = "resourcepacks/BerryTrip-QuestBanner.zip"
@@ -9828,6 +9828,10 @@ hash = "af30a50269737d6b57bd418650150f85b794c4ffbe476d608de9ca923be2c076"
 [[files]]
 file = "resourcepacks/Mine Emotes translations v7.2.zip"
 hash = "ee39fc03820a3a756254372aa30cb28c26a1fe54c1310e733ffac03a77a34910"
+
+[[files]]
+file = "resourcepacks/Nature X 12.2.zip"
+hash = "2549b2cb83a1fa470ade2ddf3166232bd9dbca00475d07a0159d33288ffa52e5"
 
 [[files]]
 file = "resourcepacks/RTF_v.2.8.4_1.20.x.zip"
