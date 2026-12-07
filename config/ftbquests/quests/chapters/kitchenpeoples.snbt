@@ -23,7 +23,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -37,6 +37,9 @@
 			]
 			x: 0.00d
 			y: 0.00d
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
 		}
 		{
 			id: "19189D0B03763005"
@@ -56,7 +59,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -68,8 +71,11 @@
 					type: "item"
 				}
 			]
-			x: -17.49d
-			y: 32.89d
+			x: -12.78d
+			y: 24.03d
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
 		}
 		{
 			id: "43A02AA9D7540213"
@@ -89,7 +95,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -101,8 +107,11 @@
 					type: "item"
 				}
 			]
-			x: 30.51d
-			y: 27.47d
+			x: 23.05d
+			y: 20.76d
+			icon: {
+				id: "farmersdelight:stove"
+			}
 		}
 		{
 			id: "0A04B432994EABB4"
@@ -122,7 +131,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -134,8 +143,11 @@
 					type: "item"
 				}
 			]
-			x: 44.82d
-			y: 1.57d
+			x: 34.80d
+			y: 1.22d
+			icon: {
+				id: "farmersdelight:skillet"
+			}
 		}
 		{
 			id: "3ACF723BFF3A501D"
@@ -155,7 +167,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -167,8 +179,11 @@
 					type: "item"
 				}
 			]
-			x: 48.62d
-			y: 1.70d
+			x: 38.60d
+			y: 1.35d
+			icon: {
+				id: "croptopia:mortar_and_pestle"
+			}
 		}
 		{
 			id: "5D0590726BB43835"
@@ -188,7 +203,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -200,8 +215,11 @@
 					type: "item"
 				}
 			]
-			x: 52.42d
-			y: 1.83d
+			x: 42.40d
+			y: 1.48d
+			icon: {
+				id: "croptopia:food_press"
+			}
 		}
 		{
 			id: "0C090716CD200545"
@@ -221,7 +239,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -233,8 +251,11 @@
 					type: "item"
 				}
 			]
-			x: 56.22d
-			y: 1.96d
+			x: 46.19d
+			y: 1.61d
+			icon: {
+				id: "bakery:bread_knife"
+			}
 		}
 		{
 			id: "3FF5804CB638AAB1"
@@ -254,7 +275,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -266,8 +287,11 @@
 					type: "item"
 				}
 			]
-			x: 60.01d
-			y: 2.10d
+			x: 49.99d
+			y: 1.75d
+			icon: {
+				id: "bakery:rolling_pin"
+			}
 		}
 		{
 			id: "6FBE51F5C75B42A5"
@@ -287,7 +311,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -299,8 +323,11 @@
 					type: "item"
 				}
 			]
-			x: 63.81d
-			y: 2.23d
+			x: 53.79d
+			y: 1.88d
+			icon: {
+				id: "bakery:baker_station"
+			}
 		}
 		{
 			id: "304539827D05B457"
@@ -320,7 +347,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -332,8 +359,11 @@
 					type: "item"
 				}
 			]
-			x: -2.86d
-			y: -40.95d
+			x: -2.16d
+			y: -30.95d
+			icon: {
+				id: "croptopia:tomato"
+			}
 		}
 		{
 			id: "7AA33403ECE41C8F"
@@ -353,7 +383,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -366,7 +396,10 @@
 				}
 			]
 			x: -0.00d
-			y: -41.05d
+			y: -31.02d
+			icon: {
+				id: "croptopia:cucumber"
+			}
 		}
 		{
 			id: "44E717CEE610D7ED"
@@ -386,7 +419,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -398,8 +431,11 @@
 					type: "item"
 				}
 			]
-			x: 2.86d
-			y: -40.95d
+			x: 2.16d
+			y: -30.95d
+			icon: {
+				id: "croptopia:onion"
+			}
 		}
 		{
 			id: "3E3D5F78CC343055"
@@ -419,7 +455,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -431,8 +467,11 @@
 					type: "item"
 				}
 			]
-			x: 5.71d
-			y: -40.65d
+			x: 4.32d
+			y: -30.72d
+			icon: {
+				id: "croptopia:garlic"
+			}
 		}
 		{
 			id: "338926E1EFD6C8AA"
@@ -452,7 +491,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -464,8 +503,11 @@
 					type: "item"
 				}
 			]
-			x: 8.53d
-			y: -40.15d
+			x: 6.45d
+			y: -30.34d
+			icon: {
+				id: "croptopia:bellpepper"
+			}
 		}
 		{
 			id: "5D245D3B8EF03093"
@@ -485,7 +527,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -497,8 +539,11 @@
 					type: "item"
 				}
 			]
-			x: 11.31d
-			y: -39.46d
+			x: 8.55d
+			y: -29.82d
+			icon: {
+				id: "croptopia:chile_pepper"
+			}
 		}
 		{
 			id: "0344E9529A986FF8"
@@ -518,7 +563,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -530,8 +575,11 @@
 					type: "item"
 				}
 			]
-			x: 14.04d
-			y: -38.57d
+			x: 10.61d
+			y: -29.15d
+			icon: {
+				id: "croptopia:eggplant"
+			}
 		}
 		{
 			id: "517A616A6EB5E6A7"
@@ -551,7 +599,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -563,8 +611,11 @@
 					type: "item"
 				}
 			]
-			x: 16.70d
-			y: -37.50d
+			x: 12.62d
+			y: -28.34d
+			icon: {
+				id: "croptopia:zucchini"
+			}
 		}
 		{
 			id: "207A9B8C9BEA8F13"
@@ -584,7 +635,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -596,8 +647,11 @@
 					type: "item"
 				}
 			]
-			x: 19.27d
-			y: -36.24d
+			x: 14.56d
+			y: -27.39d
+			icon: {
+				id: "croptopia:broccoli"
+			}
 		}
 		{
 			id: "095B892E4EDC9867"
@@ -617,7 +671,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -629,8 +683,11 @@
 					type: "item"
 				}
 			]
-			x: 21.75d
-			y: -34.81d
+			x: 16.44d
+			y: -26.31d
+			icon: {
+				id: "croptopia:cauliflower"
+			}
 		}
 		{
 			id: "58CADC840E6A5907"
@@ -650,7 +707,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -662,8 +719,11 @@
 					type: "item"
 				}
 			]
-			x: 24.13d
-			y: -33.21d
+			x: 18.23d
+			y: -25.10d
+			icon: {
+				id: "croptopia:spinach"
+			}
 		}
 		{
 			id: "50A9C36BF6EC96E6"
@@ -683,7 +743,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -695,8 +755,11 @@
 					type: "item"
 				}
 			]
-			x: 26.39d
-			y: -31.45d
+			x: 19.94d
+			y: -23.76d
+			icon: {
+				id: "croptopia:kale"
+			}
 		}
 		{
 			id: "6D53BB247332F6C6"
@@ -716,7 +779,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -728,8 +791,11 @@
 					type: "item"
 				}
 			]
-			x: 28.52d
-			y: -29.53d
+			x: 21.55d
+			y: -22.31d
+			icon: {
+				id: "croptopia:celery"
+			}
 		}
 		{
 			id: "62508738F496EEAC"
@@ -749,7 +815,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -761,8 +827,11 @@
 					type: "item"
 				}
 			]
-			x: 30.51d
-			y: -27.47d
+			x: 23.05d
+			y: -20.76d
+			icon: {
+				id: "croptopia:asparagus"
+			}
 		}
 		{
 			id: "3AA264A4AF6CC0E4"
@@ -782,7 +851,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -794,8 +863,11 @@
 					type: "item"
 				}
 			]
-			x: 32.35d
-			y: -25.27d
+			x: 24.44d
+			y: -19.10d
+			icon: {
+				id: "croptopia:radish"
+			}
 		}
 		{
 			id: "7D5352FEAFCF54D4"
@@ -815,7 +887,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -827,8 +899,11 @@
 					type: "item"
 				}
 			]
-			x: 34.03d
-			y: -22.95d
+			x: 25.72d
+			y: -17.35d
+			icon: {
+				id: "croptopia:turnip"
+			}
 		}
 		{
 			id: "363AED7BC119A3CF"
@@ -848,7 +923,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -860,8 +935,11 @@
 					type: "item"
 				}
 			]
-			x: 35.55d
-			y: -20.52d
+			x: 26.86d
+			y: -15.51d
+			icon: {
+				id: "croptopia:leek"
+			}
 		}
 		{
 			id: "7A3DC6049D885A21"
@@ -881,7 +959,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -893,8 +971,11 @@
 					type: "item"
 				}
 			]
-			x: 36.90d
-			y: -18.00d
+			x: 27.88d
+			y: -13.60d
+			icon: {
+				id: "croptopia:corn"
+			}
 		}
 		{
 			id: "376FDD8C681574F6"
@@ -914,7 +995,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -926,8 +1007,11 @@
 					type: "item"
 				}
 			]
-			x: 38.06d
-			y: -15.38d
+			x: 28.76d
+			y: -11.62d
+			icon: {
+				id: "croptopia:soybean"
+			}
 		}
 		{
 			id: "4E555644AC00610B"
@@ -947,7 +1031,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -959,8 +1043,11 @@
 					type: "item"
 				}
 			]
-			x: 39.04d
-			y: -12.69d
+			x: 29.50d
+			y: -9.59d
+			icon: {
+				id: "croptopia:peanut"
+			}
 		}
 		{
 			id: "1E2F296DFB469C97"
@@ -980,7 +1067,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -992,8 +1079,11 @@
 					type: "item"
 				}
 			]
-			x: 40.31d
-			y: -19.66d
+			x: 31.30d
+			y: -15.26d
+			icon: {
+				id: "croptopia:flour"
+			}
 		}
 		{
 			id: "70113E8AAA0ACAF9"
@@ -1013,7 +1103,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1025,8 +1115,11 @@
 					type: "item"
 				}
 			]
-			x: 2.86d
-			y: 40.95d
+			x: 2.16d
+			y: 30.95d
+			icon: {
+				id: "croptopia:dough"
+			}
 		}
 		{
 			id: "02B82543B96DA932"
@@ -1046,7 +1139,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1059,7 +1152,10 @@
 				}
 			]
 			x: 0.00d
-			y: 41.05d
+			y: 31.02d
+			icon: {
+				id: "croptopia:butter"
+			}
 		}
 		{
 			id: "5010E5E93E911CE7"
@@ -1079,7 +1175,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1091,8 +1187,11 @@
 					type: "item"
 				}
 			]
-			x: -2.86d
-			y: 40.95d
+			x: -2.16d
+			y: 30.95d
+			icon: {
+				id: "croptopia:cheese"
+			}
 		}
 		{
 			id: "6A6E86248FA61714"
@@ -1112,7 +1211,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1124,8 +1223,11 @@
 					type: "item"
 				}
 			]
-			x: 44.60d
-			y: 4.69d
+			x: 34.63d
+			y: 3.64d
+			icon: {
+				id: "croptopia:salt"
+			}
 		}
 		{
 			id: "5F9A9A8610BE322C"
@@ -1145,7 +1247,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1157,8 +1259,11 @@
 					type: "item"
 				}
 			]
-			x: -39.83d
-			y: -9.93d
+			x: -30.10d
+			y: -7.50d
+			icon: {
+				id: "croptopia:olive_oil"
+			}
 		}
 		{
 			id: "50B93125E701852D"
@@ -1178,7 +1283,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1190,8 +1295,11 @@
 					type: "item"
 				}
 			]
-			x: -5.71d
-			y: 40.65d
+			x: -4.32d
+			y: 30.72d
+			icon: {
+				id: "farm_and_charm:yeast"
+			}
 		}
 		{
 			id: "5A850ACFA189A6C3"
@@ -1211,7 +1319,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1223,8 +1331,11 @@
 					type: "item"
 				}
 			]
-			x: -8.53d
-			y: 40.15d
+			x: -6.45d
+			y: 30.34d
+			icon: {
+				id: "farmersdelight:tomato_sauce"
+			}
 		}
 		{
 			id: "16D02353CD97B713"
@@ -1244,7 +1355,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1256,8 +1367,11 @@
 					type: "item"
 				}
 			]
-			x: -39.04d
-			y: -12.69d
+			x: -29.50d
+			y: -9.59d
+			icon: {
+				id: "croptopia:peanut_butter"
+			}
 		}
 		{
 			id: "6F56ABBAF5928D2D"
@@ -1277,7 +1391,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1289,8 +1403,11 @@
 					type: "item"
 				}
 			]
-			x: -11.31d
-			y: 39.46d
+			x: -8.55d
+			y: 29.82d
+			icon: {
+				id: "croptopia:chocolate"
+			}
 		}
 		{
 			id: "62B31626CF77F913"
@@ -1310,7 +1427,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1322,8 +1439,11 @@
 					type: "item"
 				}
 			]
-			x: -14.04d
-			y: 38.57d
+			x: -10.61d
+			y: 29.15d
+			icon: {
+				id: "croptopia:caramel"
+			}
 		}
 		{
 			id: "24C93F6EEE215612"
@@ -1343,7 +1463,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1355,8 +1475,11 @@
 					type: "item"
 				}
 			]
-			x: -35.43d
-			y: 11.51d
+			x: -25.89d
+			y: 8.41d
+			icon: {
+				id: "croptopia:yoghurt"
+			}
 		}
 		{
 			id: "5DC03C55EC481CC9"
@@ -1376,7 +1499,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1388,8 +1511,11 @@
 					type: "item"
 				}
 			]
-			x: -16.70d
-			y: 37.50d
+			x: -12.62d
+			y: 28.34d
+			icon: {
+				id: "croptopia:tofu"
+			}
 		}
 		{
 			id: "2E996FBE96ADF6B7"
@@ -1409,7 +1535,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1421,8 +1547,11 @@
 					type: "item"
 				}
 			]
-			x: -19.27d
-			y: 36.24d
+			x: -14.56d
+			y: 27.39d
+			icon: {
+				id: "croptopia:noodle"
+			}
 		}
 		{
 			id: "0A750C9A9DE049F6"
@@ -1442,7 +1571,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1454,8 +1583,11 @@
 					type: "item"
 				}
 			]
-			x: -21.75d
-			y: 34.81d
+			x: -16.44d
+			y: 26.31d
+			icon: {
+				id: "croptopia:borscht"
+			}
 		}
 		{
 			id: "084E4E992B26419A"
@@ -1475,7 +1607,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1487,8 +1619,11 @@
 					type: "item"
 				}
 			]
-			x: 44.17d
-			y: 7.79d
+			x: 34.29d
+			y: 6.05d
+			icon: {
+				id: "croptopia:goulash"
+			}
 		}
 		{
 			id: "725EBF2F96EFEE2B"
@@ -1508,7 +1643,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1520,8 +1655,11 @@
 					type: "item"
 				}
 			]
-			x: 43.52d
-			y: 10.85d
+			x: 33.79d
+			y: 8.42d
+			icon: {
+				id: "croptopia:pizza"
+			}
 		}
 		{
 			id: "66759D81ADAF8845"
@@ -1541,7 +1679,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1553,8 +1691,11 @@
 					type: "item"
 				}
 			]
-			x: 42.65d
-			y: 13.86d
+			x: 33.12d
+			y: 10.76d
+			icon: {
+				id: "croptopia:cheeseburger"
+			}
 		}
 		{
 			id: "2C3C7011C1CC8C8A"
@@ -1574,7 +1715,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1586,8 +1727,11 @@
 					type: "item"
 				}
 			]
-			x: -36.14d
-			y: 9.01d
+			x: -26.41d
+			y: 6.59d
+			icon: {
+				id: "croptopia:sushi"
+			}
 		}
 		{
 			id: "78ADFF2D1014ED02"
@@ -1607,7 +1751,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1619,8 +1763,11 @@
 					type: "item"
 				}
 			]
-			x: 41.58d
-			y: 16.80d
+			x: 32.29d
+			y: 13.04d
+			icon: {
+				id: "croptopia:fried_chicken"
+			}
 		}
 		{
 			id: "0BD05C30BC541A61"
@@ -1640,7 +1787,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1652,8 +1799,11 @@
 					type: "item"
 				}
 			]
-			x: 40.31d
-			y: 19.66d
+			x: 31.30d
+			y: 15.26d
+			icon: {
+				id: "croptopia:fish_and_chips"
+			}
 		}
 		{
 			id: "5464168BD3626994"
@@ -1673,7 +1823,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1685,8 +1835,11 @@
 					type: "item"
 				}
 			]
-			x: 43.73d
-			y: -21.33d
+			x: 34.71d
+			y: -16.93d
+			icon: {
+				id: "croptopia:beef_stew"
+			}
 		}
 		{
 			id: "753B1CFCF5EB314B"
@@ -1706,7 +1859,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1718,8 +1871,11 @@
 					type: "item"
 				}
 			]
-			x: 38.84d
-			y: 22.42d
+			x: 30.16d
+			y: 17.41d
+			icon: {
+				id: "croptopia:ratatouille"
+			}
 		}
 		{
 			id: "44C9E26AD2935882"
@@ -1739,7 +1895,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1751,8 +1907,11 @@
 					type: "item"
 				}
 			]
-			x: -3.13d
-			y: 44.74d
+			x: -2.43d
+			y: 34.74d
+			icon: {
+				id: "croptopia:taco"
+			}
 		}
 		{
 			id: "3642AED781208EFA"
@@ -1772,7 +1931,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1784,8 +1943,11 @@
 					type: "item"
 				}
 			]
-			x: -3.13d
-			y: -44.74d
+			x: -2.43d
+			y: -34.74d
+			icon: {
+				id: "croptopia:burrito"
+			}
 		}
 		{
 			id: "32CD905559A1E774"
@@ -1805,7 +1967,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1817,8 +1979,11 @@
 					type: "item"
 				}
 			]
-			x: -24.13d
-			y: 33.21d
+			x: -18.23d
+			y: 25.10d
+			icon: {
+				id: "farmersdelight:vegetable_soup"
+			}
 		}
 		{
 			id: "147B25EEB636B16B"
@@ -1838,7 +2003,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1850,8 +2015,11 @@
 					type: "item"
 				}
 			]
-			x: -26.39d
-			y: 31.45d
+			x: -19.94d
+			y: 23.76d
+			icon: {
+				id: "farmersdelight:dumplings"
+			}
 		}
 		{
 			id: "1027727A37C533CD"
@@ -1871,7 +2039,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1883,8 +2051,11 @@
 					type: "item"
 				}
 			]
-			x: -28.52d
-			y: 29.53d
+			x: -21.55d
+			y: 22.31d
+			icon: {
+				id: "farmersdelight:pasta_with_meatballs"
+			}
 		}
 		{
 			id: "7C7B106475F4D56D"
@@ -1904,7 +2075,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1916,8 +2087,11 @@
 					type: "item"
 				}
 			]
-			x: -41.02d
-			y: 1.43d
+			x: -31.00d
+			y: 1.08d
+			icon: {
+				id: "farmersdelight:shepherds_pie_block"
+			}
 		}
 		{
 			id: "0A6102901F2D670A"
@@ -1937,7 +2111,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1949,8 +2123,11 @@
 					type: "item"
 				}
 			]
-			x: 3.13d
-			y: -44.74d
+			x: 2.43d
+			y: -34.74d
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
 		}
 		{
 			id: "7C68AD590AFDDE10"
@@ -1970,7 +2147,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1982,8 +2159,11 @@
 					type: "item"
 				}
 			]
-			x: 37.18d
-			y: 25.08d
+			x: 28.87d
+			y: 19.47d
+			icon: {
+				id: "candlelight:lasagne"
+			}
 		}
 		{
 			id: "385D843CFCA89CE1"
@@ -2003,7 +2183,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2015,8 +2195,11 @@
 					type: "item"
 				}
 			]
-			x: 35.34d
-			y: 27.61d
+			x: 27.44d
+			y: 21.44d
+			icon: {
+				id: "candlelight:bolognese"
+			}
 		}
 		{
 			id: "4B95BDD441874DBF"
@@ -2036,7 +2219,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2048,8 +2231,11 @@
 					type: "item"
 				}
 			]
-			x: -38.06d
-			y: -15.38d
+			x: -28.76d
+			y: -11.62d
+			icon: {
+				id: "croptopia:apple_juice"
+			}
 		}
 		{
 			id: "2511FE44607FC863"
@@ -2069,7 +2255,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2081,8 +2267,11 @@
 					type: "item"
 				}
 			]
-			x: -36.90d
-			y: -18.00d
+			x: -27.88d
+			y: -13.60d
+			icon: {
+				id: "croptopia:orange_juice"
+			}
 		}
 		{
 			id: "7257FEDBE4DC8BB2"
@@ -2102,7 +2291,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2114,8 +2303,11 @@
 					type: "item"
 				}
 			]
-			x: -35.55d
-			y: -20.52d
+			x: -26.86d
+			y: -15.51d
+			icon: {
+				id: "croptopia:lemonade"
+			}
 		}
 		{
 			id: "527F83DC2E208812"
@@ -2135,7 +2327,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2147,8 +2339,11 @@
 					type: "item"
 				}
 			]
-			x: -36.68d
-			y: 6.47d
+			x: -26.81d
+			y: 4.73d
+			icon: {
+				id: "croptopia:tea"
+			}
 		}
 		{
 			id: "2E9B80D197C630D9"
@@ -2168,7 +2363,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2180,8 +2375,11 @@
 					type: "item"
 				}
 			]
-			x: -34.03d
-			y: -22.95d
+			x: -25.72d
+			y: -17.35d
+			icon: {
+				id: "croptopia:coffee"
+			}
 		}
 		{
 			id: "2AB00CC24410528D"
@@ -2201,7 +2399,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2213,8 +2411,11 @@
 					type: "item"
 				}
 			]
-			x: -30.51d
-			y: 27.47d
+			x: -23.05d
+			y: 20.76d
+			icon: {
+				id: "farmersdelight:hot_cocoa"
+			}
 		}
 		{
 			id: "16E558301F93BBAD"
@@ -2234,7 +2435,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2246,8 +2447,11 @@
 					type: "item"
 				}
 			]
-			x: -32.35d
-			y: 25.27d
+			x: -24.44d
+			y: 19.10d
+			icon: {
+				id: "farmersdelight:apple_cider"
+			}
 		}
 		{
 			id: "641599AB52B34DCD"
@@ -2267,7 +2471,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2279,8 +2483,11 @@
 					type: "item"
 				}
 			]
-			x: -32.35d
-			y: -25.27d
+			x: -24.44d
+			y: -19.10d
+			icon: {
+				id: "croptopia:mead"
+			}
 		}
 		{
 			id: "7FE9B1D2F5DA529C"
@@ -2300,7 +2507,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2312,8 +2519,11 @@
 					type: "item"
 				}
 			]
-			x: -30.51d
-			y: -27.47d
+			x: -23.05d
+			y: -20.76d
+			icon: {
+				id: "croptopia:wine"
+			}
 		}
 		{
 			id: "4902C0A162774F51"
@@ -2333,7 +2543,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2345,8 +2555,11 @@
 					type: "item"
 				}
 			]
-			x: -28.52d
-			y: -29.53d
+			x: -21.55d
+			y: -22.31d
+			icon: {
+				id: "croptopia:beer"
+			}
 		}
 		{
 			id: "642BECC91868D246"
@@ -2366,7 +2579,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2378,8 +2591,11 @@
 					type: "item"
 				}
 			]
-			x: -37.05d
-			y: 3.89d
+			x: -27.07d
+			y: 2.85d
+			icon: {
+				id: "croptopia:rum"
+			}
 		}
 		{
 			id: "12C2A37E64ECB793"
@@ -2399,7 +2615,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2411,8 +2627,11 @@
 					type: "item"
 				}
 			]
-			x: -37.23d
-			y: 1.30d
+			x: -27.20d
+			y: 0.95d
+			icon: {
+				id: "farmersdelight:milk_bottle"
+			}
 		}
 		{
 			id: "6F822FDDBF45BD09"
@@ -2432,7 +2651,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2444,8 +2663,11 @@
 					type: "item"
 				}
 			]
-			x: -37.23d
-			y: -1.30d
+			x: -27.20d
+			y: -0.95d
+			icon: {
+				id: "farm_and_charm:dough"
+			}
 		}
 		{
 			id: "43FB90AD0E48897A"
@@ -2465,7 +2687,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2477,8 +2699,11 @@
 					type: "item"
 				}
 			]
-			x: -37.05d
-			y: -3.89d
+			x: -27.07d
+			y: -2.85d
+			icon: {
+				id: "bakery:sweet_dough"
+			}
 		}
 		{
 			id: "03519D267AB6BA1E"
@@ -2498,7 +2723,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2510,8 +2735,11 @@
 					type: "item"
 				}
 			]
-			x: -36.68d
-			y: -6.47d
+			x: -26.81d
+			y: -4.73d
+			icon: {
+				id: "bakery:cake_dough"
+			}
 		}
 		{
 			id: "071455D20D86029D"
@@ -2531,7 +2759,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2543,8 +2771,11 @@
 					type: "item"
 				}
 			]
-			x: 33.33d
-			y: 30.01d
+			x: 25.88d
+			y: 23.30d
+			icon: {
+				id: "bakery:bread"
+			}
 		}
 		{
 			id: "73EF0B3E0E0445E9"
@@ -2564,7 +2795,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2576,8 +2807,11 @@
 					type: "item"
 				}
 			]
-			x: 31.16d
-			y: 32.26d
+			x: 24.19d
+			y: 25.05d
+			icon: {
+				id: "bakery:baguette"
+			}
 		}
 		{
 			id: "4C7490350ECE251E"
@@ -2597,7 +2831,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2609,8 +2843,11 @@
 					type: "item"
 				}
 			]
-			x: 28.83d
-			y: 34.36d
+			x: 22.38d
+			y: 26.67d
+			icon: {
+				id: "bakery:croissant"
+			}
 		}
 		{
 			id: "2222E90ADF31FF3E"
@@ -2630,7 +2867,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2642,8 +2879,11 @@
 					type: "item"
 				}
 			]
-			x: 26.36d
-			y: 36.28d
+			x: 20.47d
+			y: 28.17d
+			icon: {
+				id: "bakery:bun"
+			}
 		}
 		{
 			id: "0D573320815BA88C"
@@ -2663,7 +2903,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2675,8 +2915,11 @@
 					type: "item"
 				}
 			]
-			x: 23.77d
-			y: 38.03d
+			x: 18.45d
+			y: 29.53d
+			icon: {
+				id: "bakery:apple_pie"
+			}
 		}
 		{
 			id: "4BABDD308242C406"
@@ -2696,7 +2939,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2708,8 +2951,11 @@
 					type: "item"
 				}
 			]
-			x: 21.06d
-			y: 39.60d
+			x: 16.35d
+			y: 30.75d
+			icon: {
+				id: "bakery:chocolate_tart"
+			}
 		}
 		{
 			id: "3BBE8D9C403BBA0D"
@@ -2729,7 +2975,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2741,8 +2987,11 @@
 					type: "item"
 				}
 			]
-			x: 18.24d
-			y: 40.97d
+			x: 14.16d
+			y: 31.81d
+			icon: {
+				id: "bakery:linzer_tart"
+			}
 		}
 		{
 			id: "10ACD9BFFC7B6731"
@@ -2762,7 +3011,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2774,8 +3023,11 @@
 					type: "item"
 				}
 			]
-			x: 15.34d
-			y: 42.15d
+			x: 11.91d
+			y: 32.72d
+			icon: {
+				id: "bakery:bundt_cake"
+			}
 		}
 		{
 			id: "0E5D5A097C6542A0"
@@ -2795,7 +3047,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2807,8 +3059,11 @@
 					type: "item"
 				}
 			]
-			x: 12.36d
-			y: 43.11d
+			x: 9.60d
+			y: 33.47d
+			icon: {
+				id: "bakery:waffle"
+			}
 		}
 		{
 			id: "6073B22554C065B1"
@@ -2828,7 +3083,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2840,8 +3095,11 @@
 					type: "item"
 				}
 			]
-			x: -34.03d
-			y: 22.95d
+			x: -25.72d
+			y: 17.35d
+			icon: {
+				id: "bakery:pudding"
+			}
 		}
 		{
 			id: "326FCC641D0692BA"
@@ -2861,7 +3119,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2873,8 +3131,11 @@
 					type: "item"
 				}
 			]
-			x: 39.83d
-			y: -9.93d
+			x: 30.10d
+			y: -7.50d
+			icon: {
+				id: "vinery:red_grape"
+			}
 		}
 		{
 			id: "4D2623448ED0D003"
@@ -2894,7 +3155,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2906,8 +3167,11 @@
 					type: "item"
 				}
 			]
-			x: 43.52d
-			y: -10.85d
+			x: 33.79d
+			y: -8.42d
+			icon: {
+				id: "vinery:white_grape"
+			}
 		}
 		{
 			id: "3BA68535CFEA4B89"
@@ -2927,7 +3191,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2939,8 +3203,11 @@
 					type: "item"
 				}
 			]
-			x: 47.20d
-			y: -11.77d
+			x: 37.47d
+			y: -9.34d
+			icon: {
+				id: "vinery:apple_mash"
+			}
 		}
 		{
 			id: "403B44614D158B00"
@@ -2960,7 +3227,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2972,8 +3239,11 @@
 					type: "item"
 				}
 			]
-			x: 50.89d
-			y: -12.69d
+			x: 41.16d
+			y: -10.26d
+			icon: {
+				id: "vinery:apple_cider"
+			}
 		}
 		{
 			id: "4EA4457C13C3D666"
@@ -2993,7 +3263,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3005,8 +3275,11 @@
 					type: "item"
 				}
 			]
-			x: 54.58d
-			y: -13.61d
+			x: 44.85d
+			y: -11.18d
+			icon: {
+				id: "vinery:fermentation_barrel"
+			}
 		}
 		{
 			id: "7CAB28841A4AA383"
@@ -3026,7 +3299,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3038,8 +3311,11 @@
 					type: "item"
 				}
 			]
-			x: 58.27d
-			y: -14.53d
+			x: 48.54d
+			y: -12.10d
+			icon: {
+				id: "vinery:apple_press"
+			}
 		}
 		{
 			id: "63569533141D367C"
@@ -3059,7 +3335,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3071,8 +3347,11 @@
 					type: "item"
 				}
 			]
-			x: 61.95d
-			y: -15.45d
+			x: 52.22d
+			y: -13.02d
+			icon: {
+				id: "vinery:red_wine"
+			}
 		}
 		{
 			id: "0D9974A34D0F2BFC"
@@ -3092,7 +3371,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3104,8 +3383,11 @@
 					type: "item"
 				}
 			]
-			x: 65.64d
-			y: -16.37d
+			x: 55.91d
+			y: -13.94d
+			icon: {
+				id: "vinery:white_grape_seeds"
+			}
 		}
 		{
 			id: "147AE86B0AD5DF8C"
@@ -3125,7 +3407,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3137,8 +3419,11 @@
 					type: "item"
 				}
 			]
-			x: 69.33d
-			y: -17.29d
+			x: 59.60d
+			y: -14.86d
+			icon: {
+				id: "vinery:wine_bottle"
+			}
 		}
 		{
 			id: "1C47C9673012C0FC"
@@ -3158,7 +3443,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3170,8 +3455,11 @@
 					type: "item"
 				}
 			]
-			x: 73.01d
-			y: -18.20d
+			x: 63.28d
+			y: -15.78d
+			icon: {
+				id: "vinery:grapevine_pot"
+			}
 		}
 		{
 			id: "12D2FEBE17EC17C2"
@@ -3191,7 +3479,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3203,8 +3491,11 @@
 					type: "item"
 				}
 			]
-			x: 76.70d
-			y: -19.12d
+			x: 66.97d
+			y: -16.70d
+			icon: {
+				id: "vinery:storage_pot"
+			}
 		}
 		{
 			id: "241FD21136E75D2A"
@@ -3224,7 +3515,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3236,8 +3527,11 @@
 					type: "item"
 				}
 			]
-			x: -27.68d
-			y: -24.92d
+			x: -20.23d
+			y: -18.21d
+			icon: {
+				id: "brewery:wooden_brewingstation"
+			}
 		}
 		{
 			id: "3D29EA5057D85D96"
@@ -3257,7 +3551,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3269,8 +3563,11 @@
 					type: "item"
 				}
 			]
-			x: -26.39d
-			y: -31.45d
+			x: -19.94d
+			y: -23.76d
+			icon: {
+				id: "brewery:barrel_main"
+			}
 		}
 		{
 			id: "1C1DC06F65E3A793"
@@ -3290,7 +3587,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3302,8 +3599,11 @@
 					type: "item"
 				}
 			]
-			x: -28.83d
-			y: -34.36d
+			x: -22.38d
+			y: -26.67d
+			icon: {
+				id: "brewery:dried_wheat"
+			}
 		}
 		{
 			id: "695C635BB84B04D6"
@@ -3323,7 +3623,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3335,8 +3635,11 @@
 					type: "item"
 				}
 			]
-			x: -24.13d
-			y: -33.21d
+			x: -18.23d
+			y: -25.10d
+			icon: {
+				id: "brewery:beer_wheat"
+			}
 		}
 		{
 			id: "67538D145FA56DB7"
@@ -3356,7 +3659,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3368,8 +3671,11 @@
 					type: "item"
 				}
 			]
-			x: -21.75d
-			y: -34.81d
+			x: -16.44d
+			y: -26.31d
+			icon: {
+				id: "brewery:beer_barley"
+			}
 		}
 		{
 			id: "45182AABE9A65478"
@@ -3389,7 +3695,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3401,8 +3707,11 @@
 					type: "item"
 				}
 			]
-			x: -19.27d
-			y: -36.24d
+			x: -14.56d
+			y: -27.39d
+			icon: {
+				id: "brewery:beer_oat"
+			}
 		}
 		{
 			id: "5BC45F16F21A1BAA"
@@ -3422,7 +3731,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3434,8 +3743,11 @@
 					type: "item"
 				}
 			]
-			x: -16.70d
-			y: -37.50d
+			x: -12.62d
+			y: -28.34d
+			icon: {
+				id: "brewery:beer_hops"
+			}
 		}
 		{
 			id: "2C5CEDF23C854CF5"
@@ -3455,7 +3767,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3467,8 +3779,11 @@
 					type: "item"
 				}
 			]
-			x: -10.27d
-			y: -35.81d
+			x: -7.50d
+			y: -26.17d
+			icon: {
+				id: "brewery:beer_mug"
+			}
 		}
 		{
 			id: "12391558EF099750"
@@ -3488,7 +3803,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3500,8 +3815,11 @@
 					type: "item"
 				}
 			]
-			x: 9.32d
-			y: 43.87d
+			x: 7.24d
+			y: 34.06d
+			icon: {
+				id: "brewery:pretzel"
+			}
 		}
 		{
 			id: "1C91723CF8636564"
@@ -3521,7 +3839,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3533,8 +3851,11 @@
 					type: "item"
 				}
 			]
-			x: -14.04d
-			y: -38.57d
+			x: -10.61d
+			y: -29.15d
+			icon: {
+				id: "brewery:whiskey_highland_hearth"
+			}
 		}
 		{
 			id: "19C36FF775004E54"
@@ -3554,7 +3875,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3566,8 +3887,11 @@
 					type: "item"
 				}
 			]
-			x: -7.74d
-			y: -36.44d
+			x: -5.66d
+			y: -26.63d
+			icon: {
+				id: "candlelight:cobblestone_stove"
+			}
 		}
 		{
 			id: "54119FCFDDD9F8E3"
@@ -3587,7 +3911,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3599,8 +3923,11 @@
 					type: "item"
 				}
 			]
-			x: -8.53d
-			y: -40.15d
+			x: -6.45d
+			y: -30.34d
+			icon: {
+				id: "candlelight:cooking_pan"
+			}
 		}
 		{
 			id: "49D555C1E54B5E3E"
@@ -3620,7 +3947,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3632,8 +3959,11 @@
 					type: "item"
 				}
 			]
-			x: -9.32d
-			y: -43.87d
+			x: -7.24d
+			y: -34.06d
+			icon: {
+				id: "candlelight:plate"
+			}
 		}
 		{
 			id: "497C85B0FF977B66"
@@ -3653,7 +3983,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3665,8 +3995,11 @@
 					type: "item"
 				}
 			]
-			x: -10.11d
-			y: -47.59d
+			x: -8.03d
+			y: -37.78d
+			icon: {
+				id: "candlelight:cloche"
+			}
 		}
 		{
 			id: "565F7BCBF0067C2E"
@@ -3686,7 +4019,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3698,8 +4031,11 @@
 					type: "item"
 				}
 			]
-			x: -10.90d
-			y: -51.30d
+			x: -8.82d
+			y: -41.49d
+			icon: {
+				id: "candlelight:wine_glass"
+			}
 		}
 		{
 			id: "12C23A35A450E85C"
@@ -3719,7 +4055,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3731,8 +4067,11 @@
 					type: "item"
 				}
 			]
-			x: 6.24d
-			y: 44.41d
+			x: 4.85d
+			y: 34.48d
+			icon: {
+				id: "candlelight:omelet"
+			}
 		}
 		{
 			id: "31B26ABAE759D403"
@@ -3752,7 +4091,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3764,8 +4103,11 @@
 					type: "item"
 				}
 			]
-			x: -35.55d
-			y: 20.52d
+			x: -26.86d
+			y: 15.51d
+			icon: {
+				id: "candlelight:mushroom_soup"
+			}
 		}
 		{
 			id: "1C39229DDEF955CB"
@@ -3785,7 +4127,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3797,8 +4139,11 @@
 					type: "item"
 				}
 			]
-			x: -36.90d
-			y: 18.00d
+			x: -27.88d
+			y: 13.60d
+			icon: {
+				id: "candlelight:tomato_soup"
+			}
 		}
 		{
 			id: "0F41990A16FA69F6"
@@ -3818,7 +4163,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3830,8 +4175,11 @@
 					type: "item"
 				}
 			]
-			x: -38.06d
-			y: 15.38d
+			x: -28.76d
+			y: 11.62d
+			icon: {
+				id: "candlelight:chocolate_mousse"
+			}
 		}
 		{
 			id: "2AD8A9EBB08E2D1A"
@@ -3851,7 +4199,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3863,8 +4211,11 @@
 					type: "item"
 				}
 			]
-			x: -5.18d
-			y: -36.89d
+			x: -3.79d
+			y: -26.96d
+			icon: {
+				id: "candlelight:cooking_hat"
+			}
 		}
 		{
 			id: "5A9A5C5BBEF31E7D"
@@ -3885,7 +4236,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -3897,8 +4248,11 @@
 					type: "item"
 				}
 			]
-			x: 24.92d
-			y: -27.68d
+			x: 18.21d
+			y: -20.23d
+			icon: {
+				id: "croptopia:tomato"
+			}
 		}
 		{
 			id: "5372FA3CE6A13553"
@@ -3918,7 +4272,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -3930,8 +4284,11 @@
 					type: "item"
 				}
 			]
-			x: 40.43d
-			y: -7.13d
+			x: 30.55d
+			y: -5.39d
+			icon: {
+				id: "minecraft:composter"
+			}
 		}
 		{
 			id: "30C5987D0AAEA707"
@@ -3951,7 +4308,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 16L
@@ -3963,8 +4320,11 @@
 					type: "item"
 				}
 			]
-			x: 40.82d
-			y: -4.29d
+			x: 30.85d
+			y: -3.24d
+			icon: {
+				id: "minecraft:wheat"
+			}
 		}
 		{
 			id: "0D1ED78214E3ABDB"
@@ -3984,7 +4344,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -3996,8 +4356,11 @@
 					type: "item"
 				}
 			]
-			x: 44.60d
-			y: -4.69d
+			x: 34.63d
+			y: -3.64d
+			icon: {
+				id: "minecraft:carrot"
+			}
 		}
 		{
 			id: "7B47FC6FD784D975"
@@ -4017,7 +4380,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -4029,8 +4392,11 @@
 					type: "item"
 				}
 			]
-			x: 44.17d
-			y: -7.79d
+			x: 34.29d
+			y: -6.05d
+			icon: {
+				id: "farmersdelight:rich_soil"
+			}
 		}
 		{
 			id: "21C9DB64319764E0"
@@ -4050,7 +4416,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -4062,8 +4428,11 @@
 					type: "item"
 				}
 			]
-			x: 47.91d
-			y: -8.45d
+			x: 38.03d
+			y: -6.71d
+			icon: {
+				id: "farm_and_charm:chicken_coop"
+			}
 		}
 		{
 			id: "577EEDA40094217D"
@@ -4083,7 +4452,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -4095,8 +4464,11 @@
 					type: "item"
 				}
 			]
-			x: 51.65d
-			y: -9.11d
+			x: 41.78d
+			y: -7.37d
+			icon: {
+				id: "farm_and_charm:fertilizer"
+			}
 		}
 		{
 			id: "53BF6DAD2B58691C"
@@ -4116,7 +4488,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -4128,8 +4500,11 @@
 					type: "item"
 				}
 			]
-			x: 55.40d
-			y: -9.77d
+			x: 45.52d
+			y: -8.03d
+			icon: {
+				id: "farm_and_charm:scarecrow"
+			}
 		}
 		{
 			id: "4D60346D419FDA9D"
@@ -4149,7 +4524,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -4161,8 +4536,11 @@
 					type: "item"
 				}
 			]
-			x: 41.02d
-			y: -1.43d
+			x: 31.00d
+			y: -1.08d
+			icon: {
+				id: "croptopia:tomato_seed"
+			}
 		}
 	]
 	group: "65B288939F3A00D3"
@@ -4174,8 +4552,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 7.84d
-			y: 49.49d
+			x: 7.98d
+			y: 39.34d
 		}
 		{
 			height: 7.0d
@@ -4184,8 +4562,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 20.84d
-			y: 50.99d
+			x: 20.98d
+			y: 40.84d
 		}
 	]
 }

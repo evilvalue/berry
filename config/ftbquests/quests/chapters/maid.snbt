@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 0.85d
-			y: 8.50d
+			x: -10.00d
+			y: 9.69d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 13.85d
-			y: 10.00d
+			x: 3.00d
+			y: 11.19d
 		}
 	]
 	quests: [
@@ -45,7 +45,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -57,9 +57,12 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
+			x: 0.00d
 			y: 0.00d
 			dependencies: [ ]
+			icon: {
+				id: "touhou_little_maid:chair"
+			}
 		}
 		{
 			id: "4AFB3D4573891CEB"
@@ -80,7 +83,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -92,8 +95,11 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
+			x: -2.40d
 			y: 0.00d
+			icon: {
+				id: "touhou_little_maid:hakurei_gohei"
+			}
 		}
 		{
 			id: "7F4E153B7B635815"
@@ -113,7 +119,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -125,8 +131,11 @@
 					type: "item"
 				}
 			]
-			x: 13.70d
-			y: -3.75d
+			x: 3.39d
+			y: 3.39d
+			icon: {
+				id: "touhou_little_maid:maid_backpack_small"
+			}
 		}
 		{
 			id: "7F66E1D71604A0C2"
@@ -146,7 +155,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -158,8 +167,11 @@
 					type: "item"
 				}
 			]
-			x: 17.70d
-			y: -3.75d
+			x: 5.09d
+			y: 5.09d
+			icon: {
+				id: "touhou_little_maid:maid_backpack_middle"
+			}
 		}
 		{
 			id: "04E521779B02C69D"
@@ -179,7 +191,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -191,8 +203,11 @@
 					type: "item"
 				}
 			]
-			x: 13.70d
-			y: -1.25d
+			x: -3.39d
+			y: 3.39d
+			icon: {
+				id: "touhou_little_maid:snack_cabinet"
+			}
 		}
 		{
 			id: "7371EA996A6F0FE6"
@@ -212,7 +227,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -224,8 +239,11 @@
 					type: "item"
 				}
 			]
-			x: 13.70d
-			y: 1.25d
+			x: -3.39d
+			y: -3.39d
+			icon: {
+				id: "touhou_little_maid:gomoku"
+			}
 		}
 		{
 			id: "775540DC0B04FE4E"
@@ -245,7 +263,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -257,8 +275,11 @@
 					type: "item"
 				}
 			]
-			x: 13.70d
-			y: 3.75d
+			x: 3.39d
+			y: -3.39d
+			icon: {
+				id: "touhou_little_maid:bookshelf"
+			}
 		}
 		{
 			id: "6922035345AF3B80"
@@ -278,7 +299,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -290,8 +311,11 @@
 					type: "item"
 				}
 			]
-			x: 17.70d
-			y: -1.25d
+			x: -5.09d
+			y: 5.09d
+			icon: {
+				id: "touhou_little_maid:model_switcher"
+			}
 		}
 	]
 	group: "65B288939F3A00D3"

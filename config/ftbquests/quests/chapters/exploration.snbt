@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -0.46d
-			y: 12.25d
+			x: -10.36d
+			y: 11.62d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 12.55d
-			y: 13.75d
+			x: 2.65d
+			y: 13.12d
 		}
 	]
 	quests: [
@@ -44,7 +44,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -56,9 +56,12 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: -0.62d
+			x: -2.39d
+			y: 0.22d
 			dependencies: [ ]
+			icon: {
+				id: "minecraft:compass"
+			}
 		}
 		{
 			id: "0AB2F38662C17153"
@@ -79,7 +82,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -91,8 +94,11 @@
 					type: "item"
 				}
 			]
-			x: 11.10d
-			y: -6.25d
+			x: 2.99d
+			y: 3.75d
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
 		}
 		{
 			id: "73CCB57A28F689DF"
@@ -113,7 +119,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -125,8 +131,11 @@
 					type: "item"
 				}
 			]
-			x: 11.10d
-			y: -2.50d
+			x: -2.99d
+			y: 3.75d
+			icon: {
+				id: "deeperdarker:warden_carapace"
+			}
 		}
 		{
 			id: "679F8DBA510245B3"
@@ -147,7 +156,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -159,8 +168,11 @@
 					type: "item"
 				}
 			]
-			x: 15.10d
-			y: -7.50d
+			x: 6.49d
+			y: 3.12d
+			icon: {
+				id: "minecraft:anvil"
+			}
 		}
 		{
 			id: "3047F0D641921C9B"
@@ -184,7 +196,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -196,7 +208,7 @@
 					type: "item"
 				}
 			]
-			x: 11.10d
+			x: -4.80d
 			y: 0.00d
 		}
 		{
@@ -205,7 +217,7 @@
 				"3047F0D641921C9B"
 			]
 			icon: {
-				id: "lootr:lootr_chest"
+				id: "minecraft:chest"
 			}
 			rewards: [
 				{
@@ -221,7 +233,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -233,7 +245,7 @@
 					type: "item"
 				}
 			]
-			x: 15.10d
+			x: -7.20d
 			y: 0.00d
 		}
 		{
@@ -254,7 +266,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -266,8 +278,11 @@
 					type: "item"
 				}
 			]
-			x: 11.10d
-			y: 2.50d
+			x: -2.99d
+			y: -3.75d
+			icon: {
+				id: "minecraft:oak_boat"
+			}
 		}
 		{
 			id: "1D1BC0C4587F9B10"
@@ -287,7 +302,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -299,8 +314,11 @@
 					type: "item"
 				}
 			]
-			x: 11.10d
-			y: 5.00d
+			x: 1.07d
+			y: -4.68d
+			icon: {
+				id: "minecraft:sculk"
+			}
 		}
 		{
 			id: "2671C74343B48E9B"
@@ -320,7 +338,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 2L
@@ -332,8 +350,11 @@
 					type: "item"
 				}
 			]
-			x: 15.10d
-			y: 5.00d
+			x: 1.60d
+			y: -7.02d
+			icon: {
+				id: "deeperdarker:sculk_bone"
+			}
 		}
 		{
 			id: "5041EEDF0A22EDB1"
@@ -353,7 +374,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -365,8 +386,11 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: 7.50d
+			x: 2.16d
+			y: -1.04d
+			icon: {
+				id: "deeperdarker:resonarium_sword"
+			}
 		}
 		{
 			id: "7996032C6F43944D"
@@ -386,7 +410,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -398,8 +422,11 @@
 					type: "item"
 				}
 			]
-			x: 15.10d
-			y: -2.50d
+			x: -4.49d
+			y: 5.63d
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
 		}
 		{
 			id: "63CC391188E7B1D9"
@@ -419,7 +446,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -431,8 +458,11 @@
 					type: "item"
 				}
 			]
-			x: 15.10d
-			y: -5.00d
+			x: 1.60d
+			y: 7.02d
+			icon: {
+				id: "minecraft:ender_eye"
+			}
 		}
 	]
 	group: "204C74E21BFD3C5E"

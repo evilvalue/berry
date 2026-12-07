@@ -15,8 +15,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -11.27d
-			y: 18.88d
+			x: -11.07d
+			y: 16.71d
 		}
 		{
 			height: 7.0d
@@ -25,8 +25,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 1.72d
-			y: 20.38d
+			x: 1.89d
+			y: 18.21d
 		}
 	]
 	quests: [
@@ -47,7 +47,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 3L
@@ -61,6 +61,9 @@
 			]
 			x: 0.00d
 			y: 0.00d
+			icon: {
+				id: "thaumaturge:essentia_crystal"
+			}
 		}
 		{
 			id: "7B1E5FAC2156D8A4"
@@ -81,7 +84,7 @@
 				}
 			]
 			shape: "square"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -93,8 +96,11 @@
 					type: "item"
 				}
 			]
-			x: -1.83d
-			y: 2.12d
+			x: -1.57d
+			y: 1.82d
+			icon: {
+				id: "thaumaturge:salis_mundus"
+			}
 		}
 		{
 			id: "145F85D030FE9F55"
@@ -115,7 +121,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -127,8 +133,11 @@
 					type: "item"
 				}
 			]
-			x: -3.66d
-			y: 4.24d
+			x: -3.14d
+			y: 3.63d
+			icon: {
+				id: "thaumaturge:thaumonomicon"
+			}
 		}
 		{
 			id: "758E790906F7E786"
@@ -149,7 +158,7 @@
 				}
 			]
 			shape: "square"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -161,8 +170,11 @@
 					type: "item"
 				}
 			]
-			x: 6.54d
-			y: 5.27d
+			x: 5.61d
+			y: 4.52d
+			icon: {
+				id: "thaumaturge:arcane_workbench"
+			}
 		}
 		{
 			id: "1B2C7E26DBF974FB"
@@ -183,7 +195,7 @@
 				}
 			]
 			shape: "square"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -195,8 +207,11 @@
 					type: "item"
 				}
 			]
-			x: 8.72d
-			y: 7.03d
+			x: 7.47d
+			y: 6.02d
+			icon: {
+				id: "thaumaturge:thaumometer"
+			}
 		}
 		{
 			id: "758EF2AC5941A8C3"
@@ -217,7 +232,7 @@
 				}
 			]
 			shape: "square"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -229,8 +244,11 @@
 					type: "item"
 				}
 			]
-			x: -1.20d
-			y: 8.31d
+			x: -1.02d
+			y: 7.13d
+			icon: {
+				id: "thaumaturge:table_wood"
+			}
 		}
 		{
 			id: "2CED852BD333CD6E"
@@ -251,7 +269,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -264,7 +282,10 @@
 				}
 			]
 			x: 0.00d
-			y: 11.20d
+			y: 9.60d
+			icon: {
+				id: "thaumaturge:scribing_tools"
+			}
 		}
 		{
 			id: "476FFF40753E0E7A"
@@ -285,7 +306,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -297,8 +318,11 @@
 					type: "item"
 				}
 			]
-			x: -3.16d
-			y: 10.75d
+			x: -2.70d
+			y: 9.21d
+			icon: {
+				id: "minecraft:paper"
+			}
 		}
 		{
 			id: "13049F49BAFDD0F2"
@@ -319,7 +343,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -331,8 +355,11 @@
 					type: "item"
 				}
 			]
-			x: 13.86d
-			y: 1.99d
+			x: 11.88d
+			y: 1.71d
+			icon: {
+				id: "thaumaturge:deconstruction_table"
+			}
 		}
 		{
 			id: "06120FF2B4198662"
@@ -353,7 +380,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -365,8 +392,11 @@
 					type: "item"
 				}
 			]
-			x: 12.73d
-			y: 5.82d
+			x: 10.92d
+			y: 4.98d
+			icon: {
+				id: "thaumaturge:log_greatwood"
+			}
 		}
 		{
 			id: "19B1357570494661"
@@ -387,7 +417,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -399,8 +429,11 @@
 					type: "item"
 				}
 			]
-			x: 15.28d
-			y: 6.98d
+			x: 13.10d
+			y: 5.98d
+			icon: {
+				id: "thaumaturge:log_silverwood"
+			}
 		}
 		{
 			id: "62F3E09D19D26124"
@@ -421,7 +454,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -433,8 +466,11 @@
 					type: "item"
 				}
 			]
-			x: 9.17d
-			y: 10.58d
+			x: 7.86d
+			y: 9.07d
+			icon: {
+				id: "thaumaturge:shimmerleaf"
+			}
 		}
 		{
 			id: "5E4972869EDC3A98"
@@ -455,7 +491,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -467,8 +503,11 @@
 					type: "item"
 				}
 			]
-			x: 12.70d
-			y: 11.00d
+			x: 10.88d
+			y: 9.43d
+			icon: {
+				id: "thaumaturge:cinderpearl"
+			}
 		}
 		{
 			id: "70621B1D41CE9F2E"
@@ -489,7 +528,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -501,8 +540,11 @@
 					type: "item"
 				}
 			]
-			x: 9.08d
-			y: 14.13d
+			x: 7.79d
+			y: 12.11d
+			icon: {
+				id: "thaumaturge:vishroom"
+			}
 		}
 		{
 			id: "2CAFD9A45E976A38"
@@ -523,7 +565,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -544,8 +586,11 @@
 					type: "item"
 				}
 			]
-			x: 3.94d
-			y: 13.43d
+			x: 3.38d
+			y: 11.51d
+			icon: {
+				id: "thaumaturge:quicksilver"
+			}
 		}
 		{
 			id: "19ABBE43DA319FA3"
@@ -566,7 +611,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -596,8 +641,11 @@
 					type: "item"
 				}
 			]
-			x: -2.11d
-			y: -8.13d
+			x: -1.81d
+			y: -6.97d
+			icon: {
+				id: "thaumictinkerer:protoclay"
+			}
 		}
 		{
 			id: "000224ED222D5389"
@@ -618,7 +666,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -630,8 +678,11 @@
 					type: "item"
 				}
 			]
-			x: -6.06d
-			y: 9.42d
+			x: -5.19d
+			y: 8.08d
+			icon: {
+				id: "thaumictinkerer:dark_quartz"
+			}
 		}
 		{
 			id: "0A34E83186A5F891"
@@ -652,7 +703,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 2L
@@ -700,8 +751,11 @@
 					type: "item"
 				}
 			]
-			x: -7.57d
-			y: 11.78d
+			x: -6.49d
+			y: 10.10d
+			icon: {
+				id: "thaumictinkerer:dark_quartz_block"
+			}
 		}
 		{
 			id: "1ACB1FC9961B2CEB"
@@ -723,7 +777,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -735,8 +789,11 @@
 					type: "item"
 				}
 			]
-			x: -9.42d
-			y: 6.06d
+			x: -8.08d
+			y: 5.19d
+			icon: {
+				id: "thaumictinkerer:ichor"
+			}
 		}
 		{
 			id: "43C388A0AEC63078"
@@ -757,7 +814,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 2L
@@ -796,8 +853,11 @@
 					type: "item"
 				}
 			]
-			x: -11.78d
-			y: 7.57d
+			x: -10.10d
+			y: 6.49d
+			icon: {
+				id: "thaumictinkerer:ichor_cloth"
+			}
 		}
 		{
 			id: "074A8F96F3D9146B"
@@ -818,7 +878,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -857,8 +917,11 @@
 					type: "item"
 				}
 			]
-			x: -12.70d
-			y: 11.00d
+			x: -10.88d
+			y: 9.43d
+			icon: {
+				id: "thaumictinkerer:ichorium_pickaxe"
+			}
 		}
 		{
 			id: "672229EDF2EF45CC"
@@ -879,7 +942,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -918,8 +981,11 @@
 					type: "item"
 				}
 			]
-			x: -14.81d
-			y: 12.84d
+			x: -12.70d
+			y: 11.00d
+			icon: {
+				id: "thaumictinkerer:awakened_ichorium_pickaxe"
+			}
 		}
 		{
 			id: "746E2AC7289AAF16"
@@ -940,7 +1006,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -979,8 +1045,11 @@
 					type: "item"
 				}
 			]
-			x: -15.28d
-			y: 6.98d
+			x: -13.10d
+			y: 5.98d
+			icon: {
+				id: "thaumictinkerer:ichorcloth_robe"
+			}
 		}
 		{
 			id: "700B4D8BE92C73F1"
@@ -1001,7 +1070,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1031,8 +1100,11 @@
 					type: "item"
 				}
 			]
-			x: -17.83d
-			y: 8.14d
+			x: -15.28d
+			y: 6.98d
+			icon: {
+				id: "thaumictinkerer:ichor_pouch"
+			}
 		}
 		{
 			id: "38F530DE688EE02B"
@@ -1053,7 +1125,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1083,8 +1155,11 @@
 					type: "item"
 				}
 			]
-			x: -11.09d
-			y: -1.59d
+			x: -9.50d
+			y: -1.37d
+			icon: {
+				id: "thaumictinkerer:focus_dislocation"
+			}
 		}
 		{
 			id: "0C55095D7C2CAEF5"
@@ -1105,7 +1180,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1144,8 +1219,11 @@
 					type: "item"
 				}
 			]
-			x: -13.86d
-			y: 1.99d
+			x: -11.88d
+			y: 1.71d
+			icon: {
+				id: "thaumictinkerer:focus_shadowbeam"
+			}
 		}
 		{
 			id: "0B1035574BBB8775"
@@ -1166,7 +1244,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1196,8 +1274,11 @@
 					type: "item"
 				}
 			]
-			x: -13.86d
-			y: -1.99d
+			x: -11.88d
+			y: -1.71d
+			icon: {
+				id: "thaumictinkerer:focus_telekinesis"
+			}
 		}
 		{
 			id: "35E1B420C86F1782"
@@ -1218,7 +1299,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1248,8 +1329,11 @@
 					type: "item"
 				}
 			]
-			x: -12.73d
-			y: -5.82d
+			x: -10.92d
+			y: -4.98d
+			icon: {
+				id: "thaumictinkerer:transvector_binder"
+			}
 		}
 		{
 			id: "37F4E9DD2DCD7D96"
@@ -1270,7 +1354,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1291,8 +1375,11 @@
 					type: "item"
 				}
 			]
-			x: -15.28d
-			y: -6.98d
+			x: -13.10d
+			y: -5.98d
+			icon: {
+				id: "thaumictinkerer:warp_gate"
+			}
 		}
 		{
 			id: "6702E91618A3D38D"
@@ -1313,7 +1400,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1343,8 +1430,11 @@
 					type: "item"
 				}
 			]
-			x: -4.65d
-			y: -10.19d
+			x: -3.99d
+			y: -8.73d
+			icon: {
+				id: "thaumictinkerer:osmotic_enchanter"
+			}
 		}
 		{
 			id: "1A8AF076731BEFF0"
@@ -1365,7 +1455,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1395,8 +1485,11 @@
 					type: "item"
 				}
 			]
-			x: -10.58d
-			y: -9.17d
+			x: -9.07d
+			y: -7.86d
+			icon: {
+				id: "thaumictinkerer:corporeal_attractor"
+			}
 		}
 		{
 			id: "495A761FA7A5669B"
@@ -1417,7 +1510,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1438,8 +1531,11 @@
 					type: "item"
 				}
 			]
-			x: -7.57d
-			y: -11.78d
+			x: -6.49d
+			y: -10.10d
+			icon: {
+				id: "thaumictinkerer:levitational_locomotive"
+			}
 		}
 		{
 			id: "75B01DF0F41F3BC4"
@@ -1460,7 +1556,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1481,8 +1577,11 @@
 					type: "item"
 				}
 			]
-			x: -3.94d
-			y: -13.43d
+			x: -3.38d
+			y: -11.51d
+			icon: {
+				id: "thaumictinkerer:essentia_funnel"
+			}
 		}
 		{
 			id: "53BE6898991E92AD"
@@ -1503,7 +1602,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1516,7 +1615,10 @@
 				}
 			]
 			x: -0.00d
-			y: -14.00d
+			y: -12.00d
+			icon: {
+				id: "thaumictinkerer:share_tome"
+			}
 		}
 		{
 			id: "2B73AEE70BDC42A1"
@@ -1537,7 +1639,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1550,7 +1652,10 @@
 				}
 			]
 			x: -0.00d
-			y: -16.80d
+			y: -14.40d
+			icon: {
+				id: "thaumictinkerer:sky_pearl"
+			}
 		}
 		{
 			id: "6B91636ACF85C3D2"
@@ -1571,7 +1676,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1610,8 +1715,11 @@
 					type: "item"
 				}
 			]
-			x: 3.16d
-			y: -10.75d
+			x: 2.70d
+			y: -9.21d
+			icon: {
+				id: "thaumictinkerer:block_talisman"
+			}
 		}
 		{
 			id: "5B49B71549BCDA1A"
@@ -1632,7 +1740,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -1662,8 +1770,11 @@
 					type: "item"
 				}
 			]
-			x: 6.06d
-			y: -9.42d
+			x: 5.19d
+			y: -8.08d
+			icon: {
+				id: "thaumictinkerer:bright_nitor"
+			}
 		}
 		{
 			id: "01A0457B6AF8B33E"
@@ -1684,7 +1795,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1741,8 +1852,11 @@
 					type: "item"
 				}
 			]
-			x: 7.57d
-			y: -11.78d
+			x: 6.49d
+			y: -10.10d
+			icon: {
+				id: "thaumictinkerer:aer_imbued_fire"
+			}
 		}
 		{
 			id: "0FE03F373696E6FB"
@@ -1763,7 +1877,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -1802,8 +1916,11 @@
 					type: "item"
 				}
 			]
-			x: 9.08d
-			y: -14.13d
+			x: 7.79d
+			y: -12.11d
+			icon: {
+				id: "thaumictinkerer:aer_infused_potion"
+			}
 		}
 		{
 			id: "6D33242F36666C40"
@@ -1824,7 +1941,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -1863,8 +1980,11 @@
 					type: "item"
 				}
 			]
-			x: 8.46d
-			y: -7.33d
+			x: 7.26d
+			y: -6.29d
+			icon: {
+				id: "thaumictinkerer:ethereal_platform"
+			}
 		}
 		{
 			id: "706C6F5A355DA92A"
@@ -1885,7 +2005,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -1906,8 +2026,11 @@
 					type: "item"
 				}
 			]
-			x: 10.19d
-			y: -4.65d
+			x: 8.73d
+			y: -3.99d
+			icon: {
+				id: "thaumictinkerer:infused_seeds"
+			}
 		}
 		{
 			id: "165FE9D36EF42D51"
@@ -1928,7 +2051,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2012,8 +2135,11 @@
 					type: "item"
 				}
 			]
-			x: 12.73d
-			y: -5.82d
+			x: 10.92d
+			y: -4.98d
+			icon: {
+				id: "thaumictinkerer:condensed_aer_soul_aspect"
+			}
 		}
 		{
 			id: "5B61E2A9CD60EFED"
@@ -2034,7 +2160,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2109,8 +2235,11 @@
 					type: "item"
 				}
 			]
-			x: 15.28d
-			y: -6.98d
+			x: 13.10d
+			y: -5.98d
+			icon: {
+				id: "thaumictinkerer:condensed_exanimis_soul_aspect"
+			}
 		}
 		{
 			id: "33E2DBC2FF90A134"
@@ -2131,7 +2260,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -2179,8 +2308,11 @@
 					type: "item"
 				}
 			]
-			x: 11.09d
-			y: -1.59d
+			x: 9.50d
+			y: -1.37d
+			icon: {
+				id: "thaumictinkerer:blood_sword"
+			}
 		}
 	]
 }

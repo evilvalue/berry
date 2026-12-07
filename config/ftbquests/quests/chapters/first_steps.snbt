@@ -15,7 +15,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 46.95d
-			y: 23.50d
+			y: 23.35d
 		}
 		{
 			height: 7.0d
@@ -25,7 +25,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 59.95d
-			y: 25.00d
+			y: 24.85d
 		}
 	]
 	quests: [
@@ -46,7 +46,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -60,6 +60,9 @@
 			]
 			x: 4.00d
 			y: 2.88d
+			icon: {
+				id: "minecraft:oak_log"
+			}
 		}
 		{
 			id: "794678CE054F5C8C"
@@ -80,7 +83,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -94,6 +97,9 @@
 			]
 			x: 12.00d
 			y: -12.99d
+			icon: {
+				id: "minecraft:crafting_table"
+			}
 		}
 		{
 			id: "2EA197E0D8BCBC90"
@@ -114,7 +120,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -128,6 +134,9 @@
 			]
 			x: 20.00d
 			y: -12.99d
+			icon: {
+				id: "minecraft:wooden_pickaxe"
+			}
 		}
 		{
 			id: "248AA23DAAF2DFD2"
@@ -148,7 +157,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 16L
@@ -162,6 +171,9 @@
 			]
 			x: 28.00d
 			y: -12.99d
+			icon: {
+				id: "minecraft:cobblestone"
+			}
 		}
 		{
 			id: "20A566185EEBB6F9"
@@ -182,7 +194,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -196,6 +208,9 @@
 			]
 			x: 36.00d
 			y: -18.75d
+			icon: {
+				id: "minecraft:stone_pickaxe"
+			}
 		}
 		{
 			id: "4F812C2E32449821"
@@ -216,7 +231,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -230,6 +245,9 @@
 			]
 			x: 36.00d
 			y: -7.23d
+			icon: {
+				id: "minecraft:furnace"
+			}
 		}
 		{
 			id: "102DA4B494129672"
@@ -250,7 +268,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 32L
@@ -264,6 +282,9 @@
 			]
 			x: 44.00d
 			y: -16.25d
+			icon: {
+				id: "minecraft:torch"
+			}
 		}
 		{
 			id: "615C689F174CBAD1"
@@ -284,7 +305,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -298,6 +319,9 @@
 			]
 			x: 12.00d
 			y: 16.25d
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
 		}
 		{
 			id: "412D89F208DD1637"
@@ -318,7 +342,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -332,6 +356,9 @@
 			]
 			x: 12.00d
 			y: 18.75d
+			icon: {
+				id: "minecraft:white_bed"
+			}
 		}
 		{
 			id: "651C719723DA068B"
@@ -352,7 +379,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 16L
@@ -366,6 +393,9 @@
 			]
 			x: 44.00d
 			y: 1.80d
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
 		}
 		{
 			id: "464C5FE18A9EC9F2"
@@ -386,7 +416,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -409,6 +439,9 @@
 			]
 			x: 53.90d
 			y: -10.16d
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
 		}
 		{
 			id: "4AB87025CDBBA558"
@@ -429,7 +462,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -470,6 +503,9 @@
 			]
 			x: 53.90d
 			y: 1.25d
+			icon: {
+				id: "minecraft:iron_helmet"
+			}
 		}
 		{
 			id: "3BDC6E02C2CD5677"
@@ -490,7 +526,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -504,6 +540,9 @@
 			]
 			x: 53.90d
 			y: 3.75d
+			icon: {
+				id: "minecraft:shield"
+			}
 		}
 		{
 			id: "6C68C0082AC40700"
@@ -524,7 +563,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -538,6 +577,9 @@
 			]
 			x: 53.90d
 			y: 6.25d
+			icon: {
+				id: "minecraft:bucket"
+			}
 		}
 		{
 			id: "6C991219D86C0F20"
@@ -558,7 +600,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -572,6 +614,9 @@
 			]
 			x: 53.90d
 			y: 8.75d
+			icon: {
+				id: "minecraft:bundle"
+			}
 		}
 		{
 			id: "679168411F69AA2E"
@@ -592,7 +637,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -606,6 +651,9 @@
 			]
 			x: 61.90d
 			y: 8.75d
+			icon: {
+				id: "minecraft:chest"
+			}
 		}
 		{
 			id: "30E80374BCEA2C84"
@@ -626,7 +674,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -640,6 +688,9 @@
 			]
 			x: 53.90d
 			y: 11.25d
+			icon: {
+				id: "minecraft:barrel"
+			}
 		}
 		{
 			id: "14B5E29FFFB1F155"
@@ -660,7 +711,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -674,6 +725,9 @@
 			]
 			x: 61.90d
 			y: -13.75d
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
 		}
 		{
 			id: "4502292C9A849213"
@@ -694,7 +748,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 32L
@@ -708,6 +762,9 @@
 			]
 			x: 61.90d
 			y: -11.25d
+			icon: {
+				id: "minecraft:redstone"
+			}
 		}
 		{
 			id: "49F1E253A4D6FF56"
@@ -728,7 +785,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 3L
@@ -742,6 +799,9 @@
 			]
 			x: 61.90d
 			y: -6.56d
+			icon: {
+				id: "minecraft:diamond"
+			}
 		}
 		{
 			id: "0C77BAED1915E1F3"
@@ -762,7 +822,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -776,6 +836,9 @@
 			]
 			x: 53.90d
 			y: 13.75d
+			icon: {
+				id: "minecraft:compass"
+			}
 		}
 		{
 			id: "5A8681A965CD4F51"
@@ -796,7 +859,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -810,6 +873,9 @@
 			]
 			x: 69.90d
 			y: -8.75d
+			icon: {
+				id: "minecraft:bookshelf"
+			}
 		}
 		{
 			id: "1068993D910E7221"
@@ -830,7 +896,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -844,6 +910,9 @@
 			]
 			x: 77.90d
 			y: -6.25d
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
 		}
 		{
 			id: "162E06041B978A91"
@@ -864,7 +933,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 10L
@@ -878,6 +947,9 @@
 			]
 			x: 69.90d
 			y: -4.38d
+			icon: {
+				id: "minecraft:obsidian"
+			}
 		}
 		{
 			id: "4DFEF94A3A8E5779"
@@ -898,7 +970,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -912,6 +984,9 @@
 			]
 			x: 77.90d
 			y: -2.50d
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
 		}
 		{
 			id: "4E154E2E2E6CE17D"
@@ -932,7 +1007,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -946,6 +1021,9 @@
 			]
 			x: 85.90d
 			y: -2.50d
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
 		}
 		{
 			id: "4B8F5ADACD6B1FC3"
@@ -966,7 +1044,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -980,6 +1058,9 @@
 			]
 			x: 93.90d
 			y: -3.75d
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
 		}
 		{
 			id: "126A86E8CD5EFC8B"
@@ -1000,7 +1081,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 12L
@@ -1014,6 +1095,9 @@
 			]
 			x: 93.90d
 			y: -1.25d
+			icon: {
+				id: "minecraft:ender_eye"
+			}
 		}
 		{
 			id: "173BB397F7A4BA53"
@@ -1034,7 +1118,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -1048,6 +1132,9 @@
 			]
 			x: 101.90d
 			y: -1.25d
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
 		}
 		{
 			id: "1D63742B0C44DA3F"
@@ -1068,7 +1155,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -1082,6 +1169,9 @@
 			]
 			x: 109.90d
 			y: -1.25d
+			icon: {
+				id: "minecraft:elytra"
+			}
 		}
 	]
 	group: "204C74E21BFD3C5E"

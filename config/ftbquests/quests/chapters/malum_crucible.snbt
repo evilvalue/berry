@@ -29,7 +29,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -41,8 +41,11 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: -15.00d
+			x: 6.01d
+			y: 2.89d
+			icon: {
+				id: "malum:wind_nucleus"
+			}
 		}
 		{
 			id: "4E549A88EBE38158"
@@ -63,7 +66,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -75,8 +78,11 @@
 					type: "item"
 				}
 			]
-			x: 22.50d
-			y: -16.25d
+			x: 8.84d
+			y: 2.02d
+			icon: {
+				id: "malum:ring_of_the_rising_edge"
+			}
 		}
 		{
 			id: "7A450D0667694588"
@@ -97,7 +103,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -109,8 +115,11 @@
 					type: "item"
 				}
 			]
-			x: 22.50d
-			y: -13.75d
+			x: 7.09d
+			y: 5.65d
+			icon: {
+				id: "malum:ring_of_the_howling_maelstrom"
+			}
 		}
 		{
 			id: "6B5A3639DC13033C"
@@ -131,7 +140,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -143,8 +152,11 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: -3.75d
+			x: 0.00d
+			y: 0.00d
+			icon: {
+				id: "malum:spirit_crucible"
+			}
 		}
 		{
 			id: "69293E0255BC278F"
@@ -165,7 +177,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -177,8 +189,11 @@
 					type: "item"
 				}
 			]
-			x: 9.70d
-			y: -13.12d
+			x: 3.02d
+			y: 3.02d
+			icon: {
+				id: "malum:iron_impetus"
+			}
 		}
 		{
 			id: "4AFAB03B7BDE1EBF"
@@ -199,7 +214,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -220,8 +235,11 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: -11.25d
+			x: 2.89d
+			y: 6.01d
+			icon: {
+				id: "malum:iron_node"
+			}
 		}
 		{
 			id: "3F505CA4966A20AD"
@@ -242,7 +260,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -254,8 +272,11 @@
 					type: "item"
 				}
 			]
-			x: 9.70d
-			y: -8.75d
+			x: 0.00d
+			y: 4.27d
+			icon: {
+				id: "malum:tuning_fork"
+			}
 		}
 		{
 			id: "5CD141DF248372D3"
@@ -277,7 +298,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -289,8 +310,11 @@
 					type: "item"
 				}
 			]
-			x: 9.70d
-			y: -6.25d
+			x: -1.85d
+			y: 3.85d
+			icon: {
+				id: "malum:spirit_catalyzer"
+			}
 		}
 		{
 			id: "4EAEE5038B40AA1B"
@@ -312,7 +336,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -324,8 +348,11 @@
 					type: "item"
 				}
 			]
-			x: 9.70d
-			y: 5.62d
+			x: -3.34d
+			y: -2.66d
+			icon: {
+				id: "malum:shielding_apparatus"
+			}
 		}
 		{
 			id: "283EEE123E738CDC"
@@ -346,7 +373,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -358,8 +385,11 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: -3.75d
+			x: -5.21d
+			y: 4.16d
+			icon: {
+				id: "malum:warping_engine"
+			}
 		}
 		{
 			id: "1801A0D962B5DF9C"
@@ -380,7 +410,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -392,8 +422,11 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: -1.25d
+			x: -6.50d
+			y: 1.48d
+			icon: {
+				id: "malum:accelerating_inlay"
+			}
 		}
 		{
 			id: "113F3667355EA673"
@@ -414,7 +447,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -426,8 +459,11 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: 1.25d
+			x: -6.50d
+			y: -1.48d
+			icon: {
+				id: "malum:blazing_diode"
+			}
 		}
 		{
 			id: "4EAF71F1D2AA02DA"
@@ -448,7 +484,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -460,8 +496,11 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: 7.50d
+			x: -1.48d
+			y: -6.50d
+			icon: {
+				id: "malum:impurity_stabilizer"
+			}
 		}
 		{
 			id: "0A02AE964ABE9775"
@@ -482,7 +521,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -494,8 +533,11 @@
 					type: "item"
 				}
 			]
-			x: 22.50d
-			y: 3.75d
+			x: -7.09d
+			y: -5.65d
+			icon: {
+				id: "malum:prismatic_focus_lens"
+			}
 		}
 		{
 			id: "11C8A99B5980A4FE"
@@ -516,7 +558,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -528,8 +570,11 @@
 					type: "item"
 				}
 			]
-			x: 22.50d
-			y: 6.25d
+			x: -3.94d
+			y: -8.17d
+			icon: {
+				id: "malum:intricate_assembly"
+			}
 		}
 		{
 			id: "456684A676227E85"
@@ -550,7 +595,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -562,8 +607,11 @@
 					type: "item"
 				}
 			]
-			x: 22.50d
-			y: 8.75d
+			x: -0.00d
+			y: -9.07d
+			icon: {
+				id: "malum:mending_diffuser"
+			}
 		}
 		{
 			id: "7A4383CC21BF3FD6"
@@ -584,7 +632,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -596,8 +644,11 @@
 					type: "item"
 				}
 			]
-			x: 22.50d
-			y: 11.25d
+			x: 3.94d
+			y: -8.17d
+			icon: {
+				id: "malum:sympathy_drive"
+			}
 		}
 		{
 			id: "2F83A9779FC707C0"
@@ -618,7 +669,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -630,8 +681,11 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: 15.00d
+			x: 6.01d
+			y: -2.89d
+			icon: {
+				id: "malum:suspicious_device"
+			}
 		}
 		{
 			id: "5C09C38BC7ADFAA6"
@@ -652,7 +706,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -664,8 +718,11 @@
 					type: "item"
 				}
 			]
-			x: 22.50d
-			y: 13.75d
+			x: 7.09d
+			y: -5.65d
+			icon: {
+				id: "malum:caustic_catalyst"
+			}
 		}
 		{
 			id: "51BC8316ACF9FED2"
@@ -686,7 +743,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -698,8 +755,11 @@
 					type: "item"
 				}
 			]
-			x: 22.50d
-			y: 16.25d
+			x: 8.84d
+			y: -2.02d
+			icon: {
+				id: "malum:resonance_tuner"
+			}
 		}
 		{
 			id: "574C4BF5983A5AEB"
@@ -720,7 +780,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1
@@ -732,8 +792,11 @@
 					type: "item"
 				}
 			]
-			x: 16.80d
-			y: -6.25d
+			x: -2.89d
+			y: 6.01d
+			icon: {
+				id: "malum:repair_pylon"
+			}
 		}
 	]
 }

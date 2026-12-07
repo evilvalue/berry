@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -11.66d
-			y: 12.94d
+			x: -11.41d
+			y: 11.62d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 1.31d
-			y: 14.44d
+			x: 1.53d
+			y: 13.12d
 		}
 	]
 	quests: [
@@ -45,7 +45,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -57,9 +57,12 @@
 					type: "item"
 				}
 			]
-			x: 1.75d
-			y: 2.19d
+			x: 1.50d
+			y: 1.88d
 			dependencies: [ ]
+			icon: {
+				id: "candlelight:cobblestone_stove"
+			}
 		}
 		{
 			id: "09357D345647A5D6"
@@ -80,7 +83,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -92,8 +95,11 @@
 					type: "item"
 				}
 			]
-			x: 5.05d
-			y: 2.43d
+			x: 4.32d
+			y: 2.08d
+			icon: {
+				id: "farm_and_charm:butter"
+			}
 		}
 		{
 			id: "51CE4B28575B5C5C"
@@ -111,7 +117,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -123,9 +129,12 @@
 					type: "item"
 				}
 			]
-			x: -2.52d
-			y: 1.21d
+			x: -2.16d
+			y: 1.04d
 			dependencies: [ ]
+			icon: {
+				id: "vinery:red_grape"
+			}
 		}
 		{
 			id: "748A45A502D49E81"
@@ -146,7 +155,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -158,8 +167,11 @@
 					type: "item"
 				}
 			]
-			x: -3.49d
-			y: 4.38d
+			x: -2.99d
+			y: 3.75d
+			icon: {
+				id: "vinery:grapevine_pot"
+			}
 		}
 		{
 			id: "206A09447A39E9F4"
@@ -180,7 +192,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -192,8 +204,11 @@
 					type: "item"
 				}
 			]
-			x: -1.75d
-			y: -2.19d
+			x: -1.50d
+			y: -1.88d
+			icon: {
+				id: "moredelight:toast_with_honey"
+			}
 		}
 		{
 			id: "19FCA65E81EF8D70"
@@ -214,7 +229,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -226,8 +241,11 @@
 					type: "item"
 				}
 			]
-			x: 0.62d
-			y: -2.73d
+			x: 0.53d
+			y: -2.34d
+			icon: {
+				id: "veggiesdelight:garlic_bread"
+			}
 		}
 		{
 			id: "51ACA5B820941CB3"
@@ -248,7 +266,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -260,8 +278,11 @@
 					type: "item"
 				}
 			]
-			x: -3.49d
-			y: -4.38d
+			x: -2.99d
+			y: -3.75d
+			icon: {
+				id: "sdvf:autumns_bounty"
+			}
 		}
 		{
 			id: "7B10A05553478E0C"
@@ -281,7 +302,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -293,8 +314,11 @@
 					type: "item"
 				}
 			]
-			x: 2.52d
-			y: -1.21d
+			x: 2.16d
+			y: -1.04d
+			icon: {
+				id: "candlelight:cooking_pot"
+			}
 		}
 		{
 			id: "253382C90C83C6EE"
@@ -314,7 +338,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -326,8 +350,11 @@
 					type: "item"
 				}
 			]
-			x: -5.60d
+			x: -4.80d
 			y: 0.00d
+			icon: {
+				id: "brewery:barrel_main"
+			}
 		}
 		{
 			id: "13121E2B6C3A2C92"
@@ -347,7 +374,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -359,8 +386,11 @@
 					type: "item"
 				}
 			]
-			x: -8.40d
+			x: -7.20d
 			y: 0.00d
+			icon: {
+				id: "brewery:hops"
+			}
 		}
 		{
 			id: "163381687CF52CCE"
@@ -380,7 +410,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -392,8 +422,11 @@
 					type: "item"
 				}
 			]
-			x: 1.25d
-			y: 5.46d
+			x: 1.07d
+			y: 4.68d
+			icon: {
+				id: "coffee_delight:coffee_beans"
+			}
 		}
 		{
 			id: "7330841899A5DDC5"
@@ -413,7 +446,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -425,8 +458,11 @@
 					type: "item"
 				}
 			]
-			x: 1.87d
-			y: 8.19d
+			x: 1.60d
+			y: 7.02d
+			icon: {
+				id: "coffee_delight:cap_black_coffee"
+			}
 		}
 	]
 	group: "65B288939F3A00D3"

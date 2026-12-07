@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 0.46d
-			y: 12.25d
+			x: -10.35d
+			y: 11.62d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 13.45d
-			y: 13.75d
+			x: 2.64d
+			y: 13.12d
 		}
 	]
 	quests: [
@@ -48,7 +48,7 @@
 				}
 			]
 			shape: "square"
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -60,8 +60,8 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: 3.12d
+			x: 0.00d
+			y: 0.00d
 			dependencies: [ ]
 		}
 		{
@@ -83,7 +83,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -95,8 +95,11 @@
 					type: "item"
 				}
 			]
-			x: 8.30d
-			y: -1.25d
+			x: -2.29d
+			y: 0.71d
+			icon: {
+				id: "productivebees:advanced_oak_beehive"
+			}
 		}
 		{
 			id: "5E5D7688FA3D22FD"
@@ -117,7 +120,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -129,8 +132,11 @@
 					type: "item"
 				}
 			]
-			x: 12.60d
-			y: -5.00d
+			x: 1.07d
+			y: 4.68d
+			icon: {
+				id: "productivebees:centrifuge"
+			}
 		}
 		{
 			id: "54CDDB908645AADC"
@@ -151,7 +157,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -163,8 +169,11 @@
 					type: "item"
 				}
 			]
-			x: 12.60d
+			x: -4.80d
 			y: 0.00d
+			icon: {
+				id: "productivebees:bee_cage"
+			}
 		}
 		{
 			id: "37728B79FB1A161C"
@@ -184,7 +193,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 3L
@@ -196,8 +205,11 @@
 					type: "item"
 				}
 			]
-			x: 8.30d
-			y: 5.00d
+			x: 0.53d
+			y: -2.34d
+			icon: {
+				id: "minecraft:honey_bottle"
+			}
 		}
 		{
 			id: "5750D993519B1E8B"
@@ -217,7 +229,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -229,8 +241,11 @@
 					type: "item"
 				}
 			]
-			x: 8.30d
-			y: 7.50d
+			x: 2.16d
+			y: -1.04d
+			icon: {
+				id: "minecraft:beehive"
+			}
 		}
 		{
 			id: "6E0DB58734BD6CF2"
@@ -250,7 +265,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -262,8 +277,11 @@
 					type: "item"
 				}
 			]
-			x: 16.90d
-			y: -7.50d
+			x: 6.49d
+			y: 3.12d
+			icon: {
+				id: "productivebees:bottler"
+			}
 		}
 		{
 			id: "1B3413413F289D1F"
@@ -283,7 +301,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -295,8 +313,11 @@
 					type: "item"
 				}
 			]
-			x: 16.90d
+			x: -7.20d
 			y: 0.00d
+			icon: {
+				id: "productivebees:catcher"
+			}
 		}
 		{
 			id: "430F6B7AA8A0034C"
@@ -316,7 +337,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -328,8 +349,11 @@
 					type: "item"
 				}
 			]
-			x: 12.60d
-			y: 2.50d
+			x: -2.99d
+			y: -3.75d
+			icon: {
+				id: "productivebees:expansion_box_oak"
+			}
 		}
 		{
 			id: "33256456146CE222"
@@ -349,7 +373,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -361,8 +385,11 @@
 					type: "item"
 				}
 			]
-			x: 16.90d
-			y: -5.00d
+			x: 1.60d
+			y: 7.02d
+			icon: {
+				id: "productivebees:black_petrified_honey"
+			}
 		}
 		{
 			id: "5A059C975615E811"
@@ -382,7 +409,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -394,8 +421,11 @@
 					type: "item"
 				}
 			]
-			x: 16.90d
-			y: -2.50d
+			x: -4.49d
+			y: 5.63d
+			icon: {
+				id: "productivebees:configurable_honeycomb"
+			}
 		}
 	]
 	group: "65B288939F3A00D3"

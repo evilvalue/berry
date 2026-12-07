@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 2.13d
-			y: 8.50d
+			x: 2.11d
+			y: 8.35d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 15.18d
-			y: 10.00d
+			x: 15.19d
+			y: 9.85d
 		}
 	]
 	quests: [
@@ -48,7 +48,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -62,6 +62,9 @@
 			]
 			x: 12.00d
 			y: -1.25d
+			icon: {
+				id: "botania:mana_powder"
+			}
 		}
 		{
 			id: "21236DAD53D7A045"
@@ -79,7 +82,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 8L
@@ -96,6 +99,9 @@
 			dependencies: [
 				"366E97505BE1C63D"
 			]
+			icon: {
+				id: "thaumaturge:amber"
+			}
 		}
 		{
 			id: "737844DFCEB4AA8C"
@@ -116,7 +122,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -130,6 +136,9 @@
 			]
 			x: 16.30d
 			y: -3.75d
+			icon: {
+				id: "thaumaturge:alumentum"
+			}
 		}
 		{
 			id: "585EDD1966362DDC"
@@ -150,7 +159,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -164,6 +173,9 @@
 			]
 			x: 16.30d
 			y: -1.25d
+			icon: {
+				id: "botania:manasteel_ingot"
+			}
 		}
 		{
 			id: "526CD97B585DE6E8"
@@ -184,7 +196,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 2L
@@ -198,6 +210,9 @@
 			]
 			x: 16.30d
 			y: 1.25d
+			icon: {
+				id: "botania:mana_pearl"
+			}
 		}
 		{
 			id: "35E453F263C83D66"
@@ -215,7 +230,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 4L
@@ -233,6 +248,9 @@
 				"4C5BB4A737DCFE4E"
 				"366E97505BE1C63D"
 			]
+			icon: {
+				id: "malum:soul_stained_steel_ingot"
+			}
 		}
 		{
 			id: "1DF040C06BB6DFC0"
@@ -256,7 +274,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 1L
@@ -288,6 +306,9 @@
 			]
 			x: 20.30d
 			y: 1.25d
+			icon: {
+				id: "botania:terrasteel_ingot"
+			}
 		}
 		{
 			id: "366E97505BE1C63D"
@@ -305,7 +326,7 @@
 					type: "random"
 				}
 			]
-			size: 1.50d
+			size: 1.20d
 			tasks: [
 				{
 					count: 2L
@@ -319,6 +340,9 @@
 			]
 			x: 4.00d
 			y: 1.25d
+			icon: {
+				id: "malum:refined_soulstone"
+			}
 		}
 	]
 	group: "5ACFB93F9C2A7E9B"
