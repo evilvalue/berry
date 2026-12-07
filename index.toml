@@ -8413,6 +8413,10 @@ file = "emotes/well.json"
 hash = "a8b2ae42267d2a278aac23f28d98ca4c81fe6bd3878d3dad29e1d295d485a624"
 
 [[files]]
+file = "files/berry-continuity-framedblocks-1.0.0.jar"
+hash = "0bea607c05a71922b5931758eab48d4b495f03fa720dc8a66d92abc94851ad48"
+
+[[files]]
 file = "kubejs/assets/berrytrip/textures/gui/chapters/bees.png"
 hash = "65f95b064d0fa3b0d0a148cbda822fd34060514850f096312476ff4b21ad413a"
 
@@ -8795,8 +8799,9 @@ hash = "bbbbce815fee9757a1119cdb3e59ef7ec5562319412c62d2004a251c9ae34074"
 metafile = true
 
 [[files]]
-file = "mods/berry-continuity-framedblocks-1.0.0.jar"
-hash = "0bea607c05a71922b5931758eab48d4b495f03fa720dc8a66d92abc94851ad48"
+file = "mods/berry-continuity-framedblocks.pw.toml"
+hash = "0a83146470ffd2790f1bfdbef24a0d53af393c6d8b36d60d2f584d8ab3905897"
+metafile = true
 
 [[files]]
 file = "mods/berryauth-1.3.5.jar"

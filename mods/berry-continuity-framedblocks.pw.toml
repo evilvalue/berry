@@ -1,0 +1,8 @@
+name = "Berry Continuity FramedBlocks Compat"
+filename = "berry-continuity-framedblocks-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://evilvalue.github.io/berry/files/berry-continuity-framedblocks-1.0.0.jar"
+hash-format = "sha512"
+hash = "3251f7605c1c93c1e6730941949dad7575463997b78e407b3640ed4cc484d9ec51d009bfbc4ae861a13418c99f742831d0e35eaac971206663e49b7a2ea3b644"
