@@ -1,0 +1,489 @@
+{
+	id: "192E03DBF793B509"
+	title: "Тауматургия: големы и культ — после 7 этапов"
+	loot_size: 1
+	order_index: 104
+	rewards: [
+		{
+			id: "5ED5AB5025FCB72B"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_builder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "33118BE411E27554"
+			item: {
+				count: 1
+				id: "thaumaturge:mind_clockwork"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "49FDB3A43274568F"
+			item: {
+				count: 1
+				id: "thaumaturge:banner_crimson_cult"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "72E606AEB89D32EF"
+			item: {
+				count: 1
+				id: "thaumaturge:golem"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "601334B0E383F26D"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_fetter"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3C7FF70CB7BB770B"
+			item: {
+				count: 1
+				id: "thaumaturge:turret_basic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0B808D1C817E3037"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumatorium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1304FCF5A7338870"
+			item: {
+				count: 1
+				id: "thaumaturge:curio_rites"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "02269BD14F038B6E"
+			item: {
+				count: 1
+				id: "thaumaturge:brain_box"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1EE596D3DC0DC38A"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_blank"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1D78706967C67A89"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_top_hat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "29A61AF26F4F36B7"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_bell"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "535C816E5699B233"
+			item: {
+				count: 1
+				id: "thaumaturge:loot_bag_rare"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "52815DF712637C76"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_output"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "47F93A1579368E69"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_bore"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4C5814925D91995F"
+			item: {
+				count: 1
+				id: "thaumaturge:mind_biothaumic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "77AB51804D31DDB3"
+			item: {
+				count: 1
+				id: "thaumaturge:jar_brain"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "181C64A8F76EF9B7"
+			item: {
+				count: 1
+				id: "thaumaturge:void_seed"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5998619A0A24DA18"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_input"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "678642E432032250"
+			item: {
+				count: 1
+				id: "thaumaturge:module_vision"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "554CA6C57024BC51"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_guard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6D37582736AC05C9"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_use"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "783BB1570157EA9D"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_pickup"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "76E72EA214F9CD76"
+			item: {
+				count: 1
+				id: "thaumaturge:turret_advanced"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5969FDD5855DB992"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_void"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2BFA0AC3061CCDE0"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_breaker"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4EEF4E4FE716887B"
+			item: {
+				count: 1
+				id: "thaumaturge:module_aggression"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "47DA1FE181AD0AC0"
+			item: {
+				count: 1
+				id: "thaumaturge:smelter_void"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0B440BC3458DC535"
+			item: {
+				count: 1
+				id: "thaumaturge:void_pickaxe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "0ECFCE60D134474E"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_cap_void"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "2F8F8B3838E3644E"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_butcher"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1D7CEC6193007C8F"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_fill"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7BB9C94882D74860"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_harvest"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "51500CE58C56DD78"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_reservoir"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "225832580DBBBDFF"
+			item: {
+				count: 1
+				id: "thaumaturge:primal_crusher"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3EA07A5A22631E9C"
+			item: {
+				count: 1
+				id: "thaumaturge:void_robe_helm"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2D120D0B9E01E516"
+			item: {
+				count: 1
+				id: "thaumaturge:voidseer_charm"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "65AF2AE27517C5A8"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_lumber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0094BAA5AC56B550"
+			item: {
+				count: 1
+				id: "thaumaturge:void_siphon"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "587E2F23CE74CA10"
+			item: {
+				count: 1
+				id: "thaumaturge:eldritch_eye"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "522A97D018DF0766"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumonomicon_linking"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "16DD8781BA9A1970"
+			item: {
+				count: 1
+				id: "thaumaturge:void_sword"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "20BD4A827368DA7F"
+			item: {
+				count: 1
+				id: "thaumaturge:void_robe_legs"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1D0A305DB3FC23AE"
+			item: {
+				count: 1
+				id: "thaumaturge:void_chest"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6C15963BD9DD67F9"
+			item: {
+				count: 1
+				id: "thaumaturge:advanced_alchemical_furnace"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7AD80973F189425F"
+			item: {
+				count: 1
+				id: "thaumaturge:void_robe_chest"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "09B53738887740D0"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_empty"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "18458A6B65504F25"
+			item: {
+				count: 1
+				id: "thaumaturge:primordial_pearl"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3015BA4069944C8B"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_provider"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

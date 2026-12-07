@@ -1,0 +1,65 @@
+{
+	id: "3CBD72F77C0BB144"
+	title: "Первые шаги — после 4 этапов"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{
+			id: "225BBA4CA44FE0D9"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "428472579157B55A"
+			item: {
+				count: 1
+				id: "minecraft:crafting_table"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7059647D59379091"
+			item: {
+				count: 1
+				id: "minecraft:white_bed"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5E9FB7B4EC792F0A"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "73D2D80CB7E4F670"
+			item: {
+				count: 1
+				id: "minecraft:wooden_pickaxe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "239AA865B5DDCF6A"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

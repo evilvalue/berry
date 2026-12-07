@@ -1,0 +1,88 @@
+{
+	id: "7849F54E4245D4FA"
+	title: "Рыбалка и уловы — после 2 этапов"
+	loot_size: 1
+	order_index: 38
+	rewards: [
+		{
+			id: "1C85A4A1E1908C89"
+			item: {
+				count: 1
+				id: "starcatcher:humble_rod"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "09F4608AE522F967"
+			item: {
+				count: 1
+				id: "starcatcher:almighty_worm"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3B0360367333ED62"
+			item: {
+				count: 1
+				id: "starcatcher:oak_tackle_box_boat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0BAEF7001F2AD2DE"
+			item: {
+				count: 1
+				id: "starcatcher:oak_fish_plaque"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0554F6B506B4241E"
+			item: {
+				count: 1
+				id: "starcatcher:hook"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "793DF555C6E956B4"
+			item: {
+				count: 1
+				id: "starcatcher:bobber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "667658DF2F837EFE"
+			item: {
+				count: 1
+				id: "starcatcher:lush_bait"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "18BB11E721D07367"
+			item: {
+				count: 1
+				id: "starcatcher:aquarium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

@@ -1,0 +1,416 @@
+{
+	id: "45A4EAF4B8022E5C"
+	title: "Малум: пустота и завеса — после 4 этапов"
+	loot_size: 1
+	order_index: 64
+	rewards: [
+		{
+			id: "11DAB050681D043F"
+			item: {
+				count: 1
+				id: "malum:ring_of_the_endless_well"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "007F673A2C62DF04"
+			item: {
+				count: 1
+				id: "malum:ring_of_gruesome_concentration"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "29A225295E0866DE"
+			item: {
+				count: 1
+				id: "malum:ring_of_growing_flesh"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "27DA17DCA2ECD257"
+			item: {
+				count: 1
+				id: "malum:ring_of_echoing_arcana"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "0CEE404D0F5EF711"
+			item: {
+				count: 1
+				id: "malum:encyclopedia_esoterica"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7DEFDCA6FB435D30"
+			item: {
+				count: 1
+				id: "malum:tophat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "50DB7FE4ACD4437F"
+			item: {
+				count: 1
+				id: "malum:null_slate"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6458D0DA73B010DA"
+			item: {
+				count: 1
+				id: "malum:the_vessel"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "60B110F2C96D55BF"
+			item: {
+				count: 1
+				id: "malum:rune_of_bolstering"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "73A2F4E454A951A0"
+			item: {
+				count: 1
+				id: "malum:mnemonic_fragment"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "138ED0839B0F520B"
+			item: {
+				count: 1
+				id: "malum:malignant_lead"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "05770E6D564FDB64"
+			item: {
+				count: 1
+				id: "malum:void_salts"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "15A637A89F4162D2"
+			item: {
+				count: 1
+				id: "malum:anomalous_design"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "41B7050E23BF6C44"
+			item: {
+				count: 1
+				id: "gaze:encyclopedia_unveiled"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6023BEF1C10715D1"
+			item: {
+				count: 1
+				id: "malum:auric_embers"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "271026CDA5FAA927"
+			item: {
+				count: 1
+				id: "malum:malignant_pewter_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5DC214A48346E0FB"
+			item: {
+				count: 1
+				id: "malum:malignant_stronghold_leggings"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "35A8569B1B24F0B6"
+			item: {
+				count: 1
+				id: "malum:malignant_stronghold_boots"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "18B4CD9184A88941"
+			item: {
+				count: 1
+				id: "malum:belt_of_the_limitless"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0B623CAF7DD4A14C"
+			item: {
+				count: 1
+				id: "malum:weight_of_worlds"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "40C7A9CB7735D589"
+			item: {
+				count: 1
+				id: "malum:tyrving"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "09434F58220E5018"
+			item: {
+				count: 1
+				id: "malum:malignant_stronghold_chestplate"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "141E039CDD0CCFD1"
+			item: {
+				count: 1
+				id: "malum:rune_of_spell_mastery"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1FCFA3871F663684"
+			item: {
+				count: 1
+				id: "gaze:meditation_ring"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "724D2D3B5092B3D3"
+			item: {
+				count: 1
+				id: "malum:rune_of_igneous_solace"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6615EB2E7F0EFDC9"
+			item: {
+				count: 1
+				id: "gaze:enchantment_workbench"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "590FBBA88F5776FB"
+			item: {
+				count: 1
+				id: "malum:malignant_stronghold_helmet"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6B24451630D7402B"
+			item: {
+				count: 1
+				id: "malum:complete_design"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4A88BB01AFF26E39"
+			item: {
+				count: 1
+				id: "malum:rune_of_radial_empowerment"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3C5402EC18212188"
+			item: {
+				count: 1
+				id: "malum:edge_of_deliverance"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1026DF07270505D0"
+			item: {
+				count: 1
+				id: "malum:rune_of_heresy"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "518D4C37675D5BB7"
+			item: {
+				count: 1
+				id: "malum:fused_consciousness"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "314913765223F165"
+			item: {
+				count: 1
+				id: "malum:rune_of_indomitability"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "37FFF2E2525CACB9"
+			item: {
+				count: 1
+				id: "gaze:rune_of_eir"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0BC44C52E719A696"
+			item: {
+				count: 1
+				id: "malum:stellar_mechanism"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2B712990044B92F7"
+			item: {
+				count: 1
+				id: "malum:rune_of_unnatural_stamina"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7D362C729967FF99"
+			item: {
+				count: 1
+				id: "gaze:spirit_saber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "034B11E905BFF937"
+			item: {
+				count: 1
+				id: "malum:necklace_of_the_hidden_blade"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "64C411870F1048FC"
+			item: {
+				count: 1
+				id: "malum:necklace_of_the_watcher"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "20B78574BF59A663"
+			item: {
+				count: 1
+				id: "gaze:sluggish_brooch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3315E44B39F2CBDD"
+			item: {
+				count: 1
+				id: "malum:rune_of_twinned_duration"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3B9E1992DAA958A2"
+			item: {
+				count: 1
+				id: "gaze:spirit_channel_pouch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

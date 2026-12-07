@@ -1,0 +1,68 @@
+{
+	id: "0A8DD2ADB1E1ED94"
+	title: "Глубины и Тьма — после 3 этапов"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{
+			id: "477DA7FA47DC0548"
+			item: {
+				count: 1
+				id: "minecraft:echo_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "49307A9106E4F52F"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_carapace"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "797E072C07538129"
+			item: {
+				count: 1
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4245707D8A88FE67"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_upgrade_smithing_template"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "608EF6E45A77C2A7"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "397BB31F0882CBAD"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

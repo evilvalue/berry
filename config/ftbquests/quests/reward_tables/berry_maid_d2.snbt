@@ -1,0 +1,68 @@
+{
+	id: "3EDC7933AC105CF5"
+	title: "Горничные Touhou — после 2 этапов"
+	loot_size: 1
+	order_index: 51
+	rewards: [
+		{
+			id: "483D17B748524F77"
+			item: {
+				count: 1
+				id: "touhou_little_maid:chair"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "386884A36EAAA36B"
+			item: {
+				count: 1
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6BC678B8FFBB5ABB"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "62F08F528B130E9C"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "33FBBAB92D3AB955"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7EC3C8FB34C3D27D"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

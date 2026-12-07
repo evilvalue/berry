@@ -1,0 +1,506 @@
+{
+	id: "40AE5507C7BCFA4B"
+	title: "Тауматургия: алхимия и инфузия — после 6 этапов"
+	loot_size: 1
+	order_index: 89
+	rewards: [
+		{
+			id: "72106397A151D29C"
+			item: {
+				count: 1
+				id: "thaumaturge:crucible"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "43ADA662E07CE435"
+			item: {
+				count: 1
+				id: "thaumaturge:phial"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3CC616CEB6849980"
+			item: {
+				count: 1
+				id: "thaumaturge:tallow"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6581CB1ABA395DDF"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "39BD174BBC3959C5"
+			item: {
+				count: 1
+				id: "thaumaturge:nitor_yellow"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "52A46D67EE093978"
+			item: {
+				count: 1
+				id: "thaumaturge:fabric"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "33C5A58B5EB30835"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_brass"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "416017F60AB8B9B1"
+			item: {
+				count: 1
+				id: "thaumaturge:everfull_urn"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3640B1753A597DE1"
+			item: {
+				count: 1
+				id: "thaumaturge:smelter_basic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "349DB421281A4F28"
+			item: {
+				count: 1
+				id: "thaumaturge:cloth_chest"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3A85C63F172E9F73"
+			item: {
+				count: 1
+				id: "thaumaturge:ethereal_bloom"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "442C531DF2DAC376"
+			item: {
+				count: 1
+				id: "thaumaturge:bath_salts"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2330F90DFC4340EF"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_thaumium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "00E48B281903E824"
+			item: {
+				count: 1
+				id: "thaumaturge:alembic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2C905FC116F3A351"
+			item: {
+				count: 1
+				id: "thaumaturge:amulet_mundane"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3E34FBBEF5CEB675"
+			item: {
+				count: 1
+				id: "thaumaturge:sanity_soap"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4D2CBA0D4ECF9275"
+			item: {
+				count: 1
+				id: "thaumaturge:pedestal_arcane"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "344391F75C72E9EE"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_grindstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "74F50E0EA3DC80C4"
+			item: {
+				count: 1
+				id: "thaumaturge:jar_normal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "02460AE24813A8F2"
+			item: {
+				count: 1
+				id: "thaumaturge:cloth_boots"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6F639D642718B1FF"
+			item: {
+				count: 1
+				id: "thaumaturge:ring_mundane"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7A80BE1B8A61B0C7"
+			item: {
+				count: 1
+				id: "thaumaturge:cloth_legs"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4B49C54C044280A7"
+			item: {
+				count: 1
+				id: "thaumaturge:girdle_mundane"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "520284B3B8D1DA5C"
+			item: {
+				count: 1
+				id: "thaumaturge:bellows"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "081580E178D7E0CE"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumium_pickaxe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "46D2B1D834304DC5"
+			item: {
+				count: 1
+				id: "thaumaturge:cluster_iron"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "793596C413B72AF4"
+			item: {
+				count: 1
+				id: "thaumaturge:infusion_matrix"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2056A372B8A91232"
+			item: {
+				count: 1
+				id: "thaumaturge:label"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "58ED4ED8BC1B77D9"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumium_chest"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "2A3FE75DD2869EDA"
+			item: {
+				count: 1
+				id: "thaumaturge:matrix_speed"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4AFBCD61BDF6EDFF"
+			item: {
+				count: 1
+				id: "thaumaturge:traveller_boots"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3D267B871830BA6E"
+			item: {
+				count: 1
+				id: "thaumaturge:matrix_cost"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "64D5D45AAAAE580A"
+			item: {
+				count: 1
+				id: "thaumaturge:paving_stone_travel"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0AD997EA7AF519CD"
+			item: {
+				count: 1
+				id: "thaumaturge:cloud_ring"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "1E08937C0A7B8423"
+			item: {
+				count: 1
+				id: "thaumaturge:jar_void"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "11493BE980B8AEB5"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_aer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1295CB01C05FE791"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumium_sword"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6DC2BB40DA819606"
+			item: {
+				count: 1
+				id: "thaumaturge:paving_stone_barrier"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5D31947F177E3BC5"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_ordo"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "48BA62B14F8877FE"
+			item: {
+				count: 1
+				id: "thaumaturge:fortress_helm"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1AB80D03FE594F6B"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_aqua"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "22E42830B32FA199"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_terra"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5585BF81D6A1E1E1"
+			item: {
+				count: 1
+				id: "thaumaturge:pedestal_ancient"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "386BBC2D4D13064C"
+			item: {
+				count: 1
+				id: "thaumaturge:elemental_pickaxe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "39865FE53648337F"
+			item: {
+				count: 1
+				id: "thaumaturge:charm_undying"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6F5A2DF29B1E19E1"
+			item: {
+				count: 1
+				id: "thaumaturge:verdant_charm"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "1189645CA670DC3B"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_perditio"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5BEAC37CADC807D8"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_ignis"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "041D75340D52FF77"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumostatic_harness"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5F7827CDA6EBEEFE"
+			item: {
+				count: 1
+				id: "thaumaturge:curiosity_band"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "346859F06EB04A13"
+			item: {
+				count: 1
+				id: "thaumaturge:pedestal_eldritch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

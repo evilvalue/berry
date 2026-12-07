@@ -1,0 +1,78 @@
+{
+	id: "0DEADB5696090B78"
+	title: "Перекрёстки школ — после 4 этапов"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{
+			id: "48A3DA166DD1A825"
+			item: {
+				count: 1
+				id: "malum:refined_soulstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "05C198A6E95AA07C"
+			item: {
+				count: 1
+				id: "thaumaturge:amber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "45D68C2C2B9F5C87"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4BCA622545471F40"
+			item: {
+				count: 1
+				id: "botania:mana_powder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5682AF5007704A5E"
+			item: {
+				count: 1
+				id: "botania:mana_pearl"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "731A1A589730AB33"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6F5879231FF71A80"
+			item: {
+				count: 1
+				id: "botania:manasteel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

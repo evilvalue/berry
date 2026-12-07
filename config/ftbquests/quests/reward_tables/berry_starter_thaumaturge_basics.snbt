@@ -1,0 +1,247 @@
+{
+	id: "1AC03E4597A38F49"
+	title: "Тауматургия: основы — старт"
+	loot_size: 1
+	order_index: 81
+	rewards: [
+		{
+			id: "29BC950E1FC87940"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "26B673F7F9B39420"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "183BB4EABB1C238D"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "555C76C76BC479C3"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "71F39A4E6BD7D6C7"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6F97BAEDE996A50A"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "0815412D9944B8C9"
+			item: {
+				count: 1
+				id: "minecraft:clay_ball"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "18E84DD020EA8CD0"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0FA0E537120521E1"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2CF712B3A2A7D149"
+			item: {
+				count: 1
+				id: "minecraft:sugar_cane"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6CAABE8E26D420AD"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "23EC966C6029C1DB"
+			item: {
+				count: 1
+				id: "minecraft:glowstone_dust"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "01CE2E3FE8CD6ECB"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6541406C61BE0BBC"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "005AB1F558383E4D"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "257E489701596DF1"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "57635099F2EB9370"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3D8EFFE1124728FE"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "60D5B2E871608301"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "71FD25AAF3E05B01"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "595277788B866F6F"
+			item: {
+				count: 1
+				id: "minecraft:amethyst_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6E0999E71553E85C"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0CCFD92E27083D9D"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "304B9DBB331278A2"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

@@ -1,0 +1,67 @@
+{
+	id: "2AC6095D17434152"
+	title: "Ботаника — после 3 этапов"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			id: "773B21C47FE114D5"
+			item: {
+				count: 1
+				id: "botania:lexicon"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "40C5BE8A1D517A6F"
+			item: {
+				count: 1
+				id: "botania:apothecary_default"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "403E38C67C4C2EDA"
+			item: {
+				count: 1
+				id: "botania:mana_spreader"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "26E06AF43501EDB2"
+			item: {
+				count: 1
+				id: "botania:mana_pool"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "258CE6C1B695EFE2"
+			item: {
+				count: 1
+				id: "botania:pure_daisy"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0AE7A9CB669BEB68"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

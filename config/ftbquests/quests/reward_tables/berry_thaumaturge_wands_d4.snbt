@@ -1,0 +1,256 @@
+{
+	id: "5739645B4D87E44E"
+	title: "Тауматургия: жезлы — после 4 этапов"
+	loot_size: 1
+	order_index: 107
+	rewards: [
+		{
+			id: "7511B573B3804D85"
+			item: {
+				count: 1
+				id: "thaumaturge:vis_resonator"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "096845F0454A2CE5"
+			item: {
+				count: 1
+				id: "thaumaturge:wand"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "59DF104A37A87CB5"
+			item: {
+				count: 1
+				id: "thaumaturge:inlay"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6B7EF33A66554DFD"
+			item: {
+				count: 1
+				id: "thaumaturge:stabilizer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "20C52A37463B02AF"
+			item: {
+				count: 1
+				id: "thaumaturge:focal_manipulator"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "24307E4A59308C77"
+			item: {
+				count: 1
+				id: "thaumaturge:node_stabilizer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2AC165E27935BC27"
+			item: {
+				count: 1
+				id: "thaumaturge:recharge_pedestal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2380B5014895FD23"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_cap_gold"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "562E186A0859B1C3"
+			item: {
+				count: 1
+				id: "thaumaturge:table_stone"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "2DF9A7D747224229"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_rod_greatwood"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3BB04548B0291A10"
+			item: {
+				count: 1
+				id: "thaumaturge:focus_1"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1A672C261B566BFC"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_rod_silverwood"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5E739F98ED010BCC"
+			item: {
+				count: 1
+				id: "thaumaturge:node_stabilizer_advanced"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "54E57C2BBB706AEA"
+			item: {
+				count: 1
+				id: "thaumaturge:vis_battery"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7338AB513C0CB106"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_workbench_charger"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2B7D0A8E4111186C"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_cap_thaumium"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "2773661D3EB24CEF"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_rod_quartz"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "392BF3738FC856F1"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_rod_obsidian"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5CAF7BB0723B91BF"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_cap_copper"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "76510B058CF478FE"
+			item: {
+				count: 1
+				id: "thaumaturge:focus_pouch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "14818BE5A0CA3ECF"
+			item: {
+				count: 1
+				id: "thaumaturge:primal_charm"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7D4603BAC7D861C6"
+			item: {
+				count: 1
+				id: "thaumaturge:jar_node"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4CA9726C06E03342"
+			item: {
+				count: 1
+				id: "thaumaturge:grapple_gun"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "188D76FB8C8CBCE4"
+			item: {
+				count: 1
+				id: "thaumaturge:focus_2"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "01126BD5B9234086"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_door"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6E25A85B91C98880"
+			item: {
+				count: 1
+				id: "thaumaturge:wand_cap_silver"
+			}
+			count: 1
+			weight: 0.5f
+		}
+	]
+}

@@ -1,0 +1,67 @@
+{
+	id: "212F0907ECE14293"
+	title: "Ботаника — после 2 этапов"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			id: "08346BAE879B4F0B"
+			item: {
+				count: 1
+				id: "botania:lexicon"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "04535F9FF0AAAF35"
+			item: {
+				count: 1
+				id: "botania:apothecary_default"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6C058DCB90EE22F6"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3C098C631C2CFF69"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6CDB25B1EDC01AD8"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "63BEF279878AFAF6"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

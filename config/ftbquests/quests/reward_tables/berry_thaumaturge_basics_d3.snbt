@@ -1,0 +1,67 @@
+{
+	id: "08B854B836EF63A6"
+	title: "Тауматургия: основы — после 3 этапов"
+	loot_size: 1
+	order_index: 91
+	rewards: [
+		{
+			id: "3E259DF60D15FFA3"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_crystal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "53A3EC44F628E877"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "70B2D8F9C8A734F0"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumonomicon"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "385573B8AA810455"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "720EE53490257F59"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "61552631E886EBF7"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

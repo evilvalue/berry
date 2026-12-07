@@ -1,0 +1,207 @@
+{
+	id: "24785E64E88BB07C"
+	title: "Тауматургия: големы и культ — после 3 этапов"
+	loot_size: 1
+	order_index: 100
+	rewards: [
+		{
+			id: "28D7191B4168E555"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_builder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0909409751BC927E"
+			item: {
+				count: 1
+				id: "thaumaturge:mind_clockwork"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "30180D0C530DECEE"
+			item: {
+				count: 1
+				id: "thaumaturge:banner_crimson_cult"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0E1CA209C2DF64B2"
+			item: {
+				count: 1
+				id: "thaumaturge:golem"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2D1B90519AE156C0"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_fetter"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5868E5E1D2EF5CFE"
+			item: {
+				count: 1
+				id: "thaumaturge:turret_basic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2CA16CC4B90946D4"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumatorium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1E3CAC1AD2A52DFB"
+			item: {
+				count: 1
+				id: "thaumaturge:curio_rites"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "167906EBA807A962"
+			item: {
+				count: 1
+				id: "thaumaturge:brain_box"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6BD4AE4A21E8F011"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_blank"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "600830EB5A921096"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_top_hat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "70C7E78DA0275F4C"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_bell"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0C5CC4C09B336581"
+			item: {
+				count: 1
+				id: "thaumaturge:loot_bag_rare"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "764A5DC69B29955C"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_output"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6E8CC5534E0D00E2"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_bore"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7F9C994BD252AFD4"
+			item: {
+				count: 1
+				id: "thaumaturge:mind_biothaumic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "34D7C16D42C76006"
+			item: {
+				count: 1
+				id: "thaumaturge:jar_brain"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "43795FA786AC9E07"
+			item: {
+				count: 1
+				id: "thaumaturge:void_seed"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4F59FFBD61BEE163"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_input"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "14860E4C37C9F088"
+			item: {
+				count: 1
+				id: "thaumaturge:module_vision"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

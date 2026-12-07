@@ -1,0 +1,107 @@
+{
+	id: "6C9BA4B5CA0CCD8E"
+	title: "Глубины и Тьма — после 5 этапов"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			id: "5721476F5A327FE8"
+			item: {
+				count: 1
+				id: "minecraft:echo_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4F1F7F391B025CDE"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_carapace"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "766F1985104BBB4C"
+			item: {
+				count: 1
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1F87EE852B95264A"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_upgrade_smithing_template"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2F0E4C072355A047"
+			item: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6BFD5E419A7A9638"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_compass"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "06B15BCBC3325031"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_stone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "44073F6CEA71D134"
+			item: {
+				count: 1
+				id: "deeperdarker:echo_sapling"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0F371315733FCA99"
+			item: {
+				count: 1
+				id: "deeperdarker:angler_fish"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7E223CD8DD31BAD5"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_gleam"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

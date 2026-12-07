@@ -1,0 +1,117 @@
+{
+	id: "3C8CA0228C2912D1"
+	title: "Малум: духи — после 4 этапов"
+	loot_size: 1
+	order_index: 61
+	rewards: [
+		{
+			id: "362A2EC1425FDB1F"
+			item: {
+				count: 1
+				id: "malum:encyclopedia_arcana"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "713CF9DD35C00476"
+			item: {
+				count: 1
+				id: "malum:blazing_quartz"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0E1F651C8EA45B3A"
+			item: {
+				count: 1
+				id: "malum:crude_scythe"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "00CA38675B8CB039"
+			item: {
+				count: 1
+				id: "malum:natural_quartz"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "28219B88528374E8"
+			item: {
+				count: 1
+				id: "malum:raw_brilliance"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "743BBFF40246D026"
+			item: {
+				count: 1
+				id: "malum:runewood_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5CA00BAEECE9EFD2"
+			item: {
+				count: 1
+				id: "malum:raw_soulstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0B0332FFACB2B4FF"
+			item: {
+				count: 1
+				id: "malum:arcane_spirit"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "37FA23614D903930"
+			item: {
+				count: 1
+				id: "malum:wicked_spirit"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5A99E800C684EFE3"
+			item: {
+				count: 1
+				id: "malum:sacred_spirit"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6D95EA25E07B3826"
+			item: {
+				count: 1
+				id: "malum:earthen_spirit"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

@@ -1,0 +1,600 @@
+{
+	id: "403A6A326425B789"
+	title: "Ботаника — после 8 этапов"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			id: "11E2D007F74345FF"
+			item: {
+				count: 1
+				id: "botania:lexicon"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "23EC4871C383035A"
+			item: {
+				count: 1
+				id: "botania:apothecary_default"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0C9AABD97C8AAEF2"
+			item: {
+				count: 1
+				id: "botania:mana_spreader"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4C946DC1B0BFA4AF"
+			item: {
+				count: 1
+				id: "botania:mana_pool"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4413FE689125C828"
+			item: {
+				count: 1
+				id: "botania:pure_daisy"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6DD35B289E55CFB5"
+			item: {
+				count: 1
+				id: "botania:fertilizer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0B8A6CFDC7B80E05"
+			item: {
+				count: 1
+				id: "botania:munchdew"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "09324849DBB3EABA"
+			item: {
+				count: 1
+				id: "botania:runic_altar"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "75DBAB55BEFCE2D8"
+			item: {
+				count: 1
+				id: "botania:endoflame"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "56AF17F65D4F4E79"
+			item: {
+				count: 1
+				id: "botania:fallen_kanade"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "435D3EB39D520D2D"
+			item: {
+				count: 1
+				id: "botania:clayconia"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "47B10C523008958C"
+			item: {
+				count: 1
+				id: "botania:mana_powder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "28BCC55ED042EA6C"
+			item: {
+				count: 1
+				id: "botania:mana_distributor"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "65B2829C50823408"
+			item: {
+				count: 1
+				id: "botania:exoflame"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1F90AF8C601BE096"
+			item: {
+				count: 1
+				id: "botania:narslimmus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4481C6DA48C2064A"
+			item: {
+				count: 1
+				id: "botania:spark"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4164F2D16B2BA820"
+			item: {
+				count: 1
+				id: "botania:ender_air_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1C47CC4DBBE179D1"
+			item: {
+				count: 1
+				id: "botania:rune_mana"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "362C4DAADC2CDB8D"
+			item: {
+				count: 1
+				id: "botania:manasteel_chestplate"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "01483B34CD5FADE9"
+			item: {
+				count: 1
+				id: "botania:bellethorn"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6E6611FEB2739093"
+			item: {
+				count: 1
+				id: "botania:hydroangeas"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4B15402B0F82C718"
+			item: {
+				count: 1
+				id: "botania:pollidisiac"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2F6932FE113D2952"
+			item: {
+				count: 1
+				id: "botania:mana_mirror"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "4BB486B32426D4D8"
+			item: {
+				count: 1
+				id: "botania:agricarnation"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "69BF154266D84E48"
+			item: {
+				count: 1
+				id: "botania:alchemy_catalyst"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "591878AE7989132D"
+			item: {
+				count: 1
+				id: "botania:terrasteel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7B7478B983D1A6E8"
+			item: {
+				count: 1
+				id: "botania:dreadthorn"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "36636926C88D3C88"
+			item: {
+				count: 1
+				id: "botania:gourmaryllis"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6B222EB79B39077B"
+			item: {
+				count: 1
+				id: "botania:mana_pylon"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "40C549CB5CEAD760"
+			item: {
+				count: 1
+				id: "botania:bubbell"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2247CAF0FFDEECAD"
+			item: {
+				count: 1
+				id: "botania:rune_air"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "45D5C53B0C7DC3A7"
+			item: {
+				count: 1
+				id: "botania:rosa_arcana"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7222130685DD95F3"
+			item: {
+				count: 1
+				id: "botania:hopperhock"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "40E943234E9F5677"
+			item: {
+				count: 1
+				id: "botania:elementium_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "113DE7AF0D80A354"
+			item: {
+				count: 1
+				id: "botania:mana_ring"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "27C95EEEE9D478D9"
+			item: {
+				count: 1
+				id: "botania:mana_ring_greater"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "44591BD625D281C8"
+			item: {
+				count: 1
+				id: "botania:mana_tablet"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "28B4224BAE6D7335"
+			item: {
+				count: 1
+				id: "botania:terra_pick"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2593A6A980E39D9E"
+			item: {
+				count: 1
+				id: "botania:travel_belt"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "067F9DD8A22162D3"
+			item: {
+				count: 1
+				id: "botania:gaia_pylon"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6188494095840808"
+			item: {
+				count: 1
+				id: "botania:alfheim_portal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4F001E601A91B786"
+			item: {
+				count: 1
+				id: "botania:rannuncarpus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4973A6B1E5E89ADD"
+			item: {
+				count: 1
+				id: "botania:daffomill"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "21EA5B72CB8D8016"
+			item: {
+				count: 1
+				id: "extrabotany:aerialite_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "51293483718FA136"
+			item: {
+				count: 1
+				id: "botania:elementium_sword"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "23DFFAB1AB439BC8"
+			item: {
+				count: 1
+				id: "botania:dandelifeon"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "42286CF60197826F"
+			item: {
+				count: 1
+				id: "botania:thermalily"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1F991C3B4864F986"
+			item: {
+				count: 1
+				id: "botania:loonium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6CCB473F378036BD"
+			item: {
+				count: 1
+				id: "botania:rune_earth"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1F4435A7896028BC"
+			item: {
+				count: 1
+				id: "botania:rune_water"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0BE3D5864C966DEB"
+			item: {
+				count: 1
+				id: "masterfulbotany:alfsteel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "611F5AF3E5A2E1A5"
+			item: {
+				count: 1
+				id: "extrabotany:elementium_hammer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "33E7FE863CB9F892"
+			item: {
+				count: 1
+				id: "botania:orechid"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "497B3F262A5595DF"
+			item: {
+				count: 1
+				id: "botania:jaded_amaranthus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0B097FBE0053CEBA"
+			item: {
+				count: 1
+				id: "botania:shulk_me_not"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "502A0BDEC0E3B1F9"
+			item: {
+				count: 1
+				id: "botania:mana_diamond"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6CEB4DA8A561B3B7"
+			item: {
+				count: 1
+				id: "botania:terra_sword"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7C8E04392F8996DA"
+			item: {
+				count: 1
+				id: "botania:gaia_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6CD66B5BB12458D9"
+			item: {
+				count: 1
+				id: "botania:dreamwood_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1B453ECAF2088A53"
+			item: {
+				count: 1
+				id: "botania:entropinnyum"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

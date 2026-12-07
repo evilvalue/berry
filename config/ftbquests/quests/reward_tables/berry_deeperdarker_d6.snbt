@@ -1,0 +1,187 @@
+{
+	id: "2093A105D08E4DE1"
+	title: "Глубины и Тьма — после 6 этапов"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			id: "65B0218414057C68"
+			item: {
+				count: 1
+				id: "minecraft:echo_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0863741934073CB6"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_carapace"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "56902F4D220AFE2F"
+			item: {
+				count: 1
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "702F06A93EFC70FD"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_upgrade_smithing_template"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0340E265FF36961E"
+			item: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5AAA9F77DD3CD2D7"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_compass"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6FC68B3B66BD541F"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_stone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "424D4650A87E8A38"
+			item: {
+				count: 1
+				id: "deeperdarker:echo_sapling"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6116D11415C50F81"
+			item: {
+				count: 1
+				id: "deeperdarker:angler_fish"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "34EFB8DA04A44521"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_gleam"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "353A2D70D8FB2B32"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_stone_bricks"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "780D6AA351A6DD4F"
+			item: {
+				count: 1
+				id: "deeperdarker:grime_ball"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "423888BE4897BF3E"
+			item: {
+				count: 1
+				id: "deeperdarker:cooked_angler_fish"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "308BCBF6BC3F7122"
+			item: {
+				count: 1
+				id: "deeperdarker:soundproof_glass"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0937D3ACFC4BF5C7"
+			item: {
+				count: 1
+				id: "deeperdarker:gloomslate"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3C6465F765559EEA"
+			item: {
+				count: 1
+				id: "deeperdarker:resonarium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "47EC93E1BE5609F1"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_transmitter"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "25E94E53A1987F8D"
+			item: {
+				count: 1
+				id: "deeperdarker:echo_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

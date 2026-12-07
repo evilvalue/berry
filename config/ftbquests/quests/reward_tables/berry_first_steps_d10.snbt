@@ -1,0 +1,281 @@
+{
+	id: "7414E2669F9C44B1"
+	title: "Первые шаги — после 10 этапов"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			id: "25E296BEE978527C"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "40A88B6D47806874"
+			item: {
+				count: 1
+				id: "minecraft:crafting_table"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7BDCF20E3F0030DB"
+			item: {
+				count: 1
+				id: "minecraft:white_bed"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "544970021B4B26FF"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0CB1A1C761DECB00"
+			item: {
+				count: 1
+				id: "minecraft:wooden_pickaxe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "2449F8D4CC8B364E"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "057F365ACA2718D9"
+			item: {
+				count: 1
+				id: "minecraft:furnace"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "22596FB58D9DC4A5"
+			item: {
+				count: 1
+				id: "minecraft:stone_pickaxe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5F40754FA73EEE25"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3443B10D6EB3AE60"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "52555DDD583F5093"
+			item: {
+				count: 1
+				id: "minecraft:iron_boots"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3B676CB10373AEAE"
+			item: {
+				count: 1
+				id: "minecraft:iron_chestplate"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5E1E04B1005DB48E"
+			item: {
+				count: 1
+				id: "minecraft:barrel"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "2D3C8AC1ECC47204"
+			item: {
+				count: 1
+				id: "minecraft:iron_leggings"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "4577692D42757F7B"
+			item: {
+				count: 1
+				id: "minecraft:iron_pickaxe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "0B0928B3EAE9FBE1"
+			item: {
+				count: 1
+				id: "minecraft:bucket"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1B6B88C0B74C4767"
+			item: {
+				count: 1
+				id: "minecraft:bundle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "382EFAB625207190"
+			item: {
+				count: 1
+				id: "minecraft:iron_sword"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "554D68A2662C681B"
+			item: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "0D0377887DCC20A5"
+			item: {
+				count: 1
+				id: "minecraft:iron_helmet"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "619105A4305BDDFB"
+			item: {
+				count: 1
+				id: "minecraft:shield"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "53F387CD80A258B3"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "61C67652B32E0D54"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "28617D605D9C5A31"
+			item: {
+				count: 1
+				id: "minecraft:chest"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "4589C5D98E03DE01"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0D58F59DDF906252"
+			item: {
+				count: 1
+				id: "minecraft:bookshelf"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7C4BC426F1B7B42E"
+			item: {
+				count: 1
+				id: "minecraft:obsidian"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "43013C9FFD01D141"
+			item: {
+				count: 1
+				id: "minecraft:flint_and_steel"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6914915A6CC60AC7"
+			item: {
+				count: 1
+				id: "minecraft:enchanting_table"
+			}
+			count: 1
+			weight: 0.5f
+		}
+	]
+}

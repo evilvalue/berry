@@ -1,0 +1,147 @@
+{
+	id: "6FFE624F6794D8B1"
+	title: "Ботаника — после 4 этапов"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			id: "049A7C6B4C904691"
+			item: {
+				count: 1
+				id: "botania:lexicon"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "09BCD96F39F90DDE"
+			item: {
+				count: 1
+				id: "botania:apothecary_default"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5A58268DBD2FD2E7"
+			item: {
+				count: 1
+				id: "botania:mana_spreader"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "42BF1490FF317411"
+			item: {
+				count: 1
+				id: "botania:mana_pool"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "597B97EB79E45B93"
+			item: {
+				count: 1
+				id: "botania:pure_daisy"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0A4350B3EE4382EE"
+			item: {
+				count: 1
+				id: "botania:fertilizer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "084A3018CC4DFE1C"
+			item: {
+				count: 1
+				id: "botania:munchdew"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "559A0E7C45AD95B5"
+			item: {
+				count: 1
+				id: "botania:runic_altar"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2DC7FEE83E626ACF"
+			item: {
+				count: 1
+				id: "botania:endoflame"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0B33CD33ADB22A54"
+			item: {
+				count: 1
+				id: "botania:fallen_kanade"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "07A749FF47988758"
+			item: {
+				count: 1
+				id: "botania:clayconia"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "37DA7B63512868CF"
+			item: {
+				count: 1
+				id: "botania:mana_powder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7388DB25E424650C"
+			item: {
+				count: 1
+				id: "botania:mana_distributor"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2031F193789C3EAF"
+			item: {
+				count: 1
+				id: "botania:exoflame"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

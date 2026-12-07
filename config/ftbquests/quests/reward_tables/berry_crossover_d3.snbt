@@ -1,0 +1,68 @@
+{
+	id: "12441DF638E64AC2"
+	title: "Перекрёстки школ — после 3 этапов"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			id: "1BA130C1F81E6B9D"
+			item: {
+				count: 1
+				id: "malum:refined_soulstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6A86CDDEC2ECF3AD"
+			item: {
+				count: 1
+				id: "thaumaturge:amber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "26BE0015535AD1E6"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "49009218DDBD5CD8"
+			item: {
+				count: 1
+				id: "botania:mana_powder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "661A38684BC20017"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2A4E8BC8016781BA"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

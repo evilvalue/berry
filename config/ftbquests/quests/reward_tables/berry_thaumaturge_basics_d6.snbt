@@ -1,0 +1,838 @@
+{
+	id: "6988B4BFCF36D35D"
+	title: "Тауматургия: основы — после 6 этапов"
+	loot_size: 1
+	order_index: 94
+	rewards: [
+		{
+			id: "3C3292543370309C"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_crystal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "04E71EE4B395D673"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6F7056C60BBA3BA0"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumonomicon"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "68AE3E1325F69EBE"
+			item: {
+				count: 1
+				id: "thaumaturge:table_wood"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "387EE0F4495773CF"
+			item: {
+				count: 1
+				id: "thaumictinkerer:spellbinding_cloth"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "457BC54ACC6CAD30"
+			item: {
+				count: 1
+				id: "thaumictinkerer:protoclay"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "621ED72D3E7C6AC4"
+			item: {
+				count: 1
+				id: "thaumictinkerer:soul_mould"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "454D5E20EDE9B69C"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_workbench"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "19B93BFA768D0FA2"
+			item: {
+				count: 1
+				id: "thaumictinkerer:dark_quartz"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7BC39AC62F0E2259"
+			item: {
+				count: 1
+				id: "thaumictinkerer:thaumic_restorer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "29313AC0BC86D6CA"
+			item: {
+				count: 1
+				id: "thaumictinkerer:travel_stairs"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3363BF8646C59894"
+			item: {
+				count: 1
+				id: "thaumictinkerer:infused_seeds"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0EA373103D6BBE32"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_recall"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "197EC55909C8B513"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ethereal_platform"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2E35FF5696DB2560"
+			item: {
+				count: 1
+				id: "thaumaturge:scribing_tools"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0ACF06ECFF49ABDE"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_dislocation"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2321B1C2488ADE65"
+			item: {
+				count: 1
+				id: "thaumictinkerer:blood_sword"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6FF57E82238CD350"
+			item: {
+				count: 1
+				id: "thaumictinkerer:travel_slab"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0C3EED7C263066D3"
+			item: {
+				count: 1
+				id: "thaumictinkerer:gaseous_tenebrae"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "349A4717E2CAD4F6"
+			item: {
+				count: 1
+				id: "thaumictinkerer:boots_of_the_horizontal_shield"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "37C19AE9C190484D"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ichor"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "239E85911E0336CC"
+			item: {
+				count: 1
+				id: "thaumictinkerer:xp_talisman"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "66D8A3B3BFB19B20"
+			item: {
+				count: 1
+				id: "thaumictinkerer:robes_of_the_stratosphere"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7196723DFDE958D9"
+			item: {
+				count: 1
+				id: "thaumictinkerer:osmotic_enchanter"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5DE7436E38FC5183"
+			item: {
+				count: 1
+				id: "thaumictinkerer:block_talisman"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "513AB5EFFF676CEF"
+			item: {
+				count: 1
+				id: "thaumictinkerer:bright_nitor"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4B74D590923D511D"
+			item: {
+				count: 1
+				id: "thaumictinkerer:dynamism_tablet"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5C09EA49DCA0980C"
+			item: {
+				count: 1
+				id: "thaumictinkerer:leggings_of_the_burning_mantle"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "182C8F6E7FAF04B3"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_flight"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7FEE3E3539B2F041"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ward_slab"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "01A674FFF1F93A71"
+			item: {
+				count: 1
+				id: "thaumictinkerer:cowl_of_the_abyssal_depths"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3BE816AADC910874"
+			item: {
+				count: 1
+				id: "thaumictinkerer:cat_amulet"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6A41BF0FAD3BC41E"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumometer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3A646891927650C1"
+			item: {
+				count: 1
+				id: "thaumictinkerer:infused_messis_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "697C5AE621C09A58"
+			item: {
+				count: 1
+				id: "thaumictinkerer:cleansing_talisman"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2D887924175B7947"
+			item: {
+				count: 1
+				id: "minecraft:paper"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "44E9CD1F866AE7DB"
+			item: {
+				count: 1
+				id: "thaumictinkerer:gaseous_illuminae"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2431ADAF2D316DF2"
+			item: {
+				count: 1
+				id: "thaumictinkerer:necromancy_tablet"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "43DD5B2219EB3440"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ordo_imbued_fire"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "78AB997487D64964"
+			item: {
+				count: 1
+				id: "thaumictinkerer:chiseled_dark_quartz_block"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "753FEC99427D6F9E"
+			item: {
+				count: 1
+				id: "thaumictinkerer:terra_imbued_fire"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "31B5A664A6B0257B"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_xp_drain"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "34738527E961943C"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_corpus_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0F80B80FB2ACE251"
+			item: {
+				count: 1
+				id: "thaumaturge:deconstruction_table"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5A2F2A72A364A12D"
+			item: {
+				count: 1
+				id: "thaumictinkerer:kinetic_attractor"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6D512DB0A2ABA80C"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ignis_imbued_fire"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7D9CACE4EF99B32F"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_alienis_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4ACB0D9B7C586EA6"
+			item: {
+				count: 1
+				id: "thaumaturge:amber"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2B99F2ECDE0741A4"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_terra_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4CF5F99ACBFE2487"
+			item: {
+				count: 1
+				id: "thaumictinkerer:dark_quartz_block"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "42EC76650B4F1BFF"
+			item: {
+				count: 1
+				id: "thaumictinkerer:levitational_locomotive_relay"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "36ACBD7FAB3F26C1"
+			item: {
+				count: 1
+				id: "thaumictinkerer:fume_dissipator"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "11EA7931C0779F8C"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_telekinesis"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "75D878A8747E40FD"
+			item: {
+				count: 1
+				id: "thaumictinkerer:share_tome"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6F1B8115B1668147"
+			item: {
+				count: 1
+				id: "thaumictinkerer:aer_imbued_fire"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2450B5311930CBBF"
+			item: {
+				count: 1
+				id: "thaumictinkerer:transvector_dislocator"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "54D78473E10A1F12"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_heal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "757EAB2940F0136E"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_ender_chest"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "2D0433CD1554C41C"
+			item: {
+				count: 1
+				id: "thaumaturge:log_greatwood"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "36BD0E0FE9CA2235"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_aqua_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2FC289D1FBDD651C"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ichorium_cap"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0C28BAA49F6659A0"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_deflect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "78F1D2BC138049D2"
+			item: {
+				count: 1
+				id: "thaumictinkerer:dark_quartz_pillar"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "641E37597C12255E"
+			item: {
+				count: 1
+				id: "thaumictinkerer:transvector_binder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1A47DA7D7B7256F1"
+			item: {
+				count: 1
+				id: "thaumictinkerer:essentia_funnel"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "185E22C04313B7B9"
+			item: {
+				count: 1
+				id: "thaumictinkerer:corporeal_attractor"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "59913BB6C37B7E46"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_aer_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3099EA8E42794287"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ichor_cloth"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "30C70A01CFD285B6"
+			item: {
+				count: 1
+				id: "thaumaturge:shimmerleaf"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "40F7B5BDA280E8FE"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_ignis_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3954C8FF187A7F10"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_bestia_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5436F5199B10DEF6"
+			item: {
+				count: 1
+				id: "thaumictinkerer:aqua_imbued_fire"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1772186E1A9E2E9B"
+			item: {
+				count: 1
+				id: "thaumictinkerer:perditio_imbued_fire"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "24382F1A70332EC2"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_shadowbeam"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0255AB075A491347"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ichorium_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6A322AF85E895B84"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ichorium_nugget"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5604C6867CB6BD86"
+			item: {
+				count: 1
+				id: "thaumictinkerer:transvector_interface"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7E966176B75456D9"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_humanus_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3A94A0B4B50B518E"
+			item: {
+				count: 1
+				id: "thaumictinkerer:focus_smelt"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "14E874B3F362C7FE"
+			item: {
+				count: 1
+				id: "thaumictinkerer:dark_quartz_slab"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7DE4BEFC9D46D57E"
+			item: {
+				count: 1
+				id: "thaumaturge:quicksilver"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "147F0953755983A9"
+			item: {
+				count: 1
+				id: "thaumictinkerer:condensed_volatus_soul_aspect"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1783E7CCEE205C98"
+			item: {
+				count: 1
+				id: "thaumictinkerer:levitational_locomotive"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3CD1669C3D6629D4"
+			item: {
+				count: 1
+				id: "thaumictinkerer:dark_quartz_stairs"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

@@ -1,0 +1,67 @@
+{
+	id: "5EED807527AC91FE"
+	title: "Горничные Touhou — после 3 этапов"
+	loot_size: 1
+	order_index: 52
+	rewards: [
+		{
+			id: "38C99667D92E0926"
+			item: {
+				count: 1
+				id: "touhou_little_maid:chair"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "22C72B0F034502E5"
+			item: {
+				count: 1
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "76F5B2EDA0957B29"
+			item: {
+				count: 1
+				id: "touhou_little_maid:gomoku"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7B7C90C0FB42273D"
+			item: {
+				count: 1
+				id: "touhou_little_maid:maid_backpack_small"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "73DD93070A7AB509"
+			item: {
+				count: 1
+				id: "touhou_little_maid:snack_cabinet"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3D3C81974EAB446A"
+			item: {
+				count: 1
+				id: "touhou_little_maid:bookshelf"
+			}
+			count: 1
+			weight: 0.5f
+		}
+	]
+}

@@ -1,0 +1,78 @@
+{
+	id: "7FDEC4FA9D733E54"
+	title: "Тауматургия: алхимия и инфузия — после 2 этапов"
+	loot_size: 1
+	order_index: 85
+	rewards: [
+		{
+			id: "5657FEF3739FE7AD"
+			item: {
+				count: 1
+				id: "thaumaturge:crucible"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "67B66E16210E997A"
+			item: {
+				count: 1
+				id: "thaumaturge:phial"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2FB4859C875F60BA"
+			item: {
+				count: 1
+				id: "thaumaturge:tallow"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4C0089F1E8A4DB45"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3A3F1CB435962E5D"
+			item: {
+				count: 1
+				id: "thaumaturge:nitor_yellow"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6F301E7CD001D257"
+			item: {
+				count: 1
+				id: "thaumaturge:fabric"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "320B61749A1E4A07"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_brass"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

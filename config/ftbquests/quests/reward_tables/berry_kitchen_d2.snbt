@@ -1,0 +1,107 @@
+{
+	id: "6B1F594774B8DF13"
+	title: "Кухня и погреб — после 2 этапов"
+	loot_size: 1
+	order_index: 39
+	rewards: [
+		{
+			id: "5E7A3C6A9F6CF68B"
+			item: {
+				count: 1
+				id: "vinery:red_grape"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "36D81DDDEE1A6CD2"
+			item: {
+				count: 1
+				id: "moredelight:toast_with_honey"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "5F0B2569D29B3A4E"
+			item: {
+				count: 1
+				id: "candlelight:cobblestone_stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4C756F3A5CB98D03"
+			item: {
+				count: 1
+				id: "candlelight:cooking_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2CBCCFC7866CC73D"
+			item: {
+				count: 1
+				id: "veggiesdelight:garlic_bread"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "07A113A71475928D"
+			item: {
+				count: 1
+				id: "farm_and_charm:butter"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "46485670E0E6439F"
+			item: {
+				count: 1
+				id: "vinery:grapevine_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2ABFE0C80E7707EC"
+			item: {
+				count: 1
+				id: "sdvf:autumns_bounty"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7FB59F84453B5895"
+			item: {
+				count: 1
+				id: "coffee_delight:coffee_beans"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "249F1F30C0509B2C"
+			item: {
+				count: 1
+				id: "brewery:barrel_main"
+			}
+			count: 1
+			weight: 0.5f
+		}
+	]
+}

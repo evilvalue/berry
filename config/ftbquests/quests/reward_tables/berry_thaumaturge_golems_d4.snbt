@@ -1,0 +1,277 @@
+{
+	id: "6E342EA05B7FC1F3"
+	title: "Тауматургия: големы и культ — после 4 этапов"
+	loot_size: 1
+	order_index: 101
+	rewards: [
+		{
+			id: "1808C0995D24A9ED"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_builder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2622F894D203699D"
+			item: {
+				count: 1
+				id: "thaumaturge:mind_clockwork"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6741A55CE4E6214A"
+			item: {
+				count: 1
+				id: "thaumaturge:banner_crimson_cult"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "48AA5D4F825DE054"
+			item: {
+				count: 1
+				id: "thaumaturge:golem"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0594DE94ED35BFDF"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_fetter"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5BF5B7B8924C2F78"
+			item: {
+				count: 1
+				id: "thaumaturge:turret_basic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7120471046AB28EF"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumatorium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5706835A07E43148"
+			item: {
+				count: 1
+				id: "thaumaturge:curio_rites"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "521EABBA0304A98B"
+			item: {
+				count: 1
+				id: "thaumaturge:brain_box"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "53F9738DC339ED76"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_blank"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "30385190FF560496"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_top_hat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "20D9B3EAFE775896"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_bell"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "09B0E0FF4CAED261"
+			item: {
+				count: 1
+				id: "thaumaturge:loot_bag_rare"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "30183E251089EA88"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_output"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4AC1B29B5A07ACA8"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_bore"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1CF927410D68B893"
+			item: {
+				count: 1
+				id: "thaumaturge:mind_biothaumic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0C146ACA6DA3B7E7"
+			item: {
+				count: 1
+				id: "thaumaturge:jar_brain"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "145015A6F2F3AFAC"
+			item: {
+				count: 1
+				id: "thaumaturge:void_seed"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "096088339F9A241B"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_input"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "64FA9BE1FDA98E30"
+			item: {
+				count: 1
+				id: "thaumaturge:module_vision"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1F84D1052784BA41"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_guard"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0470871EE273C134"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_use"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "58A2AE4E264926D8"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_pickup"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4321F6BB16C444D6"
+			item: {
+				count: 1
+				id: "thaumaturge:turret_advanced"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6825F21077436DA8"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_void"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1E087613EC885880"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_breaker"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "77908F9DA28A895B"
+			item: {
+				count: 1
+				id: "thaumaturge:module_aggression"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

@@ -1,0 +1,98 @@
+{
+	id: "678C69D63894355D"
+	title: "Тауматургия: големы и культ — после 2 этапов"
+	loot_size: 1
+	order_index: 99
+	rewards: [
+		{
+			id: "0A76DDD11D0DF2D9"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_builder"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "309310202EF06109"
+			item: {
+				count: 1
+				id: "thaumaturge:mind_clockwork"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0585519F6885EFD9"
+			item: {
+				count: 1
+				id: "thaumaturge:banner_crimson_cult"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6D044F5C2F6BDE85"
+			item: {
+				count: 1
+				id: "thaumaturge:golem"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "74628121F48530E4"
+			item: {
+				count: 1
+				id: "thaumaturge:golem_fetter"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "368D2FD22D63F274"
+			item: {
+				count: 1
+				id: "thaumaturge:turret_basic"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "71E330DBEAB7D6E1"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumatorium"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "39C16576772922EA"
+			item: {
+				count: 1
+				id: "thaumaturge:curio_rites"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "140017BBEA7AF26C"
+			item: {
+				count: 1
+				id: "thaumaturge:brain_box"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

@@ -1,0 +1,203 @@
+{
+	id: "7E3F80138620602A"
+	title: "Тауматургия: механизмы — после 3 этапов"
+	loot_size: 1
+	order_index: 97
+	rewards: [
+		{
+			id: "2E0578FE3BEDEA83"
+			item: {
+				count: 1
+				id: "thaumaturge:goggles_revealing"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "1FAF7AB93774BE3C"
+			item: {
+				count: 1
+				id: "thaumaturge:infernal_furnace"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3C2F5E246D68DCE4"
+			item: {
+				count: 1
+				id: "thaumaturge:candle_holder_brass"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0D5ADA80F7A26087"
+			item: {
+				count: 1
+				id: "thaumaturge:hungry_chest"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "149C293B9BC5614C"
+			item: {
+				count: 1
+				id: "thaumaturge:plate_iron"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3F4A421308182723"
+			item: {
+				count: 1
+				id: "thaumaturge:mirrored_glass"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "04CD6B31A10D09EB"
+			item: {
+				count: 1
+				id: "thaumaturge:lamp_arcane"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2C19C9F1CA8879E1"
+			item: {
+				count: 1
+				id: "thaumaturge:item_grate"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5ADA08C15FAA4BC0"
+			item: {
+				count: 1
+				id: "thaumaturge:mechanism_simple"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7E0E0AB57C248334"
+			item: {
+				count: 1
+				id: "thaumaturge:levitator"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "59909CE7039DE5DD"
+			item: {
+				count: 1
+				id: "thaumaturge:lamp_growth"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0991DBE9EF10ECB1"
+			item: {
+				count: 1
+				id: "thaumaturge:sanity_checker"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7F5810F1AF717608"
+			item: {
+				count: 1
+				id: "thaumaturge:potion_sprayer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "159A1D5F79AE156E"
+			item: {
+				count: 1
+				id: "thaumaturge:lamp_fertility"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "31DF69F804FCB8F8"
+			item: {
+				count: 1
+				id: "thaumaturge:tube"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "74A2FD3B48E13700"
+			item: {
+				count: 1
+				id: "thaumaturge:mechanism_complex"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "22C01C480E4A6402"
+			item: {
+				count: 1
+				id: "thaumaturge:spa"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "582371C74EF9BE8F"
+			item: {
+				count: 1
+				id: "thaumaturge:redstone_relay"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7C2D3DF543647A72"
+			item: {
+				count: 1
+				id: "thaumaturge:dioptra"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "675C94BEED80FF7C"
+			item: {
+				count: 1
+				id: "thaumaturge:mirror"
+			}
+			count: 1
+			weight: 0.5f
+		}
+	]
+}

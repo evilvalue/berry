@@ -1,0 +1,108 @@
+{
+	id: "3BCB14CF01377736"
+	title: "Малум: алтарь и ремёсла — после 2 этапов"
+	loot_size: 1
+	order_index: 53
+	rewards: [
+		{
+			id: "49EAD79240FD2FBD"
+			item: {
+				count: 1
+				id: "malum:spirit_altar"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "72500E7A6B417FBE"
+			item: {
+				count: 1
+				id: "malum:runewood_obelisk"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1C928F1116E7CAC8"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "58DE6E5EB49430DF"
+			item: {
+				count: 1
+				id: "malum:soulwoven_silk"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "44F02BE7344F447A"
+			item: {
+				count: 1
+				id: "malum:runic_workbench"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "673FD2BBF1C09769"
+			item: {
+				count: 1
+				id: "malum:runewood_item_pedestal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "77B0BB2A2A6973BD"
+			item: {
+				count: 1
+				id: "malum:alchemical_calx"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4F7686D8339B03EC"
+			item: {
+				count: 1
+				id: "malum:ether"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7AC9657806E8AF4C"
+			item: {
+				count: 1
+				id: "malum:arcane_charcoal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0F5FE8AE420D4769"
+			item: {
+				count: 1
+				id: "malum:hallowed_gold_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

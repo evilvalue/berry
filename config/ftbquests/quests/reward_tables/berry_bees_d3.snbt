@@ -1,0 +1,78 @@
+{
+	id: "269C1B30AE7312DE"
+	title: "Пчеловодство — после 3 этапов"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			id: "775DBB590CD608BA"
+			item: {
+				count: 1
+				id: "minecraft:honeycomb"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "36B2F220C69E6185"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6DF6F465349E7888"
+			item: {
+				count: 1
+				id: "productivebees:advanced_oak_beehive"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3267C46D6791653D"
+			item: {
+				count: 1
+				id: "minecraft:beehive"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7D8C5801579D4D52"
+			item: {
+				count: 1
+				id: "productivebees:centrifuge"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "20EF3A5A6E03A92E"
+			item: {
+				count: 1
+				id: "productivebees:expansion_box_oak"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7597EFE83CAFFA3D"
+			item: {
+				count: 1
+				id: "productivebees:bee_cage"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

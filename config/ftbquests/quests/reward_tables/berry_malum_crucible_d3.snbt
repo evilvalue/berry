@@ -1,0 +1,147 @@
+{
+	id: "51F392F1939DCC12"
+	title: "Малум: тигель и механизмы — после 3 этапов"
+	loot_size: 1
+	order_index: 58
+	rewards: [
+		{
+			id: "03AC58B3CC3307A0"
+			item: {
+				count: 1
+				id: "malum:spirit_crucible"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "482B8F98A8B69402"
+			item: {
+				count: 1
+				id: "malum:spirit_catalyzer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5CA46A5F758415F9"
+			item: {
+				count: 1
+				id: "malum:iron_impetus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5596ADF029B89B55"
+			item: {
+				count: 1
+				id: "malum:shielding_apparatus"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7AF8AEF480B65F48"
+			item: {
+				count: 1
+				id: "malum:tuning_fork"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "300C94343C7A2FD1"
+			item: {
+				count: 1
+				id: "malum:wind_nucleus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5DB84A7A77E4ADE8"
+			item: {
+				count: 1
+				id: "malum:blazing_diode"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "71EB18BA27D82B05"
+			item: {
+				count: 1
+				id: "malum:impurity_stabilizer"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1B27D2D117071F69"
+			item: {
+				count: 1
+				id: "malum:warping_engine"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2B074C5AE9EBC96F"
+			item: {
+				count: 1
+				id: "malum:iron_node"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2303A3F924FC8020"
+			item: {
+				count: 1
+				id: "malum:gold_node"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "42B9D9C6F6EDBEDD"
+			item: {
+				count: 1
+				id: "malum:accelerating_inlay"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "7D736840A2EFB789"
+			item: {
+				count: 1
+				id: "malum:repair_pylon"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5453941B348851D8"
+			item: {
+				count: 1
+				id: "malum:suspicious_device"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

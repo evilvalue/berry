@@ -41,7 +41,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "32E65279FBAFE396"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -79,7 +79,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "536B4CE31AEA4652"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -113,7 +113,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "18A8ADF057B3FF14"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -151,7 +151,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1A00D38A34754A4A"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -188,7 +188,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4A65763DB6132931"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -225,7 +225,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "283646B195676C87"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -262,7 +262,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7896D8D01CD1DBC7"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -298,7 +298,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4C0897E77DB922B6"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -334,7 +334,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "65020AAFBCCAF0FD"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -370,7 +370,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4CC339D218139950"
-					table_id: 5664714819676938585L
+					table_id: 7718986449772142355L
 					type: "random"
 				}
 			]
@@ -406,7 +406,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "605D67C7F93D3C88"
-					table_id: 3244422449378607767L
+					table_id: 5411620494539828257L
 					type: "random"
 				}
 			]
@@ -442,7 +442,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "54FC3267B82A7260"
-					table_id: 5664714819676938585L
+					table_id: 7718986449772142355L
 					type: "random"
 				}
 			]

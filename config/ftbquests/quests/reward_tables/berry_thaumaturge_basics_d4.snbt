@@ -1,0 +1,86 @@
+{
+	id: "716C8C5827D2EF92"
+	title: "Тауматургия: основы — после 4 этапов"
+	loot_size: 1
+	order_index: 92
+	rewards: [
+		{
+			id: "6BF0DA73D25CC131"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_crystal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4CEB9D20D50E3505"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "499DBEFD3B40FAA7"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumonomicon"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "4AC3F25D8C942E79"
+			item: {
+				count: 1
+				id: "thaumaturge:table_wood"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3B29517D27111ED8"
+			item: {
+				count: 1
+				id: "thaumictinkerer:spellbinding_cloth"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2D1B4C83ABB5EE46"
+			item: {
+				count: 1
+				id: "thaumictinkerer:protoclay"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "49A4481D5AF3B528"
+			item: {
+				count: 1
+				id: "thaumictinkerer:soul_mould"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3FD4DCA5071F0F59"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_workbench"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

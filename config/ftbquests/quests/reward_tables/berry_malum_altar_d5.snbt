@@ -1,0 +1,657 @@
+{
+	id: "4C3BBC9020597400"
+	title: "Малум: алтарь и ремёсла — после 5 этапов"
+	loot_size: 1
+	order_index: 56
+	rewards: [
+		{
+			id: "6106CAD6741C9E63"
+			item: {
+				count: 1
+				id: "malum:spirit_altar"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2712003DFF63620B"
+			item: {
+				count: 1
+				id: "malum:runewood_obelisk"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "20B5A071F6D61228"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2975FBCE928E5563"
+			item: {
+				count: 1
+				id: "malum:soulwoven_silk"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "12298A9BAC867284"
+			item: {
+				count: 1
+				id: "malum:runic_workbench"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "63C54545BAD6E1CF"
+			item: {
+				count: 1
+				id: "malum:runewood_item_pedestal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2400E85063C0D782"
+			item: {
+				count: 1
+				id: "malum:alchemical_calx"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "34232446E175FA31"
+			item: {
+				count: 1
+				id: "malum:ether"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "2148438F490D8E1B"
+			item: {
+				count: 1
+				id: "malum:arcane_charcoal"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "500174BD07E682C4"
+			item: {
+				count: 1
+				id: "malum:hallowed_gold_ingot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "35112949B87EC0D2"
+			item: {
+				count: 1
+				id: "malum:runewood_totem_base"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4403B8DA216E77C7"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_chestplate"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "700C2B8757E0040E"
+			item: {
+				count: 1
+				id: "malum:hex_ash"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "43C3C3EF101D3B51"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_axe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "4D3F5E25E46424BB"
+			item: {
+				count: 1
+				id: "malum:spirit_jar"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1379E0035946C4D3"
+			item: {
+				count: 1
+				id: "malum:rune_of_vitality"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5E4DC619CB6138C5"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_helmet"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7A3B02ABBC271445"
+			item: {
+				count: 1
+				id: "malum:soul_hunter_cloak"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "648E495782C7EEE2"
+			item: {
+				count: 1
+				id: "malum:living_flesh"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "07D5920966C4B9F4"
+			item: {
+				count: 1
+				id: "malum:gilded_ring"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "042BF15C0BFFA2B5"
+			item: {
+				count: 1
+				id: "malum:soul_hunter_robe"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3683CD17D244DA50"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_sword"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6A34E7C6F3F6E6A1"
+			item: {
+				count: 1
+				id: "malum:soulwoven_pouch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1135F97738F47EE2"
+			item: {
+				count: 1
+				id: "malum:soul_hunter_boots"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "23109B4423D1735C"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_pickaxe"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3E036953653FDC84"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_leggings"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "380644C25C583A3D"
+			item: {
+				count: 1
+				id: "malum:soul_hunter_leggings"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6DB877AAB0D2E81E"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_scythe"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "60747C286AE965D3"
+			item: {
+				count: 1
+				id: "malum:brilliant_obelisk"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4D0BC4306582DBE6"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_boots"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5A1515E64B160233"
+			item: {
+				count: 1
+				id: "malum:rune_of_scorching"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5598BE55CBA9C2F2"
+			item: {
+				count: 1
+				id: "malum:totemic_staff"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "57D349DB8455A402"
+			item: {
+				count: 1
+				id: "malum:belt_of_the_prospector"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "1F358948192E3E93"
+			item: {
+				count: 1
+				id: "malum:rune_of_protection"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "16A646085C5AD31E"
+			item: {
+				count: 1
+				id: "malum:ring_of_curative_talent"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "4DFC24B60A90AB9D"
+			item: {
+				count: 1
+				id: "malum:elaborate_brooch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3C73BD5CE94F85D0"
+			item: {
+				count: 1
+				id: "malum:necklace_of_the_mystic_mirror"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "700A1DBF9DA550E1"
+			item: {
+				count: 1
+				id: "malum:rune_of_reinforcement"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "12ADA33F2D4FA55A"
+			item: {
+				count: 1
+				id: "malum:ornate_necklace"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "29F49466B2E6A28F"
+			item: {
+				count: 1
+				id: "malum:soulwood_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5F30EE72B65E4523"
+			item: {
+				count: 1
+				id: "malum:rune_of_dexterity"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "710027ADBA36DDAA"
+			item: {
+				count: 1
+				id: "malum:belt_of_the_starved"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "568B9E6AEAA0F402"
+			item: {
+				count: 1
+				id: "malum:runic_brooch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "58D1C4054F7574ED"
+			item: {
+				count: 1
+				id: "malum:soulbinding_brazier"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "51C309819D7B4DDA"
+			item: {
+				count: 1
+				id: "malum:ornate_ring"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "5AC50CFD15905857"
+			item: {
+				count: 1
+				id: "malum:rune_of_ailment_cleansing"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3258DB73229735F0"
+			item: {
+				count: 1
+				id: "malum:gilded_belt"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "27C43F04C8D0E816"
+			item: {
+				count: 1
+				id: "malum:ring_of_esoteric_spoils"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "3DD2D78E02C55AF2"
+			item: {
+				count: 1
+				id: "malum:rune_of_volatile_distortion"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "228240FB7842C796"
+			item: {
+				count: 1
+				id: "malum:rune_of_burning_fervor"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5D9FA80A48C1B34D"
+			item: {
+				count: 1
+				id: "malum:rune_of_culling"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "20959DA75CAE043D"
+			item: {
+				count: 1
+				id: "malum:necklace_of_the_narrow_edge"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "65B2ACDA744BA3A3"
+			item: {
+				count: 1
+				id: "malum:belt_of_the_magebane"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "004B5A3E99900929"
+			item: {
+				count: 1
+				id: "malum:ring_of_the_demolitionist"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "70508D8472316E79"
+			item: {
+				count: 1
+				id: "malum:ring_of_arcane_prowess"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "7551FCC989CE50BD"
+			item: {
+				count: 1
+				id: "malum:ring_of_manaweaving"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "4134FA9E384FD3CA"
+			item: {
+				count: 1
+				id: "malum:ring_of_the_hoarder"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "749E40769CBA9A98"
+			item: {
+				count: 1
+				id: "malum:rune_of_flowing_grasp"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5BF12DF0355C70D2"
+			item: {
+				count: 1
+				id: "malum:gluttonous_brooch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "6F2A524F0738CC69"
+			item: {
+				count: 1
+				id: "malum:ring_of_desperate_voracity"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "0B305BC56DB267E7"
+			item: {
+				count: 1
+				id: "malum:ring_of_alchemical_mastery"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "356C80AE745A8707"
+			item: {
+				count: 1
+				id: "malum:rune_of_howling_gale"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "77710BB700ACAD3E"
+			item: {
+				count: 1
+				id: "malum:necklace_of_blissful_harmony"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "42594BA0409663AA"
+			item: {
+				count: 1
+				id: "malum:soulwood_totem_base"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "4B11A1FD5CBD0827"
+			item: {
+				count: 1
+				id: "malum:rune_of_stone_ward"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "20ABA9D2967718D1"
+			item: {
+				count: 1
+				id: "malum:rune_of_fiery_embrace"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "210E58E18A5AF0F4"
+			item: {
+				count: 1
+				id: "malum:glass_brooch"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}

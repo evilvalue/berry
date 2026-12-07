@@ -1,0 +1,1054 @@
+{
+	id: "10F130D6B1988A0B"
+	title: "Сад и кухни народов — после 4 этапов"
+	loot_size: 1
+	order_index: 45
+	rewards: [
+		{
+			id: "166AE2F0AF3F875C"
+			item: {
+				count: 1
+				id: "farmersdelight:cutting_board"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7D028DC5B037BC75"
+			item: {
+				count: 1
+				id: "bakery:cake_dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "35CEAA6FD1BCF767"
+			item: {
+				count: 1
+				id: "croptopia:tomato"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "182A5437DA6EBBA3"
+			item: {
+				count: 1
+				id: "candlelight:cooking_hat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "28CE36F68EFFCA2D"
+			item: {
+				count: 1
+				id: "croptopia:yoghurt"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "0803741A5EED1F21"
+			item: {
+				count: 1
+				id: "brewery:wooden_brewingstation"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "16702C72BF57D6D3"
+			item: {
+				count: 1
+				id: "croptopia:rum"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "350680890F0F7E32"
+			item: {
+				count: 1
+				id: "candlelight:cobblestone_stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4D35E8D7D63DCA29"
+			item: {
+				count: 1
+				id: "croptopia:sushi"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4AAB9AF06C5B13D5"
+			item: {
+				count: 1
+				id: "croptopia:tea"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4BDE218029E3822C"
+			item: {
+				count: 1
+				id: "farm_and_charm:dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "0E3472BAA5549371"
+			item: {
+				count: 1
+				id: "farmersdelight:milk_bottle"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "3351F2E2178CB53F"
+			item: {
+				count: 1
+				id: "brewery:beer_mug"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "6E544415FDC5AE53"
+			item: {
+				count: 1
+				id: "bakery:sweet_dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "0B7AAE996310DC29"
+			item: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "5674C71623CCE82A"
+			item: {
+				count: 1
+				id: "candlelight:chocolate_mousse"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2452785B491ACBCA"
+			item: {
+				count: 1
+				id: "farm_and_charm:yeast"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "61547C717D6DD71D"
+			item: {
+				count: 1
+				id: "croptopia:celery"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1A6E5A59ECA5935E"
+			item: {
+				count: 1
+				id: "farmersdelight:dumplings"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "5D0B00D45D7BEF69"
+			item: {
+				count: 1
+				id: "croptopia:turnip"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2E7F9D999D8D0314"
+			item: {
+				count: 1
+				id: "croptopia:cauliflower"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "47C3D1B06925B621"
+			item: {
+				count: 1
+				id: "brewery:whiskey_highland_hearth"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "465654E5722F5ECC"
+			item: {
+				count: 1
+				id: "minecraft:composter"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3FF86A944591D3C7"
+			item: {
+				count: 1
+				id: "croptopia:leek"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "62B176E31F8B0764"
+			item: {
+				count: 1
+				id: "candlelight:cooking_pan"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "34875351092CF4DE"
+			item: {
+				count: 1
+				id: "croptopia:coffee"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "222BF20A8609BA4B"
+			item: {
+				count: 1
+				id: "croptopia:apple_juice"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "01C2F884600E00E2"
+			item: {
+				count: 1
+				id: "croptopia:soybean"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1DF9A55A380E37FC"
+			item: {
+				count: 1
+				id: "farmersdelight:hot_cocoa"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "137C65578C918DFF"
+			item: {
+				count: 1
+				id: "croptopia:spinach"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "5CC0A610F3784DCE"
+			item: {
+				count: 1
+				id: "croptopia:chocolate"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1F5314F984F461A0"
+			item: {
+				count: 1
+				id: "croptopia:eggplant"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4A0858F243B13C17"
+			item: {
+				count: 1
+				id: "croptopia:tofu"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "533E075468F7C6D2"
+			item: {
+				count: 1
+				id: "croptopia:caramel"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7D89F7615076BB3C"
+			item: {
+				count: 1
+				id: "croptopia:borscht"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "24B92E0B41BDDEF0"
+			item: {
+				count: 1
+				id: "croptopia:butter"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1D19641B3476826F"
+			item: {
+				count: 1
+				id: "vinery:red_grape"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "578F9E256A382FB0"
+			item: {
+				count: 1
+				id: "croptopia:cucumber"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "255EBF35115AF9FD"
+			item: {
+				count: 1
+				id: "croptopia:zucchini"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "224CE6007DACE2DC"
+			item: {
+				count: 1
+				id: "minecraft:wheat"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "5EEC1E26CC22AABB"
+			item: {
+				count: 1
+				id: "brewery:beer_barley"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "19AF5588CD6EC359"
+			item: {
+				count: 1
+				id: "croptopia:orange_juice"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "24D33920F7F14244"
+			item: {
+				count: 1
+				id: "farmersdelight:vegetable_soup"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "793D02EC0DE030CC"
+			item: {
+				count: 1
+				id: "croptopia:beer"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "0DEE289DB07D753E"
+			item: {
+				count: 1
+				id: "croptopia:lemonade"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "56727AA600A36B23"
+			item: {
+				count: 1
+				id: "brewery:beer_hops"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "07C45E56D19E017D"
+			item: {
+				count: 1
+				id: "candlelight:mushroom_soup"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "3EA4D882427EB7E2"
+			item: {
+				count: 1
+				id: "croptopia:peanut"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "120B82D8B7942829"
+			item: {
+				count: 1
+				id: "croptopia:peanut_butter"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "54C9F15C171EFCEF"
+			item: {
+				count: 1
+				id: "croptopia:tomato_seed"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "45E697F7B9F29409"
+			item: {
+				count: 1
+				id: "croptopia:noodle"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "17D7E52547E4792E"
+			item: {
+				count: 1
+				id: "croptopia:chile_pepper"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4759CCDEA71FD46F"
+			item: {
+				count: 1
+				id: "croptopia:kale"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "34517F6D6FD78E6E"
+			item: {
+				count: 1
+				id: "croptopia:olive_oil"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "54652A9CE1766203"
+			item: {
+				count: 1
+				id: "bakery:pudding"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "768121EC6E4682F1"
+			item: {
+				count: 1
+				id: "croptopia:broccoli"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1C7C8F8CEC581228"
+			item: {
+				count: 1
+				id: "candlelight:tomato_soup"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2A03FB4BA41110EC"
+			item: {
+				count: 1
+				id: "croptopia:corn"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "099E5A6502638CC0"
+			item: {
+				count: 1
+				id: "croptopia:wine"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "568E3A6BBDF802DD"
+			item: {
+				count: 1
+				id: "farmersdelight:apple_cider"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "65FC1A744FAE0A29"
+			item: {
+				count: 1
+				id: "farmersdelight:pasta_with_meatballs"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "6DC7EBF62E1304AA"
+			item: {
+				count: 1
+				id: "brewery:barrel_main"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "0CDB643D1501C71A"
+			item: {
+				count: 1
+				id: "brewery:beer_wheat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "0C7A1168EFA98E3E"
+			item: {
+				count: 1
+				id: "brewery:beer_oat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "370DFEB6F813E7DA"
+			item: {
+				count: 1
+				id: "croptopia:cheese"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "5CCE47AC86DF6E76"
+			item: {
+				count: 1
+				id: "farmersdelight:stove"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7CD543FE4ACF29AF"
+			item: {
+				count: 1
+				id: "croptopia:garlic"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "059FCD50C1EFE334"
+			item: {
+				count: 1
+				id: "croptopia:radish"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "5E42681EB1FDF0F3"
+			item: {
+				count: 1
+				id: "croptopia:onion"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "3F35E0E225322841"
+			item: {
+				count: 1
+				id: "croptopia:dough"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2F82710C21A50153"
+			item: {
+				count: 1
+				id: "croptopia:asparagus"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7BD7C7FE64B9385A"
+			item: {
+				count: 1
+				id: "farmersdelight:shepherds_pie_block"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1881B82BD7315676"
+			item: {
+				count: 1
+				id: "croptopia:mead"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "073C41C2701E84DC"
+			item: {
+				count: 1
+				id: "croptopia:bellpepper"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7BBCDB67137B4836"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato_sauce"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "338B5A37C731C41B"
+			item: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "5BE0C19A779365ED"
+			item: {
+				count: 1
+				id: "bakery:baguette"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "6CE74BD8606BD362"
+			item: {
+				count: 1
+				id: "farmersdelight:roast_chicken_block"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "496F3F23478427C1"
+			item: {
+				count: 1
+				id: "bakery:bun"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "46C238F62ACD1C66"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0C23E27F65430E63"
+			item: {
+				count: 1
+				id: "brewery:pretzel"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "546A1254485F9285"
+			item: {
+				count: 1
+				id: "farmersdelight:skillet"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7CD1FF1C19C66533"
+			item: {
+				count: 1
+				id: "croptopia:flour"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4BAC9052A6305D12"
+			item: {
+				count: 1
+				id: "croptopia:taco"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "3D832EAEFC1FBFF5"
+			item: {
+				count: 1
+				id: "croptopia:fish_and_chips"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1E9B9F08BF8F9394"
+			item: {
+				count: 1
+				id: "candlelight:bolognese"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "35AB96DE90C0BE5B"
+			item: {
+				count: 1
+				id: "croptopia:fried_chicken"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "6AABBAC38EB50A53"
+			item: {
+				count: 1
+				id: "croptopia:salt"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "283D2B237D653914"
+			item: {
+				count: 1
+				id: "bakery:bread"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1AC6E0D2F2951EEF"
+			item: {
+				count: 1
+				id: "croptopia:goulash"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "61572625822ACDC9"
+			item: {
+				count: 1
+				id: "bakery:apple_pie"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "46F184667F7D260D"
+			item: {
+				count: 1
+				id: "bakery:croissant"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1DFCD3F18817FF45"
+			item: {
+				count: 1
+				id: "vinery:white_grape"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "4BA71EB1E88EBD26"
+			item: {
+				count: 1
+				id: "bakery:chocolate_tart"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "30AD62F4B1A4B11D"
+			item: {
+				count: 1
+				id: "brewery:dried_wheat"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "14C707C82B014457"
+			item: {
+				count: 1
+				id: "candlelight:plate"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "6BE7D777CBB44BC7"
+			item: {
+				count: 1
+				id: "croptopia:burrito"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "26843DB959FDC3B0"
+			item: {
+				count: 1
+				id: "croptopia:ratatouille"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7E8646238023B964"
+			item: {
+				count: 1
+				id: "croptopia:cheeseburger"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "7E0BD6D79C829E45"
+			item: {
+				count: 1
+				id: "bakery:linzer_tart"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "1EF67576A02B7429"
+			item: {
+				count: 1
+				id: "candlelight:lasagne"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "28E1E280F4167EAF"
+			item: {
+				count: 1
+				id: "croptopia:pizza"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "2372F4D54BD10C30"
+			item: {
+				count: 1
+				id: "bakery:bundt_cake"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "3DF979A354B700ED"
+			item: {
+				count: 1
+				id: "candlelight:omelet"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+		{
+			id: "3D4DD95EAF37633E"
+			item: {
+				count: 1
+				id: "bakery:waffle"
+			}
+			count: 3
+			weight: 1.0f
+			random_bonus: 3
+		}
+	]
+}

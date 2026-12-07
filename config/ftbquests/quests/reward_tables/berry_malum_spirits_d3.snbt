@@ -1,0 +1,87 @@
+{
+	id: "075FD02BB97334A4"
+	title: "Малум: духи — после 3 этапов"
+	loot_size: 1
+	order_index: 60
+	rewards: [
+		{
+			id: "16D17618209A941C"
+			item: {
+				count: 1
+				id: "malum:encyclopedia_arcana"
+			}
+			count: 1
+			weight: 0.5f
+		}
+		{
+			id: "4FCC062F18349722"
+			item: {
+				count: 1
+				id: "malum:blazing_quartz"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "0D62B07C226A66E1"
+			item: {
+				count: 1
+				id: "malum:crude_scythe"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "3A435FB8014C77BC"
+			item: {
+				count: 1
+				id: "malum:natural_quartz"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "104933D243C32E01"
+			item: {
+				count: 1
+				id: "malum:raw_brilliance"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "63C6404CFA0FD095"
+			item: {
+				count: 1
+				id: "malum:runewood_log"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "31E56296BAD42424"
+			item: {
+				count: 1
+				id: "malum:raw_soulstone"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+		{
+			id: "785EF1FC2377738E"
+			item: {
+				count: 1
+				id: "malum:arcane_spirit"
+			}
+			count: 2
+			weight: 1.0f
+			random_bonus: 2
+		}
+	]
+}
