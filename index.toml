@@ -6,7 +6,7 @@ hash = "04a45d5f24e3a4e92ca64dd82dccf8532510804834f25bec32278cf9a6306ba5"
 
 [[files]]
 file = "berry-retired.txt"
-hash = "a2a4d88cada6d8d273474b6f2f9fc3959fb494cea32ada85f28c40656d1053f2"
+hash = "6e2d825338ee924d415d38dbcfba079a80533859d36ae7dad179dcf1a9bd00bb"
 
 [[files]]
 file = "config/BBEConfig.json"
@@ -242,7 +242,7 @@ hash = "1c44e4c655fa626d88ec8a1fd2aa23a218c0e199a6a33836be6a9ea25e14cadf"
 
 [[files]]
 file = "config/framedblocks-client.toml"
-hash = "34e3ae3c0e051b7fd370f93d246855e982f61ef39abbcb3ec5d3e50dbf786d73"
+hash = "80ba4f8e77cb467201adaa97fe4cfff4406cc1dc043f2ea830d2560baa1b5a1c"
 
 [[files]]
 file = "config/framedblocks-server.toml"
