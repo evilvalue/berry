@@ -1,51 +1,47 @@
 {
-	id: "59CF9F0ED86EF325"
-	title: "Пчёлы — стартовый пул"
+	id: "6D1DB90289938D84"
+	title: "Сад и кухни народов — старт"
 	loot_size: 1
-	order_index: 26
+	order_index: 0
 	rewards: [
 		{
-			id: "1146F865E87556CD"
+			id: "7EEB1FD20974D03B"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "3D9B621639E0242A"
+			id: "4EBB140FA8EF2661"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "6561CA36639367C2"
+			id: "467EA6A78413168E"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "68B1BD3510D706E9"
+			id: "57457956C9A68842"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "71C3C99A80E670BA"
+			id: "2FED266E067BA81D"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

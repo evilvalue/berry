@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -2.00d
-			y: 12.25d
+			x: -11.66d
+			y: 12.94d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 11.00d
-			y: 13.75d
+			x: 1.31d
+			y: 14.44d
 		}
 	]
 	quests: [
@@ -41,7 +41,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "32E65279FBAFE396"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -57,8 +57,8 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: 3.75d
+			x: 1.75d
+			y: 2.19d
 			dependencies: [ ]
 		}
 		{
@@ -76,7 +76,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "536B4CE31AEA4652"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -92,8 +92,8 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
-			y: 2.50d
+			x: 5.05d
+			y: 2.43d
 		}
 		{
 			id: "51CE4B28575B5C5C"
@@ -107,7 +107,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "18A8ADF057B3FF14"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -123,8 +123,8 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: -6.25d
+			x: -2.52d
+			y: 1.21d
 			dependencies: [ ]
 		}
 		{
@@ -142,7 +142,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1A00D38A34754A4A"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -158,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
-			y: -7.50d
+			x: -3.49d
+			y: 4.38d
 		}
 		{
 			id: "206A09447A39E9F4"
@@ -176,7 +176,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4A65763DB6132931"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -192,8 +192,8 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: 0.00d
+			x: -1.75d
+			y: -2.19d
 		}
 		{
 			id: "19FCA65E81EF8D70"
@@ -210,7 +210,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "283646B195676C87"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -226,8 +226,8 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: 7.50d
+			x: 0.62d
+			y: -2.73d
 		}
 		{
 			id: "51ACA5B820941CB3"
@@ -244,7 +244,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7896D8D01CD1DBC7"
-					table_id: 3202776416456015311L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -260,8 +260,8 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
-			y: 0.00d
+			x: -3.49d
+			y: -4.38d
 		}
 		{
 			id: "7B10A05553478E0C"
@@ -277,7 +277,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4C0897E77DB922B6"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -293,8 +293,8 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: -2.50d
+			x: 2.52d
+			y: -1.21d
 		}
 		{
 			id: "253382C90C83C6EE"
@@ -310,7 +310,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "65020AAFBCCAF0FD"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -326,8 +326,8 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
-			y: -5.00d
+			x: -5.60d
+			y: 0.00d
 		}
 		{
 			id: "13121E2B6C3A2C92"
@@ -343,7 +343,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4CC339D218139950"
-					table_id: 2176680736701918505L
+					table_id: 5778452618640226200L
 					type: "random"
 				}
 			]
@@ -359,8 +359,8 @@
 					type: "item"
 				}
 			]
-			x: 12.00d
-			y: -5.00d
+			x: -8.40d
+			y: 0.00d
 		}
 		{
 			id: "163381687CF52CCE"
@@ -376,7 +376,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "605D67C7F93D3C88"
-					table_id: 2176680736701918505L
+					table_id: 7271304443789704401L
 					type: "random"
 				}
 			]
@@ -392,8 +392,8 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
-			y: 5.00d
+			x: 1.25d
+			y: 5.46d
 		}
 		{
 			id: "7330841899A5DDC5"
@@ -409,7 +409,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "54FC3267B82A7260"
-					table_id: 2176680736701918505L
+					table_id: 5778452618640226200L
 					type: "random"
 				}
 			]
@@ -425,8 +425,8 @@
 					type: "item"
 				}
 			]
-			x: 12.00d
-			y: 5.00d
+			x: 1.87d
+			y: 8.19d
 		}
 	]
 	group: "65B288939F3A00D3"

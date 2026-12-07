@@ -18,7 +18,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "547C06C72443D8CD"
-					table_id: 8453895745500690950L
+					table_id: 1067131917940423781L
 					type: "random"
 				}
 			]
@@ -34,7 +34,7 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
+			x: 0.00d
 			y: 0.00d
 		}
 		{
@@ -51,7 +51,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "27B4FEC23B59066C"
-					table_id: 8453895745500690950L
+					table_id: 1067131917940423781L
 					type: "random"
 				}
 			]
@@ -67,8 +67,8 @@
 					type: "item"
 				}
 			]
-			x: 13.90d
-			y: -2.50d
+			x: 2.70d
+			y: 1.30d
 		}
 		{
 			id: "3B9D50E42DA4EC5F"
@@ -84,7 +84,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "791BEFF14B7B390F"
-					table_id: 8453895745500690950L
+					table_id: 1067131917940423781L
 					type: "random"
 				}
 			]
@@ -100,8 +100,8 @@
 					type: "item"
 				}
 			]
-			x: 13.90d
-			y: 0.00d
+			x: 0.67d
+			y: 2.92d
 		}
 		{
 			id: "502DE808B6BE333E"
@@ -117,7 +117,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "00C65A1503A5F267"
-					table_id: 8453895745500690950L
+					table_id: 1067131917940423781L
 					type: "random"
 				}
 			]
@@ -133,8 +133,8 @@
 					type: "item"
 				}
 			]
-			x: 13.90d
-			y: 5.00d
+			x: -1.87d
+			y: 2.34d
 		}
 		{
 			id: "3E602671E6E6EF7A"
@@ -150,7 +150,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "41CE9960AC376103"
-					table_id: 3669250886429838181L
+					table_id: 1067131917940423781L
 					type: "random"
 				}
 			]
@@ -166,8 +166,8 @@
 					type: "item"
 				}
 			]
-			x: 13.90d
-			y: 2.50d
+			x: -3.00d
+			y: 0.00d
 		}
 		{
 			id: "2441CC56F277EF12"
@@ -183,7 +183,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3941AC76AE491F58"
-					table_id: 3669250886429838181L
+					table_id: 1067131917940423781L
 					type: "random"
 				}
 			]
@@ -199,8 +199,8 @@
 					type: "item"
 				}
 			]
-			x: 13.90d
-			y: -5.00d
+			x: -1.87d
+			y: -2.34d
 		}
 		{
 			id: "56B95AF5A64349E7"
@@ -216,7 +216,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "273F84B5340321AF"
-					table_id: 3669250886429838181L
+					table_id: 1067131917940423781L
 					type: "random"
 				}
 			]
@@ -232,8 +232,8 @@
 					type: "item"
 				}
 			]
-			x: 13.90d
-			y: 7.50d
+			x: 0.67d
+			y: -2.92d
 		}
 		{
 			id: "1C981B1963CFC12E"
@@ -249,7 +249,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "19C06F7673E67694"
-					table_id: 5257159124100295809L
+					table_id: 1067131917940423781L
 					type: "random"
 				}
 			]
@@ -265,8 +265,8 @@
 					type: "item"
 				}
 			]
-			x: 13.90d
-			y: -7.50d
+			x: 2.70d
+			y: -1.30d
 		}
 		{
 			id: "111C874E5713776E"
@@ -282,7 +282,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "74F930C62016CC8D"
-					table_id: 5257159124100295809L
+					table_id: 5299763642939062137L
 					type: "random"
 				}
 			]
@@ -298,8 +298,8 @@
 					type: "item"
 				}
 			]
-			x: 17.90d
-			y: -2.50d
+			x: 5.22d
+			y: 2.51d
 		}
 		{
 			id: "72CD44A4B31F235E"
@@ -315,7 +315,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3F7423A25F78D5C5"
-					table_id: 5257159124100295809L
+					table_id: 5299763642939062137L
 					type: "random"
 				}
 			]
@@ -331,8 +331,8 @@
 					type: "item"
 				}
 			]
-			x: 17.90d
-			y: 2.50d
+			x: -5.80d
+			y: 0.00d
 		}
 	]
 	title: "Рыбалка и уловы"

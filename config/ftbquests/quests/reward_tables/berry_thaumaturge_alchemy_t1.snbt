@@ -1,0 +1,71 @@
+{
+	id: "15DAECFF35A6F918"
+	title: "Тауматургия: алхимия и инфузия — середина"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			id: "078F40F6CDA10099"
+			item: {
+				count: 1
+				id: "thaumaturge:crucible"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4AFCCAF881AAFC6B"
+			item: {
+				count: 1
+				id: "thaumaturge:nitor_yellow"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3FFC060D9FC38DE0"
+			item: {
+				count: 1
+				id: "thaumaturge:phial"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0C77C41E29567F18"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3B807D99A282EFBA"
+			item: {
+				count: 1
+				id: "thaumaturge:tallow"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "6A8AC1C64A23C588"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_brass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "6EBEB075FCC765C7"
+			item: {
+				count: 1
+				id: "thaumaturge:fabric"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

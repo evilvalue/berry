@@ -1,51 +1,47 @@
 {
-	id: "75524563CEC13A06"
-	title: "Рыбалка — стартовый пул"
+	id: "1405F8EAF50DC640"
+	title: "Тауматургия: механизмы — старт"
 	loot_size: 1
-	order_index: 34
+	order_index: 0
 	rewards: [
 		{
-			id: "6ABC05E84B4F056C"
+			id: "15FE16A45B023919"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "050DA0A15798ABAB"
+			id: "7DAE0AE14C79982D"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "7986DF53421A25A0"
+			id: "68AFCAF22801DB05"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "38DDC19F5C1AA050"
+			id: "1DAF9A0967EE8772"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "58B9474F9697A820"
+			id: "68348D5415431233"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

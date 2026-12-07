@@ -1,51 +1,47 @@
 {
-	id: "650918379565DEF5"
-	title: "Кросс-мод — стартовый пул"
+	id: "4FAF0C6FD2185540"
+	title: "Исследование мира — старт"
 	loot_size: 1
-	order_index: 28
+	order_index: 0
 	rewards: [
 		{
-			id: "2EBEEDA05D4E9526"
+			id: "23E506ED6243992A"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "76BA19602A52D503"
+			id: "470A504B57A7F233"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "391B4A69D51D6A30"
+			id: "5162250DB8B47DF7"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "36830C9167F811A5"
+			id: "29A06854D8C116CD"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "4375CFBC16E177EC"
+			id: "56C04320070FC79B"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

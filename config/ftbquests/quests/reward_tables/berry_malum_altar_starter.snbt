@@ -1,51 +1,47 @@
 {
-	id: "075BC301479F12D1"
-	title: "Сад и урожай — стартовый пул"
+	id: "17DA6550C9E3B1A9"
+	title: "Малум: алтарь и ремёсла — старт"
 	loot_size: 1
-	order_index: 32
+	order_index: 0
 	rewards: [
 		{
-			id: "01A535D31D4EA4AB"
+			id: "5041B0ED7C8FA042"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "341B35526D554601"
+			id: "7956D01D0551E745"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "63588F99A9D8544B"
+			id: "44C03F368C2C8323"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "39C827897396C288"
+			id: "2E5C09D976AFEA65"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "7117F4F4518DAC37"
+			id: "66D3AF5239EA3DC5"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

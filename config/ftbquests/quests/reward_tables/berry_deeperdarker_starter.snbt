@@ -1,51 +1,47 @@
 {
-	id: "03DE0601B8DC3D1F"
-	title: "Начало — стартовый пул"
+	id: "2787E0F186795F84"
+	title: "Глубины и Тьма — старт"
 	loot_size: 1
-	order_index: 33
+	order_index: 0
 	rewards: [
 		{
-			id: "7756388FF8633344"
+			id: "0AD117AD7ACD31B0"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "39098B4E1A61B114"
+			id: "0315E9C00B0416BE"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "10D53815186F7061"
+			id: "004D88BE68B9AA89"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "60A0830691EC4CB8"
+			id: "04BC26D63B8F1C36"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "0AAD96CBD08AED73"
+			id: "583C2ACA93906989"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

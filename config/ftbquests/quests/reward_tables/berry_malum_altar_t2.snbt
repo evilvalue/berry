@@ -1,0 +1,98 @@
+{
+	id: "6A42AF8FE11BC308"
+	title: "Малум: алтарь и ремёсла — финал"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			id: "04E08F7A3C5013BD"
+			item: {
+				count: 1
+				id: "malum:necklace_of_the_narrow_edge"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5EDD1921C8461792"
+			item: {
+				count: 1
+				id: "malum:necklace_of_blissful_harmony"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "6A2205997AB2665F"
+			item: {
+				count: 1
+				id: "malum:belt_of_the_magebane"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "48B27699B261815A"
+			item: {
+				count: 1
+				id: "malum:glass_brooch"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0279983B87F3BDC8"
+			item: {
+				count: 1
+				id: "malum:gluttonous_brooch"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "23F0F0021E041EEE"
+			item: {
+				count: 1
+				id: "malum:soulwood_totem_base"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0BDFC8CDA984CACB"
+			item: {
+				count: 1
+				id: "malum:rune_of_flowing_grasp"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1C2135767D2FF109"
+			item: {
+				count: 1
+				id: "malum:rune_of_howling_gale"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "01758F9A6EB668D2"
+			item: {
+				count: 1
+				id: "malum:rune_of_stone_ward"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "134E36F3F416E82B"
+			item: {
+				count: 1
+				id: "malum:rune_of_fiery_embrace"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

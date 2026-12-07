@@ -1,51 +1,47 @@
 {
-	id: "6832B8DA55D31524"
-	title: "Ботаника — стартовый пул"
+	id: "59FF7A3E60937902"
+	title: "Первые шаги — старт"
 	loot_size: 1
-	order_index: 27
+	order_index: 0
 	rewards: [
 		{
-			id: "6E26E55A4D4D3D80"
+			id: "2EC3879AACCC184A"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "59FD371690831485"
+			id: "236549F3325A4500"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "24C9215522F2D57F"
+			id: "297418D4B4003B2E"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "5F017ACE88D00D7F"
+			id: "13C3AE17E7433E0B"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "40C137F0B1BCEBFE"
+			id: "4E67F3606FF0C790"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

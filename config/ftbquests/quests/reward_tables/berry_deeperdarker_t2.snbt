@@ -1,34 +1,97 @@
 {
-	id: "21BBAC68FA0D516D"
-	title: "Глубины — глубина"
+	id: "50D0C8C218918F6B"
+	title: "Глубины и Тьма — финал"
 	loot_size: 1
-	order_index: 9
+	order_index: 2
 	rewards: [
 		{
-			id: "7971D147D590548A"
+			id: "54294F62068EECED"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "minecraft:echo_shard"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "64AA70F33A21F6D4"
+			id: "3E6963D8C06CD369"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "deeperdarker:warden_carapace"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "464F235E4E80C330"
+			id: "32DCA982F91FA909"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "deeperdarker:reinforced_echo_shard"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "72999C8BD08D47CA"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_upgrade_smithing_template"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7BB149481556DA86"
+			item: {
+				count: 1
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3669AA937E484D5A"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_compass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2F190E8D0943E622"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_gleam"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0E85B30393CC66E8"
+			item: {
+				count: 1
+				id: "deeperdarker:echo_sapling"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "61E756A2B57A1E39"
+			item: {
+				count: 1
+				id: "deeperdarker:angler_fish"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7149AC9C9F66C58E"
+			item: {
+				count: 1
+				id: "deeperdarker:sculk_stone"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

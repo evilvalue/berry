@@ -1,51 +1,47 @@
 {
-	id: "42E88EBAE75D865F"
-	title: "Глубины — стартовый пул"
+	id: "668A23019C42EB76"
+	title: "Малум: пустота и завеса — старт"
 	loot_size: 1
-	order_index: 30
+	order_index: 0
 	rewards: [
 		{
-			id: "204A1319D9FF32AB"
+			id: "7315D2605A426F24"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "5F565EB661623435"
+			id: "2A88F339E3E8037E"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "57FBEC20FBE9EB23"
+			id: "718B06D3EA36604C"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "3BEAB4B95A174F2A"
+			id: "19B13C4B5792C1C5"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "52AEF9A5CACB6F38"
+			id: "1628022CAC8065EA"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

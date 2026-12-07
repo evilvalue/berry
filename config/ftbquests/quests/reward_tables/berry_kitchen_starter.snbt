@@ -1,51 +1,47 @@
 {
-	id: "0A840D1F4291292A"
-	title: "Горничные — стартовый пул"
+	id: "64E8DCDDD9CDFCD1"
+	title: "Кухня и погреб — старт"
 	loot_size: 1
-	order_index: 38
+	order_index: 0
 	rewards: [
 		{
-			id: "3690D6D9F4887E95"
+			id: "65BF462EE282820E"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "303D8B3944D6F87E"
+			id: "0DCE87112108718D"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "142BDBE0D6DC5DD4"
+			id: "3212DBA31BE1F704"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "7F12B4D4908E276F"
+			id: "17C7577E9C1C4204"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "191F6209B8E9FF55"
+			id: "7824BBA9773C5EFC"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

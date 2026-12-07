@@ -42,7 +42,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "275D2F52365D3E01"
-					table_id: 467034640534027536L
+					table_id: 8510465493963961773L
 					type: "random"
 				}
 			]
@@ -60,7 +60,7 @@
 				}
 			]
 			x: 4.00d
-			y: -2.19d
+			y: -4.06d
 		}
 		{
 			id: "65F11AF72B71291F"
@@ -76,7 +76,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0D34D58B3D29896B"
-					table_id: 467034640534027536L
+					table_id: 8510465493963961773L
 					type: "random"
 				}
 			]
@@ -110,7 +110,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7C015F5CFB9A2B7C"
-					table_id: 467034640534027536L
+					table_id: 8510465493963961773L
 					type: "random"
 				}
 			]
@@ -128,7 +128,7 @@
 				}
 			]
 			x: 11.10d
-			y: -6.25d
+			y: -8.75d
 		}
 		{
 			id: "63976D56761D7788"
@@ -144,7 +144,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4B13B817E62FE1AF"
-					table_id: 467034640534027536L
+					table_id: 8510465493963961773L
 					type: "random"
 				}
 			]
@@ -171,7 +171,7 @@
 				}
 			]
 			x: 11.10d
-			y: -3.75d
+			y: -6.25d
 		}
 		{
 			id: "5386120830CD20D8"
@@ -187,7 +187,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "31641709AE0D40E4"
-					table_id: 467034640534027536L
+					table_id: 8510465493963961773L
 					type: "random"
 				}
 			]
@@ -205,7 +205,7 @@
 				}
 			]
 			x: 11.10d
-			y: -8.75d
+			y: -3.75d
 		}
 		{
 			id: "451CD6237337D7F0"
@@ -221,7 +221,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2190215B50FA7134"
-					table_id: 467034640534027536L
+					table_id: 8510465493963961773L
 					type: "random"
 				}
 			]
@@ -239,7 +239,7 @@
 				}
 			]
 			x: 11.10d
-			y: 6.88d
+			y: 3.12d
 		}
 		{
 			id: "7AC434266129AB0A"
@@ -255,7 +255,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "08593BE4C2F8C322"
-					table_id: 467034640534027536L
+					table_id: 2962008319587473103L
 					type: "random"
 				}
 			]
@@ -273,7 +273,7 @@
 				}
 			]
 			x: 15.10d
-			y: 6.88d
+			y: 3.12d
 		}
 		{
 			id: "2F311F1556EB5F83"
@@ -289,7 +289,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5C0D1E9AC1603167"
-					table_id: 467034640534027536L
+					table_id: 2962008319587473103L
 					type: "random"
 				}
 			]
@@ -307,7 +307,7 @@
 				}
 			]
 			x: 19.40d
-			y: 11.25d
+			y: -1.25d
 		}
 		{
 			id: "730B6AC740191EA7"
@@ -323,7 +323,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "29BF7F1923869E7F"
-					table_id: 467034640534027536L
+					table_id: 2962008319587473103L
 					type: "random"
 				}
 			]
@@ -341,7 +341,7 @@
 				}
 			]
 			x: 19.40d
-			y: 8.75d
+			y: 1.25d
 		}
 		{
 			id: "6CD3BA46F2F7F5C0"
@@ -357,7 +357,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "26A95F6490031F2E"
-					table_id: 467034640534027536L
+					table_id: 2962008319587473103L
 					type: "random"
 				}
 			]
@@ -375,7 +375,7 @@
 				}
 			]
 			x: 19.40d
-			y: 2.50d
+			y: 7.50d
 		}
 		{
 			id: "0437EA7D1A58576D"
@@ -391,7 +391,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "579FCCD6EC947E82"
-					table_id: 8454148463008822991L
+					table_id: 2962008319587473103L
 					type: "random"
 				}
 			]
@@ -409,7 +409,7 @@
 				}
 			]
 			x: 25.10d
-			y: 1.25d
+			y: 3.75d
 		}
 		{
 			id: "2CB01B23C74E629D"
@@ -425,7 +425,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "16EA0D7A03F0B29E"
-					table_id: 8454148463008822991L
+					table_id: 2962008319587473103L
 					type: "random"
 				}
 			]
@@ -443,7 +443,7 @@
 				}
 			]
 			x: 25.10d
-			y: -1.25d
+			y: 6.25d
 		}
 		{
 			id: "1C007CDE3281B5F6"
@@ -459,7 +459,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2028852747F219BA"
-					table_id: 8454148463008822991L
+					table_id: 2962008319587473103L
 					type: "random"
 				}
 			]
@@ -477,7 +477,7 @@
 				}
 			]
 			x: 25.10d
-			y: 3.75d
+			y: 8.75d
 		}
 		{
 			id: "0C1985DAA99A6748"
@@ -493,7 +493,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "54EFC20D2057E2B9"
-					table_id: 8454148463008822991L
+					table_id: 2962008319587473103L
 					type: "random"
 				}
 			]
@@ -511,7 +511,7 @@
 				}
 			]
 			x: 25.10d
-			y: 6.25d
+			y: 11.25d
 		}
 	]
 }

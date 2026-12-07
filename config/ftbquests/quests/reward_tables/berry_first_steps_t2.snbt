@@ -1,34 +1,79 @@
 {
-	id: "62C4ECF687B35F42"
-	title: "Начало — глубина"
+	id: "356D8F215699B918"
+	title: "Первые шаги — финал"
 	loot_size: 1
-	order_index: 15
+	order_index: 2
 	rewards: [
 		{
-			id: "4582F968F7FE7927"
+			id: "7C19A2BDA976F101"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "minecraft:oak_log"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "3BF842C2A2B742F2"
+			id: "044D57DA5B4DDD9F"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "minecraft:crafting_table"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "7BEDD9CE8CCDB7EA"
+			id: "65365B113F7CAC4C"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "minecraft:cooked_beef"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2AFE9E9817EB87D2"
+			item: {
+				count: 1
+				id: "minecraft:white_bed"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3635EC146D9EAE83"
+			item: {
+				count: 1
+				id: "minecraft:wooden_pickaxe"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1A4C46DDAD3070F1"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "64D29193E7239088"
+			item: {
+				count: 1
+				id: "minecraft:stone_pickaxe"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5575B32049841558"
+			item: {
+				count: 1
+				id: "minecraft:furnace"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

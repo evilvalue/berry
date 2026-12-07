@@ -1,0 +1,98 @@
+{
+	id: "1A4ECD9B08E0A85F"
+	title: "Тауматургия: основы — финал"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			id: "3464FA8DB9E41E73"
+			item: {
+				count: 1
+				id: "thaumictinkerer:travel_slab"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "6A55719426441BE0"
+			item: {
+				count: 1
+				id: "thaumictinkerer:travel_stairs"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0FF1597F1BD05AFF"
+			item: {
+				count: 1
+				id: "thaumictinkerer:ward_slab"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3F84E5D9739B447D"
+			item: {
+				count: 1
+				id: "thaumictinkerer:infused_seeds"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "036A90AD216767B9"
+			item: {
+				count: 1
+				id: "thaumictinkerer:infused_messis_soul_aspect"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "12C7B1C3EBA6C81F"
+			item: {
+				count: 1
+				id: "thaumictinkerer:blood_sword"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7106CFF55FAD0113"
+			item: {
+				count: 1
+				id: "thaumictinkerer:boots_of_the_horizontal_shield"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3E1E6A7D2C7E370D"
+			item: {
+				count: 1
+				id: "thaumictinkerer:leggings_of_the_burning_mantle"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5EA2E55E14F6959A"
+			item: {
+				count: 1
+				id: "thaumictinkerer:robes_of_the_stratosphere"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "564B0085471578A8"
+			item: {
+				count: 1
+				id: "thaumictinkerer:cowl_of_the_abyssal_depths"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

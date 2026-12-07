@@ -1,34 +1,97 @@
 {
-	id: "2D8CC00B067892E8"
-	title: "Кросс-мод — глубина"
+	id: "55198E4FE532300E"
+	title: "Перекрёстки школ — финал"
 	loot_size: 1
-	order_index: 5
+	order_index: 2
 	rewards: [
 		{
-			id: "182548A086F0602E"
+			id: "5403DE947D68BB37"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "malum:refined_soulstone"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "04D03C8AC929A66B"
+			id: "402CC7D978DCB1E5"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "thaumaturge:amber"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "79109A2D60196524"
+			id: "3204281FC86A5058"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "malum:soul_stained_steel_ingot"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "128C996E901EB75B"
+			item: {
+				count: 1
+				id: "botania:mana_powder"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "05FC4EF4D3F6FBA4"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "44C3C30708FE1C13"
+			item: {
+				count: 1
+				id: "botania:manasteel_ingot"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7EA6F069A66536D7"
+			item: {
+				count: 1
+				id: "botania:mana_pearl"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "06446193F64159B2"
+			item: {
+				count: 1
+				id: "botania:terrasteel_ingot"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "6120A4B8875DEAA4"
+			item: {
+				count: 1
+				id: "malum:runic_workbench"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0954F8212533730C"
+			item: {
+				count: 1
+				id: "thaumaturge:infusion_matrix"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

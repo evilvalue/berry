@@ -1,34 +1,97 @@
 {
-	id: "75848B495DCE40CD"
-	title: "Кухня народов — начало"
+	id: "077049AA18BB1EA3"
+	title: "Сад и кухни народов — середина"
 	loot_size: 1
-	order_index: 20
+	order_index: 1
 	rewards: [
 		{
-			id: "5643C688BE880318"
+			id: "68CCF7CD1AACD792"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "croptopia:rum"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "62187B3F8AFB7ECD"
+			id: "0A9F7EC3BA6CE82F"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "farmersdelight:milk_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "5F2A0D22500D4FE9"
+			id: "6B744B2A3468211A"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "farm_and_charm:dough"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "65FA584EB47A1FC4"
+			item: {
+				count: 1
+				id: "bakery:sweet_dough"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "016EE652CDEFDC72"
+			item: {
+				count: 1
+				id: "bakery:cake_dough"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2CDEBFE0C3D5A4C8"
+			item: {
+				count: 1
+				id: "brewery:wooden_brewingstation"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "380CD65F227AD2E5"
+			item: {
+				count: 1
+				id: "brewery:beer_mug"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "34129261604000F5"
+			item: {
+				count: 1
+				id: "candlelight:cobblestone_stove"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "027969476172DA08"
+			item: {
+				count: 1
+				id: "candlelight:cooking_hat"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "423A181FE1BEF90E"
+			item: {
+				count: 1
+				id: "croptopia:tomato"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

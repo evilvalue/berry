@@ -1,0 +1,53 @@
+{
+	id: "761B3F46C0F0F5AD"
+	title: "Малум: духи — старт"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			id: "395C9C4EB0E87672"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4CF7DB0B2A4E1B80"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3F2AFC2B32BA062C"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7618BDA5D2D8DC2B"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "604F4121ABE20CC9"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

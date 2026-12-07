@@ -23,7 +23,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "136D3F3B93F16A51"
-					table_id: 467034640534027536L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -40,8 +40,8 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: 1.09d
+			x: 0.00d
+			y: 0.00d
 		}
 		{
 			id: "79879E3A9FB9E20F"
@@ -57,7 +57,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2003E52B989A30E9"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -74,8 +74,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: 28.75d
+			x: 16.52d
+			y: 1.30d
 		}
 		{
 			id: "07BB189A8F380158"
@@ -91,7 +91,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "6B8484D148554594"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -108,8 +108,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: 37.19d
+			x: 15.22d
+			y: 6.54d
 		}
 		{
 			id: "2D1D801ACA9428EC"
@@ -125,7 +125,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "25F9379D84B3703B"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -142,8 +142,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: 3.44d
+			x: -4.26d
+			y: 16.01d
 		}
 		{
 			id: "254386154C47D983"
@@ -159,7 +159,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1E11844906A4032E"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -239,8 +239,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: -6.25d
+			x: 4.52d
+			y: 18.83d
 		}
 		{
 			id: "3F499D47D8CC51CA"
@@ -256,7 +256,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4359D28449E1D0EA"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -300,8 +300,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: -11.25d
+			x: -17.89d
+			y: -7.41d
 		}
 		{
 			id: "7B196C44E42AFF19"
@@ -317,7 +317,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3A73944EB134B76F"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -334,8 +334,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: -12.50d
+			x: -14.76d
+			y: -7.52d
 		}
 		{
 			id: "2A7408F37629ABB8"
@@ -351,7 +351,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1EE269CBD03842A8"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -368,8 +368,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: 33.75d
+			x: 18.83d
+			y: 4.52d
 		}
 		{
 			id: "064D915F567CE0D4"
@@ -385,7 +385,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1CFC8461C44A70B6"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -402,8 +402,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: -13.75d
+			x: -16.51d
+			y: -10.12d
 		}
 		{
 			id: "1FB91B4ED1591F02"
@@ -419,7 +419,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "67D3BC3CAB44BFAE"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -436,8 +436,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: 31.25d
+			x: -12.60d
+			y: -10.76d
 		}
 		{
 			id: "36826B90EAA21420"
@@ -453,7 +453,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "39461E9C43F84F65"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -470,8 +470,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: -8.75d
+			x: -10.76d
+			y: -12.60d
 		}
 		{
 			id: "3C5E07C937D60EF0"
@@ -487,7 +487,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "266B5ADEEF2D24A4"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -504,8 +504,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: -17.50d
+			x: -7.52d
+			y: -14.76d
 		}
 		{
 			id: "1304E68D018C88EF"
@@ -521,7 +521,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4E6F3364B2881348"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -538,8 +538,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: -18.75d
+			x: -10.12d
+			y: -16.51d
 		}
 		{
 			id: "2C2B43F905F6EE18"
@@ -555,7 +555,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "498B5C470837FE67"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -572,8 +572,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: -16.25d
+			x: -7.41d
+			y: -17.89d
 		}
 		{
 			id: "7E87BDD7D46BE97D"
@@ -589,7 +589,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3E61251204AFBBFF"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -606,8 +606,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: 13.12d
+			x: -13.29d
+			y: 14.09d
 		}
 		{
 			id: "59AE0A760895D248"
@@ -623,7 +623,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "12336C30699971BF"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -640,8 +640,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 16.25d
+			x: 1.74d
+			y: 22.10d
 		}
 		{
 			id: "43669C69DCA553B9"
@@ -657,7 +657,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3A7A6DBCE54319E2"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -674,8 +674,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 18.75d
+			x: -1.74d
+			y: 22.10d
 		}
 		{
 			id: "315132FF53110796"
@@ -691,7 +691,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5493DCAC118CE9C2"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -708,8 +708,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 13.75d
+			x: -5.18d
+			y: 21.56d
 		}
 		{
 			id: "0E16926E143EFCE7"
@@ -725,7 +725,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "563B8C1162666EA6"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -751,8 +751,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 11.25d
+			x: -8.48d
+			y: 20.48d
 		}
 		{
 			id: "76EFC354F6BF0481"
@@ -768,7 +768,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "58E1188FBE1CBA23"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -785,8 +785,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 0.00d
+			x: -15.68d
+			y: 15.68d
 		}
 		{
 			id: "30F56A07F179B691"
@@ -802,7 +802,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "788719333360F8E8"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -819,8 +819,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 1.25d
+			x: -13.05d
+			y: 21.29d
 		}
 		{
 			id: "595BEC936753ABB3"
@@ -836,7 +836,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3672067A66C69DA7"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -853,8 +853,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: -3.75d
+			x: -16.22d
+			y: 18.99d
 		}
 		{
 			id: "2F1F5F0F08A2586F"
@@ -870,7 +870,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "656E869AD6BA11DF"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -887,8 +887,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 3.75d
+			x: -18.99d
+			y: 16.22d
 		}
 		{
 			id: "25CD19EA82E7C45B"
@@ -904,7 +904,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "32EC8BC354324BE8"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -921,8 +921,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: -1.25d
+			x: -21.29d
+			y: 13.05d
 		}
 		{
 			id: "7B321FAA36A95B58"
@@ -938,7 +938,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "306B5219784D985B"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -955,8 +955,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 22.50d
+			x: -21.08d
+			y: 6.85d
 		}
 		{
 			id: "6AEC70FA1E1A1199"
@@ -972,7 +972,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "758264F3DF4E6A7B"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -989,8 +989,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 23.75d
+			x: -23.07d
+			y: 9.56d
 		}
 		{
 			id: "28BF3D5B7ADB8DF2"
@@ -1006,7 +1006,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1E64AAC6465F759B"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1023,8 +1023,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 21.25d
+			x: -24.28d
+			y: 5.83d
 		}
 		{
 			id: "48C8B7733A7CDD5A"
@@ -1040,7 +1040,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "46DD8044A71BA807"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1057,8 +1057,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 7.50d
+			x: -22.17d
+			y: 0.00d
 		}
 		{
 			id: "473ACEC455D9CE74"
@@ -1074,7 +1074,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "03A8CCFBA6978465"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1091,8 +1091,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 6.25d
+			x: -24.89d
+			y: 1.96d
 		}
 		{
 			id: "368AEC8E49A6BF08"
@@ -1108,7 +1108,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "770757F958806154"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1125,8 +1125,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 8.75d
+			x: -24.89d
+			y: -1.96d
 		}
 		{
 			id: "71DF74960B2DC664"
@@ -1142,7 +1142,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4123090E812D3160"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1168,8 +1168,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 26.25d
+			x: -21.56d
+			y: -5.18d
 		}
 		{
 			id: "356862FC00D8E76B"
@@ -1185,7 +1185,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "65F8FB5282329F0E"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1202,8 +1202,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 46.25d
+			x: 21.29d
+			y: 13.05d
 		}
 		{
 			id: "0B2B071F951690E6"
@@ -1220,7 +1220,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "033B573B9AD3BB16"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1246,8 +1246,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 11.25d
+			x: -9.56d
+			y: 23.07d
 		}
 		{
 			id: "03C8883BA78CCC3A"
@@ -1263,7 +1263,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "373ED33CADD64F4B"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1280,8 +1280,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: 40.62d
+			x: 16.24d
+			y: 10.55d
 		}
 		{
 			id: "573E20D7D4AE2195"
@@ -1297,7 +1297,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "59470947208B070E"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1314,8 +1314,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 36.25d
+			x: 20.48d
+			y: 8.48d
 		}
 		{
 			id: "03EC020425612875"
@@ -1331,7 +1331,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "75C62FE98961E1AA"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1348,8 +1348,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: 45.00d
+			x: 16.08d
+			y: 15.26d
 		}
 		{
 			id: "3B2342D2441BC831"
@@ -1365,7 +1365,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "6D5BFE30B201675E"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1382,8 +1382,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 48.75d
+			x: 18.99d
+			y: 16.22d
 		}
 		{
 			id: "76318460B12CE3B0"
@@ -1399,7 +1399,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0851D3FDFA48C0F3"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -1416,8 +1416,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: -21.25d
+			x: -3.87d
+			y: -16.11d
 		}
 		{
 			id: "4233AD64FE3E37CA"
@@ -1433,7 +1433,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2995E942754E92EA"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1450,8 +1450,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: -21.25d
+			x: -4.52d
+			y: -18.83d
 		}
 		{
 			id: "10522D9C96BC64BF"
@@ -1467,7 +1467,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "11088B7782699109"
-					table_id: 8454148463008822991L
+					table_id: 1718797605454197161L
 					type: "random"
 				}
 			]
@@ -1484,8 +1484,8 @@
 					type: "item"
 				}
 			]
-			x: 19.00d
-			y: -35.00d
+			x: 9.38d
+			y: -13.66d
 		}
 		{
 			id: "2EA61A7B43E01D67"
@@ -1501,7 +1501,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3604BCD4A34F9575"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1518,8 +1518,8 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
-			y: -35.00d
+			x: 10.97d
+			y: -15.96d
 		}
 		{
 			id: "5E6B2546F9E8B3F2"
@@ -1535,7 +1535,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3D9EF4AF562C044B"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1552,8 +1552,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -33.75d
+			x: -1.74d
+			y: -22.10d
 		}
 		{
 			id: "77F27EA537ECD67A"
@@ -1569,7 +1569,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "68232F808724AECA"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1586,8 +1586,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -28.75d
+			x: 1.74d
+			y: -22.10d
 		}
 		{
 			id: "69C580329C6CEE78"
@@ -1603,7 +1603,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5F1EC02CDDE05470"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1620,8 +1620,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -26.25d
+			x: 5.18d
+			y: -21.56d
 		}
 		{
 			id: "7E9F1813EB832CB5"
@@ -1637,7 +1637,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5AB576A0FD5436CD"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1654,8 +1654,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -23.75d
+			x: 8.48d
+			y: -20.48d
 		}
 		{
 			id: "34D735DEFDF52FD4"
@@ -1671,7 +1671,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "410BDAF13F2F0B25"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1688,8 +1688,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -41.25d
+			x: 11.58d
+			y: -18.90d
 		}
 		{
 			id: "4DAE23610C519A8A"
@@ -1705,7 +1705,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "29CFE045586391F3"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1722,8 +1722,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -38.75d
+			x: 14.40d
+			y: -16.86d
 		}
 		{
 			id: "4AF36FE527F9770B"
@@ -1739,7 +1739,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "263CE24AC21864D4"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1756,8 +1756,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -31.25d
+			x: 16.86d
+			y: -14.40d
 		}
 		{
 			id: "05B8203EDD2C5955"
@@ -1773,7 +1773,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5ACE9BE7F7AF1D46"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1790,8 +1790,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -46.25d
+			x: 20.48d
+			y: -8.48d
 		}
 		{
 			id: "3C4288F2D7761B5A"
@@ -1807,7 +1807,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "66551C1CD2004067"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1824,8 +1824,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: -43.75d
+			x: 21.29d
+			y: -13.05d
 		}
 		{
 			id: "3687CC68F680C524"
@@ -1841,7 +1841,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1C17B88DE26E5C50"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1858,8 +1858,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: -48.75d
+			x: 23.07d
+			y: -9.56d
 		}
 		{
 			id: "6BD8BC37985500B9"
@@ -1875,7 +1875,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "24911BE17EF3A007"
-					table_id: 7704334315937970366L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1892,8 +1892,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: -46.25d
+			x: 24.28d
+			y: -5.83d
 		}
 		{
 			id: "3699D6EC1BAA0644"
@@ -1909,7 +1909,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "785AEC0603540BFC"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -1926,8 +1926,8 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
-			y: 41.25d
+			x: 13.05d
+			y: 21.29d
 		}
 		{
 			id: "5477AA890FC139CB"
@@ -1943,7 +1943,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "52029DDD693B4ACA"
-					table_id: 7704334315937970366L
+					table_id: 7656875348975141640L
 					type: "random"
 				}
 			]
@@ -1960,8 +1960,8 @@
 					type: "item"
 				}
 			]
-			x: 79.00d
-			y: 41.25d
+			x: 18.03d
+			y: 21.12d
 		}
 		{
 			id: "6DC5AE93CC0935D9"
@@ -1977,7 +1977,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2EC23FE6F2D2683E"
-					table_id: 7704334315937970366L
+					table_id: 7656875348975141640L
 					type: "random"
 				}
 			]
@@ -1994,8 +1994,8 @@
 					type: "item"
 				}
 			]
-			x: 79.00d
-			y: 38.75d
+			x: 14.51d
+			y: 23.68d
 		}
 		{
 			id: "00EFAB6E0A6FAE5F"
@@ -2011,7 +2011,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4AB0AEA660001765"
-					table_id: 7704334315937970366L
+					table_id: 7656875348975141640L
 					type: "random"
 				}
 			]
@@ -2028,8 +2028,8 @@
 					type: "item"
 				}
 			]
-			x: 79.00d
-			y: 43.75d
+			x: 10.63d
+			y: 25.66d
 		}
 		{
 			id: "4F9899631010BFAB"
@@ -2045,7 +2045,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1B83F7AF990B3F14"
-					table_id: 8454148463008822991L
+					table_id: 5787722477553995271L
 					type: "random"
 				}
 			]
@@ -2062,8 +2062,8 @@
 					type: "item"
 				}
 			]
-			x: 49.00d
-			y: -36.25d
+			x: 22.10d
+			y: -1.74d
 		}
 	]
 }

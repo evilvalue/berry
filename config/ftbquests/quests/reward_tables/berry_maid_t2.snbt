@@ -1,34 +1,79 @@
 {
-	id: "64FC061CB8A65A83"
-	title: "Горничные — глубина"
+	id: "34757FEBBD2D10C3"
+	title: "Горничные Touhou — финал"
 	loot_size: 1
-	order_index: 23
+	order_index: 2
 	rewards: [
 		{
-			id: "12287A8E5E46D296"
+			id: "541CAB5278153F59"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "touhou_little_maid:chair"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "4BB92177BA43D889"
+			id: "1F48D16061BD00A4"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "touhou_little_maid:hakurei_gohei"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "16D60461B4AEE61F"
+			id: "7EFF3EE79B0BAE06"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "touhou_little_maid:maid_backpack_small"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "013B0EE1C3B08D2C"
+			item: {
+				count: 1
+				id: "touhou_little_maid:snack_cabinet"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "24BB079339B944AC"
+			item: {
+				count: 1
+				id: "touhou_little_maid:gomoku"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "387324A10CA73AAE"
+			item: {
+				count: 1
+				id: "touhou_little_maid:bookshelf"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "6003F88B283FB71F"
+			item: {
+				count: 1
+				id: "touhou_little_maid:maid_backpack_middle"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0A56818D2FFC2786"
+			item: {
+				count: 1
+				id: "touhou_little_maid:model_switcher"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

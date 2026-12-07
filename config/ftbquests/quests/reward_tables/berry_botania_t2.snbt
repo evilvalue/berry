@@ -1,34 +1,97 @@
 {
-	id: "03D5C826A8641925"
-	title: "Ботаника — глубина"
+	id: "398C5A0391476E27"
+	title: "Ботаника — финал"
 	loot_size: 1
-	order_index: 3
+	order_index: 2
 	rewards: [
 		{
-			id: "7B6D6721BB45923F"
+			id: "1E9243E14174F3CF"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "botania:ender_air_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "457051EB7016FD85"
+			id: "015810341700EB96"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "botania:mana_mirror"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "5E1E8AAFDB882552"
+			id: "0FACC6ACAD6707B3"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "botania:alchemy_catalyst"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "08A47C13041C0885"
+			item: {
+				count: 1
+				id: "botania:hydroangeas"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1308AB7F3D8CF32A"
+			item: {
+				count: 1
+				id: "botania:narslimmus"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "684347F26D953694"
+			item: {
+				count: 1
+				id: "botania:agricarnation"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4B84D3D234648068"
+			item: {
+				count: 1
+				id: "botania:bellethorn"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "51A927413DA0AA9D"
+			item: {
+				count: 1
+				id: "botania:pollidisiac"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "26264C84EDF59C51"
+			item: {
+				count: 1
+				id: "botania:spark"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5DB5126A6C0ECCE1"
+			item: {
+				count: 1
+				id: "botania:manasteel_chestplate"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

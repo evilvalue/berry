@@ -1,0 +1,98 @@
+{
+	id: "3F0D2CEF153AC8CC"
+	title: "Малум: пустота и завеса — финал"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			id: "7C6CEC0D900BDB62"
+			item: {
+				count: 1
+				id: "gaze:rune_of_fafnir"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "724E8B3B98360BC6"
+			item: {
+				count: 1
+				id: "gaze:rune_of_beyond_the_veil"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "211EE732AC3D13B6"
+			item: {
+				count: 1
+				id: "gaze:rune_of_out_of_phase"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1155C4F9B932A7DA"
+			item: {
+				count: 1
+				id: "gaze:rune_of_blighted_presence"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1C57510A3D93B5C6"
+			item: {
+				count: 1
+				id: "gaze:rune_of_touch_of_void"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "507226F2E93952AC"
+			item: {
+				count: 1
+				id: "gaze:compromise_ring"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "06E2836FB2FAE84C"
+			item: {
+				count: 1
+				id: "gaze:charge_necklace"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "63C34112874C28A2"
+			item: {
+				count: 1
+				id: "gaze:soul_rapier"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "389984BF0BD19245"
+			item: {
+				count: 1
+				id: "gaze:splintered_world"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4E4AA61545A442A2"
+			item: {
+				count: 1
+				id: "gaze:adaptive_wheel"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

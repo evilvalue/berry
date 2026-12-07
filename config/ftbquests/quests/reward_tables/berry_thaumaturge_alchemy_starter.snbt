@@ -1,0 +1,53 @@
+{
+	id: "6A3EB292A01D6BE3"
+	title: "Тауматургия: алхимия и инфузия — старт"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			id: "1ABA03B0A8714FD3"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0740D69CE2772F98"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "749961069ADAB3A5"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "714BFD3094A82435"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "552A66E70F3BE68B"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

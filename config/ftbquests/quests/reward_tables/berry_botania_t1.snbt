@@ -1,34 +1,34 @@
 {
-	id: "1052B33D7B1E2652"
-	title: "Ботаника — начало"
+	id: "05DCF03F2990F637"
+	title: "Ботаника — середина"
 	loot_size: 1
-	order_index: 2
+	order_index: 1
 	rewards: [
 		{
-			id: "6A1D27E024FD74F4"
+			id: "524A625C57A39B63"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "botania:lexicon"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "1A33EB7845B9737F"
+			id: "6BEA33C769F91ABE"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "botania:apothecary_default"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "7DAE88A757A80402"
+			id: "6246924E47670093"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "minecraft:bread"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 	]

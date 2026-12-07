@@ -1,51 +1,47 @@
 {
-	id: "1B3AAF598BA66860"
-	title: "Исследование — стартовый пул"
+	id: "2B69B8D4608B7C9F"
+	title: "Пчеловодство — старт"
 	loot_size: 1
-	order_index: 31
+	order_index: 0
 	rewards: [
 		{
-			id: "01D663C867950775"
+			id: "0FF0E0854CD70CAB"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "5E57D76A6318677D"
+			id: "060C479AA01849B2"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "0198C0F98E038C0B"
+			id: "70D9CB5164DC8410"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "1BABC3430D314D6D"
+			id: "34D7446C190EF9A2"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "6E84B66B5B46ED9F"
+			id: "097C91EB475D4BC2"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

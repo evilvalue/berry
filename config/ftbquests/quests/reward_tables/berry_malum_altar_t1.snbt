@@ -1,0 +1,98 @@
+{
+	id: "50521EEDBD264E07"
+	title: "Малум: алтарь и ремёсла — середина"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			id: "4850F91B1014F9A8"
+			item: {
+				count: 1
+				id: "malum:spirit_altar"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "142784D336E51D11"
+			item: {
+				count: 1
+				id: "malum:runewood_item_pedestal"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "28F3FC3C0C279510"
+			item: {
+				count: 1
+				id: "malum:hallowed_gold_ingot"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4DDB6F85AE4646B8"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "189F182516A96600"
+			item: {
+				count: 1
+				id: "malum:soulwoven_silk"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1DD069C90F30E291"
+			item: {
+				count: 1
+				id: "malum:ether"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2433CAF72BFEFAB9"
+			item: {
+				count: 1
+				id: "malum:arcane_charcoal"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "188FC4357D1A5747"
+			item: {
+				count: 1
+				id: "malum:alchemical_calx"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "70D11BD166A98C08"
+			item: {
+				count: 1
+				id: "malum:runewood_obelisk"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "29F83B8712F258DA"
+			item: {
+				count: 1
+				id: "malum:runic_workbench"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

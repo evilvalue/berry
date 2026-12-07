@@ -1,51 +1,47 @@
 {
-	id: "067B3D87F6D53D10"
-	title: "Малум — стартовый пул"
+	id: "1B7289F5426C3B78"
+	title: "Перекрёстки школ — старт"
 	loot_size: 1
-	order_index: 39
+	order_index: 0
 	rewards: [
 		{
-			id: "19E6B0284986F9C2"
+			id: "630F7A8E63BE6623"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "5418C002DEBADF9F"
+			id: "235D765690746547"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "778E9503AF45093D"
+			id: "187AA452FE8184EF"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "3F4006AF02E96875"
+			id: "1FE8BA3725397702"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "353E4FB2CEC3CB86"
+			id: "5C0AD6E399AF75CB"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

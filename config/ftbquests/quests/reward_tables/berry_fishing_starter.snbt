@@ -1,51 +1,47 @@
 {
-	id: "35A8A5FFEE8033F4"
-	title: "Кухня народов — стартовый пул"
+	id: "0ECF36D35151FC65"
+	title: "Рыбалка и уловы — старт"
 	loot_size: 1
-	order_index: 37
+	order_index: 0
 	rewards: [
 		{
-			id: "005F61B494DADD29"
+			id: "50CE582B37510F76"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "278E5D73D3CEAC02"
+			id: "0D36B16DCC1607AE"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "5A5302E17D8DC788"
+			id: "53CA57EBFAD39482"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "7F72FD8790C56261"
+			id: "36DF3266D576A230"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "7C061D639D977287"
+			id: "7A5546F5BC2D4170"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

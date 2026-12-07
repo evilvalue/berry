@@ -1,51 +1,47 @@
 {
-	id: "089D9DEAE4A0FA2D"
-	title: "starter — глубина"
+	id: "41C00F45040F6D03"
+	title: "Малум: тигель и механизмы — старт"
 	loot_size: 1
-	order_index: 40
+	order_index: 0
 	rewards: [
 		{
-			id: "7ADB4613F6242D69"
+			id: "13B1C5195C63539B"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "25C905368F427D3F"
+			id: "1E9B2C57EC93FC8C"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "4A6AE42BCC7E4156"
+			id: "513DF969ACD1F2E3"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "796EEBDD50634258"
+			id: "220187D75D3F1BF8"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "51D0496BF76A8C4E"
+			id: "6B0A8C9255CC16DD"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

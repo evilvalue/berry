@@ -1,0 +1,89 @@
+{
+	id: "58B17FA5E91C7BEF"
+	title: "Тауматургия: механизмы — середина"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			id: "5F5852DE9AF0C499"
+			item: {
+				count: 1
+				id: "thaumaturge:goggles_revealing"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "55F3635E8BC94864"
+			item: {
+				count: 1
+				id: "thaumaturge:item_grate"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "22FF79B9FCF93559"
+			item: {
+				count: 1
+				id: "thaumaturge:candle_holder_brass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "26ACD2455A762782"
+			item: {
+				count: 1
+				id: "thaumaturge:mechanism_simple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "35009FC58707752B"
+			item: {
+				count: 1
+				id: "thaumaturge:plate_iron"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "53781A6DE7B2C499"
+			item: {
+				count: 1
+				id: "thaumaturge:mirrored_glass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4C895B97BBFEB08D"
+			item: {
+				count: 1
+				id: "thaumaturge:lamp_arcane"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "30A4DF0375BC5E81"
+			item: {
+				count: 1
+				id: "thaumaturge:hungry_chest"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7176B3024A97F30F"
+			item: {
+				count: 1
+				id: "thaumaturge:infernal_furnace"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

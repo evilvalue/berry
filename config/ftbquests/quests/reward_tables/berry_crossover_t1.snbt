@@ -1,34 +1,34 @@
 {
-	id: "72E9ACBD313062E5"
-	title: "Кросс-мод — начало"
+	id: "00DF5C952567E23C"
+	title: "Перекрёстки школ — середина"
 	loot_size: 1
-	order_index: 4
+	order_index: 1
 	rewards: [
 		{
-			id: "64F5F12B4CDA4715"
+			id: "7418DB4E7FC86B15"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "malum:refined_soulstone"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "1D40CF62DE59B5A4"
+			id: "61923DB2826213D1"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "thaumaturge:amber"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "21AD1C5489B9F968"
+			id: "10EFE733D5DE3418"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "malum:soul_stained_steel_ingot"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 	]

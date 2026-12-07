@@ -1,34 +1,43 @@
 {
-	id: "4592C4E1550E5EDF"
-	title: "Пчёлы — начало"
+	id: "44CD3701DAA44E86"
+	title: "Пчеловодство — середина"
 	loot_size: 1
-	order_index: 0
+	order_index: 1
 	rewards: [
 		{
-			id: "5835734B7C3BBA57"
+			id: "6EE455C32ACF5933"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "minecraft:honeycomb"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "6440813334F1249A"
+			id: "69292ACE093E7086"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "productivebees:advanced_oak_beehive"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "654C0D864ACD7179"
+			id: "43A68814FCB2CE4F"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "minecraft:honey_bottle"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0CAA4797F006C818"
+			item: {
+				count: 1
+				id: "minecraft:beehive"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

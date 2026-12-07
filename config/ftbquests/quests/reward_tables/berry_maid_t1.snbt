@@ -1,34 +1,34 @@
 {
-	id: "53C394B71A988F9F"
-	title: "Горничные — начало"
+	id: "0D98172EE8A10F37"
+	title: "Горничные Touhou — середина"
 	loot_size: 1
-	order_index: 22
+	order_index: 1
 	rewards: [
 		{
-			id: "408594EEAE070B14"
+			id: "227B448E7A1A1560"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "touhou_little_maid:chair"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "62F659EC2DA2ED51"
+			id: "4C9E102EB3C79AF3"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "touhou_little_maid:hakurei_gohei"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "1B87795430D45788"
+			id: "5E0A0DEF4FD09CA4"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "minecraft:bread"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 	]

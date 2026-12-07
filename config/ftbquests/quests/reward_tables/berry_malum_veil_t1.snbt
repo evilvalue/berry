@@ -1,0 +1,71 @@
+{
+	id: "548E774C7A12624A"
+	title: "Малум: пустота и завеса — середина"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			id: "169657B697E932D9"
+			item: {
+				count: 1
+				id: "malum:ring_of_the_endless_well"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "69576F7E9F39509E"
+			item: {
+				count: 1
+				id: "malum:null_slate"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "109C530399156976"
+			item: {
+				count: 1
+				id: "malum:encyclopedia_esoterica"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0415CA4AA4B758D2"
+			item: {
+				count: 1
+				id: "malum:ring_of_echoing_arcana"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "21E3CBBAFE8DE569"
+			item: {
+				count: 1
+				id: "malum:ring_of_growing_flesh"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "30FAF025BAB4C5F7"
+			item: {
+				count: 1
+				id: "malum:ring_of_gruesome_concentration"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5BF991D71BB07B83"
+			item: {
+				count: 1
+				id: "malum:tophat"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

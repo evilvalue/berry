@@ -1,34 +1,79 @@
 {
-	id: "32EBCC3D9D700B65"
-	title: "Рыбалка — начало"
+	id: "498C8AF432E9B779"
+	title: "Рыбалка и уловы — середина"
 	loot_size: 1
-	order_index: 16
+	order_index: 1
 	rewards: [
 		{
-			id: "44DB36C0210ABCEF"
+			id: "1C15C86C44E35684"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "starcatcher:humble_rod"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "42F1F14D5CF282B7"
+			id: "2D1ABDE2C4233BC5"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "starcatcher:bobber"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "48B6A35BA77BC89C"
+			id: "6A5B97150DF0684E"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "starcatcher:hook"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1D53DFD284A13905"
+			item: {
+				count: 1
+				id: "starcatcher:almighty_worm"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "39FE0CF7D0F38F3B"
+			item: {
+				count: 1
+				id: "starcatcher:lush_bait"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2305D6FE215FD692"
+			item: {
+				count: 1
+				id: "starcatcher:aquarium"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1DABD38ECC02C9EE"
+			item: {
+				count: 1
+				id: "starcatcher:oak_fish_plaque"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "74457DD58D86BB32"
+			item: {
+				count: 1
+				id: "starcatcher:oak_tackle_box_boat"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

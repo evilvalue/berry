@@ -1,34 +1,70 @@
 {
-	id: "627FF91C1C324868"
-	title: "Исследование — начало"
+	id: "4ADBCA20F01375B0"
+	title: "Исследование мира — середина"
 	loot_size: 1
-	order_index: 10
+	order_index: 1
 	rewards: [
 		{
-			id: "66BBBCD41337FF2E"
+			id: "793C865079315733"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "minecraft:compass"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "42F645B004D2904D"
+			id: "29629152C48E3668"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "deeperdarker:resonarium_sword"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "5EE73FC7AB716595"
+			id: "780152765346E23C"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "minecraft:ender_pearl"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "71073BA616CF4B65"
+			item: {
+				count: 1
+				id: "deeperdarker:warden_carapace"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "26D2672CA171CAA7"
+			item: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7F354E95AA317C12"
+			item: {
+				count: 1
+				id: "minecraft:oak_boat"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "66F9A48CA5105AF9"
+			item: {
+				count: 1
+				id: "minecraft:sculk"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

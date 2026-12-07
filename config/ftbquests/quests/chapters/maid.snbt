@@ -41,7 +41,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7DA98F0A80EC0253"
-					table_id: 757745065217042730L
+					table_id: 913418557398177359L
 					type: "random"
 				}
 			]
@@ -76,7 +76,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3A7E7A48969309F6"
-					table_id: 757745065217042730L
+					table_id: 913418557398177359L
 					type: "random"
 				}
 			]
@@ -109,7 +109,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "1F7B30C49B57D7DC"
-					table_id: 757745065217042730L
+					table_id: 979558409191886647L
 					type: "random"
 				}
 			]
@@ -126,7 +126,7 @@
 				}
 			]
 			x: 13.70d
-			y: -1.25d
+			y: -3.75d
 		}
 		{
 			id: "7F66E1D71604A0C2"
@@ -142,7 +142,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "66C3683CF071D5D7"
-					table_id: 757745065217042730L
+					table_id: 979558409191886647L
 					type: "random"
 				}
 			]
@@ -159,7 +159,7 @@
 				}
 			]
 			x: 17.70d
-			y: -1.25d
+			y: -3.75d
 		}
 		{
 			id: "04E521779B02C69D"
@@ -175,7 +175,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "16B66D83BC633DFD"
-					table_id: 757745065217042730L
+					table_id: 979558409191886647L
 					type: "random"
 				}
 			]
@@ -192,7 +192,7 @@
 				}
 			]
 			x: 13.70d
-			y: -3.75d
+			y: -1.25d
 		}
 		{
 			id: "7371EA996A6F0FE6"
@@ -208,7 +208,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "5D8ED1EEEC556EAD"
-					table_id: 757745065217042730L
+					table_id: 979558409191886647L
 					type: "random"
 				}
 			]
@@ -225,7 +225,7 @@
 				}
 			]
 			x: 13.70d
-			y: 3.75d
+			y: 1.25d
 		}
 		{
 			id: "775540DC0B04FE4E"
@@ -241,7 +241,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "66F4610104EA7848"
-					table_id: 757745065217042730L
+					table_id: 979558409191886647L
 					type: "random"
 				}
 			]
@@ -258,7 +258,7 @@
 				}
 			]
 			x: 13.70d
-			y: 1.25d
+			y: 3.75d
 		}
 		{
 			id: "6922035345AF3B80"
@@ -274,7 +274,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "0621497C461D8B8B"
-					table_id: 757745065217042730L
+					table_id: 979558409191886647L
 					type: "random"
 				}
 			]
@@ -291,7 +291,7 @@
 				}
 			]
 			x: 17.70d
-			y: -3.75d
+			y: -1.25d
 		}
 	]
 	group: "65B288939F3A00D3"

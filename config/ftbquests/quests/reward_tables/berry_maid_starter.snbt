@@ -1,51 +1,47 @@
 {
-	id: "021BE023C120D236"
-	title: "Gaze — стартовый пул"
+	id: "0CAD1D56A4F7D64F"
+	title: "Горничные Touhou — старт"
 	loot_size: 1
-	order_index: 35
+	order_index: 0
 	rewards: [
 		{
-			id: "5BF61BFCE3B05B2C"
+			id: "72BE7819550E954B"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "57F02A9EE4539E26"
+			id: "5246F40A2379C142"
 			item: {
 				count: 1
 				id: "minecraft:coal"
 			}
-			count: 6
+			count: 1
 			weight: 1.0f
-			random_bonus: 6
 		}
 		{
-			id: "6B606201C6E06E87"
+			id: "0F7C4D53F4572C83"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"
 			}
-			count: 4
+			count: 1
 			weight: 1.0f
-			random_bonus: 4
 		}
 		{
-			id: "68AEF89488C478D7"
+			id: "7DC20E6AB5609CBA"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "107014A662F416FC"
+			id: "52910B0ECDEA2CFC"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

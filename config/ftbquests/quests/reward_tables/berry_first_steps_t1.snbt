@@ -1,34 +1,43 @@
 {
-	id: "5AAE318842534AD7"
-	title: "Начало — начало"
+	id: "464A469F8C47A99B"
+	title: "Первые шаги — середина"
 	loot_size: 1
-	order_index: 14
+	order_index: 1
 	rewards: [
 		{
-			id: "2C8672AE9AC49A51"
+			id: "3645752CF4B6EB2A"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "minecraft:oak_log"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "7D235AE206C7B498"
+			id: "481AB06B6DAB5005"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "minecraft:crafting_table"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "1E430962431A5713"
+			id: "00D11158446DC92D"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "minecraft:cooked_beef"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4F75C6E609AB4A36"
+			item: {
+				count: 1
+				id: "minecraft:white_bed"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]

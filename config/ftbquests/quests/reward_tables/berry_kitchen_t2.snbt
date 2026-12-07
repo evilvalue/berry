@@ -1,34 +1,97 @@
 {
-	id: "57DFCAE028470885"
-	title: "Кухня — глубина"
+	id: "6EFC70A527A5D3BA"
+	title: "Кухня и погреб — финал"
 	loot_size: 1
-	order_index: 19
+	order_index: 2
 	rewards: [
 		{
-			id: "3812A4FDF3342E24"
+			id: "1CFC022F1DE27128"
 			item: {
 				count: 1
-				id: "minecraft:cookie"
+				id: "moredelight:toast_with_honey"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "6E78E7EAAC5DDC41"
+			id: "0BF860F91D326437"
 			item: {
 				count: 1
-				id: "minecraft:pumpkin_pie"
+				id: "veggiesdelight:garlic_bread"
 			}
-			count: 2
+			count: 1
 			weight: 1.0f
 		}
 		{
-			id: "0642A0E55989C7C9"
+			id: "79204D1F19158882"
 			item: {
 				count: 1
-				id: "minecraft:melon_slice"
+				id: "candlelight:cooking_pot"
 			}
-			count: 2
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "48051B515A31BD57"
+			item: {
+				count: 1
+				id: "farm_and_charm:butter"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "020A1CDC648E2687"
+			item: {
+				count: 1
+				id: "vinery:grapevine_pot"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0583F8D47320A11F"
+			item: {
+				count: 1
+				id: "sdvf:autumns_bounty"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "179E2018848BE707"
+			item: {
+				count: 1
+				id: "brewery:barrel_main"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3687975FDEFBE1D7"
+			item: {
+				count: 1
+				id: "coffee_delight:coffee_beans"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7921387A67C3DC15"
+			item: {
+				count: 1
+				id: "brewery:hops"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "78E9AB3103264B7C"
+			item: {
+				count: 1
+				id: "coffee_delight:cap_black_coffee"
+			}
+			count: 1
 			weight: 1.0f
 		}
 	]
