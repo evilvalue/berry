@@ -5,7 +5,7 @@
 	}
 	id: "7C901C2AB87EEDDF"
 	title: "Горничные Touhou"
-	order_index: 4
+	order_index: 3
 	images: [
 		{
 			height: 4.0d
@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 3.00d
-			y: 10.00d
+			x: 0.85d
+			y: 8.50d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 16.00d
-			y: 11.50d
+			x: 13.85d
+			y: 10.00d
 		}
 	]
 	quests: [
@@ -45,7 +45,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -80,7 +80,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -92,7 +92,7 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
+			x: 8.00d
 			y: 0.00d
 		}
 		{
@@ -113,7 +113,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -125,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: -1.50d
+			x: 13.70d
+			y: -1.25d
 		}
 		{
 			id: "7F66E1D71604A0C2"
@@ -146,7 +146,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -158,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: -1.50d
+			x: 17.70d
+			y: -1.25d
 		}
 		{
 			id: "04E521779B02C69D"
@@ -179,7 +179,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -191,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: -4.50d
+			x: 13.70d
+			y: -3.75d
 		}
 		{
 			id: "7371EA996A6F0FE6"
@@ -212,7 +212,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -224,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: 4.50d
+			x: 13.70d
+			y: 3.75d
 		}
 		{
 			id: "775540DC0B04FE4E"
@@ -245,7 +245,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -257,8 +257,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: 1.50d
+			x: 13.70d
+			y: 1.25d
 		}
 		{
 			id: "6922035345AF3B80"
@@ -278,7 +278,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -290,8 +290,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: -4.50d
+			x: 17.70d
+			y: -3.75d
 		}
 	]
 	group: "65B288939F3A00D3"

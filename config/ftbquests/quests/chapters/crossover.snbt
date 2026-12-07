@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 3.00d
-			y: 11.50d
+			x: 2.15d
+			y: 8.50d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 16.00d
-			y: 13.00d
+			x: 15.15d
+			y: 10.00d
 		}
 	]
 	quests: [
@@ -48,7 +48,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -60,8 +60,8 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
-			y: 0.00d
+			x: 12.00d
+			y: 1.25d
 		}
 		{
 			id: "21236DAD53D7A045"
@@ -79,7 +79,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -91,9 +91,11 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: 3.00d
-			dependencies: [ ]
+			x: 8.00d
+			y: 1.25d
+			dependencies: [
+				"366E97505BE1C63D"
+			]
 		}
 		{
 			id: "737844DFCEB4AA8C"
@@ -114,7 +116,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -126,8 +128,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: 3.00d
+			x: 16.30d
+			y: 3.75d
 		}
 		{
 			id: "585EDD1966362DDC"
@@ -148,7 +150,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -160,8 +162,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: 0.00d
+			x: 16.30d
+			y: 1.25d
 		}
 		{
 			id: "526CD97B585DE6E8"
@@ -182,7 +184,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -194,8 +196,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: -3.00d
+			x: 16.30d
+			y: -1.25d
 		}
 		{
 			id: "35E453F263C83D66"
@@ -213,7 +215,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -225,14 +227,20 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: -6.00d
-			dependencies: [ ]
+			x: 8.00d
+			y: -3.75d
+			dependencies: [
+				"4C5BB4A737DCFE4E"
+				"366E97505BE1C63D"
+			]
 		}
 		{
 			id: "1DF040C06BB6DFC0"
 			dependencies: [
 				"526CD97B585DE6E8"
+				"1635774F1F2B5D74"
+				"10522D9C96BC64BF"
+				"17D071A93890B64F"
 			]
 			shape: "hexagon"
 			rewards: [
@@ -248,7 +256,7 @@
 					type: "random"
 				}
 			]
-			size: 1.75d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -278,14 +286,12 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: -3.00d
+			x: 20.30d
+			y: -1.25d
 		}
 		{
 			id: "366E97505BE1C63D"
-			dependencies: [
-				"585EDD1966362DDC"
-			]
+			dependencies: [ ]
 			rewards: [
 				{
 					id: "7342CBD9E5C6742B"
@@ -299,7 +305,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -311,74 +317,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: 0.00d
-		}
-		{
-			id: "4B7E55F1D9728301"
-			dependencies: [
-				"21236DAD53D7A045"
-			]
-			rewards: [
-				{
-					id: "40F855AA77362774"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "69A1A3BE9C9D06AF"
-					table_id: 7280376899629866741L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "03B48F3F0348AFA9"
-					item: {
-						count: 1
-						id: "masterfulbotany:kvasir_mead"
-					}
-					type: "item"
-				}
-			]
-			x: 10.00d
-			y: 6.00d
-		}
-		{
-			id: "6768196511685D75"
-			dependencies: [
-				"35E453F263C83D66"
-			]
-			rewards: [
-				{
-					id: "1188CC664142D009"
-					type: "xp"
-					xp: 10
-				}
-				{
-					exclude_from_claim_all: true
-					id: "7DF33CEC0AF8B954"
-					table_id: 7280376899629866741L
-					type: "random"
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					count: 1L
-					id: "2FF7B38769DFCCD6"
-					item: {
-						count: 1
-						id: "thaumaturge:wand"
-					}
-					type: "item"
-				}
-			]
-			x: 10.00d
-			y: -6.00d
+			x: 4.00d
+			y: -1.25d
 		}
 	]
 	group: "5ACFB93F9C2A7E9B"

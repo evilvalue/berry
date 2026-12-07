@@ -23,7 +23,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -56,7 +56,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -68,7 +68,7 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
+			x: 8.00d
 			y: 9.00d
 		}
 		{
@@ -89,7 +89,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -101,7 +101,7 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
+			x: 12.00d
 			y: -1.50d
 		}
 		{
@@ -122,7 +122,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -134,7 +134,7 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
+			x: 16.00d
 			y: -1.50d
 		}
 		{
@@ -155,7 +155,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -167,7 +167,7 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
+			x: 23.10d
 			y: 16.50d
 		}
 		{
@@ -188,7 +188,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -200,7 +200,7 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
+			x: 23.10d
 			y: -7.50d
 		}
 		{
@@ -221,7 +221,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -233,7 +233,7 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
+			x: 28.80d
 			y: -12.00d
 		}
 		{
@@ -254,7 +254,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -266,7 +266,7 @@
 					type: "item"
 				}
 			]
-			x: 40.00d
+			x: 33.10d
 			y: -12.00d
 		}
 		{
@@ -287,7 +287,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -299,7 +299,7 @@
 					type: "item"
 				}
 			]
-			x: 46.00d
+			x: 37.10d
 			y: -12.00d
 		}
 		{
@@ -320,7 +320,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -332,7 +332,7 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
+			x: 41.10d
 			y: -12.00d
 		}
 		{
@@ -353,7 +353,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -365,7 +365,7 @@
 					type: "item"
 				}
 			]
-			x: 58.00d
+			x: 45.10d
 			y: -13.50d
 		}
 		{
@@ -386,7 +386,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -398,7 +398,7 @@
 					type: "item"
 				}
 			]
-			x: 64.00d
+			x: 49.10d
 			y: -13.50d
 		}
 		{
@@ -419,7 +419,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -431,7 +431,7 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
+			x: 28.80d
 			y: -4.50d
 		}
 		{
@@ -452,7 +452,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -464,7 +464,7 @@
 					type: "item"
 				}
 			]
-			x: 40.00d
+			x: 33.10d
 			y: -4.50d
 		}
 		{
@@ -485,7 +485,7 @@
 					type: "random"
 				}
 			]
-			size: 2.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -569,7 +569,7 @@
 					type: "item"
 				}
 			]
-			x: 46.00d
+			x: 37.10d
 			y: -4.50d
 		}
 		{
@@ -590,7 +590,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -602,7 +602,7 @@
 					type: "item"
 				}
 			]
-			x: 40.00d
+			x: 33.10d
 			y: -7.50d
 		}
 		{
@@ -623,7 +623,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -635,7 +635,7 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
+			x: 12.00d
 			y: 19.50d
 		}
 		{
@@ -656,7 +656,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -668,7 +668,7 @@
 					type: "item"
 				}
 			]
-			x: 40.00d
+			x: 33.10d
 			y: -1.50d
 		}
 		{
@@ -689,7 +689,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -701,7 +701,7 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
+			x: 28.80d
 			y: 1.50d
 		}
 		{
@@ -722,7 +722,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -734,7 +734,7 @@
 					type: "item"
 				}
 			]
-			x: 46.00d
+			x: 37.10d
 			y: -1.50d
 		}
 		{
@@ -755,7 +755,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -767,7 +767,7 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
+			x: 41.10d
 			y: -1.50d
 		}
 		{
@@ -788,7 +788,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -800,7 +800,7 @@
 					type: "item"
 				}
 			]
-			x: 58.00d
+			x: 45.10d
 			y: -1.50d
 		}
 		{
@@ -821,7 +821,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -833,7 +833,7 @@
 					type: "item"
 				}
 			]
-			x: 58.00d
+			x: 45.10d
 			y: -10.50d
 		}
 		{
@@ -854,7 +854,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -866,7 +866,7 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
+			x: 23.10d
 			y: -19.50d
 		}
 		{
@@ -887,7 +887,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -899,7 +899,7 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
+			x: 28.80d
 			y: -19.50d
 		}
 		{
@@ -920,7 +920,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -932,7 +932,7 @@
 					type: "item"
 				}
 			]
-			x: 40.00d
+			x: 33.10d
 			y: -19.50d
 		}
 		{
@@ -953,7 +953,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -965,7 +965,7 @@
 					type: "item"
 				}
 			]
-			x: 46.00d
+			x: 37.10d
 			y: -19.50d
 		}
 		{
@@ -986,7 +986,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -998,7 +998,7 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
+			x: 41.10d
 			y: -19.50d
 		}
 		{
@@ -1019,7 +1019,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1031,7 +1031,7 @@
 					type: "item"
 				}
 			]
-			x: 58.00d
+			x: 45.10d
 			y: -19.50d
 		}
 		{
@@ -1052,7 +1052,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1064,7 +1064,7 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
+			x: 23.10d
 			y: 13.50d
 		}
 		{
@@ -1085,7 +1085,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1097,7 +1097,7 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
+			x: 28.80d
 			y: 13.50d
 		}
 		{
@@ -1118,7 +1118,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -1130,7 +1130,7 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
+			x: 23.10d
 			y: 6.75d
 		}
 		{
@@ -1151,7 +1151,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -1163,7 +1163,7 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
+			x: 28.80d
 			y: 9.00d
 		}
 		{
@@ -1184,7 +1184,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -1196,7 +1196,7 @@
 					type: "item"
 				}
 			]
-			x: 40.00d
+			x: 33.10d
 			y: 7.50d
 		}
 		{
@@ -1217,7 +1217,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -1229,7 +1229,7 @@
 					type: "item"
 				}
 			]
-			x: 40.00d
+			x: 33.10d
 			y: 10.50d
 		}
 		{
@@ -1250,7 +1250,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -1262,7 +1262,7 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
+			x: 28.80d
 			y: 4.50d
 		}
 		{
@@ -1283,7 +1283,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -1295,7 +1295,7 @@
 					type: "item"
 				}
 			]
-			x: 40.00d
+			x: 33.10d
 			y: 4.50d
 		}
 		{
@@ -1316,7 +1316,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -1328,7 +1328,7 @@
 					type: "item"
 				}
 			]
-			x: 34.00d
+			x: 28.80d
 			y: -16.50d
 		}
 	]

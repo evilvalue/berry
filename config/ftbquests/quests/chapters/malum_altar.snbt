@@ -28,7 +28,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -41,7 +41,7 @@
 				}
 			]
 			x: 4.00d
-			y: 1.31d
+			y: 1.09d
 		}
 		{
 			id: "79879E3A9FB9E20F"
@@ -62,7 +62,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -75,7 +75,7 @@
 				}
 			]
 			x: 19.00d
-			y: 34.50d
+			y: 28.75d
 		}
 		{
 			id: "07BB189A8F380158"
@@ -96,7 +96,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -109,7 +109,7 @@
 				}
 			]
 			x: 19.00d
-			y: 44.62d
+			y: 37.19d
 		}
 		{
 			id: "2D1D801ACA9428EC"
@@ -130,7 +130,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.875d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -143,7 +143,7 @@
 				}
 			]
 			x: 19.00d
-			y: 4.12d
+			y: 3.44d
 		}
 		{
 			id: "254386154C47D983"
@@ -164,7 +164,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 2.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -240,7 +240,7 @@
 				}
 			]
 			x: 34.00d
-			y: -7.50d
+			y: -6.25d
 		}
 		{
 			id: "3F499D47D8CC51CA"
@@ -261,7 +261,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.875d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -301,7 +301,7 @@
 				}
 			]
 			x: 34.00d
-			y: -13.50d
+			y: -11.25d
 		}
 		{
 			id: "7B196C44E42AFF19"
@@ -322,7 +322,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -335,7 +335,7 @@
 				}
 			]
 			x: 19.00d
-			y: -15.00d
+			y: -12.50d
 		}
 		{
 			id: "2A7408F37629ABB8"
@@ -356,7 +356,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -369,7 +369,7 @@
 				}
 			]
 			x: 34.00d
-			y: 40.50d
+			y: 33.75d
 		}
 		{
 			id: "064D915F567CE0D4"
@@ -390,7 +390,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -403,7 +403,7 @@
 				}
 			]
 			x: 34.00d
-			y: -16.50d
+			y: -13.75d
 		}
 		{
 			id: "1FB91B4ED1591F02"
@@ -424,7 +424,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -437,7 +437,7 @@
 				}
 			]
 			x: 19.00d
-			y: 37.50d
+			y: 31.25d
 		}
 		{
 			id: "36826B90EAA21420"
@@ -458,7 +458,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -471,7 +471,7 @@
 				}
 			]
 			x: 19.00d
-			y: -10.50d
+			y: -8.75d
 		}
 		{
 			id: "3C5E07C937D60EF0"
@@ -492,7 +492,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -505,7 +505,7 @@
 				}
 			]
 			x: 19.00d
-			y: -21.00d
+			y: -17.50d
 		}
 		{
 			id: "1304E68D018C88EF"
@@ -526,7 +526,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -539,7 +539,7 @@
 				}
 			]
 			x: 34.00d
-			y: -22.50d
+			y: -18.75d
 		}
 		{
 			id: "2C2B43F905F6EE18"
@@ -560,7 +560,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -573,7 +573,7 @@
 				}
 			]
 			x: 34.00d
-			y: -19.50d
+			y: -16.25d
 		}
 		{
 			id: "7E87BDD7D46BE97D"
@@ -594,7 +594,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.875d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -607,7 +607,7 @@
 				}
 			]
 			x: 34.00d
-			y: 15.75d
+			y: 13.12d
 		}
 		{
 			id: "59AE0A760895D248"
@@ -628,7 +628,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -641,7 +641,7 @@
 				}
 			]
 			x: 49.00d
-			y: 19.50d
+			y: 16.25d
 		}
 		{
 			id: "43669C69DCA553B9"
@@ -662,7 +662,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -675,7 +675,7 @@
 				}
 			]
 			x: 49.00d
-			y: 22.50d
+			y: 18.75d
 		}
 		{
 			id: "315132FF53110796"
@@ -696,7 +696,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -709,7 +709,7 @@
 				}
 			]
 			x: 49.00d
-			y: 16.50d
+			y: 13.75d
 		}
 		{
 			id: "0E16926E143EFCE7"
@@ -730,7 +730,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -752,7 +752,7 @@
 				}
 			]
 			x: 49.00d
-			y: 13.50d
+			y: 11.25d
 		}
 		{
 			id: "76EFC354F6BF0481"
@@ -773,7 +773,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -807,7 +807,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -820,7 +820,7 @@
 				}
 			]
 			x: 64.00d
-			y: 1.50d
+			y: 1.25d
 		}
 		{
 			id: "595BEC936753ABB3"
@@ -841,7 +841,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -854,7 +854,7 @@
 				}
 			]
 			x: 64.00d
-			y: -4.50d
+			y: -3.75d
 		}
 		{
 			id: "2F1F5F0F08A2586F"
@@ -875,7 +875,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -888,7 +888,7 @@
 				}
 			]
 			x: 64.00d
-			y: 4.50d
+			y: 3.75d
 		}
 		{
 			id: "25CD19EA82E7C45B"
@@ -909,7 +909,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -922,7 +922,7 @@
 				}
 			]
 			x: 64.00d
-			y: -1.50d
+			y: -1.25d
 		}
 		{
 			id: "7B321FAA36A95B58"
@@ -943,7 +943,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -956,7 +956,7 @@
 				}
 			]
 			x: 49.00d
-			y: 27.00d
+			y: 22.50d
 		}
 		{
 			id: "6AEC70FA1E1A1199"
@@ -977,7 +977,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -990,7 +990,7 @@
 				}
 			]
 			x: 64.00d
-			y: 28.50d
+			y: 23.75d
 		}
 		{
 			id: "28BF3D5B7ADB8DF2"
@@ -1011,7 +1011,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1024,7 +1024,7 @@
 				}
 			]
 			x: 64.00d
-			y: 25.50d
+			y: 21.25d
 		}
 		{
 			id: "48C8B7733A7CDD5A"
@@ -1045,7 +1045,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1058,7 +1058,7 @@
 				}
 			]
 			x: 49.00d
-			y: 9.00d
+			y: 7.50d
 		}
 		{
 			id: "473ACEC455D9CE74"
@@ -1079,7 +1079,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1092,7 +1092,7 @@
 				}
 			]
 			x: 64.00d
-			y: 7.50d
+			y: 6.25d
 		}
 		{
 			id: "368AEC8E49A6BF08"
@@ -1113,7 +1113,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1126,7 +1126,7 @@
 				}
 			]
 			x: 64.00d
-			y: 10.50d
+			y: 8.75d
 		}
 		{
 			id: "71DF74960B2DC664"
@@ -1147,7 +1147,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1169,7 +1169,7 @@
 				}
 			]
 			x: 49.00d
-			y: 31.50d
+			y: 26.25d
 		}
 		{
 			id: "356862FC00D8E76B"
@@ -1190,7 +1190,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1203,7 +1203,7 @@
 				}
 			]
 			x: 64.00d
-			y: 55.50d
+			y: 46.25d
 		}
 		{
 			id: "0B2B071F951690E6"
@@ -1225,7 +1225,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1247,7 +1247,7 @@
 				}
 			]
 			x: 64.00d
-			y: 13.50d
+			y: 11.25d
 		}
 		{
 			id: "03C8883BA78CCC3A"
@@ -1268,7 +1268,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.875d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1281,7 +1281,7 @@
 				}
 			]
 			x: 34.00d
-			y: 48.75d
+			y: 40.62d
 		}
 		{
 			id: "573E20D7D4AE2195"
@@ -1302,7 +1302,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1315,7 +1315,7 @@
 				}
 			]
 			x: 49.00d
-			y: 43.50d
+			y: 36.25d
 		}
 		{
 			id: "03EC020425612875"
@@ -1336,7 +1336,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -1349,7 +1349,7 @@
 				}
 			]
 			x: 49.00d
-			y: 54.00d
+			y: 45.00d
 		}
 		{
 			id: "3B2342D2441BC831"
@@ -1370,7 +1370,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1383,7 +1383,7 @@
 				}
 			]
 			x: 64.00d
-			y: 58.50d
+			y: 48.75d
 		}
 		{
 			id: "76318460B12CE3B0"
@@ -1404,7 +1404,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1417,7 +1417,7 @@
 				}
 			]
 			x: 19.00d
-			y: -25.50d
+			y: -21.25d
 		}
 		{
 			id: "4233AD64FE3E37CA"
@@ -1438,7 +1438,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1451,7 +1451,7 @@
 				}
 			]
 			x: 34.00d
-			y: -25.50d
+			y: -21.25d
 		}
 		{
 			id: "10522D9C96BC64BF"
@@ -1472,7 +1472,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1485,7 +1485,7 @@
 				}
 			]
 			x: 19.00d
-			y: -42.00d
+			y: -35.00d
 		}
 		{
 			id: "2EA61A7B43E01D67"
@@ -1506,7 +1506,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1519,7 +1519,7 @@
 				}
 			]
 			x: 34.00d
-			y: -42.00d
+			y: -35.00d
 		}
 		{
 			id: "5E6B2546F9E8B3F2"
@@ -1540,7 +1540,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1553,7 +1553,7 @@
 				}
 			]
 			x: 49.00d
-			y: -40.50d
+			y: -33.75d
 		}
 		{
 			id: "77F27EA537ECD67A"
@@ -1574,7 +1574,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1587,7 +1587,7 @@
 				}
 			]
 			x: 49.00d
-			y: -34.50d
+			y: -28.75d
 		}
 		{
 			id: "69C580329C6CEE78"
@@ -1608,7 +1608,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1621,7 +1621,7 @@
 				}
 			]
 			x: 49.00d
-			y: -31.50d
+			y: -26.25d
 		}
 		{
 			id: "7E9F1813EB832CB5"
@@ -1642,7 +1642,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1655,7 +1655,7 @@
 				}
 			]
 			x: 49.00d
-			y: -28.50d
+			y: -23.75d
 		}
 		{
 			id: "34D735DEFDF52FD4"
@@ -1676,7 +1676,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1689,7 +1689,7 @@
 				}
 			]
 			x: 49.00d
-			y: -49.50d
+			y: -41.25d
 		}
 		{
 			id: "4DAE23610C519A8A"
@@ -1710,7 +1710,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1723,7 +1723,7 @@
 				}
 			]
 			x: 49.00d
-			y: -46.50d
+			y: -38.75d
 		}
 		{
 			id: "4AF36FE527F9770B"
@@ -1744,7 +1744,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1757,7 +1757,7 @@
 				}
 			]
 			x: 49.00d
-			y: -37.50d
+			y: -31.25d
 		}
 		{
 			id: "05B8203EDD2C5955"
@@ -1778,7 +1778,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1791,7 +1791,7 @@
 				}
 			]
 			x: 49.00d
-			y: -55.50d
+			y: -46.25d
 		}
 		{
 			id: "3C4288F2D7761B5A"
@@ -1812,7 +1812,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1825,7 +1825,7 @@
 				}
 			]
 			x: 64.00d
-			y: -52.50d
+			y: -43.75d
 		}
 		{
 			id: "3687CC68F680C524"
@@ -1846,7 +1846,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1859,7 +1859,7 @@
 				}
 			]
 			x: 64.00d
-			y: -58.50d
+			y: -48.75d
 		}
 		{
 			id: "6BD8BC37985500B9"
@@ -1880,7 +1880,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1893,7 +1893,7 @@
 				}
 			]
 			x: 64.00d
-			y: -55.50d
+			y: -46.25d
 		}
 		{
 			id: "3699D6EC1BAA0644"
@@ -1914,7 +1914,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1927,7 +1927,7 @@
 				}
 			]
 			x: 64.00d
-			y: 49.50d
+			y: 41.25d
 		}
 		{
 			id: "5477AA890FC139CB"
@@ -1948,7 +1948,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1961,7 +1961,7 @@
 				}
 			]
 			x: 79.00d
-			y: 49.50d
+			y: 41.25d
 		}
 		{
 			id: "6DC5AE93CC0935D9"
@@ -1982,7 +1982,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -1995,7 +1995,7 @@
 				}
 			]
 			x: 79.00d
-			y: 46.50d
+			y: 38.75d
 		}
 		{
 			id: "00EFAB6E0A6FAE5F"
@@ -2016,7 +2016,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -2029,7 +2029,7 @@
 				}
 			]
 			x: 79.00d
-			y: 52.50d
+			y: 43.75d
 		}
 		{
 			id: "4F9899631010BFAB"
@@ -2050,7 +2050,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -2063,7 +2063,7 @@
 				}
 			]
 			x: 49.00d
-			y: -43.50d
+			y: -36.25d
 		}
 	]
 }

@@ -1,10 +1,8 @@
 {
 	chapter.5D145EF72236D4E4.title: "Первые шаги"
 	chapter.33B94415A694B259.title: "Исследование мира"
-	chapter.6B2A87EC56D911C8.title: "Сад и огород"
 	chapter.2D199FCC366459F9.title: "Пчеловодство"
 	chapter.7FCC78DB976BC3BD.title: "Кухня и погреб"
-	chapter.1DDA71FFEDA3D49A.title: "Архитектура Dawn of Time"
 	chapter.7C901C2AB87EEDDF.title: "Горничные Touhou"
 	chapter.4F5660F36BEBD8DF.title: "Ботаника"
 	chapter.718DA6CF4BB19B0B.title: "Перекрёстки школ"
@@ -86,10 +84,6 @@
 	quest.73CCB57A28F689DF.quest_desc: [
 		"Трофей из Глубинной тьмы: докажите, что были внизу."
 	]
-	quest.2554FBEA7055119C.title: "Котёл для готовки"
-	quest.2554FBEA7055119C.quest_desc: [
-		"Farmer's Delight: горячая еда даёт больше сытости."
-	]
 	quest.5A9A5C5BBEF31E7D.title: "Свой огород"
 	quest.5A9A5C5BBEF31E7D.quest_desc: [
 		"Croptopia добавляет десятки культур — начните с томатов."
@@ -126,12 +120,6 @@
 	quest.748A45A502D49E81.quest_desc: "Горшок из досок и плит: в нём лоза растёт где угодно, хоть в каменном доме."
 	quest.36D68F694CFB93A5.title: "Кинжал Вуали"
 	quest.36D68F694CFB93A5.quest_desc: "Veil's Edge собирается на алтаре духов — оружие Gaze для тех, кто уже освоил рунный сплав."
-	quest.4B2F70FC31371F26.title: "Бутовый камень"
-	quest.4B2F70FC31371F26.quest_desc: "Dawn of Time начинает с камня: два на два дрипстоуна дают четыре бута — стены, колонны, фундамент."
-	quest.3F7665F727FC685D.title: "Черепица"
-	quest.3F7665F727FC685D.quest_desc: "Плоская черепица для крыш: из неё же делаются коньки, края и дымоходы."
-	quest.2158F935BB6C1B27.title: "Канделябр"
-	quest.2158F935BB6C1B27.quest_desc: "Свеча и железный слиток — маленькая деталь, которая держит весь японский интерьер."
 	quest.206A09447A39E9F4.title: "Тост с мёдом"
 	quest.206A09447A39E9F4.quest_desc: "More Delight: ломтик хлеба и бутылка мёда — простой завтрак, который не приедается."
 	quest.19FCA65E81EF8D70.title: "Чесночный хлеб"
@@ -179,10 +167,6 @@
 	quest.0D1ED78214E3ABDB.title: "Морковь и картофель"
 	quest.0D1ED78214E3ABDB.quest_desc: [
 		"Две грядки — и голод больше не проблема."
-	]
-	quest.73B5EA46A9CC4DC3.title: "Печь фермера"
-	quest.73B5EA46A9CC4DC3.quest_desc: [
-		"Печь готовит сразу несколько блюд и не коптит дом."
 	]
 	quest.7B47FC6FD784D975.title: "Богатая почва"
 	quest.7B47FC6FD784D975.quest_desc: [
@@ -252,30 +236,6 @@
 	quest.7330841899A5DDC5.quest_desc: [
 		"Кружка кофе согревает в пещерах и на стройке."
 	]
-	quest.722B872C864DB4B0.title: "Деревянный каркас"
-	quest.722B872C864DB4B0.quest_desc: [
-		"Каркас — основа японской и европейской архитектуры."
-	]
-	quest.3753092D64543F87.title: "Подпорка крыши"
-	quest.3753092D64543F87.quest_desc: [
-		"Без подпорок крыша теряет форму."
-	]
-	quest.51ED001A551F0201.title: "Дверь из обожжённой ели"
-	quest.51ED001A551F0201.quest_desc: [
-		"Дверь в стиле старинной усадьбы."
-	]
-	quest.47B42683CF9F1F31.title: "Медная крыша"
-	quest.47B42683CF9F1F31.quest_desc: [
-		"Медная черепица патинирует и выглядит всё лучше со временем."
-	]
-	quest.147D6B850791A399.title: "Синяя решётка"
-	quest.147D6B850791A399.quest_desc: [
-		"Решётки задают силуэт восточного дома."
-	]
-	quest.0E76BB86FF9CC533.title: "Синий резной камень"
-	quest.0E76BB86FF9CC533.quest_desc: [
-		"Камень с росписью — для фасада и садовых стен."
-	]
 	quest.7F4E153B7B635815.title: "Рюкзак горничной"
 	quest.7F4E153B7B635815.quest_desc: [
 		"Рюкзак расширяет инвентарь горничной."
@@ -328,21 +288,9 @@
 	quest.060D61B1E05AE28D.quest_desc: [
 		"Кровь Квасира — редкий трофей альфхейма."
 	]
-	quest.3196FC45B1EB61F5.title: "Руна за гранью покрова"
-	quest.3196FC45B1EB61F5.quest_desc: [
-		"Высшая руна завесы — доступ к скрытым мирам."
-	]
-	quest.366E97505BE1C63D.title: "Камень душ и мана"
+	quest.366E97505BE1C63D.title: "Очищенный камень душ"
 	quest.366E97505BE1C63D.quest_desc: [
 		"Мана и души сходятся в одном камне — ключ к скрещённым рецептам."
-	]
-	quest.4B7E55F1D9728301.title: "Квасир"
-	quest.4B7E55F1D9728301.quest_desc: [
-		"Мёд Квасира варится из редких ингредиентов трёх школ."
-	]
-	quest.6768196511685D75.title: "Рунный жезл"
-	quest.6768196511685D75.quest_desc: [
-		"Жезл, усиленный рунами Малума, открывает новые фокусы."
 	]
 	quest.0A6C792A1867EABE.title: "Скромная удочка"
 	quest.0A6C792A1867EABE.quest_desc: [
@@ -555,7 +503,6 @@
 	quest.2F4DCB9B3EED221A.title: "Сабля духов"
 	quest.6A5442BDD49B3655.title: "Душевная рапира"
 	quest.19C6872246ED8545.title: "Сейдр"
-	quest.7FFAAEBF6D3E9063.title: "Край вуали"
 	quest.6DC3CD8967A2E36D.title: "Стремительная спираль"
 	quest.6CBE56564A7AFEE8.title: "Расколотый мир"
 	quest.7AD3EEDDEB8C689C.title: "Копия дхармачакры"
@@ -621,7 +568,6 @@
 	quest.20E61B5B125E5983.title: "Заряженное таумиевое навершие"
 	quest.6A7B60E17F1D6BB7.title: "Заряженное пустотное навершие"
 	quest.2F39C43654D40800.title: "Стержень из великого дерева"
-	quest.294216692F9AAFF9.title: "Улучшенный жезл"
 	quest.062FC5E4C9276C79.title: "Стержень серебряного дерева"
 	quest.608DF513ECD2FD45.title: "Обсидиановый стержень"
 	quest.252EB53C13FB4932.title: "Пылающий стержень"
@@ -963,9 +909,6 @@
 	quest.73EF0B3E0E0445E9.title: "Багет"
 	quest.2222E90ADF31FF3E.title: "Булочка"
 	quest.0E5D5A097C6542A0.title: "Вафля"
-	quest.294216692F9AAFF9.quest_desc: [
-		"Зачаруйте на матрице таумиевое навершие и поставьте его на жезл — он даст больше вис."
-	]
 	quest.364E0DEF48F03A19.quest_desc: [
 		"Поймайте узел в банку и поставьте её там, где нужна его энергия."
 	]
@@ -2875,10 +2818,7 @@
 		"Ульи, соты и продуктивная пасека."
 	]
 	chapter.718DA6CF4BB19B0B.chapter_subtitle: [
-		"Рецепты на стыке Ботаники, Тауматургии и Малума."
-	]
-	chapter.1DDA71FFEDA3D49A.chapter_subtitle: [
-		"Черепица, каркасы и уютные детали."
+		"Шесть рецептов на стыке Ботаники, Тауматургии и Малума."
 	]
 	chapter.1C4F5B2103833AC5.title: "Глубины и Тьма"
 	chapter.1C4F5B2103833AC5.chapter_subtitle: [
@@ -2887,18 +2827,15 @@
 	chapter.33B94415A694B259.chapter_subtitle: [
 		"Биомы, структуры и первые находки."
 	]
-	chapter.6B2A87EC56D911C8.chapter_subtitle: [
-		"Грядки, урожай и заготовки на зиму."
-	]
 	chapter.02D5430D1DDBF3DD.chapter_subtitle: [
 		"Удочки, наживка и редкие уловы."
 	]
 	chapter.7FCC78DB976BC3BD.chapter_subtitle: [
 		"Candlelight, вино и домашние заготовки."
 	]
-	chapter.505AC50C8795A7AE.title: "Кухни народов"
+	chapter.505AC50C8795A7AE.title: "Сад и кухни народов"
 	chapter.505AC50C8795A7AE.chapter_subtitle: [
-		"Farmer's Delight и блюда со всего мира."
+		"От грядки до тарелки: урожай, специи и блюда со всего мира."
 	]
 	chapter.7C901C2AB87EEDDF.chapter_subtitle: [
 		"Дом, уборка и верная помощница."

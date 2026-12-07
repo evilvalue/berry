@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 3.00d
-			y: 14.50d
+			x: 0.45d
+			y: 12.25d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 16.00d
-			y: 16.00d
+			x: 13.45d
+			y: 13.75d
 		}
 	]
 	quests: [
@@ -48,7 +48,7 @@
 				}
 			]
 			shape: "square"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -83,7 +83,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -95,7 +95,7 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
+			x: 8.30d
 			y: 0.00d
 		}
 		{
@@ -117,7 +117,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -129,7 +129,7 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
+			x: 12.60d
 			y: 0.00d
 		}
 		{
@@ -151,7 +151,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -163,8 +163,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: -6.00d
+			x: 12.60d
+			y: -5.00d
 		}
 		{
 			id: "37728B79FB1A161C"
@@ -184,7 +184,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 3L
@@ -196,8 +196,8 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
-			y: 9.00d
+			x: 8.30d
+			y: 7.50d
 		}
 		{
 			id: "5750D993519B1E8B"
@@ -217,7 +217,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -229,8 +229,8 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
-			y: -9.00d
+			x: 8.30d
+			y: -7.50d
 		}
 		{
 			id: "6E0DB58734BD6CF2"
@@ -250,7 +250,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -262,8 +262,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: 3.00d
+			x: 16.90d
+			y: 2.50d
 		}
 		{
 			id: "1B3413413F289D1F"
@@ -283,7 +283,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -295,8 +295,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: -6.00d
+			x: 16.90d
+			y: -5.00d
 		}
 		{
 			id: "430F6B7AA8A0034C"
@@ -316,7 +316,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -328,8 +328,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: 6.00d
+			x: 12.60d
+			y: 5.00d
 		}
 		{
 			id: "33256456146CE222"
@@ -349,7 +349,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -361,7 +361,7 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
+			x: 16.90d
 			y: 0.00d
 		}
 		{
@@ -382,7 +382,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -394,8 +394,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: -3.00d
+			x: 16.90d
+			y: -2.50d
 		}
 	]
 	group: "65B288939F3A00D3"

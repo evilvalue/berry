@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 42.00d
-			y: 37.00d
+			x: 66.00d
+			y: 31.00d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 55.00d
-			y: 38.50d
+			x: 79.00d
+			y: 32.50d
 		}
 	]
 	quests: [
@@ -44,7 +44,7 @@
 					type: "random"
 				}
 			]
-			size: 1.5d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -57,7 +57,7 @@
 				}
 			]
 			x: 4.00d
-			y: -13.88d
+			y: -11.56d
 			dependencies: [ ]
 		}
 		{
@@ -78,7 +78,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -90,8 +90,8 @@
 					type: "item"
 				}
 			]
-			x: 12.00d
-			y: -13.88d
+			x: 16.00d
+			y: -11.56d
 		}
 		{
 			id: "4FFBEAFE2B311512"
@@ -111,7 +111,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -123,8 +123,8 @@
 					type: "item"
 				}
 			]
-			x: 20.00d
-			y: 3.75d
+			x: 28.00d
+			y: 3.12d
 		}
 		{
 			id: "5AD471876365EB71"
@@ -145,7 +145,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -157,8 +157,8 @@
 					type: "item"
 				}
 			]
-			x: 20.00d
-			y: -31.50d
+			x: 28.00d
+			y: -26.25d
 		}
 		{
 			id: "2AF7C02E04F8DA3F"
@@ -178,7 +178,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -190,8 +190,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: 30.00d
+			x: 40.00d
+			y: 25.00d
 		}
 		{
 			id: "209E2BCA118DF944"
@@ -211,7 +211,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -223,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: 9.38d
+			x: 40.00d
+			y: 7.81d
 		}
 		{
 			id: "2644D178AA47B4B9"
@@ -244,7 +244,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -256,8 +256,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: -0.75d
+			x: 52.00d
+			y: -0.62d
 		}
 		{
 			id: "1635774F1F2B5D74"
@@ -278,7 +278,7 @@
 					type: "random"
 				}
 			]
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -290,8 +290,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: -1.50d
+			x: 64.00d
+			y: -1.25d
 		}
 		{
 			id: "3AFD86836484E903"
@@ -312,7 +312,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -324,8 +324,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: -1.50d
+			x: 76.00d
+			y: -1.25d
 		}
 		{
 			id: "3D32FEAECC788A6A"
@@ -346,7 +346,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -358,8 +358,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: 1.50d
+			x: 88.00d
+			y: 1.25d
 		}
 		{
 			id: "5D5BDBC6EBE1F17B"
@@ -380,7 +380,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -392,8 +392,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: -1.50d
+			x: 100.00d
+			y: -1.25d
 		}
 		{
 			id: "494E54A06DFE6DA8"
@@ -413,7 +413,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -425,8 +425,8 @@
 					type: "item"
 				}
 			]
-			x: 20.00d
-			y: -27.00d
+			x: 28.00d
+			y: -22.50d
 		}
 		{
 			id: "3CDA38F4189AEC5E"
@@ -446,7 +446,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -458,8 +458,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: -25.50d
+			x: 40.00d
+			y: -21.25d
 		}
 		{
 			id: "754C3469EE2BE502"
@@ -479,7 +479,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -491,8 +491,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: 28.50d
+			x: 52.00d
+			y: 23.75d
 		}
 		{
 			id: "07E31FBFE1E01C85"
@@ -512,7 +512,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -524,8 +524,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: 31.50d
+			x: 52.00d
+			y: 26.25d
 		}
 		{
 			id: "5EA388291A192400"
@@ -545,7 +545,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -557,8 +557,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: 12.00d
+			x: 64.00d
+			y: 10.00d
 		}
 		{
 			id: "6F989C6D76D83ED7"
@@ -578,7 +578,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -590,8 +590,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: 19.50d
+			x: 52.00d
+			y: 16.25d
 		}
 		{
 			id: "060D61B1E05AE28D"
@@ -611,7 +611,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -623,8 +623,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: 4.50d
+			x: 100.00d
+			y: 3.75d
 		}
 		{
 			id: "40872A342FEC763F"
@@ -644,7 +644,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -656,8 +656,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: 22.50d
+			x: 40.00d
+			y: 18.75d
 		}
 		{
 			id: "292684D3119F1729"
@@ -677,7 +677,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -689,8 +689,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: 22.50d
+			x: 52.00d
+			y: 18.75d
 		}
 		{
 			id: "7A6FEECF91C4592A"
@@ -710,7 +710,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -722,8 +722,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: 22.50d
+			x: 64.00d
+			y: 18.75d
 		}
 		{
 			id: "0D03A8BE25F87315"
@@ -743,7 +743,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -755,8 +755,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: 22.50d
+			x: 76.00d
+			y: 18.75d
 		}
 		{
 			id: "172320B5437A82C0"
@@ -776,7 +776,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -788,8 +788,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: 22.50d
+			x: 88.00d
+			y: 18.75d
 		}
 		{
 			id: "09F30DAF2D328BDC"
@@ -809,7 +809,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -821,8 +821,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: 22.50d
+			x: 100.00d
+			y: 18.75d
 		}
 		{
 			id: "29AD761FD3F0C549"
@@ -842,7 +842,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -854,8 +854,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: -16.50d
+			x: 40.00d
+			y: -13.75d
 		}
 		{
 			id: "14A3D8CD711910CE"
@@ -875,7 +875,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -887,8 +887,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: -16.50d
+			x: 52.00d
+			y: -13.75d
 		}
 		{
 			id: "1054E559F480DF17"
@@ -908,7 +908,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -920,8 +920,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: -16.50d
+			x: 64.00d
+			y: -13.75d
 		}
 		{
 			id: "06DB3A3EBBA8E480"
@@ -941,7 +941,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -953,8 +953,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: -16.50d
+			x: 76.00d
+			y: -13.75d
 		}
 		{
 			id: "47509814FFE3C9AF"
@@ -974,7 +974,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -986,8 +986,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: -16.50d
+			x: 88.00d
+			y: -13.75d
 		}
 		{
 			id: "5CDAF4F5B596137D"
@@ -1007,7 +1007,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1019,8 +1019,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: -16.50d
+			x: 100.00d
+			y: -13.75d
 		}
 		{
 			id: "5D04DABB19F44560"
@@ -1040,7 +1040,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1052,8 +1052,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: -28.50d
+			x: 40.00d
+			y: -23.75d
 		}
 		{
 			id: "15386CD652BFC380"
@@ -1073,7 +1073,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1085,8 +1085,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: -28.50d
+			x: 52.00d
+			y: -23.75d
 		}
 		{
 			id: "0A584633A3E21280"
@@ -1106,7 +1106,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1118,8 +1118,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: -28.50d
+			x: 64.00d
+			y: -23.75d
 		}
 		{
 			id: "3EA3F3B8A871B40F"
@@ -1139,7 +1139,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -1151,8 +1151,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: -28.50d
+			x: 76.00d
+			y: -23.75d
 		}
 		{
 			id: "475587354D94890A"
@@ -1172,7 +1172,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1184,8 +1184,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: -28.50d
+			x: 88.00d
+			y: -23.75d
 		}
 		{
 			id: "3D0C3E626D11977A"
@@ -1205,7 +1205,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1217,8 +1217,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: -28.50d
+			x: 100.00d
+			y: -23.75d
 		}
 		{
 			id: "352F84AA45A2F504"
@@ -1238,7 +1238,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1250,8 +1250,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: 25.50d
+			x: 40.00d
+			y: 21.25d
 		}
 		{
 			id: "72E0E5F8B30DC7AB"
@@ -1271,7 +1271,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1283,8 +1283,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: 25.50d
+			x: 52.00d
+			y: 21.25d
 		}
 		{
 			id: "3C8A635BB2BC52ED"
@@ -1304,7 +1304,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1316,8 +1316,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: 25.50d
+			x: 64.00d
+			y: 21.25d
 		}
 		{
 			id: "382D9968787A54CD"
@@ -1337,7 +1337,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1349,8 +1349,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: 25.50d
+			x: 76.00d
+			y: 21.25d
 		}
 		{
 			id: "1925AFEF4C58DD52"
@@ -1370,7 +1370,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1382,8 +1382,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: 25.50d
+			x: 88.00d
+			y: 21.25d
 		}
 		{
 			id: "7D5796B77D7B3EB7"
@@ -1403,7 +1403,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1415,8 +1415,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: -22.50d
+			x: 40.00d
+			y: -18.75d
 		}
 		{
 			id: "0242451053558F7F"
@@ -1436,7 +1436,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1448,8 +1448,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: -22.50d
+			x: 52.00d
+			y: -18.75d
 		}
 		{
 			id: "426F01C8801280A3"
@@ -1469,7 +1469,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -1481,8 +1481,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: -22.50d
+			x: 64.00d
+			y: -18.75d
 		}
 		{
 			id: "51A72EC4ECFF9BF2"
@@ -1502,7 +1502,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1514,8 +1514,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: -22.50d
+			x: 76.00d
+			y: -18.75d
 		}
 		{
 			id: "5D93A5564D0B34BF"
@@ -1535,7 +1535,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1547,8 +1547,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: -19.50d
+			x: 40.00d
+			y: -16.25d
 		}
 		{
 			id: "4FA07823B77CF038"
@@ -1568,7 +1568,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -1580,8 +1580,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: -19.50d
+			x: 52.00d
+			y: -16.25d
 		}
 		{
 			id: "3A9C64373FF374BA"
@@ -1601,7 +1601,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1613,8 +1613,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: -19.50d
+			x: 64.00d
+			y: -16.25d
 		}
 		{
 			id: "13AF621FB05FFDDC"
@@ -1634,7 +1634,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1646,8 +1646,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: -19.50d
+			x: 76.00d
+			y: -16.25d
 		}
 		{
 			id: "4DDF76AA2DDFF482"
@@ -1667,7 +1667,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1679,8 +1679,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: -19.50d
+			x: 88.00d
+			y: -16.25d
 		}
 		{
 			id: "3B7417AB8EAECD97"
@@ -1700,7 +1700,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1712,8 +1712,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: -19.50d
+			x: 100.00d
+			y: -16.25d
 		}
 		{
 			id: "3744DCF158D4B9BF"
@@ -1733,7 +1733,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1745,8 +1745,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: 13.50d
+			x: 76.00d
+			y: 11.25d
 		}
 		{
 			id: "00BA1CF257084143"
@@ -1766,7 +1766,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1778,8 +1778,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: 10.50d
+			x: 76.00d
+			y: 8.75d
 		}
 		{
 			id: "77C339C00E4315DC"
@@ -1799,7 +1799,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1811,8 +1811,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: -13.50d
+			x: 64.00d
+			y: -11.25d
 		}
 		{
 			id: "430C849EBD92FD8B"
@@ -1832,7 +1832,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1844,8 +1844,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: -13.50d
+			x: 76.00d
+			y: -11.25d
 		}
 		{
 			id: "46B24ED77B718C22"
@@ -1865,7 +1865,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1877,8 +1877,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: -13.50d
+			x: 88.00d
+			y: -11.25d
 		}
 		{
 			id: "4D451FF660AFE437"
@@ -1898,7 +1898,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1910,8 +1910,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: -13.50d
+			x: 100.00d
+			y: -11.25d
 		}
 		{
 			id: "07C8F833EB1DCF08"
@@ -1931,7 +1931,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1943,8 +1943,8 @@
 					type: "item"
 				}
 			]
-			x: 76.00d
-			y: -13.50d
+			x: 112.00d
+			y: -11.25d
 		}
 		{
 			id: "02C9072430EDCB1B"
@@ -1964,7 +1964,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -1976,8 +1976,8 @@
 					type: "item"
 				}
 			]
-			x: 84.00d
-			y: -13.50d
+			x: 124.00d
+			y: -11.25d
 		}
 		{
 			id: "4156B7D401D9E5DC"
@@ -1997,7 +1997,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2009,8 +2009,8 @@
 					type: "item"
 				}
 			]
-			x: 92.00d
-			y: -13.50d
+			x: 136.00d
+			y: -11.25d
 		}
 		{
 			id: "78D642CA79CD45F0"
@@ -2030,7 +2030,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2042,8 +2042,8 @@
 					type: "item"
 				}
 			]
-			x: 100.00d
-			y: -13.50d
+			x: 148.00d
+			y: -11.25d
 		}
 		{
 			id: "18E5838C1B4D3E59"
@@ -2063,7 +2063,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2075,8 +2075,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: 16.50d
+			x: 52.00d
+			y: 13.75d
 		}
 		{
 			id: "6F484B397A58E3BC"
@@ -2096,7 +2096,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -2108,8 +2108,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: 16.50d
+			x: 64.00d
+			y: 13.75d
 		}
 		{
 			id: "1505E5CB139BFE5D"
@@ -2129,7 +2129,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2141,8 +2141,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: 16.50d
+			x: 76.00d
+			y: 13.75d
 		}
 		{
 			id: "3B63C04FBE13FEBE"
@@ -2162,7 +2162,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2174,8 +2174,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: -10.50d
+			x: 76.00d
+			y: -8.75d
 		}
 		{
 			id: "2C5118160C1F5ED2"
@@ -2195,7 +2195,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2207,8 +2207,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: -10.50d
+			x: 88.00d
+			y: -8.75d
 		}
 		{
 			id: "5D0894E34CCD296D"
@@ -2228,7 +2228,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2240,8 +2240,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: -10.50d
+			x: 100.00d
+			y: -8.75d
 		}
 		{
 			id: "123DD5E074396ED0"
@@ -2261,7 +2261,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2273,8 +2273,8 @@
 					type: "item"
 				}
 			]
-			x: 76.00d
-			y: -10.50d
+			x: 112.00d
+			y: -8.75d
 		}
 		{
 			id: "087C8A86BB852858"
@@ -2294,7 +2294,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2306,8 +2306,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: 7.50d
+			x: 76.00d
+			y: 6.25d
 		}
 		{
 			id: "717F3251054BE752"
@@ -2327,7 +2327,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -2339,8 +2339,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: 7.50d
+			x: 88.00d
+			y: 6.25d
 		}
 		{
 			id: "09852B58A0DCA077"
@@ -2360,7 +2360,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -2372,8 +2372,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: 7.50d
+			x: 100.00d
+			y: 6.25d
 		}
 		{
 			id: "7A21753D50A252D7"
@@ -2393,7 +2393,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -2405,8 +2405,8 @@
 					type: "item"
 				}
 			]
-			x: 76.00d
-			y: 7.50d
+			x: 112.00d
+			y: 6.25d
 		}
 		{
 			id: "34C7063EB1BBB9F2"
@@ -2426,7 +2426,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -2438,8 +2438,8 @@
 					type: "item"
 				}
 			]
-			x: 52.00d
-			y: -7.50d
+			x: 76.00d
+			y: -6.25d
 		}
 		{
 			id: "29B770DB89923559"
@@ -2459,7 +2459,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -2471,8 +2471,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: -7.50d
+			x: 88.00d
+			y: -6.25d
 		}
 		{
 			id: "4FA128CDEDFDFB35"
@@ -2492,7 +2492,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2504,8 +2504,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: -7.50d
+			x: 100.00d
+			y: -6.25d
 		}
 		{
 			id: "2AE8CAB764AD3F8D"
@@ -2525,7 +2525,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2537,8 +2537,8 @@
 					type: "item"
 				}
 			]
-			x: 60.00d
-			y: -4.50d
+			x: 88.00d
+			y: -3.75d
 		}
 		{
 			id: "5D4A9DAF62DA03EE"
@@ -2558,7 +2558,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2570,8 +2570,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: -4.50d
+			x: 100.00d
+			y: -3.75d
 		}
 		{
 			id: "4558BCB45370DD8F"
@@ -2591,7 +2591,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2603,8 +2603,8 @@
 					type: "item"
 				}
 			]
-			x: 68.00d
-			y: 1.50d
+			x: 100.00d
+			y: 1.25d
 		}
 		{
 			id: "6244241000605ED9"
@@ -2624,7 +2624,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2636,8 +2636,8 @@
 					type: "item"
 				}
 			]
-			x: 76.00d
-			y: 1.50d
+			x: 112.00d
+			y: 1.25d
 		}
 		{
 			id: "21C2D007AA567302"
@@ -2657,7 +2657,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2669,8 +2669,8 @@
 					type: "item"
 				}
 			]
-			x: 84.00d
-			y: 1.50d
+			x: 124.00d
+			y: 1.25d
 		}
 		{
 			id: "5D903155F564E6C0"
@@ -2690,7 +2690,7 @@
 					type: "random"
 				}
 			]
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1L
@@ -2702,8 +2702,8 @@
 					type: "item"
 				}
 			]
-			x: 76.00d
-			y: 4.50d
+			x: 112.00d
+			y: 3.75d
 		}
 	]
 	group: "31DE0D05866A3E72"

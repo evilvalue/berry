@@ -15,8 +15,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 6.00d
-			y: 19.00d
+			x: 4.55d
+			y: 16.00d
 		}
 		{
 			height: 7.0d
@@ -25,8 +25,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 19.00d
-			y: 20.50d
+			x: 17.55d
+			y: 17.50d
 		}
 	]
 	quests: [
@@ -47,7 +47,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 2.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -60,7 +60,7 @@
 				}
 			]
 			x: 4.00d
-			y: -2.62d
+			y: -2.19d
 		}
 		{
 			id: "65F11AF72B71291F"
@@ -81,7 +81,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -93,8 +93,8 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
-			y: -13.50d
+			x: 11.10d
+			y: -11.25d
 		}
 		{
 			id: "7F91A8E47F423FA7"
@@ -115,7 +115,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -127,8 +127,8 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
-			y: -7.50d
+			x: 11.10d
+			y: -6.25d
 		}
 		{
 			id: "63976D56761D7788"
@@ -149,7 +149,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -170,8 +170,8 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
-			y: -4.50d
+			x: 11.10d
+			y: -3.75d
 		}
 		{
 			id: "5386120830CD20D8"
@@ -192,7 +192,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -204,8 +204,8 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
-			y: -10.50d
+			x: 11.10d
+			y: -8.75d
 		}
 		{
 			id: "451CD6237337D7F0"
@@ -226,7 +226,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 1
@@ -238,8 +238,8 @@
 					type: "item"
 				}
 			]
-			x: 10.00d
-			y: 8.25d
+			x: 11.10d
+			y: 6.88d
 		}
 		{
 			id: "7AC434266129AB0A"
@@ -260,7 +260,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.875d
+			size: 1.50d
 			tasks: [
 				{
 					count: 8L
@@ -272,8 +272,8 @@
 					type: "item"
 				}
 			]
-			x: 16.00d
-			y: 8.25d
+			x: 15.10d
+			y: 6.88d
 		}
 		{
 			id: "2F311F1556EB5F83"
@@ -294,7 +294,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -306,8 +306,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: 13.50d
+			x: 19.40d
+			y: 11.25d
 		}
 		{
 			id: "730B6AC740191EA7"
@@ -328,7 +328,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -340,8 +340,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: 10.50d
+			x: 19.40d
+			y: 8.75d
 		}
 		{
 			id: "6CD3BA46F2F7F5C0"
@@ -362,7 +362,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -374,8 +374,8 @@
 					type: "item"
 				}
 			]
-			x: 22.00d
-			y: 3.00d
+			x: 19.40d
+			y: 2.50d
 		}
 		{
 			id: "0437EA7D1A58576D"
@@ -396,7 +396,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -408,8 +408,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: 1.50d
+			x: 25.10d
+			y: 1.25d
 		}
 		{
 			id: "2CB01B23C74E629D"
@@ -430,7 +430,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -442,8 +442,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: -1.50d
+			x: 25.10d
+			y: -1.25d
 		}
 		{
 			id: "1C007CDE3281B5F6"
@@ -464,7 +464,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.0d
+			size: 1.50d
 			tasks: [
 				{
 					count: 4L
@@ -476,8 +476,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: 4.50d
+			x: 25.10d
+			y: 3.75d
 		}
 		{
 			id: "0C1985DAA99A6748"
@@ -498,7 +498,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.25d
+			size: 1.50d
 			tasks: [
 				{
 					count: 2L
@@ -510,8 +510,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: 7.50d
+			x: 25.10d
+			y: 6.25d
 		}
 	]
 }
