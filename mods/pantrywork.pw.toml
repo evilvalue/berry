@@ -1,0 +1,13 @@
+name = "Pantrywork"
+filename = "pantrywork-0.11.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/rNg1wypx/versions/SzJ5mGq1/pantrywork-0.11.0.jar"
+hash-format = "sha512"
+hash = "20f7e70bf05fcd55f0cc548589ed40db503ccb8aa483f48f9e3648baaa293564fa0c74074bf867e8150ae31eb6ff90ba734ee90d6b335473ef181721cfca030f"
+
+[update]
+[update.modrinth]
+mod-id = "rNg1wypx"
+version = "SzJ5mGq1"

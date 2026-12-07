@@ -6,7 +6,7 @@ hash = "04a45d5f24e3a4e92ca64dd82dccf8532510804834f25bec32278cf9a6306ba5"
 
 [[files]]
 file = "berry-retired.txt"
-hash = "cffd7f507039e4fc7f412168d874805af7be5b69f9f186410c51e53787ee325f"
+hash = "a2a4d88cada6d8d273474b6f2f9fc3959fb494cea32ada85f28c40656d1053f2"
 
 [[files]]
 file = "config/BBEConfig.json"
@@ -242,7 +242,7 @@ hash = "1c44e4c655fa626d88ec8a1fd2aa23a218c0e199a6a33836be6a9ea25e14cadf"
 
 [[files]]
 file = "config/framedblocks-client.toml"
-hash = "e44f042e65fb198f6681fddcd30cf29b2a567ff61b77a7518eb28a5345b8d6ab"
+hash = "34e3ae3c0e051b7fd370f93d246855e982f61ef39abbcb3ec5d3e50dbf786d73"
 
 [[files]]
 file = "config/framedblocks-server.toml"
@@ -8795,6 +8795,10 @@ hash = "bbbbce815fee9757a1119cdb3e59ef7ec5562319412c62d2004a251c9ae34074"
 metafile = true
 
 [[files]]
+file = "mods/berry-continuity-framedblocks-1.0.0.jar"
+hash = "0bea607c05a71922b5931758eab48d4b495f03fa720dc8a66d92abc94851ad48"
+
+[[files]]
 file = "mods/berryauth-1.3.5.jar"
 hash = "66de10309838e5264f62bb94f2c7890fb886cf154070b86e6ee018a8a94e8582"
 
@@ -8851,6 +8855,11 @@ metafile = true
 [[files]]
 file = "mods/configured-neoforge-1.21.1-2.6.3.pw.toml"
 hash = "61889142c1c9951348cc9ce0e8a338b1b03f5533ed0d140640ba86b8d5de04ae"
+metafile = true
+
+[[files]]
+file = "mods/continuity-neoforged.pw.toml"
+hash = "f009932506bd49ab63862437c03a33a59af8cbca92a576cd9679173498015cae"
 metafile = true
 
 [[files]]
@@ -9414,6 +9423,11 @@ hash = "9112f4d519844eb68a437d29d145dab493d35979782ffe69a2f3f04f68006821"
 metafile = true
 
 [[files]]
+file = "mods/pantrywork.pw.toml"
+hash = "f93ad1d0fb4f82b469cfdacad56a5af2e64546c88fbb612928d231b74e109338"
+metafile = true
+
+[[files]]
 file = "mods/polymorph-neoforge-1.2.0_1.21.1.pw.toml"
 hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
@@ -9601,6 +9615,11 @@ metafile = true
 [[files]]
 file = "mods/trek-B0.6.2.pw.toml"
 hash = "856519bd5d0f0736c86a2ebbc833b8499075be4b1d6613988f4e5104ba2d9a32"
+metafile = true
+
+[[files]]
+file = "mods/turbo-for-distant-horizons.pw.toml"
+hash = "9a33abfa8cd1e601c8dc5c07e8ad31de01b3f2bb2f4c9900e7d78a12a3611019"
 metafile = true
 
 [[files]]
