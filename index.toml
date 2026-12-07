@@ -9070,11 +9070,6 @@ hash = "61889142c1c9951348cc9ce0e8a338b1b03f5533ed0d140640ba86b8d5de04ae"
 metafile = true
 
 [[files]]
-file = "mods/continuity-neoforged.pw.toml"
-hash = "f009932506bd49ab63862437c03a33a59af8cbca92a576cd9679173498015cae"
-metafile = true
-
-[[files]]
 file = "mods/cornexpansion-neoforge-1.3.1.pw.toml"
 hash = "fd9fd33d297db4611c9279ab8c63f38aa2f18ea1e4d02e5378678e8365a6fff4"
 metafile = true
