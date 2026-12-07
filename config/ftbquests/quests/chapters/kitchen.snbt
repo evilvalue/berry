@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -11.41d
-			y: 11.62d
+			x: -11.36d
+			y: 11.41d
 		}
 		{
 			height: 7.0d
@@ -24,14 +24,14 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 1.53d
-			y: 13.12d
+			x: 1.60d
+			y: 12.91d
 		}
 	]
 	quests: [
 		{
 			id: "6D0332DEF2B1BC36"
-			shape: "square"
+			shape: "hexagon"
 			rewards: [
 				{
 					id: "38205CC1890AD61C"
@@ -45,7 +45,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -57,8 +57,8 @@
 					type: "item"
 				}
 			]
-			x: 1.50d
-			y: 1.88d
+			x: 1.43d
+			y: 1.80d
 			dependencies: [ ]
 			icon: {
 				id: "candlelight:cobblestone_stove"
@@ -69,7 +69,7 @@
 			dependencies: [
 				"6D0332DEF2B1BC36"
 			]
-			shape: "square"
+			shape: "circle"
 			rewards: [
 				{
 					id: "0837F98FB619BF8C"
@@ -83,7 +83,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -95,15 +95,15 @@
 					type: "item"
 				}
 			]
-			x: 4.32d
-			y: 2.08d
+			x: 4.14d
+			y: 2.00d
 			icon: {
 				id: "farm_and_charm:butter"
 			}
 		}
 		{
 			id: "51CE4B28575B5C5C"
-			shape: "square"
+			shape: "hexagon"
 			rewards: [
 				{
 					id: "1D502DBDA31F81C4"
@@ -117,7 +117,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -129,8 +129,8 @@
 					type: "item"
 				}
 			]
-			x: -2.16d
-			y: 1.04d
+			x: -2.07d
+			y: 1.00d
 			dependencies: [ ]
 			icon: {
 				id: "vinery:red_grape"
@@ -141,7 +141,7 @@
 			dependencies: [
 				"51CE4B28575B5C5C"
 			]
-			shape: "hexagon"
+			shape: "circle"
 			rewards: [
 				{
 					id: "177007FC9314A69F"
@@ -155,7 +155,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -167,8 +167,8 @@
 					type: "item"
 				}
 			]
-			x: -2.99d
-			y: 3.75d
+			x: -2.87d
+			y: 3.60d
 			icon: {
 				id: "vinery:grapevine_pot"
 			}
@@ -178,7 +178,7 @@
 			dependencies: [
 				"0C090716CD200545"
 			]
-			shape: "square"
+			shape: "hexagon"
 			rewards: [
 				{
 					id: "24F0CFA9B92380DC"
@@ -192,7 +192,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -204,8 +204,8 @@
 					type: "item"
 				}
 			]
-			x: -1.50d
-			y: -1.88d
+			x: -1.43d
+			y: -1.80d
 			icon: {
 				id: "moredelight:toast_with_honey"
 			}
@@ -215,7 +215,7 @@
 			dependencies: [
 				"0C090716CD200545"
 			]
-			shape: "square"
+			shape: "hexagon"
 			rewards: [
 				{
 					id: "61F4FB5A2CF8F032"
@@ -229,7 +229,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -241,8 +241,8 @@
 					type: "item"
 				}
 			]
-			x: 0.53d
-			y: -2.34d
+			x: 0.51d
+			y: -2.24d
 			icon: {
 				id: "veggiesdelight:garlic_bread"
 			}
@@ -252,7 +252,7 @@
 			dependencies: [
 				"206A09447A39E9F4"
 			]
-			shape: "diamond"
+			shape: "circle"
 			rewards: [
 				{
 					id: "31EEA5CFD52476FB"
@@ -266,7 +266,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -278,8 +278,8 @@
 					type: "item"
 				}
 			]
-			x: -2.99d
-			y: -3.75d
+			x: -2.87d
+			y: -3.60d
 			icon: {
 				id: "sdvf:autumns_bounty"
 			}
@@ -302,7 +302,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -314,11 +314,12 @@
 					type: "item"
 				}
 			]
-			x: 2.16d
-			y: -1.04d
+			x: 2.07d
+			y: -1.00d
 			icon: {
 				id: "candlelight:cooking_pot"
 			}
+			shape: "hexagon"
 		}
 		{
 			id: "253382C90C83C6EE"
@@ -338,7 +339,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -350,11 +351,12 @@
 					type: "item"
 				}
 			]
-			x: -4.80d
+			x: -4.60d
 			y: 0.00d
 			icon: {
 				id: "brewery:barrel_main"
 			}
+			shape: "circle"
 		}
 		{
 			id: "13121E2B6C3A2C92"
@@ -374,7 +376,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 4L
@@ -386,11 +388,12 @@
 					type: "item"
 				}
 			]
-			x: -7.20d
+			x: -6.90d
 			y: 0.00d
 			icon: {
 				id: "brewery:hops"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "163381687CF52CCE"
@@ -410,7 +413,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -422,11 +425,12 @@
 					type: "item"
 				}
 			]
-			x: 1.07d
-			y: 4.68d
+			x: 1.02d
+			y: 4.48d
 			icon: {
 				id: "coffee_delight:coffee_beans"
 			}
+			shape: "circle"
 		}
 		{
 			id: "7330841899A5DDC5"
@@ -446,7 +450,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -458,11 +462,12 @@
 					type: "item"
 				}
 			]
-			x: 1.60d
-			y: 7.02d
+			x: 1.54d
+			y: 6.73d
 			icon: {
 				id: "coffee_delight:cap_black_coffee"
 			}
+			shape: "diamond"
 		}
 	]
 	group: "65B288939F3A00D3"

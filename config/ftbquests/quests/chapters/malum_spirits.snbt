@@ -15,8 +15,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -7.28d
-			y: 6.79d
+			x: -7.31d
+			y: 6.37d
 		}
 		{
 			height: 7.0d
@@ -25,8 +25,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 5.72d
-			y: 8.29d
+			x: 5.69d
+			y: 7.81d
 		}
 	]
 	quests: [
@@ -47,7 +47,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1
@@ -84,7 +84,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 8L
@@ -96,8 +96,8 @@
 					type: "item"
 				}
 			]
-			x: 1.94d
-			y: 1.03d
+			x: 1.59d
+			y: 0.84d
 			icon: {
 				id: "malum:raw_soulstone"
 			}
@@ -120,8 +120,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -133,8 +133,8 @@
 					type: "item"
 				}
 			]
-			x: 0.24d
-			y: 2.19d
+			x: 0.20d
+			y: 1.79d
 			icon: {
 				id: "malum:raw_brilliance"
 			}
@@ -158,7 +158,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -179,8 +179,8 @@
 					type: "item"
 				}
 			]
-			x: -1.67d
-			y: 1.43d
+			x: -1.37d
+			y: 1.17d
 			icon: {
 				id: "malum:natural_quartz"
 			}
@@ -204,7 +204,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 8L
@@ -216,8 +216,8 @@
 					type: "item"
 				}
 			]
-			x: -2.12d
-			y: -0.58d
+			x: -1.74d
+			y: -0.48d
 			icon: {
 				id: "malum:runewood_log"
 			}
@@ -241,7 +241,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -253,8 +253,8 @@
 					type: "item"
 				}
 			]
-			x: 0.81d
-			y: -2.04d
+			x: 0.66d
+			y: -1.67d
 			icon: {
 				id: "malum:crude_scythe"
 			}
@@ -277,8 +277,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 8L
@@ -290,8 +290,8 @@
 					type: "item"
 				}
 			]
-			x: 1.62d
-			y: -4.09d
+			x: 1.33d
+			y: -3.35d
 			icon: {
 				id: "malum:arcane_spirit"
 			}
@@ -314,8 +314,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 4L
@@ -327,8 +327,8 @@
 					type: "item"
 				}
 			]
-			x: -3.26d
-			y: -5.74d
+			x: -0.98d
+			y: -4.13d
 			icon: {
 				id: "malum:sacred_spirit"
 			}
@@ -351,8 +351,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 4L
@@ -364,8 +364,8 @@
 					type: "item"
 				}
 			]
-			x: 0.52d
-			y: -6.58d
+			x: 0.43d
+			y: -5.38d
 			icon: {
 				id: "malum:wicked_spirit"
 			}
@@ -388,8 +388,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 4L
@@ -401,8 +401,8 @@
 					type: "item"
 				}
 			]
-			x: 5.46d
-			y: -3.71d
+			x: 4.47d
+			y: -3.03d
 			icon: {
 				id: "malum:earthen_spirit"
 			}
@@ -425,8 +425,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 4L
@@ -438,8 +438,8 @@
 					type: "item"
 				}
 			]
-			x: 4.42d
-			y: -7.61d
+			x: 3.62d
+			y: -6.22d
 			icon: {
 				id: "malum:aerial_spirit"
 			}
@@ -462,8 +462,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 4L
@@ -475,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: 6.46d
-			y: -5.97d
+			x: 5.29d
+			y: -4.89d
 			icon: {
 				id: "malum:aqueous_spirit"
 			}
@@ -499,8 +499,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 4L
@@ -512,8 +512,8 @@
 					type: "item"
 				}
 			]
-			x: 7.93d
-			y: -3.81d
+			x: 6.49d
+			y: -3.12d
 			icon: {
 				id: "malum:infernal_spirit"
 			}
@@ -536,8 +536,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 2L
@@ -549,8 +549,8 @@
 					type: "item"
 				}
 			]
-			x: 8.70d
-			y: -1.31d
+			x: 7.12d
+			y: -1.07d
 			icon: {
 				id: "malum:eldritch_spirit"
 			}

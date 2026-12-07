@@ -596,5 +596,104 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "08EC2F72ED861939"
+			item: {
+				count: 1
+				id: "thaumaturge:scribing_tools"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "366E06AD7ACA946D"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumometer"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "22DA1FC9F40231C5"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_grindstone"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "3AE8F20381011CB6"
+			item: {
+				count: 1
+				id: "thaumaturge:bellows"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "286C78513644520F"
+			item: {
+				count: 1
+				id: "thaumaturge:dioptra"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "497CF7894D6A71E2"
+			item: {
+				count: 1
+				id: "thaumaturge:lamp_fertility"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "16D2831BE8938A7B"
+			item: {
+				count: 1
+				id: "thaumaturge:eldritch_eye"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "64F0E5DED8CD3AF0"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_reservoir"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "25888DCF76873931"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_door"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "7D78FB0DDD89342C"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_workbench_charger"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

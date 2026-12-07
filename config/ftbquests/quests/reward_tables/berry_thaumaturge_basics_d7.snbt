@@ -1087,5 +1087,54 @@
 			count: 1
 			weight: 0.5f
 		}
+		{
+			id: "48B698A81DAC460A"
+			item: {
+				count: 1
+				id: "botania:rune_autumn"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "40A1CF436BE27026"
+			item: {
+				count: 1
+				id: "botania:rune_summer"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "6C050875A4ADB0DF"
+			item: {
+				count: 1
+				id: "masterfulbotany:mana_infuser"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "797B065E8DD84818"
+			item: {
+				count: 1
+				id: "botania:pixie_dust"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "537475A9242E751B"
+			item: {
+				count: 1
+				id: "botania:rune_spring"
+			}
+			count: 1
+			weight: 1.5f
+		}
 	]
 }

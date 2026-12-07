@@ -22,7 +22,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -39,6 +39,7 @@
 			icon: {
 				id: "starcatcher:humble_rod"
 			}
+			shape: "hexagon"
 		}
 		{
 			id: "36F84CD819494B70"
@@ -58,7 +59,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -70,11 +71,12 @@
 					type: "item"
 				}
 			]
-			x: 1.98d
-			y: 0.95d
+			x: 1.62d
+			y: 0.78d
 			icon: {
 				id: "starcatcher:bobber"
 			}
+			shape: "circle"
 		}
 		{
 			id: "3B9D50E42DA4EC5F"
@@ -94,7 +96,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -106,11 +108,12 @@
 					type: "item"
 				}
 			]
-			x: 0.49d
-			y: 2.14d
+			x: 0.40d
+			y: 1.75d
 			icon: {
 				id: "starcatcher:hook"
 			}
+			shape: "circle"
 		}
 		{
 			id: "502DE808B6BE333E"
@@ -130,7 +133,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -142,11 +145,12 @@
 					type: "item"
 				}
 			]
-			x: -1.37d
-			y: 1.72d
+			x: -1.12d
+			y: 1.41d
 			icon: {
 				id: "starcatcher:almighty_worm"
 			}
+			shape: "circle"
 		}
 		{
 			id: "3E602671E6E6EF7A"
@@ -166,7 +170,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -178,11 +182,12 @@
 					type: "item"
 				}
 			]
-			x: -2.20d
+			x: -1.80d
 			y: 0.00d
 			icon: {
 				id: "starcatcher:lush_bait"
 			}
+			shape: "circle"
 		}
 		{
 			id: "2441CC56F277EF12"
@@ -202,7 +207,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -214,11 +219,12 @@
 					type: "item"
 				}
 			]
-			x: -1.37d
-			y: -1.72d
+			x: -1.12d
+			y: -1.41d
 			icon: {
 				id: "starcatcher:aquarium"
 			}
+			shape: "circle"
 		}
 		{
 			id: "56B95AF5A64349E7"
@@ -238,7 +244,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -250,11 +256,12 @@
 					type: "item"
 				}
 			]
-			x: 0.49d
-			y: -2.14d
+			x: 0.40d
+			y: -1.75d
 			icon: {
 				id: "starcatcher:oak_fish_plaque"
 			}
+			shape: "circle"
 		}
 		{
 			id: "1C981B1963CFC12E"
@@ -274,7 +281,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -286,11 +293,12 @@
 					type: "item"
 				}
 			]
-			x: 1.98d
-			y: -0.95d
+			x: 1.62d
+			y: -0.78d
 			icon: {
 				id: "starcatcher:oak_tackle_box_boat"
 			}
+			shape: "circle"
 		}
 		{
 			id: "111C874E5713776E"
@@ -310,7 +318,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -322,11 +330,12 @@
 					type: "item"
 				}
 			]
-			x: 3.96d
-			y: 1.91d
+			x: 3.24d
+			y: 1.56d
 			icon: {
 				id: "starcatcher:glowing_bobber"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "72CD44A4B31F235E"
@@ -346,7 +355,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -358,11 +367,12 @@
 					type: "item"
 				}
 			]
-			x: -4.40d
+			x: -3.60d
 			y: 0.00d
 			icon: {
 				id: "starcatcher:aurora"
 			}
+			shape: "diamond"
 		}
 	]
 	title: "Рыбалка и уловы"

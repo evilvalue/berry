@@ -143,5 +143,103 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "5CE41AD5ACB531A2"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumonomicon"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "57E1DD92741A2CD4"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "7B8ECBA96B7E263F"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "28547CAFE77BEC61"
+			item: {
+				count: 1
+				id: "thaumaturge:fabric"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "52D353CEE33BC80A"
+			item: {
+				count: 1
+				id: "thaumaturge:candle_holder_brass"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "65576FA8B58FF32E"
+			item: {
+				count: 1
+				id: "thaumaturge:hungry_chest"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "7B8E1B672E666A7C"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_bore"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "1238285D73429A0E"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_input"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "06FF20CF6965212A"
+			item: {
+				count: 1
+				id: "thaumaturge:inlay"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "47CB474ED0B0C3FA"
+			item: {
+				count: 1
+				id: "thaumaturge:stabilizer"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

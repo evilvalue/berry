@@ -162,5 +162,55 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "11136AC531C34593"
+			item: {
+				count: 1
+				id: "botania:bubbell"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "00D004F46A7747BE"
+			item: {
+				count: 1
+				id: "botania:dreadthorn"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "7339E633352C2444"
+			item: {
+				count: 1
+				id: "botania:elementium_ingot"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "4CB6CF650C93306B"
+			item: {
+				count: 1
+				id: "botania:gourmaryllis"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "487D03A28B073F06"
+			item: {
+				count: 1
+				id: "botania:hopperhock"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

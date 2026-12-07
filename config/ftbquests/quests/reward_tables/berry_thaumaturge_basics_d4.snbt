@@ -82,5 +82,54 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "18BC3CF380626322"
+			item: {
+				count: 1
+				id: "botania:alfheim_portal"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "6430C744C735085B"
+			item: {
+				count: 1
+				id: "botania:daffomill"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "5912EFA1313AC7D7"
+			item: {
+				count: 1
+				id: "botania:dandelifeon"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "78F0F1CAB7610901"
+			item: {
+				count: 1
+				id: "botania:elementium_sword"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "2D3A6822F6C93D23"
+			item: {
+				count: 1
+				id: "botania:gaia_pylon"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

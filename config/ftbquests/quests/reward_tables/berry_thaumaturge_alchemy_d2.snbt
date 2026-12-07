@@ -74,5 +74,55 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "0D7F9654E47CE25B"
+			item: {
+				count: 1
+				id: "botania:clayconia"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "7830828812A2427B"
+			item: {
+				count: 1
+				id: "botania:endoflame"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "6286F1FF29AE986D"
+			item: {
+				count: 1
+				id: "botania:exoflame"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "55838BF74F292D6E"
+			item: {
+				count: 1
+				id: "botania:fallen_kanade"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "2C6729CB0D0FC779"
+			item: {
+				count: 1
+				id: "botania:fertilizer"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

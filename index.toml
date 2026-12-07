@@ -258,79 +258,79 @@ hash = "7149feec99eebd6c13911bee412d5fadec9f4b4dfceecea10766e359b1512b1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "ac1858889a48c1f2b7951c89e155df77724924a22d2f3d693a4e226b0e4cf899"
+hash = "d666081cea718a3bcd6a6b4513065fdb37eea03bc0f036feef2ef0063f25e4b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
-hash = "1d77279102ffc4d70262b8ac96b824e8c5f43a0bbe931eb3e96b25913dea235d"
+hash = "e00fe71c6eb15c290b274b3788c95b43f6416a9b8b9d3f88dc1200e3c177b1fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "658209950331acad2b4f18e3f88ef53cbe1ce2a46d78d6ff5b3214b1dbb157ea"
+hash = "321bfe986aee5cc45abe7181ad805da6590df433dcb642c1a2ba7a3c2ca69079"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "281dd7c6d6680481172bd5c0d71aa78410bf464a194dba691a4a380f373514bc"
+hash = "6daa2eac3858066a0d8c3526b299d1c239dcb47850a9949574dca916cc01dd78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "5da13d3a4d0317341bfd51e225230ace72855d52b38c1b562aa6503b4fb86eed"
+hash = "b082f5a6db5962b00731c55e09bff55d2436469c786b0a226476f2886e8bdaba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "d993578241f6a54dce74812045df734f4c0484277878d841f2c7fcb9cdf9ef29"
+hash = "7f33495181851f2fc3bf70bf696fd517e2ca648e491ddb09d6b802867b8eafeb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "72026e915d049fe61e1b484afa60a0cbba17450ed22c7be0e3d740026df20eab"
+hash = "9ecda04ecce9004d1cfbd4d4ac11b3e695b75c8ee546ca9c5546042d390f0638"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "da611fdbefc69648a6dae5d589c9f0e45684a031ecc248431057ec8f39751f81"
+hash = "d6fd1de360024ae11aee5120f562c85a26e7e3607b820d0d9627e2216d62a42f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "829c2977381e3ed873ed9a38b9d62bc01edb98f353af806e07fd0f88d367b893"
+hash = "3a0b1e207a53aced871db7b0c9c0623b2c57113f399a73fa94dbc2b952ab1650"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "b673e0014e877a30fe9964541aef69ccae9eb3fad3ac508c701c330b15c7bc1a"
+hash = "4f8e4a1f765de1174d2597d1d85bdb193e4502a2707f9685c9a6b8579d012bbc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum_altar.snbt"
-hash = "5c53c5228d9e5a669dc7ce70b70e8af8b57df6405836033164095608b04fac4a"
+hash = "8253f5d15dacf595f428af2488e30d938dec63788918cbe012211a111f19ffec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum_crucible.snbt"
-hash = "c483d18df42edf50c3d5cd23564650ba2188bff38b084a418231cda11631fd55"
+hash = "630654f0d22a8584fc66caded3d81a47317a5e92eae5f38f48ac57d810434556"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum_spirits.snbt"
-hash = "64637e986b7f2f2ba6afe570595c14b8d992f11aa4dcadc9bdb395ce8d5d010a"
+hash = "33364747b36142c975ca7731f3f76734ba68c162ebc64b093a4ef033669412e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum_veil.snbt"
-hash = "c4b2c0498831bd85488766e100346663879ddfcd5cee67e02dc220a0fdb6cf2c"
+hash = "5fa1a6eeae488ad66a4569d1b042b42f2696f3bffc13a9deb374a5bd172923b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_alchemy.snbt"
-hash = "a1f22ddc3f4baed49c11a07e18ee7d771c38bd840924379af15c145949b40c6e"
+hash = "6c912488de0b6d5ec1af638d0d88d4d9f4b3b2caa9c91c92c58e5bcfc12f4ae4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_basics.snbt"
-hash = "cc99470af0410e57194a1e8646db4597876d37094d31d2d88ef83d9d0efc38c1"
+hash = "75a456242c3bd6b60ffe3cf524df1f12b0f675c61587d15642851f3ad08fa38a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_devices.snbt"
-hash = "2080a837440b3781cf9c251930269b3044f4f402fa1436fbcb2cc09e794c5905"
+hash = "c2b73189a0eece758063d114c5376f42b719e759b486d658170be2a0c83de732"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_golems.snbt"
-hash = "b584af4eab23c16207180522457f0bd42555fd48dcc4a6e35b622539c5ecb121"
+hash = "f11e1174384e0fe25a9132130b23ac7c0021bf3c0e3a283d7bc93a011201deb2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_wands.snbt"
-hash = "6cbeaf37a915c68ff49327f623f46456b10525a270964cfe979b34e42d8a3e19"
+hash = "89430b76d01c5aa535a2686949788e6ceb90640fcdca2b3aa7d8b8a8c4178df2"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -354,47 +354,47 @@ hash = "6b2aabf0a97cf5d933adf15f0c4e90b344864618e12e8a6ae37a53a615ac9f63"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d10.snbt"
-hash = "1ec5f11850ba832a1422132659698c2cf1414cc1f7b972a6c9b623f3139983a5"
+hash = "0017985e212c96104d214b1fa90174e0c526d9ad96e2cb1db49baa581dd6addf"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d11.snbt"
-hash = "c493d4472e505eccc8023e9e383928f36d1f3eb8768b55461032f08a8f612089"
+hash = "118a9ed3f8779fed21697c7407394b12539455f28123515d68d448f2c2de86ed"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d12.snbt"
-hash = "b5cd9ee38b7241ba9a1fac12ac87b622fac1f7db2eb9d589d913c1d0095e00d3"
+hash = "7a3fe8f5d8d363c474bd3fa710583bd222eedfca025b574fd6b047f333d1d4b2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d2.snbt"
-hash = "275b6f2326a983b927256ea3d3576501b18170db402b71cae2e20ccea11c6cbd"
+hash = "baab3620b31fce19de13a99d81f70f3c794df10319a8a18a674d0bf0758757c5"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d3.snbt"
-hash = "ad3a332d6358e074bdb2ae1b17bd8bf1b876ce0ad486367df3807b2e1b7546b1"
+hash = "29dc027fe910a2ba1c0affec30ff627fa31a2c1000bca5ec83bf80b99e30a630"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d4.snbt"
-hash = "6198970cd531f2544edea5a0164b13b8135486478a836892e73b1f8de044319c"
+hash = "742fddb22d9ca7ace6ec177afea2214991deb249ecd9fd0f3e62d1af6bc32ed0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d5.snbt"
-hash = "816ba5bb377922764b05f0498f04cad742ac7423d3f7d419ce005a4798f55704"
+hash = "d1948f0cebae3cf866aa74f069c339bb4c2c2c871400495126f25d49a51a9385"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d6.snbt"
-hash = "0d7df17f1bb156f21e670b4aa10cec6f78adcec9ddc0b71f958b515363eff0b3"
+hash = "ac190f263ca8de0494789956364db5f506b2c5773c1944c4ada19052bdc60474"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d7.snbt"
-hash = "159fa846992114c6d3880ab26e7f8d725cdb93e0c98c498a1782c4ceec907aa7"
+hash = "32b891ef9183a38f03abf38697456628df05f3e8974e2e6dd52c8a68e79a4ea7"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d8.snbt"
-hash = "ed9fe39195d7ddc5baa28a96a1287dc5c908cbb65ff312ef39e7780b7fb321f9"
+hash = "c5beedd2d7edafc15e2a85a86a89eb7ef3f86299f2d4711564223ad03068fbf0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_botania_d9.snbt"
-hash = "eeaa48a41847b3d3fa08ea68b8aa87c0500c9d1b893a6ea46d295d51e68ae7a8"
+hash = "62a08b2f51206d3a9fee1c27e2fefc980c5e3e149247bc30bf8545badd4e14a5"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_crossover_d2.snbt"
@@ -686,103 +686,103 @@ hash = "12a95e3baefdfd7a2ba923cd5d992ecee02a0577ab1a60f028f1b60d233e325d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_alchemy_d2.snbt"
-hash = "41c8408c670205822e706b6f851df00d762c17971f67c5090f6cd4008740f3ef"
+hash = "886db8dda4a8de53c8e1bf72d928e8ef723c6d9c2a2b7279dfd7046b98d87ba5"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_alchemy_d3.snbt"
-hash = "98891be896406f088159fd20bfda44f183195c114ebad07a721c898bf1954f51"
+hash = "71482c84fd5cbc050b0d2751740b00f405fa1abae856cff6bc0b27add2924660"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_alchemy_d4.snbt"
-hash = "a2381465ac4a0cf4b889c1352bdbae45b0978af62a027b2189967357a7939d21"
+hash = "8afcc7793307c6ab79dc47677678c1009c93aaf4a77af7713862ab59b9e24a7d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_alchemy_d5.snbt"
-hash = "5dcc911506d43bb231cad2e803bbee2af852c4846c60c23fc96cd65f7959199b"
+hash = "ff57ea9eb3862f5c3dcf877cc8fd943ddf8b7e7e1adc6ed0c2530b8b9d672ffa"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_alchemy_d6.snbt"
-hash = "6d600223d033decf7318bdf42556a70b6bd38cbff5b702b82b9c72a9a6711289"
+hash = "af3a3926cc2d09fd51094bf248d881a78409b765bab53e6b85e3ba2868cd570a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d2.snbt"
-hash = "27ccc1263f4da707c4d059654e3549c3fe589e13fb50508cf345b2409e70f546"
+hash = "1d8d0c4fa7509960bb013de7f6d88dd3a527101cfdd9a430c74a475603f464e9"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d3.snbt"
-hash = "b12d80566ffdfd2f17956658fffa824f1cfcfc60aa7fb9c4a498d209e46729de"
+hash = "fe682973ffc1fa1c3d0ffd4e2f12292ca48495147f8fa91e42349f6118f7d74a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d4.snbt"
-hash = "2f7b00add8a3167c3b7825f98723dba178787083503157188bc500530a84772e"
+hash = "b568fdd2d256985abb462fb3dce4dedf2e58cee4159ca813fcc4df0c81e59b2f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d5.snbt"
-hash = "123e717c75683e74683d8bfbf7222e8eba01c4b41b6d03a38c3227eece4dd841"
+hash = "d1482184738eaeff25fdb1d5b3a4230584c922855103f3b361bd245c713dbf45"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d6.snbt"
-hash = "c7ca016cdb43077591d5b2f0830d450ff5ad063fc60f563ae0d58bcd8fc597b2"
+hash = "ccb67298548a7303a4f36b936eb819640c5008bc1b5507c62ffdfd0eed8620a7"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d7.snbt"
-hash = "7ac214af64755655ec612c44d0bc5b7cab7f1c244db4e6f866e5804e4e1c0c63"
+hash = "1f07ad8c4866d78bac70114b1a0d4c5deec8448fc967da63c27818a1b89e1b76"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_devices_d2.snbt"
-hash = "43d2ecb57c965f73ae9785f1b986de17213c810490dcf6140fa0a9128344c38f"
+hash = "b1a477ecc798a047811fbda10d946a83933a973de253b86ba42e395920cb59f9"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_devices_d3.snbt"
-hash = "18996208de351316f38e4987170039f92ceedabfb3498b4bc26cc3f8dc723eed"
+hash = "23aca023c7d4dd6a2a5ef24be53641a51002ca5e3c61b37c338d57d33b91b16e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_devices_d4.snbt"
-hash = "91b82169a5c2c177674b51d5d51979c27713d662895cba21d1ff9c1ee1737884"
+hash = "c3a904d3acacbd4b7037955b2840e1ed691f9852493379a4260aa202f92daeee"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_golems_d2.snbt"
-hash = "1774633261a18f59460dd712453b555b555ebef99f2f18f78253c359c76e0ef5"
+hash = "c419fe3f44c84427bb10ea5120ad55fd20bab16bbe72397322efa61fcee63c47"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_golems_d3.snbt"
-hash = "c2b235a15f48c7975d7ee24d0d4799771182b54321628174fff0a9dd8dbfd6ef"
+hash = "842636607a24f58d2283e20e22ab92e31f79638041ae4f7a6de6923c3024e66d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_golems_d4.snbt"
-hash = "4713511a585c31559dac7a61c656e0c11baf73e0ee97cff6623b04aaee83847e"
+hash = "9889be0b8643cf5cdfc2825294aa20608c64c0637af0b0ae069081020767c473"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_golems_d5.snbt"
-hash = "358572953b895aa2755b60cbd3a09346c17fde4404a54d653ca5adc4dbe6986f"
+hash = "c4c07f098049221e3d8d18522a90d5f3d355878c8fc6e09415cff91a31c45883"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_golems_d6.snbt"
-hash = "41e244166f95328c37842ed5a45f3713be2e59bcdcdca3d299e5432093d2d585"
+hash = "c54b4d632a00fe0a8dc73c88a43ca4a5c28f287bc15253366d3bb3da598cbf8b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_golems_d7.snbt"
-hash = "0cb601c33495c011d80766f9f40ac5b00f5f59f5370541ec575df84c560c0b08"
+hash = "1397b9cbbd67143ce80b2fcf87c45376e45eced8768e7314238280dc7a1e816b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_wands_d2.snbt"
-hash = "3ae29e62459f43d90cde5199a6ca6d228ed1d5378397966d4eb9402a8b53d6d3"
+hash = "cc5f30946c69ff985a7e8e513f9c063576bebfdded34ce615b349b3bccb5cecd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_wands_d3.snbt"
-hash = "0425ed45c26c43dae355a303eb796a7bf2145c4ce6d8073182a9ca51f3840214"
+hash = "1d9a5b91991add35523065fab162732e2bf035f03fdd17ed56113772245b8d38"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_wands_d4.snbt"
-hash = "56a7039fef77e2f4968a9b57e8b25f0c2976c8e76c9bde23ec3cecf52c108c46"
+hash = "35cf0120db83b20c7dbd920f4946dee29548f08c711cad397b800db672d00609"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_wands_d5.snbt"
-hash = "f7f71b915dea558de097257840be98b3ce2999d9bbfd1aae34c89e428d8e7f77"
+hash = "f8d43fea21c38fa4f038035d12db87d58f465439f944cb186a6b972203b5747a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_wands_d6.snbt"
-hash = "3280bb0b2f1f88dd7f0261ec93123c4f830c0d2be97f52b41a94c6f9a9e10626"
+hash = "58c448e5f8fad94f38193280928fb807f03325166224c9f3e743b2c0970e35ff"
 
 [[files]]
 file = "config/furniture-common.toml"

@@ -30,7 +30,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -51,8 +51,8 @@
 					type: "item"
 				}
 			]
-			x: 7.52d
-			y: 0.95d
+			x: 2.98d
+			y: 2.33d
 			icon: {
 				id: "thaumaturge:thaumatorium"
 			}
@@ -75,8 +75,8 @@
 					type: "random"
 				}
 			]
-			shape: "square"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -97,8 +97,8 @@
 					type: "item"
 				}
 			]
-			x: 9.90d
-			y: 1.25d
+			x: 4.87d
+			y: 2.57d
 			icon: {
 				id: "thaumaturge:essentia_input"
 			}
@@ -122,8 +122,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 2L
@@ -135,8 +135,8 @@
 					type: "item"
 				}
 			]
-			x: -14.78d
-			y: 0.00d
+			x: -4.22d
+			y: -5.28d
 			icon: {
 				id: "thaumaturge:wand_cap_void"
 			}
@@ -159,8 +159,8 @@
 					type: "random"
 				}
 			]
-			shape: "square"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -172,8 +172,8 @@
 					type: "item"
 				}
 			]
-			x: 7.05d
-			y: 2.79d
+			x: 2.48d
+			y: 0.25d
 			icon: {
 				id: "thaumaturge:turret_basic"
 			}
@@ -197,7 +197,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -209,8 +209,8 @@
 					type: "item"
 				}
 			]
-			x: 2.32d
-			y: 12.16d
+			x: 3.78d
+			y: 8.05d
 			icon: {
 				id: "thaumaturge:turret_advanced"
 			}
@@ -234,8 +234,8 @@
 					type: "random"
 				}
 			]
-			shape: "square"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -247,8 +247,8 @@
 					type: "item"
 				}
 			]
-			x: 9.28d
-			y: 3.67d
+			x: 4.25d
+			y: 0.95d
 			icon: {
 				id: "thaumaturge:arcane_bore"
 			}
@@ -274,8 +274,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "hexagon"
+			size: 1.55d
 			tasks: [
 				{
 					count: 1
@@ -296,8 +296,8 @@
 					type: "item"
 				}
 			]
-			x: 0.81d
-			y: 2.26d
+			x: 0.64d
+			y: 1.79d
 			icon: {
 				id: "thaumaturge:golem_builder"
 			}
@@ -320,8 +320,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 1
@@ -333,8 +333,8 @@
 					type: "item"
 				}
 			]
-			x: -1.42d
-			y: 7.45d
+			x: 0.67d
+			y: 4.32d
 			icon: {
 				id: "thaumaturge:golem"
 			}
@@ -357,8 +357,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 1
@@ -379,8 +379,8 @@
 					type: "item"
 				}
 			]
-			x: 6.36d
-			y: 7.69d
+			x: 7.15d
+			y: 4.43d
 			icon: {
 				id: "thaumaturge:golem_bell"
 			}
@@ -403,8 +403,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -416,8 +416,8 @@
 					type: "item"
 				}
 			]
-			x: 10.02d
-			y: 7.28d
+			x: 10.11d
+			y: 4.04d
 			icon: {
 				id: "thaumaturge:seal_pickup"
 			}
@@ -440,8 +440,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -453,8 +453,8 @@
 					type: "item"
 				}
 			]
-			x: 11.96d
-			y: 8.69d
+			x: 11.65d
+			y: 5.15d
 			icon: {
 				id: "thaumaturge:seal_fill"
 			}
@@ -477,8 +477,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -490,8 +490,8 @@
 					type: "item"
 				}
 			]
-			x: 13.90d
-			y: 10.10d
+			x: 13.18d
+			y: 6.27d
 			icon: {
 				id: "thaumaturge:seal_empty"
 			}
@@ -514,8 +514,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -527,8 +527,8 @@
 					type: "item"
 				}
 			]
-			x: 15.84d
-			y: 11.51d
+			x: 14.72d
+			y: 7.39d
 			icon: {
 				id: "thaumaturge:seal_provider"
 			}
@@ -551,8 +551,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -564,8 +564,8 @@
 					type: "item"
 				}
 			]
-			x: 17.78d
-			y: 12.92d
+			x: 16.26d
+			y: 8.50d
 			icon: {
 				id: "thaumaturge:seal_stock"
 			}
@@ -588,8 +588,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -610,8 +610,8 @@
 					type: "item"
 				}
 			]
-			x: 7.89d
-			y: 9.54d
+			x: 8.36d
+			y: 5.90d
 			icon: {
 				id: "thaumaturge:seal_guard"
 			}
@@ -634,8 +634,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -647,8 +647,8 @@
 					type: "item"
 				}
 			]
-			x: 5.27d
-			y: 11.20d
+			x: 6.21d
+			y: 7.26d
 			icon: {
 				id: "thaumaturge:seal_breaker"
 			}
@@ -672,7 +672,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 1
@@ -684,8 +684,8 @@
 					type: "item"
 				}
 			]
-			x: 0.63d
-			y: 9.96d
+			x: 2.39d
+			y: 6.32d
 			icon: {
 				id: "thaumaturge:mind_biothaumic"
 			}
@@ -709,7 +709,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -721,8 +721,8 @@
 					type: "item"
 				}
 			]
-			x: -6.64d
-			y: 3.65d
+			x: -1.71d
+			y: 1.32d
 			icon: {
 				id: "thaumaturge:golem_fetter"
 			}
@@ -745,8 +745,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -758,8 +758,8 @@
 					type: "item"
 				}
 			]
-			x: -0.93d
-			y: 14.75d
+			x: 1.11d
+			y: 10.11d
 			icon: {
 				id: "thaumaturge:seal_harvest"
 			}
@@ -783,7 +783,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -795,8 +795,8 @@
 					type: "item"
 				}
 			]
-			x: -0.78d
-			y: 12.36d
+			x: 1.23d
+			y: 8.21d
 			icon: {
 				id: "thaumaturge:seal_use"
 			}
@@ -819,8 +819,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -832,8 +832,8 @@
 					type: "item"
 				}
 			]
-			x: 6.29d
-			y: 13.37d
+			x: 7.01d
+			y: 8.98d
 			icon: {
 				id: "thaumaturge:seal_lumber"
 			}
@@ -856,8 +856,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -869,8 +869,8 @@
 					type: "item"
 				}
 			]
-			x: 9.42d
-			y: 11.39d
+			x: 9.57d
+			y: 7.36d
 			icon: {
 				id: "thaumaturge:seal_butcher"
 			}
@@ -894,7 +894,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -906,8 +906,8 @@
 					type: "item"
 				}
 			]
-			x: -3.08d
-			y: 9.49d
+			x: -0.69d
+			y: 5.93d
 			icon: {
 				id: "thaumaturge:module_vision"
 			}
@@ -931,7 +931,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -943,8 +943,8 @@
 					type: "item"
 				}
 			]
-			x: -5.35d
-			y: 8.43d
+			x: -2.57d
+			y: 5.04d
 			icon: {
 				id: "thaumaturge:golem_top_hat"
 			}
@@ -969,7 +969,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -981,8 +981,8 @@
 					type: "item"
 				}
 			]
-			x: -7.27d
-			y: 6.83d
+			x: -1.31d
+			y: 3.18d
 			icon: {
 				id: "thaumaturge:jar_brain"
 			}
@@ -1005,8 +1005,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "hexagon"
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -1018,8 +1018,8 @@
 					type: "item"
 				}
 			]
-			x: -1.91d
-			y: -1.45d
+			x: -1.52d
+			y: -1.15d
 			icon: {
 				id: "thaumaturge:banner_crimson_cult"
 			}
@@ -1043,7 +1043,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 1
@@ -1055,8 +1055,8 @@
 					type: "item"
 				}
 			]
-			x: -6.05d
-			y: -4.57d
+			x: -3.49d
+			y: -2.64d
 			icon: {
 				id: "thaumaturge:curio_rites"
 			}
@@ -1080,7 +1080,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1092,8 +1092,8 @@
 					type: "item"
 				}
 			]
-			x: -9.67d
-			y: 2.48d
+			x: -4.47d
+			y: -0.66d
 			icon: {
 				id: "thaumaturge:loot_bag_rare"
 			}
@@ -1116,8 +1116,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -1129,8 +1129,8 @@
 					type: "item"
 				}
 			]
-			x: -0.25d
-			y: -9.98d
+			x: -1.85d
+			y: -4.13d
 			icon: {
 				id: "thaumaturge:void_seed"
 			}
@@ -1154,8 +1154,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 4L
@@ -1167,8 +1167,8 @@
 					type: "item"
 				}
 			]
-			x: -0.31d
-			y: -12.38d
+			x: -1.90d
+			y: -6.03d
 			icon: {
 				id: "thaumaturge:ingot_void"
 			}
@@ -1191,8 +1191,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "rsquare"
+			size: 1.18d
 			tasks: [
 				{
 					count: 1
@@ -1204,8 +1204,8 @@
 					type: "item"
 				}
 			]
-			x: -13.74d
-			y: -5.44d
+			x: -12.87d
+			y: -0.30d
 			icon: {
 				id: "thaumaturge:void_pickaxe"
 			}
@@ -1229,7 +1229,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1241,8 +1241,8 @@
 					type: "item"
 				}
 			]
-			x: -16.64d
-			y: -4.27d
+			x: -15.18d
+			y: 0.67d
 			icon: {
 				id: "thaumaturge:void_sword"
 			}
@@ -1266,7 +1266,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1278,8 +1278,8 @@
 					type: "item"
 				}
 			]
-			x: -15.05d
-			y: -8.28d
+			x: -13.89d
+			y: -2.59d
 			icon: {
 				id: "thaumaturge:void_chest"
 			}
@@ -1304,7 +1304,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 1
@@ -1316,8 +1316,8 @@
 					type: "item"
 				}
 			]
-			x: -9.42d
-			y: -11.39d
+			x: -9.34d
+			y: -5.16d
 			icon: {
 				id: "thaumaturge:void_robe_helm"
 			}
@@ -1341,7 +1341,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1353,8 +1353,8 @@
 					type: "item"
 				}
 			]
-			x: -12.52d
-			y: -11.76d
+			x: -11.83d
+			y: -5.42d
 			icon: {
 				id: "thaumaturge:void_robe_chest"
 			}
@@ -1378,7 +1378,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1390,8 +1390,8 @@
 					type: "item"
 				}
 			]
-			x: -9.21d
-			y: -14.51d
+			x: -9.13d
+			y: -7.66d
 			icon: {
 				id: "thaumaturge:void_robe_legs"
 			}
@@ -1415,8 +1415,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -1428,8 +1428,8 @@
 					type: "item"
 				}
 			]
-			x: -4.57d
-			y: -14.06d
+			x: -5.37d
+			y: -7.34d
 			icon: {
 				id: "thaumaturge:smelter_void"
 			}
@@ -1453,8 +1453,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -1466,8 +1466,8 @@
 					type: "item"
 				}
 			]
-			x: -5.31d
-			y: -16.34d
+			x: -5.96d
+			y: -9.15d
 			icon: {
 				id: "thaumaturge:advanced_alchemical_furnace"
 			}
@@ -1492,8 +1492,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1505,8 +1505,8 @@
 					type: "item"
 				}
 			]
-			x: -0.93d
-			y: -14.75d
+			x: -2.40d
+			y: -7.91d
 			icon: {
 				id: "thaumaturge:essentia_reservoir"
 			}
@@ -1530,8 +1530,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1543,8 +1543,8 @@
 					type: "item"
 				}
 			]
-			x: 2.77d
-			y: -14.52d
+			x: 0.62d
+			y: -7.72d
 			icon: {
 				id: "thaumaturge:void_siphon"
 			}
@@ -1568,8 +1568,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1581,8 +1581,8 @@
 					type: "item"
 				}
 			]
-			x: 6.29d
-			y: -13.37d
+			x: 3.50d
+			y: -6.78d
 			icon: {
 				id: "thaumaturge:voidseer_charm"
 			}
@@ -1606,8 +1606,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1619,8 +1619,8 @@
 					type: "item"
 				}
 			]
-			x: 9.42d
-			y: -11.39d
+			x: 0.23d
+			y: -4.84d
 			icon: {
 				id: "thaumaturge:thaumonomicon_linking"
 			}
@@ -1645,8 +1645,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1658,8 +1658,8 @@
 					type: "item"
 				}
 			]
-			x: 11.96d
-			y: -8.69d
+			x: 0.53d
+			y: -6.28d
 			icon: {
 				id: "thaumaturge:primal_crusher"
 			}
@@ -1684,7 +1684,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -1696,8 +1696,8 @@
 					type: "item"
 				}
 			]
-			x: 14.32d
-			y: -3.68d
+			x: 10.06d
+			y: 1.15d
 			icon: {
 				id: "thaumaturge:eldritch_eye"
 			}
@@ -1721,7 +1721,7 @@
 				}
 			]
 			shape: "rsquare"
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 1L
@@ -1733,8 +1733,8 @@
 					type: "item"
 				}
 			]
-			x: 16.64d
-			y: -4.27d
+			x: 11.90d
+			y: 0.67d
 			icon: {
 				id: "thaumaturge:eldritch_eye"
 			}
@@ -1757,8 +1757,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -1770,8 +1770,8 @@
 					type: "item"
 				}
 			]
-			x: 18.20d
-			y: -7.21d
+			x: 13.13d
+			y: -1.70d
 			icon: {
 				id: "thaumaturge:primordial_pearl"
 			}
@@ -1794,8 +1794,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -1807,8 +1807,8 @@
 					type: "item"
 				}
 			]
-			x: 19.43d
-			y: -2.45d
+			x: 14.12d
+			y: 2.16d
 			icon: {
 				id: "thaumaturge:loot_bag_rare"
 			}

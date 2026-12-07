@@ -783,5 +783,93 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "750D89A87A916483"
+			item: {
+				count: 1
+				id: "thaumaturge:cinderpearl"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "022A821334AA17EC"
+			item: {
+				count: 1
+				id: "thaumaturge:log_silverwood"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "0A194F7220A8C11D"
+			item: {
+				count: 1
+				id: "thaumaturge:charm_undying"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "46ADE51364F433B6"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_aqua"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "44906E050EB767E6"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_ear"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "304EABEB16EEC903"
+			item: {
+				count: 1
+				id: "thaumaturge:centrifuge"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "4BA32B2F20E7055A"
+			item: {
+				count: 1
+				id: "thaumaturge:primordial_pearl"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "50495A966131F5A7"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_provider"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "3F66D56546DA347F"
+			item: {
+				count: 1
+				id: "thaumaturge:staff_rod_silverwood"
+			}
+			count: 1
+			weight: 1.5f
+		}
 	]
 }

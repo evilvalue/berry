@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -8.93d
-			y: 10.93d
+			x: -9.03d
+			y: 10.43d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 4.06d
-			y: 12.43d
+			x: 3.97d
+			y: 11.93d
 		}
 	]
 	quests: [
@@ -47,8 +47,8 @@
 					type: "random"
 				}
 			]
-			shape: "square"
-			size: 1.20d
+			shape: "hexagon"
+			size: 1.55d
 			tasks: [
 				{
 					count: 8L
@@ -69,7 +69,7 @@
 			dependencies: [
 				"4505933F2AB9C247"
 			]
-			shape: "gear"
+			shape: "octagon"
 			rewards: [
 				{
 					id: "2DB1EBEA4AE468CC"
@@ -83,7 +83,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.32d
 			tasks: [
 				{
 					count: 1L
@@ -95,8 +95,8 @@
 					type: "item"
 				}
 			]
-			x: -0.19d
-			y: 2.19d
+			x: -0.17d
+			y: 1.99d
 			icon: {
 				id: "productivebees:advanced_oak_beehive"
 			}
@@ -106,7 +106,7 @@
 			dependencies: [
 				"67447DA843CA8CD9"
 			]
-			shape: "hexagon"
+			shape: "octagon"
 			rewards: [
 				{
 					id: "7A435998D8785CC7"
@@ -120,7 +120,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.32d
 			tasks: [
 				{
 					count: 1L
@@ -132,8 +132,8 @@
 					type: "item"
 				}
 			]
-			x: 3.16d
-			y: 3.06d
+			x: 2.87d
+			y: 2.78d
 			icon: {
 				id: "productivebees:centrifuge"
 			}
@@ -143,7 +143,7 @@
 			dependencies: [
 				"67447DA843CA8CD9"
 			]
-			shape: "square"
+			shape: "circle"
 			rewards: [
 				{
 					id: "21ECF5971AFD9A6B"
@@ -157,7 +157,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -169,8 +169,8 @@
 					type: "item"
 				}
 			]
-			x: -1.77d
-			y: 4.03d
+			x: -1.60d
+			y: 3.66d
 			icon: {
 				id: "productivebees:bee_cage"
 			}
@@ -193,7 +193,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 3L
@@ -205,11 +205,12 @@
 					type: "item"
 				}
 			]
-			x: -1.34d
-			y: -1.75d
+			x: -1.22d
+			y: -1.59d
 			icon: {
 				id: "minecraft:honey_bottle"
 			}
+			shape: "circle"
 		}
 		{
 			id: "5750D993519B1E8B"
@@ -229,7 +230,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -241,11 +242,12 @@
 					type: "item"
 				}
 			]
-			x: 1.62d
-			y: -1.49d
+			x: 1.47d
+			y: -1.35d
 			icon: {
 				id: "minecraft:beehive"
 			}
+			shape: "circle"
 		}
 		{
 			id: "6E0DB58734BD6CF2"
@@ -265,7 +267,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -277,11 +279,12 @@
 					type: "item"
 				}
 			]
-			x: 6.38d
-			y: 1.67d
+			x: 5.80d
+			y: 1.52d
 			icon: {
 				id: "productivebees:bottler"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "1B3413413F289D1F"
@@ -301,7 +304,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -313,11 +316,12 @@
 					type: "item"
 				}
 			]
-			x: -2.65d
-			y: 6.05d
+			x: -2.41d
+			y: 5.50d
 			icon: {
 				id: "productivebees:catcher"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "430F6B7AA8A0034C"
@@ -337,7 +341,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -349,11 +353,12 @@
 					type: "item"
 				}
 			]
-			x: -4.24d
-			y: 1.17d
+			x: -3.86d
+			y: 1.06d
 			icon: {
 				id: "productivebees:expansion_box_oak"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "33256456146CE222"
@@ -373,7 +378,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -385,11 +390,12 @@
 					type: "item"
 				}
 			]
-			x: 4.74d
-			y: 4.59d
+			x: 4.31d
+			y: 4.18d
 			icon: {
 				id: "productivebees:black_petrified_honey"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "5A059C975615E811"
@@ -409,7 +415,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 4L
@@ -421,11 +427,12 @@
 					type: "item"
 				}
 			]
-			x: 1.88d
-			y: 6.33d
+			x: 1.70d
+			y: 5.75d
 			icon: {
 				id: "productivebees:configurable_honeycomb"
 			}
+			shape: "diamond"
 		}
 	]
 	group: "65B288939F3A00D3"

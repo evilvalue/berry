@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -10.36d
-			y: 11.62d
+			x: -11.38d
+			y: 9.14d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 2.64d
-			y: 13.12d
+			x: 1.62d
+			y: 10.64d
 		}
 	]
 	quests: [
@@ -44,7 +44,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -56,12 +56,13 @@
 					type: "item"
 				}
 			]
-			x: -2.39d
-			y: 0.22d
+			x: -1.89d
+			y: 0.17d
 			dependencies: [ ]
 			icon: {
 				id: "minecraft:compass"
 			}
+			shape: "hexagon"
 		}
 		{
 			id: "0AB2F38662C17153"
@@ -82,7 +83,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 4L
@@ -94,8 +95,8 @@
 					type: "item"
 				}
 			]
-			x: 2.99d
-			y: 3.75d
+			x: 0.17d
+			y: 1.52d
 			icon: {
 				id: "minecraft:ender_pearl"
 			}
@@ -105,7 +106,7 @@
 			dependencies: [
 				"481710A4DE80306F"
 			]
-			shape: "rsquare"
+			shape: "circle"
 			rewards: [
 				{
 					id: "7C8A11D0F5707AC5"
@@ -119,7 +120,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -131,8 +132,8 @@
 					type: "item"
 				}
 			]
-			x: -2.99d
-			y: 3.75d
+			x: -2.37d
+			y: 2.97d
 			icon: {
 				id: "deeperdarker:warden_carapace"
 			}
@@ -142,7 +143,7 @@
 			dependencies: [
 				"0AB2F38662C17153"
 			]
-			shape: "rsquare"
+			shape: "diamond"
 			rewards: [
 				{
 					id: "6D76DC135FC73C6D"
@@ -156,7 +157,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -168,8 +169,8 @@
 					type: "item"
 				}
 			]
-			x: 6.49d
-			y: 3.12d
+			x: 2.94d
+			y: 1.02d
 			icon: {
 				id: "minecraft:anvil"
 			}
@@ -195,8 +196,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -208,7 +209,7 @@
 					type: "item"
 				}
 			]
-			x: -4.80d
+			x: -3.80d
 			y: 0.00d
 		}
 		{
@@ -232,8 +233,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -245,7 +246,7 @@
 					type: "item"
 				}
 			]
-			x: -7.20d
+			x: -5.70d
 			y: 0.00d
 		}
 		{
@@ -266,7 +267,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -278,11 +279,12 @@
 					type: "item"
 				}
 			]
-			x: -2.99d
-			y: -3.75d
+			x: -2.37d
+			y: -2.97d
 			icon: {
 				id: "minecraft:oak_boat"
 			}
+			shape: "circle"
 		}
 		{
 			id: "1D1BC0C4587F9B10"
@@ -302,7 +304,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -314,11 +316,12 @@
 					type: "item"
 				}
 			]
-			x: 1.07d
-			y: -4.68d
+			x: -0.50d
+			y: -1.79d
 			icon: {
 				id: "minecraft:sculk"
 			}
+			shape: "circle"
 		}
 		{
 			id: "2671C74343B48E9B"
@@ -338,7 +341,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 2L
@@ -350,11 +353,12 @@
 					type: "item"
 				}
 			]
-			x: 1.60d
-			y: -7.02d
+			x: -0.08d
+			y: -3.65d
 			icon: {
 				id: "deeperdarker:sculk_bone"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "5041EEDF0A22EDB1"
@@ -374,7 +378,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -386,11 +390,12 @@
 					type: "item"
 				}
 			]
-			x: 2.16d
-			y: -1.04d
+			x: 1.71d
+			y: -0.82d
 			icon: {
 				id: "deeperdarker:resonarium_sword"
 			}
+			shape: "hexagon"
 		}
 		{
 			id: "7996032C6F43944D"
@@ -410,7 +415,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -422,11 +427,12 @@
 					type: "item"
 				}
 			]
-			x: -4.49d
-			y: 5.63d
+			x: -3.55d
+			y: 4.46d
 			icon: {
 				id: "deeperdarker:heart_of_the_deep"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "63CC391188E7B1D9"
@@ -446,7 +452,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -458,11 +464,12 @@
 					type: "item"
 				}
 			]
-			x: 1.60d
-			y: 7.02d
+			x: -0.93d
+			y: 4.11d
 			icon: {
 				id: "minecraft:ender_eye"
 			}
+			shape: "diamond"
 		}
 	]
 	group: "204C74E21BFD3C5E"

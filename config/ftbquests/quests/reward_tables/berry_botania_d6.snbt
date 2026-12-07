@@ -350,5 +350,102 @@
 			count: 1
 			weight: 0.5f
 		}
+		{
+			id: "634A6150368475EC"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_workbench"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "101063A6321265F6"
+			item: {
+				count: 1
+				id: "thaumaturge:table_wood"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "6306277D2B147A66"
+			item: {
+				count: 1
+				id: "thaumaturge:alembic"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "3D865E47A5D2A1CF"
+			item: {
+				count: 1
+				id: "thaumaturge:amulet_mundane"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "19F16ACFFAB15DA8"
+			item: {
+				count: 1
+				id: "thaumaturge:candle_holder_brass"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "70D4B627FB2EE227"
+			item: {
+				count: 1
+				id: "thaumaturge:hungry_chest"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "60F85DB5CCD40193"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_void"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "5092F4B3BF15AABA"
+			item: {
+				count: 1
+				id: "thaumaturge:module_aggression"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "65657079E5DDD30A"
+			item: {
+				count: 1
+				id: "thaumaturge:focal_manipulator"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "7B3BEE3A9B0F2DDD"
+			item: {
+				count: 1
+				id: "thaumaturge:focus_1"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

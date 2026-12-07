@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 22.39d
-			y: 30.85d
+			x: 12.93d
+			y: 27.94d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 35.41d
-			y: 32.35d
+			x: 25.93d
+			y: 29.44d
 		}
 	]
 	quests: [
@@ -44,7 +44,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -57,11 +57,12 @@
 				}
 			]
 			x: 4.00d
-			y: 10.94d
+			y: 10.06d
 			dependencies: [ ]
 			icon: {
 				id: "botania:lexicon"
 			}
+			shape: "hexagon"
 		}
 		{
 			id: "19ABD02CE1B1C354"
@@ -81,7 +82,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.32d
 			tasks: [
 				{
 					count: 1L
@@ -93,11 +94,12 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
-			y: 10.94d
+			x: 7.40d
+			y: 10.06d
 			icon: {
 				id: "botania:apothecary_default"
 			}
+			shape: "octagon"
 		}
 		{
 			id: "4FFBEAFE2B311512"
@@ -117,7 +119,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.32d
 			tasks: [
 				{
 					count: 1L
@@ -129,18 +131,19 @@
 					type: "item"
 				}
 			]
-			x: 12.30d
-			y: -3.12d
+			x: 11.70d
+			y: -2.88d
 			icon: {
 				id: "botania:mana_pool"
 			}
+			shape: "octagon"
 		}
 		{
 			id: "5AD471876365EB71"
 			dependencies: [
 				"19ABD02CE1B1C354"
 			]
-			shape: "rsquare"
+			shape: "circle"
 			rewards: [
 				{
 					id: "1FCAD5952E899F90"
@@ -154,7 +157,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -166,8 +169,8 @@
 					type: "item"
 				}
 			]
-			x: 12.30d
-			y: 21.25d
+			x: 9.08d
+			y: 11.61d
 			icon: {
 				id: "botania:mana_spreader"
 			}
@@ -190,7 +193,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 8L
@@ -202,11 +205,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: -25.00d
+			x: 11.83d
+			y: -5.23d
 			icon: {
 				id: "botania:mana_powder"
 			}
+			shape: "rsquare"
 		}
 		{
 			id: "209E2BCA118DF944"
@@ -226,7 +230,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.32d
 			tasks: [
 				{
 					count: 1L
@@ -238,11 +242,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: 0.62d
+			x: 13.99d
+			y: -2.08d
 			icon: {
 				id: "botania:runic_altar"
 			}
+			shape: "octagon"
 		}
 		{
 			id: "2644D178AA47B4B9"
@@ -262,7 +267,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.32d
 			tasks: [
 				{
 					count: 2L
@@ -274,18 +279,19 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: -5.00d
+			x: 18.29d
+			y: -7.25d
 			icon: {
 				id: "botania:rune_mana"
 			}
+			shape: "octagon"
 		}
 		{
 			id: "1635774F1F2B5D74"
 			dependencies: [
 				"2644D178AA47B4B9"
 			]
-			shape: "hexagon"
+			shape: "octagon"
 			rewards: [
 				{
 					id: "36F82AE3891EBEF4"
@@ -299,7 +305,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.32d
 			tasks: [
 				{
 					count: 1L
@@ -311,8 +317,8 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: -11.25d
+			x: 22.59d
+			y: -13.00d
 			icon: {
 				id: "botania:terrasteel_ingot"
 			}
@@ -322,7 +328,7 @@
 			dependencies: [
 				"1635774F1F2B5D74"
 			]
-			shape: "diamond"
+			shape: "rsquare"
 			rewards: [
 				{
 					id: "2D3CB0748C51968F"
@@ -336,7 +342,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 2L
@@ -348,8 +354,8 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: -16.25d
+			x: 22.81d
+			y: -15.34d
 			icon: {
 				id: "extrabotany:aerialite_ingot"
 			}
@@ -359,7 +365,7 @@
 			dependencies: [
 				"3AFD86836484E903"
 			]
-			shape: "hexagon"
+			shape: "octagon"
 			rewards: [
 				{
 					id: "2CE1C507296EA1E4"
@@ -373,7 +379,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.32d
 			tasks: [
 				{
 					count: 1L
@@ -385,8 +391,8 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: -18.75d
+			x: 24.09d
+			y: -17.31d
 			icon: {
 				id: "masterfulbotany:alfsteel_ingot"
 			}
@@ -396,7 +402,7 @@
 			dependencies: [
 				"3D32FEAECC788A6A"
 			]
-			shape: "gear"
+			shape: "diamond"
 			rewards: [
 				{
 					id: "2B7BB5F95B173CC8"
@@ -410,7 +416,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -422,8 +428,8 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: -21.25d
+			x: 26.24d
+			y: -18.46d
 			icon: {
 				id: "masterfulbotany:alfsteel_pylon"
 			}
@@ -446,7 +452,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 1L
@@ -458,11 +464,12 @@
 					type: "item"
 				}
 			]
-			x: 12.30d
-			y: 25.00d
+			x: 11.70d
+			y: 23.00d
 			icon: {
 				id: "botania:pure_daisy"
 			}
+			shape: "rsquare"
 		}
 		{
 			id: "3CDA38F4189AEC5E"
@@ -482,7 +489,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 8L
@@ -494,11 +501,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: 23.75d
+			x: 13.63d
+			y: 21.91d
 			icon: {
 				id: "botania:fertilizer"
 			}
+			shape: "circle"
 		}
 		{
 			id: "754C3469EE2BE502"
@@ -518,7 +526,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -530,11 +538,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: -26.25d
+			x: 13.97d
+			y: -5.80d
 			icon: {
 				id: "botania:ender_air_bottle"
 			}
+			shape: "circle"
 		}
 		{
 			id: "07E31FBFE1E01C85"
@@ -554,7 +563,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -566,11 +575,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: -23.75d
+			x: 13.97d
+			y: -4.66d
 			icon: {
 				id: "botania:mana_mirror"
 			}
+			shape: "circle"
 		}
 		{
 			id: "5EA388291A192400"
@@ -590,7 +600,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.18d
 			tasks: [
 				{
 					count: 1L
@@ -602,11 +612,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: -2.50d
+			x: 22.59d
+			y: -4.95d
 			icon: {
 				id: "botania:mana_ring"
 			}
+			shape: "rsquare"
 		}
 		{
 			id: "6F989C6D76D83ED7"
@@ -626,7 +637,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -638,11 +649,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: 3.75d
+			x: 15.89d
+			y: -0.81d
 			icon: {
 				id: "botania:alchemy_catalyst"
 			}
+			shape: "circle"
 		}
 		{
 			id: "060D61B1E05AE28D"
@@ -662,7 +674,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -674,11 +686,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: -18.75d
+			x: 26.19d
+			y: -16.42d
 			icon: {
 				id: "masterfulbotany:kvasir_blood"
 			}
+			shape: "circle"
 		}
 		{
 			id: "40872A342FEC763F"
@@ -698,7 +711,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -710,11 +723,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: 8.75d
+			x: 21.60d
+			y: 8.05d
 			icon: {
 				id: "botania:endoflame"
 			}
+			shape: "circle"
 		}
 		{
 			id: "292684D3119F1729"
@@ -734,7 +748,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -746,11 +760,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: 8.75d
+			x: 23.75d
+			y: 8.05d
 			icon: {
 				id: "botania:hydroangeas"
 			}
+			shape: "circle"
 		}
 		{
 			id: "7A6FEECF91C4592A"
@@ -770,7 +785,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -782,11 +797,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: 8.75d
+			x: 25.90d
+			y: 8.05d
 			icon: {
 				id: "botania:gourmaryllis"
 			}
+			shape: "circle"
 		}
 		{
 			id: "0D03A8BE25F87315"
@@ -806,7 +822,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -818,11 +834,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: 8.75d
+			x: 28.05d
+			y: 8.05d
 			icon: {
 				id: "botania:thermalily"
 			}
+			shape: "circle"
 		}
 		{
 			id: "172320B5437A82C0"
@@ -842,7 +859,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -854,11 +871,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: 8.75d
+			x: 31.45d
+			y: 8.05d
 			icon: {
 				id: "botania:entropinnyum"
 			}
+			shape: "circle"
 		}
 		{
 			id: "09F30DAF2D328BDC"
@@ -878,7 +896,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -890,11 +908,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: 8.75d
+			x: 33.75d
+			y: 8.05d
 			icon: {
 				id: "botania:kekimurus"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "29AD761FD3F0C549"
@@ -914,7 +933,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -926,11 +945,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: 11.25d
+			x: 21.60d
+			y: 10.35d
 			icon: {
 				id: "botania:munchdew"
 			}
+			shape: "circle"
 		}
 		{
 			id: "14A3D8CD711910CE"
@@ -950,7 +970,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -962,11 +982,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: 11.25d
+			x: 23.75d
+			y: 10.35d
 			icon: {
 				id: "botania:narslimmus"
 			}
+			shape: "circle"
 		}
 		{
 			id: "1054E559F480DF17"
@@ -986,7 +1007,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -998,11 +1019,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: 11.25d
+			x: 25.90d
+			y: 10.35d
 			icon: {
 				id: "botania:rosa_arcana"
 			}
+			shape: "circle"
 		}
 		{
 			id: "06DB3A3EBBA8E480"
@@ -1022,7 +1044,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1034,11 +1056,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: 11.25d
+			x: 28.05d
+			y: 10.35d
 			icon: {
 				id: "botania:dandelifeon"
 			}
+			shape: "circle"
 		}
 		{
 			id: "47509814FFE3C9AF"
@@ -1058,7 +1081,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1070,11 +1093,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: 11.25d
+			x: 31.45d
+			y: 10.35d
 			icon: {
 				id: "botania:shulk_me_not"
 			}
+			shape: "circle"
 		}
 		{
 			id: "5CDAF4F5B596137D"
@@ -1094,7 +1118,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -1106,11 +1130,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: 11.25d
+			x: 33.75d
+			y: 10.35d
 			icon: {
 				id: "botania:spectrolus"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "5D04DABB19F44560"
@@ -1130,7 +1155,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1142,11 +1167,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: 26.25d
+			x: 13.90d
+			y: 23.26d
 			icon: {
 				id: "botania:clayconia"
 			}
+			shape: "circle"
 		}
 		{
 			id: "15386CD652BFC380"
@@ -1166,7 +1192,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1178,11 +1204,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: 26.25d
+			x: 16.05d
+			y: 23.26d
 			icon: {
 				id: "botania:agricarnation"
 			}
+			shape: "circle"
 		}
 		{
 			id: "0A584633A3E21280"
@@ -1202,7 +1229,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1214,11 +1241,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: 26.25d
+			x: 18.20d
+			y: 23.26d
 			icon: {
 				id: "botania:hopperhock"
 			}
+			shape: "circle"
 		}
 		{
 			id: "3EA3F3B8A871B40F"
@@ -1238,7 +1266,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 2L
@@ -1250,11 +1278,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: 26.25d
+			x: 20.35d
+			y: 23.26d
 			icon: {
 				id: "botania:rannuncarpus"
 			}
+			shape: "circle"
 		}
 		{
 			id: "475587354D94890A"
@@ -1274,7 +1303,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1286,11 +1315,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: 26.25d
+			x: 23.75d
+			y: 23.26d
 			icon: {
 				id: "botania:orechid"
 			}
+			shape: "circle"
 		}
 		{
 			id: "3D0C3E626D11977A"
@@ -1310,7 +1340,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -1322,11 +1352,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: 26.25d
+			x: 26.05d
+			y: 23.26d
 			icon: {
 				id: "botania:orechid_ignem"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "352F84AA45A2F504"
@@ -1346,7 +1377,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1358,11 +1389,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: 13.75d
+			x: 21.60d
+			y: 12.65d
 			icon: {
 				id: "botania:fallen_kanade"
 			}
+			shape: "circle"
 		}
 		{
 			id: "72E0E5F8B30DC7AB"
@@ -1382,7 +1414,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1394,11 +1426,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: 13.75d
+			x: 23.75d
+			y: 12.65d
 			icon: {
 				id: "botania:bellethorn"
 			}
+			shape: "circle"
 		}
 		{
 			id: "3C8A635BB2BC52ED"
@@ -1418,7 +1451,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1430,11 +1463,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: 13.75d
+			x: 25.90d
+			y: 12.65d
 			icon: {
 				id: "botania:dreadthorn"
 			}
+			shape: "circle"
 		}
 		{
 			id: "382D9968787A54CD"
@@ -1454,7 +1488,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1466,11 +1500,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: 13.75d
+			x: 28.05d
+			y: 12.65d
 			icon: {
 				id: "botania:loonium"
 			}
+			shape: "circle"
 		}
 		{
 			id: "1925AFEF4C58DD52"
@@ -1490,7 +1525,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -1502,11 +1537,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: 13.75d
+			x: 31.45d
+			y: 12.65d
 			icon: {
 				id: "botania:jaded_amaranthus"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "7D5796B77D7B3EB7"
@@ -1526,7 +1562,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1538,11 +1574,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: 16.25d
+			x: 21.60d
+			y: 14.95d
 			icon: {
 				id: "botania:exoflame"
 			}
+			shape: "circle"
 		}
 		{
 			id: "0242451053558F7F"
@@ -1562,7 +1599,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1574,11 +1611,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: 16.25d
+			x: 23.75d
+			y: 14.95d
 			icon: {
 				id: "botania:pollidisiac"
 			}
+			shape: "circle"
 		}
 		{
 			id: "426F01C8801280A3"
@@ -1598,7 +1636,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 2L
@@ -1610,11 +1648,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: 16.25d
+			x: 25.90d
+			y: 14.95d
 			icon: {
 				id: "botania:bubbell"
 			}
+			shape: "circle"
 		}
 		{
 			id: "51A72EC4ECFF9BF2"
@@ -1634,7 +1673,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1646,11 +1685,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: 16.25d
+			x: 28.05d
+			y: 14.95d
 			icon: {
 				id: "botania:daffomill"
 			}
+			shape: "circle"
 		}
 		{
 			id: "5D93A5564D0B34BF"
@@ -1670,7 +1710,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1682,11 +1722,12 @@
 					type: "item"
 				}
 			]
-			x: 22.20d
-			y: 18.75d
+			x: 21.60d
+			y: 17.25d
 			icon: {
 				id: "botania:mana_distributor"
 			}
+			shape: "circle"
 		}
 		{
 			id: "4FA07823B77CF038"
@@ -1706,7 +1747,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 2L
@@ -1718,11 +1759,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: 18.75d
+			x: 23.75d
+			y: 17.25d
 			icon: {
 				id: "botania:spark"
 			}
+			shape: "circle"
 		}
 		{
 			id: "3A9C64373FF374BA"
@@ -1742,7 +1784,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1754,11 +1796,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: 18.75d
+			x: 25.90d
+			y: 17.25d
 			icon: {
 				id: "botania:mana_pylon"
 			}
+			shape: "circle"
 		}
 		{
 			id: "13AF621FB05FFDDC"
@@ -1778,7 +1821,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1790,11 +1833,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: 18.75d
+			x: 28.05d
+			y: 17.25d
 			icon: {
 				id: "botania:mana_tablet"
 			}
+			shape: "circle"
 		}
 		{
 			id: "4DDF76AA2DDFF482"
@@ -1814,7 +1858,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1826,11 +1870,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: 18.75d
+			x: 31.45d
+			y: 17.25d
 			icon: {
 				id: "botania:mana_diamond"
 			}
+			shape: "circle"
 		}
 		{
 			id: "3B7417AB8EAECD97"
@@ -1850,7 +1895,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -1862,11 +1907,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: 18.75d
+			x: 33.75d
+			y: 17.25d
 			icon: {
 				id: "botania:mana_pearl"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "3744DCF158D4B9BF"
@@ -1886,7 +1932,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1898,11 +1944,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: -3.75d
+			x: 24.42d
+			y: -6.20d
 			icon: {
 				id: "botania:mana_ring_greater"
 			}
+			shape: "circle"
 		}
 		{
 			id: "00BA1CF257084143"
@@ -1922,7 +1969,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1934,11 +1981,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: -1.25d
+			x: 24.76d
+			y: -4.51d
 			icon: {
 				id: "botania:travel_belt"
 			}
+			shape: "circle"
 		}
 		{
 			id: "77C339C00E4315DC"
@@ -1958,7 +2006,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -1970,11 +2018,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: 1.25d
+			x: 20.56d
+			y: -6.96d
 			icon: {
 				id: "botania:rune_air"
 			}
+			shape: "circle"
 		}
 		{
 			id: "430C849EBD92FD8B"
@@ -1994,7 +2043,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2006,11 +2055,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: 1.25d
+			x: 22.71d
+			y: -6.96d
 			icon: {
 				id: "botania:rune_earth"
 			}
+			shape: "circle"
 		}
 		{
 			id: "46B24ED77B718C22"
@@ -2030,7 +2080,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2042,11 +2092,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: 1.25d
+			x: 26.11d
+			y: -6.96d
 			icon: {
 				id: "botania:rune_water"
 			}
+			shape: "circle"
 		}
 		{
 			id: "4D451FF660AFE437"
@@ -2066,7 +2117,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2078,11 +2129,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: 1.25d
+			x: 28.26d
+			y: -6.96d
 			icon: {
 				id: "botania:rune_fire"
 			}
+			shape: "circle"
 		}
 		{
 			id: "07C8F833EB1DCF08"
@@ -2102,7 +2154,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2114,11 +2166,12 @@
 					type: "item"
 				}
 			]
-			x: 48.80d
-			y: 1.25d
+			x: 31.66d
+			y: -6.96d
 			icon: {
 				id: "botania:rune_spring"
 			}
+			shape: "circle"
 		}
 		{
 			id: "02C9072430EDCB1B"
@@ -2138,7 +2191,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2150,11 +2203,12 @@
 					type: "item"
 				}
 			]
-			x: 52.80d
-			y: 1.25d
+			x: 35.06d
+			y: -6.96d
 			icon: {
 				id: "botania:rune_summer"
 			}
+			shape: "circle"
 		}
 		{
 			id: "4156B7D401D9E5DC"
@@ -2174,7 +2228,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2186,11 +2240,12 @@
 					type: "item"
 				}
 			]
-			x: 56.80d
-			y: 1.25d
+			x: 38.46d
+			y: -6.96d
 			icon: {
 				id: "botania:rune_autumn"
 			}
+			shape: "circle"
 		}
 		{
 			id: "78D642CA79CD45F0"
@@ -2210,7 +2265,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -2222,11 +2277,12 @@
 					type: "item"
 				}
 			]
-			x: 60.80d
-			y: 1.25d
+			x: 41.86d
+			y: -6.96d
 			icon: {
 				id: "botania:rune_winter"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "18E5838C1B4D3E59"
@@ -2246,7 +2302,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2258,11 +2314,12 @@
 					type: "item"
 				}
 			]
-			x: 26.50d
-			y: 6.25d
+			x: 16.27d
+			y: -1.90d
 			icon: {
 				id: "botania:manasteel_chestplate"
 			}
+			shape: "circle"
 		}
 		{
 			id: "6F484B397A58E3BC"
@@ -2282,7 +2339,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -2294,11 +2351,12 @@
 					type: "item"
 				}
 			]
-			x: 30.80d
-			y: 6.25d
+			x: 18.42d
+			y: -1.90d
 			icon: {
 				id: "botania:elementium_ingot"
 			}
+			shape: "circle"
 		}
 		{
 			id: "1505E5CB139BFE5D"
@@ -2318,7 +2376,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2330,11 +2388,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: 6.25d
+			x: 20.57d
+			y: -1.90d
 			icon: {
 				id: "botania:elementium_sword"
 			}
+			shape: "circle"
 		}
 		{
 			id: "3B63C04FBE13FEBE"
@@ -2354,7 +2413,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2366,11 +2425,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: -11.25d
+			x: 28.29d
+			y: -13.00d
 			icon: {
 				id: "botania:terra_pick"
 			}
+			shape: "circle"
 		}
 		{
 			id: "2C5118160C1F5ED2"
@@ -2390,7 +2450,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2402,11 +2462,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: -11.25d
+			x: 31.69d
+			y: -13.00d
 			icon: {
 				id: "botania:terra_sword"
 			}
+			shape: "circle"
 		}
 		{
 			id: "5D0894E34CCD296D"
@@ -2426,7 +2487,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2438,11 +2499,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: -11.25d
+			x: 33.84d
+			y: -13.00d
 			icon: {
 				id: "botania:terra_axe"
 			}
+			shape: "circle"
 		}
 		{
 			id: "123DD5E074396ED0"
@@ -2462,7 +2524,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -2474,11 +2536,12 @@
 					type: "item"
 				}
 			]
-			x: 48.80d
-			y: -11.25d
+			x: 37.24d
+			y: -13.00d
 			icon: {
 				id: "botania:terraform_rod"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "087C8A86BB852858"
@@ -2498,7 +2561,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2510,11 +2573,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: -8.75d
+			x: 28.29d
+			y: -10.70d
 			icon: {
 				id: "botania:alfheim_portal"
 			}
+			shape: "circle"
 		}
 		{
 			id: "717F3251054BE752"
@@ -2534,7 +2598,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 8L
@@ -2546,11 +2610,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: -8.75d
+			x: 31.69d
+			y: -10.70d
 			icon: {
 				id: "botania:dreamwood_log"
 			}
+			shape: "circle"
 		}
 		{
 			id: "09852B58A0DCA077"
@@ -2570,7 +2635,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 2L
@@ -2582,11 +2647,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: -8.75d
+			x: 33.84d
+			y: -10.70d
 			icon: {
 				id: "botania:dragonstone"
 			}
+			shape: "circle"
 		}
 		{
 			id: "7A21753D50A252D7"
@@ -2606,7 +2672,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 4L
@@ -2618,11 +2684,12 @@
 					type: "item"
 				}
 			]
-			x: 48.80d
-			y: -8.75d
+			x: 37.24d
+			y: -10.70d
 			icon: {
 				id: "botania:pixie_dust"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "34C7063EB1BBB9F2"
@@ -2642,7 +2709,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -2654,11 +2721,12 @@
 					type: "item"
 				}
 			]
-			x: 36.50d
-			y: -6.25d
+			x: 28.29d
+			y: -8.40d
 			icon: {
 				id: "botania:gaia_pylon"
 			}
+			shape: "circle"
 		}
 		{
 			id: "29B770DB89923559"
@@ -2678,7 +2746,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 2L
@@ -2690,11 +2758,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: -6.25d
+			x: 31.69d
+			y: -8.40d
 			icon: {
 				id: "botania:gaia_ingot"
 			}
+			shape: "circle"
 		}
 		{
 			id: "4FA128CDEDFDFB35"
@@ -2714,7 +2783,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -2726,11 +2795,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: -6.25d
+			x: 33.99d
+			y: -8.40d
 			icon: {
 				id: "botania:gaia_spreader"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "2AE8CAB764AD3F8D"
@@ -2750,7 +2820,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2762,11 +2832,12 @@
 					type: "item"
 				}
 			]
-			x: 40.50d
-			y: -13.75d
+			x: 24.02d
+			y: -13.48d
 			icon: {
 				id: "extrabotany:elementium_hammer"
 			}
+			shape: "circle"
 		}
 		{
 			id: "5D4A9DAF62DA03EE"
@@ -2786,7 +2857,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -2798,11 +2869,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: -13.75d
+			x: 26.32d
+			y: -13.48d
 			icon: {
 				id: "extrabotany:challenge_ticket"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "4558BCB45370DD8F"
@@ -2822,7 +2894,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2834,11 +2906,12 @@
 					type: "item"
 				}
 			]
-			x: 44.80d
-			y: -16.25d
+			x: 24.72d
+			y: -15.11d
 			icon: {
 				id: "masterfulbotany:alfsteel_sword"
 			}
+			shape: "circle"
 		}
 		{
 			id: "6244241000605ED9"
@@ -2858,7 +2931,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1L
@@ -2870,11 +2943,12 @@
 					type: "item"
 				}
 			]
-			x: 48.80d
-			y: -16.25d
+			x: 28.12d
+			y: -15.11d
 			icon: {
 				id: "masterfulbotany:alfsteel_pick"
 			}
+			shape: "circle"
 		}
 		{
 			id: "21C2D007AA567302"
@@ -2894,7 +2968,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -2906,11 +2980,12 @@
 					type: "item"
 				}
 			]
-			x: 52.80d
-			y: -16.25d
+			x: 31.52d
+			y: -15.11d
 			icon: {
 				id: "masterfulbotany:mana_infuser"
 			}
+			shape: "diamond"
 		}
 		{
 			id: "5D903155F564E6C0"
@@ -2930,7 +3005,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1L
@@ -2942,11 +3017,12 @@
 					type: "item"
 				}
 			]
-			x: 48.80d
-			y: -18.75d
+			x: 29.59d
+			y: -16.42d
 			icon: {
 				id: "masterfulbotany:kvasir_mead"
 			}
+			shape: "diamond"
 		}
 	]
 	group: "31DE0D05866A3E72"

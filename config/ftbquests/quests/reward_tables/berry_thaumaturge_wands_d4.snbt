@@ -252,5 +252,55 @@
 			count: 1
 			weight: 0.5f
 		}
+		{
+			id: "2414B09C85FBF492"
+			item: {
+				count: 1
+				id: "botania:dreamwood_log"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "44FFD783AFCE10A4"
+			item: {
+				count: 1
+				id: "botania:entropinnyum"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "0F2CCB815F0FC211"
+			item: {
+				count: 1
+				id: "botania:gaia_ingot"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "1B6961AB435F7271"
+			item: {
+				count: 1
+				id: "botania:jaded_amaranthus"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "0658DF26C5D9717E"
+			item: {
+				count: 1
+				id: "botania:mana_diamond"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

@@ -63,5 +63,94 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "3ED424581EB51585"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "6DA86CD464A5E246"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_crystal"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "35EACE475D452F89"
+			item: {
+				count: 1
+				id: "thaumaturge:alumentum"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "30B50382CBD60B45"
+			item: {
+				count: 1
+				id: "thaumaturge:fabric"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "13E71D2AEAE3BACB"
+			item: {
+				count: 1
+				id: "thaumaturge:goggles_revealing"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "7FBE9F6455347773"
+			item: {
+				count: 1
+				id: "thaumaturge:brain_box"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "7115CAA84CD15A8E"
+			item: {
+				count: 1
+				id: "thaumaturge:curio_rites"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "56A025E7F4ED1C92"
+			item: {
+				count: 1
+				id: "thaumaturge:inlay"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "7903A2491BEA532E"
+			item: {
+				count: 1
+				id: "thaumaturge:stabilizer"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

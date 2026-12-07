@@ -375,5 +375,54 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "0D0BE62A200CECC0"
+			item: {
+				count: 1
+				id: "botania:pixie_dust"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "09C5911DBCF75FD1"
+			item: {
+				count: 1
+				id: "botania:rune_spring"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "41BA671FB4047781"
+			item: {
+				count: 1
+				id: "botania:terraform_rod"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "5A2EF2C75476558C"
+			item: {
+				count: 1
+				id: "masterfulbotany:alfsteel_pick"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "4B86C6602447FF06"
+			item: {
+				count: 1
+				id: "masterfulbotany:kvasir_mead"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

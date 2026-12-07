@@ -199,5 +199,55 @@
 			count: 1
 			weight: 0.5f
 		}
+		{
+			id: "77FD2BEF6F3DCBCE"
+			item: {
+				count: 1
+				id: "botania:dragonstone"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "175346E75DD26135"
+			item: {
+				count: 1
+				id: "botania:gaia_spreader"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "5A01018C4A2A8AE8"
+			item: {
+				count: 1
+				id: "botania:kekimurus"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "7686F69779CA49B0"
+			item: {
+				count: 1
+				id: "botania:mana_pearl"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "0D51AEFC1DCCFA3E"
+			item: {
+				count: 1
+				id: "botania:orechid_ignem"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

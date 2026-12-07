@@ -63,5 +63,74 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "06B5067E323A8B47"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "20CBA48C1FA02A6C"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_crystal"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "5973E7549D679FD7"
+			item: {
+				count: 1
+				id: "thaumaturge:crucible"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "1EDC5D0E59E44FA3"
+			item: {
+				count: 1
+				id: "thaumaturge:goggles_revealing"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "7E72C4710F4234F9"
+			item: {
+				count: 1
+				id: "thaumaturge:brain_box"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "0F3EC13DC53565EB"
+			item: {
+				count: 1
+				id: "thaumaturge:curio_rites"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "50CCE39D54D19462"
+			item: {
+				count: 1
+				id: "thaumaturge:vis_resonator"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

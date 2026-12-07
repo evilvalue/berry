@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 2.11d
-			y: 8.35d
+			x: -0.45d
+			y: 7.15d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 15.19d
-			y: 9.85d
+			x: 12.62d
+			y: 8.65d
 		}
 	]
 	quests: [
@@ -34,7 +34,7 @@
 			dependencies: [
 				"21236DAD53D7A045"
 			]
-			shape: "diamond"
+			shape: "gear"
 			rewards: [
 				{
 					id: "587821FD9006C8D1"
@@ -48,7 +48,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.22d
 			tasks: [
 				{
 					count: 8L
@@ -60,15 +60,15 @@
 					type: "item"
 				}
 			]
-			x: 12.00d
-			y: -1.25d
+			x: 9.46d
+			y: -0.24d
 			icon: {
 				id: "botania:mana_powder"
 			}
 		}
 		{
 			id: "21236DAD53D7A045"
-			shape: "diamond"
+			shape: "gear"
 			rewards: [
 				{
 					id: "3C5E0C87221BB974"
@@ -82,7 +82,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.22d
 			tasks: [
 				{
 					count: 8L
@@ -94,8 +94,8 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
-			y: -1.25d
+			x: 6.06d
+			y: -0.24d
 			dependencies: [
 				"366E97505BE1C63D"
 			]
@@ -108,7 +108,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "diamond"
+			shape: "gear"
 			rewards: [
 				{
 					id: "32F85E9F7FDBE224"
@@ -122,7 +122,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.22d
 			tasks: [
 				{
 					count: 4L
@@ -134,8 +134,8 @@
 					type: "item"
 				}
 			]
-			x: 16.30d
-			y: -3.75d
+			x: 11.51d
+			y: -1.33d
 			icon: {
 				id: "thaumaturge:alumentum"
 			}
@@ -145,7 +145,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "diamond"
+			shape: "gear"
 			rewards: [
 				{
 					id: "6CF8C41DF540B00C"
@@ -159,7 +159,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.22d
 			tasks: [
 				{
 					count: 4L
@@ -171,8 +171,8 @@
 					type: "item"
 				}
 			]
-			x: 16.30d
-			y: -1.25d
+			x: 11.08d
+			y: 1.42d
 			icon: {
 				id: "botania:manasteel_ingot"
 			}
@@ -182,7 +182,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "diamond"
+			shape: "gear"
 			rewards: [
 				{
 					id: "662AB26FA8AA593E"
@@ -196,7 +196,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.22d
 			tasks: [
 				{
 					count: 2L
@@ -208,15 +208,15 @@
 					type: "item"
 				}
 			]
-			x: 16.30d
-			y: 1.25d
+			x: 11.77d
+			y: -0.03d
 			icon: {
 				id: "botania:mana_pearl"
 			}
 		}
 		{
 			id: "35E453F263C83D66"
-			shape: "diamond"
+			shape: "gear"
 			rewards: [
 				{
 					id: "238120CD4348673E"
@@ -230,7 +230,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.22d
 			tasks: [
 				{
 					count: 4L
@@ -242,8 +242,8 @@
 					type: "item"
 				}
 			]
-			x: 8.00d
-			y: 3.75d
+			x: 6.06d
+			y: 2.54d
 			dependencies: [
 				"4C5BB4A737DCFE4E"
 				"366E97505BE1C63D"
@@ -260,7 +260,7 @@
 				"10522D9C96BC64BF"
 				"17D071A93890B64F"
 			]
-			shape: "hexagon"
+			shape: "gear"
 			rewards: [
 				{
 					id: "36D1C91EF4A12BAC"
@@ -274,7 +274,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.22d
 			tasks: [
 				{
 					count: 1L
@@ -304,8 +304,8 @@
 					type: "item"
 				}
 			]
-			x: 20.30d
-			y: 1.25d
+			x: 15.17d
+			y: -0.03d
 			icon: {
 				id: "botania:terrasteel_ingot"
 			}
@@ -326,7 +326,7 @@
 					type: "random"
 				}
 			]
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 2L
@@ -339,10 +339,11 @@
 				}
 			]
 			x: 4.00d
-			y: 1.25d
+			y: 1.15d
 			icon: {
 				id: "malum:refined_soulstone"
 			}
+			shape: "hexagon"
 		}
 	]
 	group: "5ACFB93F9C2A7E9B"

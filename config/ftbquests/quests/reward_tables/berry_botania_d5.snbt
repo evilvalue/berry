@@ -251,5 +251,102 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "2F7D2C346FF429CC"
+			item: {
+				count: 1
+				id: "thaumaturge:thaumonomicon"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "75E89539ADB9F55E"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "4B00ABB41B9F0908"
+			item: {
+				count: 1
+				id: "thaumaturge:alembic"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "3F009789C33DD784"
+			item: {
+				count: 1
+				id: "thaumaturge:amulet_mundane"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "1E3BB6476DC575E6"
+			item: {
+				count: 1
+				id: "thaumaturge:candle_holder_brass"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "746F545236A600F6"
+			item: {
+				count: 1
+				id: "thaumaturge:hungry_chest"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "3E05D47A44B3849A"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_bore"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "196AF2171B58A11F"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_input"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "3C0795386BAAEF27"
+			item: {
+				count: 1
+				id: "thaumaturge:focal_manipulator"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "6ED4DA2381B12A6A"
+			item: {
+				count: 1
+				id: "thaumaturge:focus_1"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }

@@ -28,7 +28,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.20d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1
@@ -65,7 +65,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -77,8 +77,8 @@
 					type: "item"
 				}
 			]
-			x: 12.07d
-			y: 0.95d
+			x: 2.28d
+			y: -0.76d
 			icon: {
 				id: "malum:runewood_item_pedestal"
 			}
@@ -101,8 +101,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "rsquare"
+			size: 1.18d
 			tasks: [
 				{
 					count: 4L
@@ -114,8 +114,8 @@
 					type: "item"
 				}
 			]
-			x: 11.12d
-			y: 4.78d
+			x: 2.27d
+			y: 0.97d
 			icon: {
 				id: "malum:hallowed_gold_ingot"
 			}
@@ -138,8 +138,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "rsquare"
+			size: 1.18d
 			tasks: [
 				{
 					count: 4L
@@ -151,8 +151,8 @@
 					type: "item"
 				}
 			]
-			x: -3.11d
-			y: 11.70d
+			x: -2.15d
+			y: 1.21d
 			icon: {
 				id: "malum:soul_stained_steel_ingot"
 			}
@@ -175,8 +175,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -251,8 +251,8 @@
 					type: "item"
 				}
 			]
-			x: 3.39d
-			y: 14.11d
+			x: -0.10d
+			y: 2.06d
 			icon: {
 				id: "malum:soul_stained_steel_scythe"
 			}
@@ -275,8 +275,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -315,8 +315,8 @@
 					type: "item"
 				}
 			]
-			x: -13.40d
-			y: -5.55d
+			x: -11.55d
+			y: -4.78d
 			icon: {
 				id: "malum:soul_hunter_cloak"
 			}
@@ -339,8 +339,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "rsquare"
+			size: 1.18d
 			tasks: [
 				{
 					count: 4L
@@ -352,8 +352,8 @@
 					type: "item"
 				}
 			]
-			x: -10.79d
-			y: -5.50d
+			x: -9.09d
+			y: -4.63d
 			icon: {
 				id: "malum:soulwoven_silk"
 			}
@@ -377,7 +377,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -389,8 +389,8 @@
 					type: "item"
 				}
 			]
-			x: 14.11d
-			y: 3.39d
+			x: 5.05d
+			y: -0.13d
 			icon: {
 				id: "malum:spirit_jar"
 			}
@@ -413,8 +413,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -426,8 +426,8 @@
 					type: "item"
 				}
 			]
-			x: -12.37d
-			y: -7.58d
+			x: -10.65d
+			y: -6.53d
 			icon: {
 				id: "malum:soulwoven_pouch"
 			}
@@ -451,7 +451,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -463,8 +463,8 @@
 					type: "item"
 				}
 			]
-			x: -9.21d
-			y: -7.86d
+			x: -7.75d
+			y: -6.62d
 			icon: {
 				id: "malum:ether"
 			}
@@ -488,7 +488,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -500,8 +500,8 @@
 					type: "item"
 				}
 			]
-			x: -7.86d
-			y: -9.21d
+			x: -2.40d
+			y: -0.15d
 			icon: {
 				id: "malum:arcane_charcoal"
 			}
@@ -524,8 +524,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "rsquare"
+			size: 1.18d
 			tasks: [
 				{
 					count: 4L
@@ -537,8 +537,8 @@
 					type: "item"
 				}
 			]
-			x: -5.50d
-			y: -10.79d
+			x: -1.12d
+			y: -2.20d
 			icon: {
 				id: "malum:alchemical_calx"
 			}
@@ -561,8 +561,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -574,8 +574,8 @@
 					type: "item"
 				}
 			]
-			x: -7.58d
-			y: -12.37d
+			x: -3.02d
+			y: -3.76d
 			icon: {
 				id: "malum:hex_ash"
 			}
@@ -598,8 +598,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 4L
@@ -611,8 +611,8 @@
 					type: "item"
 				}
 			]
-			x: -5.55d
-			y: -13.40d
+			x: -1.27d
+			y: -4.66d
 			icon: {
 				id: "malum:living_flesh"
 			}
@@ -635,8 +635,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 1
@@ -648,8 +648,8 @@
 					type: "item"
 				}
 			]
-			x: -9.95d
-			y: 10.56d
+			x: -8.10d
+			y: 0.45d
 			icon: {
 				id: "malum:gilded_ring"
 			}
@@ -672,8 +672,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -685,8 +685,8 @@
 					type: "item"
 				}
 			]
-			x: 1.33d
-			y: 16.86d
+			x: -5.75d
+			y: -0.21d
 			icon: {
 				id: "malum:gilded_belt"
 			}
@@ -709,8 +709,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -722,8 +722,8 @@
 					type: "item"
 				}
 			]
-			x: -1.33d
-			y: 16.86d
+			x: -0.69d
+			y: 6.11d
 			icon: {
 				id: "malum:ornate_ring"
 			}
@@ -746,8 +746,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -759,8 +759,8 @@
 					type: "item"
 				}
 			]
-			x: -3.95d
-			y: 16.44d
+			x: -2.98d
+			y: 5.75d
 			icon: {
 				id: "malum:ornate_necklace"
 			}
@@ -784,7 +784,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -805,8 +805,8 @@
 					type: "item"
 				}
 			]
-			x: -6.47d
-			y: 15.62d
+			x: -6.87d
+			y: 2.38d
 			icon: {
 				id: "malum:runic_brooch"
 			}
@@ -829,8 +829,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 1
@@ -842,8 +842,8 @@
 					type: "item"
 				}
 			]
-			x: -11.96d
-			y: 11.96d
+			x: -9.99d
+			y: 1.82d
 			icon: {
 				id: "malum:ring_of_curative_talent"
 			}
@@ -866,8 +866,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -879,8 +879,8 @@
 					type: "item"
 				}
 			]
-			x: -10.09d
-			y: 16.46d
+			x: -9.14d
+			y: 4.11d
 			icon: {
 				id: "malum:ring_of_arcane_prowess"
 			}
@@ -903,8 +903,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -916,8 +916,8 @@
 					type: "item"
 				}
 			]
-			x: -12.54d
-			y: 14.68d
+			x: -10.63d
+			y: 4.36d
 			icon: {
 				id: "malum:ring_of_alchemical_mastery"
 			}
@@ -940,8 +940,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -953,8 +953,8 @@
 					type: "item"
 				}
 			]
-			x: -14.68d
-			y: 12.54d
+			x: -12.53d
+			y: 2.46d
 			icon: {
 				id: "malum:ring_of_manaweaving"
 			}
@@ -977,8 +977,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -990,8 +990,8 @@
 					type: "item"
 				}
 			]
-			x: -16.46d
-			y: 10.09d
+			x: -12.28d
+			y: 0.97d
 			icon: {
 				id: "malum:ring_of_the_hoarder"
 			}
@@ -1014,8 +1014,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "rsquare"
+			size: 1.18d
 			tasks: [
 				{
 					count: 1
@@ -1027,8 +1027,8 @@
 					type: "item"
 				}
 			]
-			x: -16.08d
-			y: 5.22d
+			x: -13.60d
+			y: -4.07d
 			icon: {
 				id: "malum:ring_of_esoteric_spoils"
 			}
@@ -1051,8 +1051,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1064,8 +1064,8 @@
 					type: "item"
 				}
 			]
-			x: -17.84d
-			y: 7.39d
+			x: -15.33d
+			y: -2.10d
 			icon: {
 				id: "malum:ring_of_desperate_voracity"
 			}
@@ -1088,8 +1088,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1101,8 +1101,8 @@
 					type: "item"
 				}
 			]
-			x: -18.77d
-			y: 4.51d
+			x: -16.15d
+			y: -4.65d
 			icon: {
 				id: "malum:ring_of_the_demolitionist"
 			}
@@ -1125,8 +1125,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "rsquare"
+			size: 1.18d
 			tasks: [
 				{
 					count: 1
@@ -1138,8 +1138,8 @@
 					type: "item"
 				}
 			]
-			x: -16.91d
-			y: 0.00d
+			x: -14.33d
+			y: -8.64d
 			icon: {
 				id: "malum:necklace_of_the_mystic_mirror"
 			}
@@ -1162,8 +1162,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1175,8 +1175,8 @@
 					type: "item"
 				}
 			]
-			x: -19.25d
-			y: 1.51d
+			x: -16.57d
+			y: -7.30d
 			icon: {
 				id: "malum:necklace_of_the_narrow_edge"
 			}
@@ -1199,8 +1199,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1212,8 +1212,8 @@
 					type: "item"
 				}
 			]
-			x: -19.25d
-			y: -1.51d
+			x: -16.57d
+			y: -9.98d
 			icon: {
 				id: "malum:necklace_of_blissful_harmony"
 			}
@@ -1236,8 +1236,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1258,8 +1258,8 @@
 					type: "item"
 				}
 			]
-			x: -16.44d
-			y: -3.95d
+			x: -8.18d
+			y: -1.99d
 			icon: {
 				id: "malum:belt_of_the_starved"
 			}
@@ -1282,8 +1282,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1295,8 +1295,8 @@
 					type: "item"
 				}
 			]
-			x: 16.46d
-			y: 10.09d
+			x: 5.95d
+			y: 6.38d
 			icon: {
 				id: "malum:belt_of_the_magebane"
 			}
@@ -1321,7 +1321,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1342,8 +1342,8 @@
 					type: "item"
 				}
 			]
-			x: -7.39d
-			y: 17.84d
+			x: -7.75d
+			y: 4.51d
 			icon: {
 				id: "malum:glass_brooch"
 			}
@@ -1366,8 +1366,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "rsquare"
+			size: 1.18d
 			tasks: [
 				{
 					count: 1
@@ -1379,8 +1379,8 @@
 					type: "item"
 				}
 			]
-			x: 12.17d
-			y: 7.90d
+			x: 3.38d
+			y: 3.76d
 			icon: {
 				id: "malum:runewood_totem_base"
 			}
@@ -1404,7 +1404,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1416,8 +1416,8 @@
 					type: "item"
 				}
 			]
-			x: 15.62d
-			y: 6.47d
+			x: 6.57d
+			y: 2.61d
 			icon: {
 				id: "malum:totemic_staff"
 			}
@@ -1440,8 +1440,8 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 8L
@@ -1453,8 +1453,8 @@
 					type: "item"
 				}
 			]
-			x: 12.26d
-			y: 11.64d
+			x: 3.63d
+			y: 7.14d
 			icon: {
 				id: "malum:soulwood_log"
 			}
@@ -1478,7 +1478,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1490,8 +1490,8 @@
 					type: "item"
 				}
 			]
-			x: 14.68d
-			y: 12.54d
+			x: 5.90d
+			y: 8.05d
 			icon: {
 				id: "malum:soulwood_totem_base"
 			}
@@ -1514,8 +1514,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -1527,8 +1527,8 @@
 					type: "item"
 				}
 			]
-			x: -2.83d
-			y: -11.77d
+			x: 0.39d
+			y: -2.37d
 			icon: {
 				id: "malum:runewood_obelisk"
 			}
@@ -1551,8 +1551,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.20d
+			shape: "circle"
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -1564,8 +1564,8 @@
 					type: "item"
 				}
 			]
-			x: -3.39d
-			y: -14.11d
+			x: -0.15d
+			y: -4.61d
 			icon: {
 				id: "malum:brilliant_obelisk"
 			}
@@ -1589,7 +1589,7 @@
 				}
 			]
 			shape: "circle"
-			size: 1.20d
+			size: 1.05d
 			tasks: [
 				{
 					count: 1
@@ -1601,8 +1601,8 @@
 					type: "item"
 				}
 			]
-			x: 6.86d
-			y: -9.98d
+			x: 5.78d
+			y: -8.40d
 			icon: {
 				id: "malum:runic_workbench"
 			}
@@ -1625,8 +1625,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 1
@@ -1638,8 +1638,8 @@
 					type: "item"
 				}
 			]
-			x: 8.22d
-			y: -11.96d
+			x: 7.08d
+			y: -10.30d
 			icon: {
 				id: "malum:rune_of_vitality"
 			}
@@ -1662,8 +1662,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1675,8 +1675,8 @@
 					type: "item"
 				}
 			]
-			x: -1.33d
-			y: -16.86d
+			x: 4.65d
+			y: -10.53d
 			icon: {
 				id: "malum:rune_of_protection"
 			}
@@ -1699,8 +1699,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1712,8 +1712,8 @@
 					type: "item"
 				}
 			]
-			x: 1.33d
-			y: -16.86d
+			x: 1.16d
+			y: -14.75d
 			icon: {
 				id: "malum:rune_of_culling"
 			}
@@ -1736,8 +1736,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1749,8 +1749,8 @@
 					type: "item"
 				}
 			]
-			x: 3.95d
-			y: -16.44d
+			x: 5.46d
+			y: -12.12d
 			icon: {
 				id: "malum:rune_of_dexterity"
 			}
@@ -1773,8 +1773,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1786,8 +1786,8 @@
 					type: "item"
 				}
 			]
-			x: 6.47d
-			y: -15.62d
+			x: 5.66d
+			y: -13.67d
 			icon: {
 				id: "malum:rune_of_reinforcement"
 			}
@@ -1810,8 +1810,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1823,8 +1823,8 @@
 					type: "item"
 				}
 			]
-			x: 8.83d
-			y: -14.42d
+			x: 7.73d
+			y: -12.62d
 			icon: {
 				id: "malum:rune_of_scorching"
 			}
@@ -1847,8 +1847,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1860,8 +1860,8 @@
 					type: "item"
 				}
 			]
-			x: 10.98d
-			y: -12.86d
+			x: 9.61d
+			y: -11.25d
 			icon: {
 				id: "malum:rune_of_ailment_cleansing"
 			}
@@ -1884,8 +1884,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1897,8 +1897,8 @@
 					type: "item"
 				}
 			]
-			x: 12.86d
-			y: -10.98d
+			x: 8.47d
+			y: -8.30d
 			icon: {
 				id: "malum:rune_of_volatile_distortion"
 			}
@@ -1921,8 +1921,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 1
@@ -1934,8 +1934,8 @@
 					type: "item"
 				}
 			]
-			x: 15.62d
-			y: -6.47d
+			x: 9.45d
+			y: -9.79d
 			icon: {
 				id: "malum:rune_of_burning_fervor"
 			}
@@ -1958,8 +1958,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -1971,8 +1971,8 @@
 					type: "item"
 				}
 			]
-			x: 16.46d
-			y: -10.09d
+			x: 10.36d
+			y: -13.06d
 			icon: {
 				id: "malum:rune_of_flowing_grasp"
 			}
@@ -1995,8 +1995,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -2008,8 +2008,8 @@
 					type: "item"
 				}
 			]
-			x: 17.84d
-			y: -7.39d
+			x: 11.58d
+			y: -10.67d
 			icon: {
 				id: "malum:rune_of_howling_gale"
 			}
@@ -2032,8 +2032,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -2045,8 +2045,8 @@
 					type: "item"
 				}
 			]
-			x: 18.77d
-			y: -4.51d
+			x: 12.40d
+			y: -8.12d
 			icon: {
 				id: "malum:rune_of_stone_ward"
 			}
@@ -2069,8 +2069,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.20d
+			shape: "octagon"
+			size: 1.32d
 			tasks: [
 				{
 					count: 1
@@ -2082,8 +2082,8 @@
 					type: "item"
 				}
 			]
-			x: 10.09d
-			y: 16.46d
+			x: 2.71d
+			y: 9.38d
 			icon: {
 				id: "malum:rune_of_fiery_embrace"
 			}
@@ -2106,8 +2106,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -2119,8 +2119,8 @@
 					type: "item"
 				}
 			]
-			x: 14.10d
-			y: 16.51d
+			x: 6.38d
+			y: 9.55d
 			icon: {
 				id: "malum:rune_of_good_tides"
 			}
@@ -2143,8 +2143,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -2156,8 +2156,8 @@
 					type: "item"
 				}
 			]
-			x: 11.34d
-			y: 18.51d
+			x: 3.91d
+			y: 11.34d
 			icon: {
 				id: "malum:rune_of_oaken_might"
 			}
@@ -2180,8 +2180,8 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
-			size: 1.20d
+			shape: "diamond"
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -2193,8 +2193,8 @@
 					type: "item"
 				}
 			]
-			x: 8.31d
-			y: 20.06d
+			x: 1.20d
+			y: 12.72d
 			icon: {
 				id: "malum:rune_of_sky_tether"
 			}
@@ -2218,7 +2218,7 @@
 				}
 			]
 			shape: "diamond"
-			size: 1.20d
+			size: 1.36d
 			tasks: [
 				{
 					count: 1
@@ -2230,8 +2230,8 @@
 					type: "item"
 				}
 			]
-			x: 16.86d
-			y: -1.33d
+			x: 14.75d
+			y: -1.16d
 			icon: {
 				id: "malum:soulbinding_brazier"
 			}

@@ -714,5 +714,102 @@
 			weight: 1.0f
 			random_bonus: 2
 		}
+		{
+			id: "2626705604F22868"
+			item: {
+				count: 1
+				id: "thaumaturge:amber"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "02EC604261CF6713"
+			item: {
+				count: 1
+				id: "thaumaturge:deconstruction_table"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "2659B572018B20F1"
+			item: {
+				count: 1
+				id: "thaumaturge:cloud_ring"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "605D8ADD7D5B6FF2"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_aer"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "6E8821DACEFEF97C"
+			item: {
+				count: 1
+				id: "thaumaturge:dioptra"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "1184F86F19039A68"
+			item: {
+				count: 1
+				id: "thaumaturge:lamp_fertility"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "2A2E591FB77D17E3"
+			item: {
+				count: 1
+				id: "thaumaturge:advanced_alchemical_furnace"
+			}
+			count: 1
+			weight: 1.5f
+		}
+		{
+			id: "5B7AD09962B62086"
+			item: {
+				count: 1
+				id: "thaumaturge:seal_empty"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "67A523E6166979E1"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_key_gold"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
+		{
+			id: "46DEB5AE6E5C03EF"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_key_iron"
+			}
+			count: 2
+			weight: 1.5f
+			random_bonus: 2
+		}
 	]
 }
