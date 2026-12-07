@@ -1,0 +1,107 @@
+{
+	id: "2D0681072C83C297"
+	title: "Случайная награда — старт"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			id: "2F0A2E403FB33560"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0655FAB0B5BEEED7"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0B5470C4661D777B"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2557E9259132150C"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "75B44F42C293B949"
+			item: {
+				count: 1
+				id: "minecraft:clay_ball"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1471601E7A45D98D"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "15679D6C835E8716"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "6EC6DB0CAEDF950E"
+			item: {
+				count: 1
+				id: "minecraft:sugar_cane"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "57E0F3E0FF1273D3"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "64E7DF5210AD1987"
+			item: {
+				count: 1
+				id: "minecraft:glowstone_dust"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0087D73C9456CBE8"
+			item: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

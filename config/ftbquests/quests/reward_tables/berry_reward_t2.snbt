@@ -1,0 +1,62 @@
+{
+	id: "5297CF5175F890B4"
+	title: "Случайная награда — финал"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			id: "09F74DEA8B445C18"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "37E6AAFAC9F3912E"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "24905E590EE4DF7E"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "513AE26F650EC574"
+			item: {
+				count: 1
+				id: "minecraft:amethyst_shard"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0AF2AFD56F1108B2"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7485EC78E037F248"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}
