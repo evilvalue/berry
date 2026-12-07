@@ -41,8 +41,8 @@
 					type: "item"
 				}
 			]
-			x: 6.01d
-			y: 2.89d
+			x: 3.92d
+			y: 2.01d
 			icon: {
 				id: "malum:wind_nucleus"
 			}
@@ -78,8 +78,8 @@
 					type: "item"
 				}
 			]
-			x: 8.84d
-			y: 2.02d
+			x: 6.42d
+			y: 1.55d
 			icon: {
 				id: "malum:ring_of_the_rising_edge"
 			}
@@ -115,8 +115,8 @@
 					type: "item"
 				}
 			]
-			x: 7.09d
-			y: 5.65d
+			x: 5.00d
+			y: 4.30d
 			icon: {
 				id: "malum:ring_of_the_howling_maelstrom"
 			}
@@ -152,7 +152,7 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
+			x: -0.00d
 			y: 0.00d
 			icon: {
 				id: "malum:spirit_crucible"
@@ -189,8 +189,8 @@
 					type: "item"
 				}
 			]
-			x: 3.02d
-			y: 3.02d
+			x: 1.52d
+			y: 1.59d
 			icon: {
 				id: "malum:iron_impetus"
 			}
@@ -235,8 +235,8 @@
 					type: "item"
 				}
 			]
-			x: 2.89d
-			y: 6.01d
+			x: 1.25d
+			y: 4.22d
 			icon: {
 				id: "malum:iron_node"
 			}
@@ -272,8 +272,8 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 4.27d
+			x: -1.08d
+			y: 1.92d
 			icon: {
 				id: "malum:tuning_fork"
 			}
@@ -310,8 +310,8 @@
 					type: "item"
 				}
 			]
-			x: -1.85d
-			y: 3.85d
+			x: -2.18d
+			y: 0.27d
 			icon: {
 				id: "malum:spirit_catalyzer"
 			}
@@ -348,8 +348,8 @@
 					type: "item"
 				}
 			]
-			x: -3.34d
-			y: -2.66d
+			x: 0.37d
+			y: -2.17d
 			icon: {
 				id: "malum:shielding_apparatus"
 			}
@@ -385,8 +385,8 @@
 					type: "item"
 				}
 			]
-			x: -5.21d
-			y: 4.16d
+			x: -3.73d
+			y: -2.34d
 			icon: {
 				id: "malum:warping_engine"
 			}
@@ -422,8 +422,8 @@
 					type: "item"
 				}
 			]
-			x: -6.50d
-			y: 1.48d
+			x: -2.39d
+			y: -3.69d
 			icon: {
 				id: "malum:accelerating_inlay"
 			}
@@ -459,8 +459,8 @@
 					type: "item"
 				}
 			]
-			x: -6.50d
-			y: -1.48d
+			x: -0.60d
+			y: -4.36d
 			icon: {
 				id: "malum:blazing_diode"
 			}
@@ -496,8 +496,8 @@
 					type: "item"
 				}
 			]
-			x: -1.48d
-			y: -6.50d
+			x: 2.17d
+			y: -3.83d
 			icon: {
 				id: "malum:impurity_stabilizer"
 			}
@@ -533,8 +533,8 @@
 					type: "item"
 				}
 			]
-			x: -7.09d
-			y: -5.65d
+			x: 1.56d
+			y: -8.12d
 			icon: {
 				id: "malum:prismatic_focus_lens"
 			}
@@ -570,8 +570,8 @@
 					type: "item"
 				}
 			]
-			x: -3.94d
-			y: -8.17d
+			x: 3.28d
+			y: -7.59d
 			icon: {
 				id: "malum:intricate_assembly"
 			}
@@ -607,8 +607,8 @@
 					type: "item"
 				}
 			]
-			x: -0.00d
-			y: -9.07d
+			x: 4.84d
+			y: -6.70d
 			icon: {
 				id: "malum:mending_diffuser"
 			}
@@ -644,8 +644,8 @@
 					type: "item"
 				}
 			]
-			x: 3.94d
-			y: -8.17d
+			x: 6.18d
+			y: -5.49d
 			icon: {
 				id: "malum:sympathy_drive"
 			}
@@ -681,8 +681,8 @@
 					type: "item"
 				}
 			]
-			x: 6.01d
-			y: -2.89d
+			x: 4.19d
+			y: -1.34d
 			icon: {
 				id: "malum:suspicious_device"
 			}
@@ -718,8 +718,8 @@
 					type: "item"
 				}
 			]
-			x: 7.09d
-			y: -5.65d
+			x: 5.91d
+			y: -2.95d
 			icon: {
 				id: "malum:caustic_catalyst"
 			}
@@ -755,8 +755,8 @@
 					type: "item"
 				}
 			]
-			x: 8.84d
-			y: -2.02d
+			x: 6.52d
+			y: -1.01d
 			icon: {
 				id: "malum:resonance_tuner"
 			}
@@ -792,8 +792,8 @@
 					type: "item"
 				}
 			]
-			x: -2.89d
-			y: 6.01d
+			x: -4.37d
+			y: 0.55d
 			icon: {
 				id: "malum:repair_pylon"
 			}

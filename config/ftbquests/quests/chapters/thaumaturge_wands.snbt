@@ -42,8 +42,8 @@
 					type: "item"
 				}
 			]
-			x: 19.96d
-			y: -8.27d
+			x: 4.96d
+			y: -14.79d
 			icon: {
 				id: "thaumaturge:flux_scrubber"
 			}
@@ -80,7 +80,7 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
+			x: -0.00d
 			y: 0.00d
 			icon: {
 				id: "thaumaturge:vis_resonator"
@@ -117,8 +117,8 @@
 					type: "item"
 				}
 			]
-			x: -3.58d
-			y: 0.41d
+			x: -2.23d
+			y: 1.34d
 			icon: {
 				id: "thaumaturge:wand"
 			}
@@ -163,8 +163,8 @@
 					type: "item"
 				}
 			]
-			x: 6.24d
-			y: 3.60d
+			x: 4.39d
+			y: 2.78d
 			icon: {
 				id: "thaumaturge:focus_1"
 			}
@@ -201,8 +201,8 @@
 					type: "item"
 				}
 			]
-			x: 10.71d
-			y: 1.41d
+			x: 7.72d
+			y: 1.10d
 			icon: {
 				id: "thaumaturge:focus_pouch"
 			}
@@ -238,8 +238,8 @@
 					type: "item"
 				}
 			]
-			x: -0.94d
-			y: 7.14d
+			x: 1.09d
+			y: 5.08d
 			icon: {
 				id: "thaumaturge:table_stone"
 			}
@@ -275,8 +275,8 @@
 					type: "item"
 				}
 			]
-			x: -4.38d
-			y: 5.71d
+			x: -2.11d
+			y: 4.75d
 			icon: {
 				id: "thaumaturge:recharge_pedestal"
 			}
@@ -312,8 +312,8 @@
 					type: "item"
 				}
 			]
-			x: -4.13d
-			y: 9.98d
+			x: -1.18d
+			y: 7.71d
 			icon: {
 				id: "thaumaturge:arcane_workbench_charger"
 			}
@@ -349,8 +349,8 @@
 					type: "item"
 				}
 			]
-			x: -6.57d
-			y: 8.57d
+			x: -3.17d
+			y: 7.13d
 			icon: {
 				id: "thaumaturge:vis_battery"
 			}
@@ -386,8 +386,8 @@
 					type: "item"
 				}
 			]
-			x: -7.19d
-			y: -0.35d
+			x: -5.11d
+			y: 0.98d
 			icon: {
 				id: "thaumaturge:wand_cap_gold"
 			}
@@ -423,8 +423,8 @@
 					type: "item"
 				}
 			]
-			x: -9.98d
-			y: 4.13d
+			x: -6.28d
+			y: 4.62d
 			icon: {
 				id: "thaumaturge:wand_cap_copper"
 			}
@@ -461,8 +461,8 @@
 					type: "item"
 				}
 			]
-			x: -10.71d
-			y: 1.41d
+			x: -7.20d
+			y: 3.01d
 			icon: {
 				id: "thaumaturge:wand_cap_silver"
 			}
@@ -499,8 +499,8 @@
 					type: "item"
 				}
 			]
-			x: -10.71d
-			y: -1.41d
+			x: -7.70d
+			y: 1.22d
 			icon: {
 				id: "thaumaturge:wand_cap_thaumium"
 			}
@@ -536,8 +536,8 @@
 					type: "item"
 				}
 			]
-			x: 0.31d
-			y: -7.19d
+			x: -3.27d
+			y: -4.04d
 			icon: {
 				id: "thaumaturge:wand_rod_greatwood"
 			}
@@ -574,8 +574,8 @@
 					type: "item"
 				}
 			]
-			x: -4.13d
-			y: -9.98d
+			x: -6.81d
+			y: -3.81d
 			icon: {
 				id: "thaumaturge:wand_rod_silverwood"
 			}
@@ -612,8 +612,8 @@
 					type: "item"
 				}
 			]
-			x: -0.00d
-			y: -10.80d
+			x: -5.24d
+			y: -5.78d
 			icon: {
 				id: "thaumaturge:wand_rod_obsidian"
 			}
@@ -649,8 +649,8 @@
 					type: "item"
 				}
 			]
-			x: -1.88d
-			y: -14.28d
+			x: -7.68d
+			y: -7.01d
 			icon: {
 				id: "thaumaturge:wand_rod_blaze"
 			}
@@ -686,8 +686,8 @@
 					type: "item"
 				}
 			]
-			x: 1.88d
-			y: -14.28d
+			x: -6.22d
+			y: -8.34d
 			icon: {
 				id: "thaumaturge:wand_rod_ice"
 			}
@@ -724,8 +724,8 @@
 					type: "item"
 				}
 			]
-			x: 5.40d
-			y: -9.35d
+			x: -2.71d
+			y: -7.31d
 			icon: {
 				id: "thaumaturge:wand_rod_quartz"
 			}
@@ -761,8 +761,8 @@
 					type: "item"
 				}
 			]
-			x: 5.51d
-			y: -13.30d
+			x: -4.53d
+			y: -9.36d
 			icon: {
 				id: "thaumaturge:wand_rod_reed"
 			}
@@ -798,8 +798,8 @@
 					type: "item"
 				}
 			]
-			x: 8.77d
-			y: -11.42d
+			x: -2.68d
+			y: -10.05d
 			icon: {
 				id: "thaumaturge:wand_rod_bone"
 			}
@@ -835,8 +835,8 @@
 					type: "item"
 				}
 			]
-			x: -8.98d
-			y: -6.00d
+			x: -7.69d
+			y: -1.31d
 			icon: {
 				id: "thaumaturge:primal_charm"
 			}
@@ -872,8 +872,8 @@
 					type: "item"
 				}
 			]
-			x: -11.97d
-			y: -8.00d
+			x: -10.25d
+			y: -1.75d
 			icon: {
 				id: "thaumaturge:staff_rod_greatwood"
 			}
@@ -909,8 +909,8 @@
 					type: "item"
 				}
 			]
-			x: -16.63d
-			y: -6.89d
+			x: -12.99d
+			y: -0.62d
 			icon: {
 				id: "thaumaturge:staff_rod_silverwood"
 			}
@@ -946,8 +946,8 @@
 					type: "item"
 				}
 			]
-			x: -12.73d
-			y: -12.73d
+			x: -12.58d
+			y: -3.27d
 			icon: {
 				id: "thaumaturge:primordial_pearl"
 			}
@@ -983,8 +983,8 @@
 					type: "item"
 				}
 			]
-			x: -17.14d
-			y: -13.15d
+			x: -15.31d
+			y: -3.00d
 			icon: {
 				id: "thaumaturge:staff_rod_primal"
 			}
@@ -1021,8 +1021,8 @@
 					type: "item"
 				}
 			]
-			x: 9.98d
-			y: 4.13d
+			x: 7.11d
+			y: 3.20d
 			icon: {
 				id: "thaumaturge:focus_2"
 			}
@@ -1058,8 +1058,8 @@
 					type: "item"
 				}
 			]
-			x: -13.15d
-			y: -17.14d
+			x: -14.83d
+			y: -4.83d
 			icon: {
 				id: "thaumaturge:focus_3"
 			}
@@ -1095,8 +1095,8 @@
 					type: "item"
 				}
 			]
-			x: 6.24d
-			y: -3.60d
+			x: 0.83d
+			y: -5.13d
 			icon: {
 				id: "thaumaturge:node_stabilizer"
 			}
@@ -1132,8 +1132,8 @@
 					type: "item"
 				}
 			]
-			x: 8.57d
-			y: -6.57d
+			x: -0.02d
+			y: -7.80d
 			icon: {
 				id: "thaumaturge:jar_node"
 			}
@@ -1170,8 +1170,8 @@
 					type: "item"
 				}
 			]
-			x: 9.98d
-			y: -4.13d
+			x: 2.48d
+			y: -7.39d
 			icon: {
 				id: "thaumaturge:node_stabilizer_advanced"
 			}
@@ -1207,8 +1207,8 @@
 					type: "item"
 				}
 			]
-			x: 13.30d
-			y: -5.51d
+			x: 3.31d
+			y: -9.86d
 			icon: {
 				id: "thaumaturge:node_transducer"
 			}
@@ -1244,8 +1244,8 @@
 					type: "item"
 				}
 			]
-			x: 16.63d
-			y: -6.89d
+			x: 4.14d
+			y: -12.32d
 			icon: {
 				id: "thaumaturge:vis_relay"
 			}
@@ -1282,8 +1282,8 @@
 					type: "item"
 				}
 			]
-			x: 5.40d
-			y: 9.35d
+			x: 5.17d
+			y: 5.84d
 			icon: {
 				id: "thaumaturge:arcane_door"
 			}
@@ -1319,8 +1319,8 @@
 					type: "item"
 				}
 			]
-			x: 11.42d
-			y: 8.77d
+			x: 10.28d
+			y: 7.57d
 			icon: {
 				id: "thaumaturge:warded_glass"
 			}
@@ -1356,8 +1356,8 @@
 					type: "item"
 				}
 			]
-			x: 8.77d
-			y: 11.42d
+			x: 9.11d
+			y: 8.94d
 			icon: {
 				id: "thaumaturge:arcane_pressure_plate"
 			}
@@ -1393,8 +1393,8 @@
 					type: "item"
 				}
 			]
-			x: 5.51d
-			y: 13.30d
+			x: 7.76d
+			y: 10.14d
 			icon: {
 				id: "thaumaturge:arcane_key_iron"
 			}
@@ -1430,8 +1430,8 @@
 					type: "item"
 				}
 			]
-			x: 1.88d
-			y: 14.28d
+			x: 6.26d
+			y: 11.13d
 			icon: {
 				id: "thaumaturge:arcane_key_gold"
 			}
@@ -1467,8 +1467,8 @@
 					type: "item"
 				}
 			]
-			x: -8.57d
-			y: 6.57d
+			x: -4.93d
+			y: 6.04d
 			icon: {
 				id: "thaumaturge:grapple_gun"
 			}
@@ -1514,8 +1514,8 @@
 					type: "item"
 				}
 			]
-			x: 3.57d
-			y: -0.47d
+			x: 2.23d
+			y: -1.34d
 			icon: {
 				id: "thaumaturge:stabilizer"
 			}

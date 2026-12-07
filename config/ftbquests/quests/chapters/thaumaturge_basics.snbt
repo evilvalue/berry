@@ -15,8 +15,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -11.07d
-			y: 16.71d
+			x: -11.36d
+			y: 17.30d
 		}
 		{
 			height: 7.0d
@@ -25,8 +25,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 1.89d
-			y: 18.21d
+			x: 1.62d
+			y: 18.80d
 		}
 	]
 	quests: [
@@ -59,7 +59,7 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
+			x: -0.00d
 			y: 0.00d
 			icon: {
 				id: "thaumaturge:essentia_crystal"
@@ -96,8 +96,8 @@
 					type: "item"
 				}
 			]
-			x: -1.57d
-			y: 1.82d
+			x: -2.20d
+			y: 0.00d
 			icon: {
 				id: "thaumaturge:salis_mundus"
 			}
@@ -133,8 +133,8 @@
 					type: "item"
 				}
 			]
-			x: -3.14d
-			y: 3.63d
+			x: -4.40d
+			y: 0.00d
 			icon: {
 				id: "thaumaturge:thaumonomicon"
 			}
@@ -170,8 +170,8 @@
 					type: "item"
 				}
 			]
-			x: 5.61d
-			y: 4.52d
+			x: 3.93d
+			y: 5.31d
 			icon: {
 				id: "thaumaturge:arcane_workbench"
 			}
@@ -207,8 +207,8 @@
 					type: "item"
 				}
 			]
-			x: 7.47d
-			y: 6.02d
+			x: 5.23d
+			y: 7.07d
 			icon: {
 				id: "thaumaturge:thaumometer"
 			}
@@ -244,8 +244,8 @@
 					type: "item"
 				}
 			]
-			x: -1.02d
-			y: 7.13d
+			x: -5.12d
+			y: 4.17d
 			icon: {
 				id: "thaumaturge:table_wood"
 			}
@@ -281,8 +281,8 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 9.60d
+			x: -4.91d
+			y: 7.30d
 			icon: {
 				id: "thaumaturge:scribing_tools"
 			}
@@ -318,8 +318,8 @@
 					type: "item"
 				}
 			]
-			x: -2.70d
-			y: 9.21d
+			x: -8.14d
+			y: 3.33d
 			icon: {
 				id: "minecraft:paper"
 			}
@@ -355,8 +355,8 @@
 					type: "item"
 				}
 			]
-			x: 11.88d
-			y: 1.71d
+			x: 10.75d
+			y: 2.31d
 			icon: {
 				id: "thaumaturge:deconstruction_table"
 			}
@@ -392,8 +392,8 @@
 					type: "item"
 				}
 			]
-			x: 10.92d
-			y: 4.98d
+			x: 8.86d
+			y: 6.52d
 			icon: {
 				id: "thaumaturge:log_greatwood"
 			}
@@ -429,8 +429,8 @@
 					type: "item"
 				}
 			]
-			x: 13.10d
-			y: 5.98d
+			x: 10.63d
+			y: 7.83d
 			icon: {
 				id: "thaumaturge:log_silverwood"
 			}
@@ -466,8 +466,8 @@
 					type: "item"
 				}
 			]
-			x: 7.86d
-			y: 9.07d
+			x: 4.54d
+			y: 10.02d
 			icon: {
 				id: "thaumaturge:shimmerleaf"
 			}
@@ -503,8 +503,8 @@
 					type: "item"
 				}
 			]
-			x: 10.88d
-			y: 9.43d
+			x: 7.18d
+			y: 11.08d
 			icon: {
 				id: "thaumaturge:cinderpearl"
 			}
@@ -540,8 +540,8 @@
 					type: "item"
 				}
 			]
-			x: 7.79d
-			y: 12.11d
+			x: 3.60d
+			y: 12.70d
 			icon: {
 				id: "thaumaturge:vishroom"
 			}
@@ -586,8 +586,8 @@
 					type: "item"
 				}
 			]
-			x: 3.38d
-			y: 11.51d
+			x: -0.94d
+			y: 10.96d
 			icon: {
 				id: "thaumaturge:quicksilver"
 			}
@@ -641,8 +641,8 @@
 					type: "item"
 				}
 			]
-			x: -1.81d
-			y: -6.97d
+			x: -0.31d
+			y: -6.59d
 			icon: {
 				id: "thaumictinkerer:protoclay"
 			}
@@ -678,8 +678,8 @@
 					type: "item"
 				}
 			]
-			x: -5.19d
-			y: 8.08d
+			x: -8.79d
+			y: -0.46d
 			icon: {
 				id: "thaumictinkerer:dark_quartz"
 			}
@@ -751,8 +751,8 @@
 					type: "item"
 				}
 			]
-			x: -6.49d
-			y: 10.10d
+			x: -10.99d
+			y: -0.57d
 			icon: {
 				id: "thaumictinkerer:dark_quartz_block"
 			}
@@ -789,8 +789,8 @@
 					type: "item"
 				}
 			]
-			x: -8.08d
-			y: 5.19d
+			x: -8.10d
+			y: -3.45d
 			icon: {
 				id: "thaumictinkerer:ichor"
 			}
@@ -853,8 +853,8 @@
 					type: "item"
 				}
 			]
-			x: -10.10d
-			y: 6.49d
+			x: -10.12d
+			y: -4.31d
 			icon: {
 				id: "thaumictinkerer:ichor_cloth"
 			}
@@ -917,8 +917,8 @@
 					type: "item"
 				}
 			]
-			x: -10.88d
-			y: 9.43d
+			x: -12.61d
+			y: -3.90d
 			icon: {
 				id: "thaumictinkerer:ichorium_pickaxe"
 			}
@@ -981,8 +981,8 @@
 					type: "item"
 				}
 			]
-			x: -12.70d
-			y: 11.00d
+			x: -14.71d
+			y: -4.55d
 			icon: {
 				id: "thaumictinkerer:awakened_ichorium_pickaxe"
 			}
@@ -1045,8 +1045,8 @@
 					type: "item"
 				}
 			]
-			x: -13.10d
-			y: 5.98d
+			x: -11.55d
+			y: -6.39d
 			icon: {
 				id: "thaumictinkerer:ichorcloth_robe"
 			}
@@ -1100,8 +1100,8 @@
 					type: "item"
 				}
 			]
-			x: -15.28d
-			y: 6.98d
+			x: -13.48d
+			y: -7.45d
 			icon: {
 				id: "thaumictinkerer:ichor_pouch"
 			}
@@ -1155,8 +1155,8 @@
 					type: "item"
 				}
 			]
-			x: -9.50d
-			y: -1.37d
+			x: -5.75d
+			y: -6.66d
 			icon: {
 				id: "thaumictinkerer:focus_dislocation"
 			}
@@ -1219,8 +1219,8 @@
 					type: "item"
 				}
 			]
-			x: -11.88d
-			y: 1.71d
+			x: -8.47d
+			y: -7.01d
 			icon: {
 				id: "thaumictinkerer:focus_shadowbeam"
 			}
@@ -1274,8 +1274,8 @@
 					type: "item"
 				}
 			]
-			x: -11.88d
-			y: -1.71d
+			x: -7.19d
+			y: -8.33d
 			icon: {
 				id: "thaumictinkerer:focus_telekinesis"
 			}
@@ -1329,8 +1329,8 @@
 					type: "item"
 				}
 			]
-			x: -10.92d
-			y: -4.98d
+			x: -5.70d
+			y: -9.41d
 			icon: {
 				id: "thaumictinkerer:transvector_binder"
 			}
@@ -1375,8 +1375,8 @@
 					type: "item"
 				}
 			]
-			x: -13.10d
-			y: -5.98d
+			x: -6.84d
+			y: -11.29d
 			icon: {
 				id: "thaumictinkerer:warp_gate"
 			}
@@ -1430,8 +1430,8 @@
 					type: "item"
 				}
 			]
-			x: -3.99d
-			y: -8.73d
+			x: -1.49d
+			y: -8.67d
 			icon: {
 				id: "thaumictinkerer:osmotic_enchanter"
 			}
@@ -1485,8 +1485,8 @@
 					type: "item"
 				}
 			]
-			x: -9.07d
-			y: -7.86d
+			x: -4.70d
+			y: -11.49d
 			icon: {
 				id: "thaumictinkerer:corporeal_attractor"
 			}
@@ -1531,8 +1531,8 @@
 					type: "item"
 				}
 			]
-			x: -6.49d
-			y: -10.10d
+			x: -2.99d
+			y: -12.05d
 			icon: {
 				id: "thaumictinkerer:levitational_locomotive"
 			}
@@ -1577,8 +1577,8 @@
 					type: "item"
 				}
 			]
-			x: -3.38d
-			y: -11.51d
+			x: -1.21d
+			y: -12.36d
 			icon: {
 				id: "thaumictinkerer:essentia_funnel"
 			}
@@ -1614,8 +1614,8 @@
 					type: "item"
 				}
 			]
-			x: -0.00d
-			y: -12.00d
+			x: 0.59d
+			y: -12.40d
 			icon: {
 				id: "thaumictinkerer:share_tome"
 			}
@@ -1651,8 +1651,8 @@
 					type: "item"
 				}
 			]
-			x: -0.00d
-			y: -14.40d
+			x: 0.69d
+			y: -14.60d
 			icon: {
 				id: "thaumictinkerer:sky_pearl"
 			}
@@ -1715,8 +1715,8 @@
 					type: "item"
 				}
 			]
-			x: 2.70d
-			y: -9.21d
+			x: 2.30d
+			y: -8.49d
 			icon: {
 				id: "thaumictinkerer:block_talisman"
 			}
@@ -1770,8 +1770,8 @@
 					type: "item"
 				}
 			]
-			x: 5.19d
-			y: -8.08d
+			x: 4.64d
+			y: -7.48d
 			icon: {
 				id: "thaumictinkerer:bright_nitor"
 			}
@@ -1852,8 +1852,8 @@
 					type: "item"
 				}
 			]
-			x: 6.49d
-			y: -10.10d
+			x: 5.80d
+			y: -9.35d
 			icon: {
 				id: "thaumictinkerer:aer_imbued_fire"
 			}
@@ -1916,8 +1916,8 @@
 					type: "item"
 				}
 			]
-			x: 7.79d
-			y: -12.11d
+			x: 6.96d
+			y: -11.22d
 			icon: {
 				id: "thaumictinkerer:aer_infused_potion"
 			}
@@ -1980,8 +1980,8 @@
 					type: "item"
 				}
 			]
-			x: 7.26d
-			y: -6.29d
+			x: 6.58d
+			y: -5.84d
 			icon: {
 				id: "thaumictinkerer:ethereal_platform"
 			}
@@ -2026,8 +2026,8 @@
 					type: "item"
 				}
 			]
-			x: 8.73d
-			y: -3.99d
+			x: 7.98d
+			y: -3.71d
 			icon: {
 				id: "thaumictinkerer:infused_seeds"
 			}
@@ -2135,8 +2135,8 @@
 					type: "item"
 				}
 			]
-			x: 10.92d
-			y: -4.98d
+			x: 9.97d
+			y: -4.64d
 			icon: {
 				id: "thaumictinkerer:condensed_aer_soul_aspect"
 			}
@@ -2235,8 +2235,8 @@
 					type: "item"
 				}
 			]
-			x: 13.10d
-			y: -5.98d
+			x: 11.97d
+			y: -5.57d
 			icon: {
 				id: "thaumictinkerer:condensed_exanimis_soul_aspect"
 			}
@@ -2308,8 +2308,8 @@
 					type: "item"
 				}
 			]
-			x: 9.50d
-			y: -1.37d
+			x: 8.71d
+			y: -1.27d
 			icon: {
 				id: "thaumictinkerer:blood_sword"
 			}

@@ -15,8 +15,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -8.86d
-			y: 7.67d
+			x: -7.28d
+			y: 6.79d
 		}
 		{
 			height: 7.0d
@@ -25,8 +25,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 4.14d
-			y: 9.17d
+			x: 5.72d
+			y: 8.29d
 		}
 	]
 	quests: [
@@ -59,7 +59,7 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
+			x: -0.00d
 			y: 0.00d
 			icon: {
 				id: "malum:encyclopedia_arcana"
@@ -96,8 +96,8 @@
 					type: "item"
 				}
 			]
-			x: 2.92d
-			y: 0.95d
+			x: 1.94d
+			y: 1.03d
 			icon: {
 				id: "malum:raw_soulstone"
 			}
@@ -133,8 +133,8 @@
 					type: "item"
 				}
 			]
-			x: 1.81d
-			y: 2.49d
+			x: 0.24d
+			y: 2.19d
 			icon: {
 				id: "malum:raw_brilliance"
 			}
@@ -179,8 +179,8 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 3.07d
+			x: -1.67d
+			y: 1.43d
 			icon: {
 				id: "malum:natural_quartz"
 			}
@@ -216,8 +216,8 @@
 					type: "item"
 				}
 			]
-			x: -1.81d
-			y: 2.49d
+			x: -2.12d
+			y: -0.58d
 			icon: {
 				id: "malum:runewood_log"
 			}
@@ -253,8 +253,8 @@
 					type: "item"
 				}
 			]
-			x: -2.49d
-			y: -1.81d
+			x: 0.81d
+			y: -2.04d
 			icon: {
 				id: "malum:crude_scythe"
 			}
@@ -290,8 +290,8 @@
 					type: "item"
 				}
 			]
-			x: -4.43d
-			y: -3.22d
+			x: 1.62d
+			y: -4.09d
 			icon: {
 				id: "malum:arcane_spirit"
 			}
@@ -327,8 +327,8 @@
 					type: "item"
 				}
 			]
-			x: -7.49d
-			y: 2.43d
+			x: -3.26d
+			y: -5.74d
 			icon: {
 				id: "malum:sacred_spirit"
 			}
@@ -364,8 +364,8 @@
 					type: "item"
 				}
 			]
-			x: -7.49d
-			y: -2.43d
+			x: 0.52d
+			y: -6.58d
 			icon: {
 				id: "malum:wicked_spirit"
 			}
@@ -401,8 +401,8 @@
 					type: "item"
 				}
 			]
-			x: 2.43d
-			y: -7.49d
+			x: 5.46d
+			y: -3.71d
 			icon: {
 				id: "malum:earthen_spirit"
 			}
@@ -438,8 +438,8 @@
 					type: "item"
 				}
 			]
-			x: -6.04d
-			y: -8.31d
+			x: 4.42d
+			y: -7.61d
 			icon: {
 				id: "malum:aerial_spirit"
 			}
@@ -475,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: -0.00d
-			y: -10.27d
+			x: 6.46d
+			y: -5.97d
 			icon: {
 				id: "malum:aqueous_spirit"
 			}
@@ -512,8 +512,8 @@
 					type: "item"
 				}
 			]
-			x: 6.04d
-			y: -8.31d
+			x: 7.93d
+			y: -3.81d
 			icon: {
 				id: "malum:infernal_spirit"
 			}
@@ -549,8 +549,8 @@
 					type: "item"
 				}
 			]
-			x: 9.77d
-			y: -3.17d
+			x: 8.70d
+			y: -1.31d
 			icon: {
 				id: "malum:eldritch_spirit"
 			}

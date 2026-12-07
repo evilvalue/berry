@@ -14,8 +14,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: 46.95d
-			y: 23.35d
+			x: -16.23d
+			y: 27.68d
 		}
 		{
 			height: 7.0d
@@ -24,8 +24,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 59.95d
-			y: 24.85d
+			x: -3.23d
+			y: 29.18d
 		}
 	]
 	quests: [
@@ -58,8 +58,8 @@
 					type: "item"
 				}
 			]
-			x: 4.00d
-			y: 2.88d
+			x: -0.00d
+			y: 0.00d
 			icon: {
 				id: "minecraft:oak_log"
 			}
@@ -95,8 +95,8 @@
 					type: "item"
 				}
 			]
-			x: 12.00d
-			y: -12.99d
+			x: -1.01d
+			y: 1.95d
 			icon: {
 				id: "minecraft:crafting_table"
 			}
@@ -132,8 +132,8 @@
 					type: "item"
 				}
 			]
-			x: 20.00d
-			y: -12.99d
+			x: -2.02d
+			y: 3.91d
 			icon: {
 				id: "minecraft:wooden_pickaxe"
 			}
@@ -169,8 +169,8 @@
 					type: "item"
 				}
 			]
-			x: 28.00d
-			y: -12.99d
+			x: -3.03d
+			y: 5.86d
 			icon: {
 				id: "minecraft:cobblestone"
 			}
@@ -206,8 +206,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: -18.75d
+			x: 7.94d
+			y: 3.78d
 			icon: {
 				id: "minecraft:stone_pickaxe"
 			}
@@ -243,8 +243,8 @@
 					type: "item"
 				}
 			]
-			x: 36.00d
-			y: -7.23d
+			x: -7.01d
+			y: 5.32d
 			icon: {
 				id: "minecraft:furnace"
 			}
@@ -280,8 +280,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: -16.25d
+			x: 3.49d
+			y: 10.43d
 			icon: {
 				id: "minecraft:torch"
 			}
@@ -317,8 +317,8 @@
 					type: "item"
 				}
 			]
-			x: 12.00d
-			y: 16.25d
+			x: -0.16d
+			y: -2.19d
 			icon: {
 				id: "minecraft:cooked_beef"
 			}
@@ -354,8 +354,8 @@
 					type: "item"
 				}
 			]
-			x: 12.00d
-			y: 18.75d
+			x: 1.88d
+			y: -1.14d
 			icon: {
 				id: "minecraft:white_bed"
 			}
@@ -391,8 +391,8 @@
 					type: "item"
 				}
 			]
-			x: 44.00d
-			y: 1.80d
+			x: -10.54d
+			y: 3.15d
 			icon: {
 				id: "minecraft:iron_ingot"
 			}
@@ -437,8 +437,8 @@
 					type: "item"
 				}
 			]
-			x: 53.90d
-			y: -10.16d
+			x: -5.10d
+			y: 12.17d
 			icon: {
 				id: "minecraft:iron_pickaxe"
 			}
@@ -501,8 +501,8 @@
 					type: "item"
 				}
 			]
-			x: 53.90d
-			y: 1.25d
+			x: -10.38d
+			y: 8.16d
 			icon: {
 				id: "minecraft:iron_helmet"
 			}
@@ -538,8 +538,8 @@
 					type: "item"
 				}
 			]
-			x: 53.90d
-			y: 3.75d
+			x: -12.30d
+			y: 4.80d
 			icon: {
 				id: "minecraft:shield"
 			}
@@ -575,8 +575,8 @@
 					type: "item"
 				}
 			]
-			x: 53.90d
-			y: 6.25d
+			x: -13.16d
+			y: 1.02d
 			icon: {
 				id: "minecraft:bucket"
 			}
@@ -612,8 +612,8 @@
 					type: "item"
 				}
 			]
-			x: 53.90d
-			y: 8.75d
+			x: -12.89d
+			y: -2.84d
 			icon: {
 				id: "minecraft:bundle"
 			}
@@ -649,8 +649,8 @@
 					type: "item"
 				}
 			]
-			x: 61.90d
-			y: 8.75d
+			x: -15.04d
+			y: -3.32d
 			icon: {
 				id: "minecraft:chest"
 			}
@@ -686,8 +686,8 @@
 					type: "item"
 				}
 			]
-			x: 53.90d
-			y: 11.25d
+			x: -11.51d
+			y: -6.46d
 			icon: {
 				id: "minecraft:barrel"
 			}
@@ -723,8 +723,8 @@
 					type: "item"
 				}
 			]
-			x: 61.90d
-			y: -13.75d
+			x: -1.94d
+			y: 15.28d
 			icon: {
 				id: "minecraft:gold_ingot"
 			}
@@ -760,8 +760,8 @@
 					type: "item"
 				}
 			]
-			x: 61.90d
-			y: -11.25d
+			x: -4.65d
+			y: 14.68d
 			icon: {
 				id: "minecraft:redstone"
 			}
@@ -797,8 +797,8 @@
 					type: "item"
 				}
 			]
-			x: 61.90d
-			y: -6.56d
+			x: -8.40d
+			y: 12.91d
 			icon: {
 				id: "minecraft:diamond"
 			}
@@ -834,8 +834,8 @@
 					type: "item"
 				}
 			]
-			x: 53.90d
-			y: 13.75d
+			x: -9.14d
+			y: -9.52d
 			icon: {
 				id: "minecraft:compass"
 			}
@@ -871,8 +871,8 @@
 					type: "item"
 				}
 			]
-			x: 69.90d
-			y: -8.75d
+			x: -7.86d
+			y: 15.75d
 			icon: {
 				id: "minecraft:bookshelf"
 			}
@@ -908,8 +908,8 @@
 					type: "item"
 				}
 			]
-			x: 77.90d
-			y: -6.25d
+			x: -10.79d
+			y: 16.60d
 			icon: {
 				id: "minecraft:enchanting_table"
 			}
@@ -945,8 +945,8 @@
 					type: "item"
 				}
 			]
-			x: 69.90d
-			y: -4.38d
+			x: -10.55d
+			y: 14.08d
 			icon: {
 				id: "minecraft:obsidian"
 			}
@@ -982,8 +982,8 @@
 					type: "item"
 				}
 			]
-			x: 77.90d
-			y: -2.50d
+			x: -12.61d
+			y: 15.26d
 			icon: {
 				id: "minecraft:flint_and_steel"
 			}
@@ -1019,8 +1019,8 @@
 					type: "item"
 				}
 			]
-			x: 85.90d
-			y: -2.50d
+			x: -14.01d
+			y: 16.96d
 			icon: {
 				id: "minecraft:blaze_rod"
 			}
@@ -1056,8 +1056,8 @@
 					type: "item"
 				}
 			]
-			x: 93.90d
-			y: -3.75d
+			x: -14.78d
+			y: 19.16d
 			icon: {
 				id: "minecraft:brewing_stand"
 			}
@@ -1093,8 +1093,8 @@
 					type: "item"
 				}
 			]
-			x: 93.90d
-			y: -1.25d
+			x: -17.49d
+			y: 19.78d
 			icon: {
 				id: "minecraft:ender_eye"
 			}
@@ -1130,8 +1130,8 @@
 					type: "item"
 				}
 			]
-			x: 101.90d
-			y: -1.25d
+			x: -18.94d
+			y: 21.43d
 			icon: {
 				id: "minecraft:chorus_fruit"
 			}
@@ -1167,8 +1167,8 @@
 					type: "item"
 				}
 			]
-			x: 109.90d
-			y: -1.25d
+			x: -20.40d
+			y: 23.08d
 			icon: {
 				id: "minecraft:elytra"
 			}

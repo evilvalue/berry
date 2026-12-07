@@ -15,7 +15,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: -10.00d
-			y: 9.69d
+			y: 9.27d
 		}
 		{
 			height: 7.0d
@@ -25,7 +25,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 3.00d
-			y: 11.19d
+			y: 10.77d
 		}
 	]
 	quests: [
@@ -57,7 +57,7 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
+			x: -0.00d
 			y: 0.00d
 			dependencies: [ ]
 			icon: {
@@ -95,7 +95,7 @@
 					type: "item"
 				}
 			]
-			x: -2.40d
+			x: -2.20d
 			y: 0.00d
 			icon: {
 				id: "touhou_little_maid:hakurei_gohei"
@@ -131,8 +131,8 @@
 					type: "item"
 				}
 			]
-			x: 3.39d
-			y: 3.39d
+			x: 3.11d
+			y: 3.11d
 			icon: {
 				id: "touhou_little_maid:maid_backpack_small"
 			}
@@ -167,8 +167,8 @@
 					type: "item"
 				}
 			]
-			x: 5.09d
-			y: 5.09d
+			x: 4.67d
+			y: 4.67d
 			icon: {
 				id: "touhou_little_maid:maid_backpack_middle"
 			}
@@ -203,8 +203,8 @@
 					type: "item"
 				}
 			]
-			x: -3.39d
-			y: 3.39d
+			x: -3.11d
+			y: 3.11d
 			icon: {
 				id: "touhou_little_maid:snack_cabinet"
 			}
@@ -239,8 +239,8 @@
 					type: "item"
 				}
 			]
-			x: -3.39d
-			y: -3.39d
+			x: -3.11d
+			y: -3.11d
 			icon: {
 				id: "touhou_little_maid:gomoku"
 			}
@@ -275,8 +275,8 @@
 					type: "item"
 				}
 			]
-			x: 3.39d
-			y: -3.39d
+			x: 3.11d
+			y: -3.11d
 			icon: {
 				id: "touhou_little_maid:bookshelf"
 			}
@@ -311,8 +311,8 @@
 					type: "item"
 				}
 			]
-			x: -5.09d
-			y: 5.09d
+			x: -4.67d
+			y: 4.67d
 			icon: {
 				id: "touhou_little_maid:model_switcher"
 			}

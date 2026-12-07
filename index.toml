@@ -258,7 +258,7 @@ hash = "7149feec99eebd6c13911bee412d5fadec9f4b4dfceecea10766e359b1512b1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "ab9c4c9734c186753da0545d7f26e8c43aabf8e50cec6d243dab67b2b6a8ea91"
+hash = "af06e06d267642917c286a2dc9b6fefacea52401d57272c24f77a7f794ee5635"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
@@ -270,19 +270,19 @@ hash = "cc2281b6beea5af4236b9262a065ff8ebeafea43fa8b7fa7c81df64e56a0e9f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "52964b6b59b9275ef67bf639fab6f8506f041059e064412af19a4bc6c6dded94"
+hash = "28badf171f4b98d790a8def4d442b115d507256ec1d83c33c96fc8ff966eba9c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "6179a1f63033ee1f3e0c37b2bb63b7b2510ed41144132c1a6d91def93d47f695"
+hash = "71e054d27622f76f58d97049c9e33bf8b8d49b62dd23c2c898ab10a36066e4f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "8007c96daabf0d32611a413af04a37e0ed456447d98c16b3408382f08bac5610"
+hash = "acb928b8c7c65d6d42009966d0d6602d93d76f5766d155d79e3014fa82e1c131"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "bbfca461d810051a70255c4334706bfb3fec0d2b473ac14dfc8442fbe5d162aa"
+hash = "2a4f74ef8f84e37b8477889bb43b14ec0d51965743d1a88e2cc519c8e999e17b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
@@ -294,7 +294,7 @@ hash = "433de9a304174ac52430926881134a315eb902ced8d9d61d247b59264cb4773a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "26b65d4c3375c0e541ba354c52b11dc5701c1dc1f35f34c413929b1e11d02195"
+hash = "2759a70dc74e898a04c404e0c15b45d447cb95f3c65908ec01147f6caeb5cae4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum_altar.snbt"
@@ -302,11 +302,11 @@ hash = "f605f9447052ba97c6c4b2046499c04b7a0c24745053f7d65dd20acd58cd3f83"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum_crucible.snbt"
-hash = "c2a4ba740fa362cd5a4ff1ff59a6c45075d353b4b805d675795c12e0382dfe80"
+hash = "805ec9a4f8d4350e47271c712145dd1864a3eb3f1739fb11f6356062b45e2010"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum_spirits.snbt"
-hash = "bb15de9b2855f0ae0d0b1ef5364fc5435496af8f16bd830242cbd05b246f468e"
+hash = "9b406ccddbf55044b772ea53ba8efefc163dd590d60abf52d195e19b92635514"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum_veil.snbt"
@@ -318,7 +318,7 @@ hash = "1b8c728c3123d8c0972e5044cb660c96c8ffa5c7347b210e4542bcac2aabb820"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_basics.snbt"
-hash = "6f058cb1e3f3e07e0bceb5b53b68514cde3ec435fa67c782c2ca8a84bcb50fcc"
+hash = "bacd4382b5a785fc174ce6d8b2e69617ab624d7297da15bb5a041e823034c87d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_devices.snbt"
@@ -330,7 +330,7 @@ hash = "4a1c21d7171d0ad035f02492e91fc8724ef3a92d9171297ae6dd38aa6b5b51d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_wands.snbt"
-hash = "b8a25303a701c423c74484206ebab467435457d4fe135ae951a1b268228d6818"
+hash = "7e152e2c0727f20580bd43488c2c9612eccae12ff9b1a85e8bfc02f28ced05e7"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
