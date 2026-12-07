@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "berry-clients.json"
-hash = "04a45d5f24e3a4e92ca64dd82dccf8532510804834f25bec32278cf9a6306ba5"
+hash = "cb08508c7eed537e771b26a29f626ada3dcdf48b1507f7e25f1c23d6daf5fbe9"
 
 [[files]]
 file = "berry-retired.txt"
@@ -9615,11 +9615,6 @@ metafile = true
 [[files]]
 file = "mods/trek-B0.6.2.pw.toml"
 hash = "856519bd5d0f0736c86a2ebbc833b8499075be4b1d6613988f4e5104ba2d9a32"
-metafile = true
-
-[[files]]
-file = "mods/turbo-for-distant-horizons.pw.toml"
-hash = "9a33abfa8cd1e601c8dc5c07e8ad31de01b3f2bb2f4c9900e7d78a12a3611019"
 metafile = true
 
 [[files]]
