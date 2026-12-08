@@ -9,24 +9,44 @@
 	id: "9C1B7F3A2D4E5086"
 	images: [
 		{
-			height: 17.39d
+			height: 13.04d
 			id: "6393110F413E932D"
 			image: "renaissance:textures/quests/px/bg_apotheosis.png"
 			order: -19
 			rotation: 0.0d
-			width: 16.0d
-			x: 0.0d
-			y: 2.0d
+			width: 12.0d
+			x: -0.5d
+			y: 3.2d
 		},
 		{
-			height: 17.39d
+			height: 13.04d
 			id: "0F7A6066C8573BED"
 			image: "renaissance:block/qpx/frame_apotheosis"
 			order: -18
 			rotation: 0.0d
-			width: 16.0d
+			width: 12.0d
+			x: -0.5d
+			y: 3.2d
+		},
+		{
+			height: 4.0d
+			id: "C9EA4658C9AC2F43"
+			image: "berrytrip:textures/gui/chapters/ichor.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
 			x: 0.0d
-			y: 2.0d
+			y: 6.4d
+		},
+		{
+			height: 7.0d
+			id: "6564F16F3BA1FFB7"
+			image: "berrytrip:textures/gui/chapters/ichor_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: -1.0d
+			y: 3.0d
 		}
 	]
 
@@ -45,7 +65,7 @@
 				}
 			]
 			shape: "trq_thaum_hub"
-			size: 1.1d
+			size: 1.55d
 			tasks: [
 				{
 					count: 1L
@@ -82,7 +102,7 @@
 				}
 			]
 			shape: "trq_thaum_base1"
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L

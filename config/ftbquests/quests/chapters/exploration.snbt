@@ -106,7 +106,7 @@
 					type: "random"
 				}
 			]
-			size: 1.18d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -143,7 +143,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -180,7 +180,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -220,7 +220,7 @@
 				}
 			]
 			shape: "trq_relics_base1"
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -257,7 +257,7 @@
 				}
 			]
 			shape: "trq_relics_sat"
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -290,7 +290,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -327,7 +327,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -364,7 +364,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 2L
@@ -438,7 +438,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -475,7 +475,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L

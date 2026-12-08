@@ -68,7 +68,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_hub"
+			shape: "trq_apotheosis_hub"
 			size: 1.55d
 			tasks: [
 				{
@@ -105,8 +105,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base1"
-			size: 1.05d
+			shape: "trq_apotheosis_base1"
+			size: 1.25d
 			tasks: [
 				{
 					count: 1
@@ -142,8 +142,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base2"
-			size: 1.05d
+			shape: "trq_apotheosis_base2"
+			size: 1.25d
 			tasks: [
 				{
 					count: 1
@@ -179,8 +179,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.18d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 16L
@@ -216,8 +216,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1
@@ -253,8 +253,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.18d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 1
@@ -290,8 +290,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 32L
@@ -327,8 +327,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 8L
@@ -364,8 +364,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1
@@ -401,8 +401,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.32d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 16L
@@ -438,8 +438,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.32d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 1
@@ -484,8 +484,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1
@@ -548,8 +548,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1
@@ -585,8 +585,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1
@@ -622,8 +622,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.05d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -659,8 +659,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -696,8 +696,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -733,8 +733,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 8L
@@ -770,8 +770,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 32L
@@ -807,8 +807,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.18d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 3L
@@ -844,8 +844,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.05d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -881,8 +881,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.36d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 4L
@@ -918,8 +918,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.36d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1
@@ -955,8 +955,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.18d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 10L
@@ -992,8 +992,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.05d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -1029,8 +1029,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.18d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -1066,8 +1066,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.36d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1
@@ -1103,8 +1103,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.05d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 12L
@@ -1140,8 +1140,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_base3"
-			size: 1.05d
+			shape: "trq_apotheosis_base3"
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -1177,8 +1177,8 @@
 					type: "random"
 				}
 			]
-			shape: "trq_start_sat"
-			size: 1.36d
+			shape: "trq_apotheosis_sat"
+			size: 1.0d
 			tasks: [
 				{
 					count: 1

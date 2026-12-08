@@ -28,6 +28,26 @@
 			width: 51.67d
 			x: 19.16d
 			y: 8.29d
+		},
+		{
+			height: 4.0d
+			id: "7DBF51F127A250DD"
+			image: "berrytrip:textures/gui/chapters/deeperdarker.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
+			x: 4.0d
+			y: 21.77d
+		},
+		{
+			height: 7.0d
+			id: "26D4549ACF7FD07E"
+			image: "berrytrip:textures/gui/chapters/deeperdarker_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 33.32d
+			y: 17.77d
 		}
 	]
 
@@ -86,7 +106,7 @@
 					type: "random"
 				}
 			]
-			size: 1.18d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -123,7 +143,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -160,7 +180,7 @@
 					type: "random"
 				}
 			]
-			size: 1.32d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -197,7 +217,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -234,7 +254,7 @@
 					type: "random"
 				}
 			]
-			size: 1.32d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -271,7 +291,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -308,7 +328,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -345,7 +365,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -382,7 +402,7 @@
 					type: "random"
 				}
 			]
-			size: 1.18d
+			size: 1.25d
 			tasks: [
 				{
 					count: 2L
@@ -419,7 +439,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 2L
@@ -456,7 +476,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 4L
@@ -493,7 +513,7 @@
 					type: "random"
 				}
 			]
-			size: 1.32d
+			size: 1.25d
 			tasks: [
 				{
 					count: 2L
@@ -530,7 +550,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -567,7 +587,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -676,7 +696,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -713,7 +733,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -750,7 +770,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -787,7 +807,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 4L
@@ -824,7 +844,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 2L
@@ -861,7 +881,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -898,7 +918,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -935,7 +955,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -972,7 +992,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -1009,7 +1029,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -1046,7 +1066,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -1083,7 +1103,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -1120,7 +1140,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -1157,7 +1177,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -1194,7 +1214,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -1231,7 +1251,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -1268,7 +1288,7 @@
 					type: "random"
 				}
 			]
-			size: 1.18d
+			size: 1.25d
 			tasks: [
 				{
 					count: 8L
@@ -1305,7 +1325,7 @@
 					type: "random"
 				}
 			]
-			size: 1.18d
+			size: 1.25d
 			tasks: [
 				{
 					count: 8L
@@ -1342,7 +1362,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 2L
@@ -1379,7 +1399,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 4L
@@ -1416,7 +1436,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 8L
@@ -1453,7 +1473,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 8L
@@ -1490,7 +1510,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 4L

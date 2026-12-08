@@ -6,24 +6,44 @@
 	id: "02D5430D1DDBF3DD"
 	images: [
 		{
-			height: 8.49d
+			height: 18.5d
 			id: "6BF08F9235EF3A08"
-			image: "renaissance:textures/quests/px/bg_malum.png"
+			image: "renaissance:textures/quests/px/bg_aquamirae.png"
 			order: -19
 			rotation: 0.0d
-			width: 16.27d
+			width: 24.28d
 			x: -0.18d
-			y: 0.0d
+			y: 1.5d
 		},
 		{
-			height: 8.49d
+			height: 18.5d
 			id: "CED95021DE819A13"
-			image: "renaissance:block/qpx/frame_malum"
+			image: "renaissance:block/qpx/frame_aquamirae"
 			order: -18
 			rotation: 0.0d
-			width: 16.27d
+			width: 24.28d
 			x: -0.18d
-			y: 0.0d
+			y: 1.5d
+		},
+		{
+			height: 4.0d
+			id: "8B358C0A1D986787"
+			image: "berrytrip:textures/gui/chapters/fishing.png"
+			order: 2
+			rotation: 0.0d
+			width: 12.0d
+			x: -3.6d
+			y: 4.75d
+		},
+		{
+			height: 7.0d
+			id: "8073492637675BD4"
+			image: "berrytrip:textures/gui/chapters/fishing_mark.png"
+			order: 0
+			rotation: 0.0d
+			width: 7.0d
+			x: 2.24d
+			y: 0.75d
 		}
 	]
 
@@ -82,7 +102,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -119,7 +139,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -156,7 +176,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 4L
@@ -193,7 +213,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -230,7 +250,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -267,7 +287,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -304,7 +324,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -341,7 +361,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -378,7 +398,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L

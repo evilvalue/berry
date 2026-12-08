@@ -31,22 +31,22 @@
 			y: 11.06d
 		},
 		{
-			height: 23.02d
+			height: 26.31d
 			id: "C5DBFB3A5711B102"
-			image: "renaissance:textures/quests/px/bg_apotheosis.png"
+			image: "renaissance:textures/quests/px/bg_enigmatic.png"
 			order: -19
 			rotation: 0.0d
-			width: 21.18d
+			width: 37.27d
 			x: -5.59d
 			y: 3.91d
 		},
 		{
-			height: 23.02d
+			height: 26.31d
 			id: "D9ED8A9178533D26"
-			image: "renaissance:block/qpx/frame_apotheosis"
+			image: "renaissance:block/qpx/frame_enigmatic"
 			order: -18
 			rotation: 0.0d
-			width: 21.18d
+			width: 37.27d
 			x: -5.59d
 			y: 3.91d
 		}
@@ -106,7 +106,7 @@
 					type: "random"
 				}
 			]
-			size: 1.32d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -142,7 +142,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -179,7 +179,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -216,7 +216,7 @@
 					type: "random"
 				}
 			]
-			size: 1.05d
+			size: 1.25d
 			tasks: [
 				{
 					count: 1L
@@ -253,7 +253,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -290,7 +290,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L
@@ -327,7 +327,7 @@
 					type: "random"
 				}
 			]
-			size: 1.36d
+			size: 1.0d
 			tasks: [
 				{
 					count: 1L

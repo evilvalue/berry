@@ -258,47 +258,47 @@ hash = "7149feec99eebd6c13911bee412d5fadec9f4b4dfceecea10766e359b1512b1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "e0a3f9f1ea2b7e649da5b5cf6ce1f68031464912971def2ae5c96f2ecdd2e4e0"
+hash = "c27e1f02c1108301f96efc103057f090c90db3774ddfbc89d1be5943d1dd0d8c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
-hash = "4a95d7e59c6846059d9e15700f422ccfcfc156e58fb9cedf628157499bedd5fc"
+hash = "7dd57093b4df7a1d72cdeb38c31e206fb0383f5006183d28b3a69e4434a911cc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "7a295a9b140e1c9df3551169da3e80ba896ae3b34bf1b9c49530fc5caf44bc56"
+hash = "843e3d851339a088756b00406c18220c2be24ab952a66174563bf989edc0425d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "2653c5970e4c4da6b51453196d00b5728ae087c12add4c1ebe9157d794808f24"
+hash = "d97370018133cec1ef77b9bf58ac329ea7added03f72b56a6ac64e8037917a10"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "b45d0c23bdc7281f5a767a8e3d8ef1737a1afdb75c3f77d0d3092044719a416a"
+hash = "e181fcfc738b608663626723f895cf768742876c99462b3339f05e7fc2660b96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "bd5d68e7717037ddaa126d52938b380d5c8bb7eee0dfcb885980fbd8f6ed98ad"
+hash = "188b6e56f742176441f9936931fb6756db799db89d95beb112342c79ab662dc6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "612ac4789079a22ebe1df829c6e3458852b86f4849eb4cab8713253d072642c2"
+hash = "584931d192bc41debfe1863dd6ed61712c270dd192a8bc85e9a6d8fa5194b3bd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ichor.snbt"
-hash = "b873f4263a92eb1969f476aa629ddb93d6f61ec03944c2c4cb8d17762c0cdb42"
+hash = "97bb37e69865b2a8f6a794f9ef62be58389e02331c3a2aab4c909b8803ab90f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "e0777e4139215b5ce88a451fd7d30e1bb34124201eb280a1c0229148db199f07"
+hash = "718f4f4307c4b46ac3f23d45221ade210ebcc35c3530847afa00c1bae94d944d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "163bf2ee13ca4a1dcc667602061b85fada9d86825f646ed83ee9d1cbef5d1112"
+hash = "1902982e5ac24e00d49ee38a469ab15f33f2122c700d245d84c349c480a03bc4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "6451fc16ab2ea6455ea8c7afa931dfc823fbe596ca39d969849561dc6e067603"
+hash = "6c2c57795edf8c6e1ee4a499529754e2f2818a87c27f1d71787564f8b660b316"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
@@ -783,6 +783,10 @@ hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
 [[files]]
 file = "config/lodestone-client.toml"
 hash = "c088a5e2ac97282375f0c346ced0647f0b76d09e62f0e37342b52dcba17f43c3"
+
+[[files]]
+file = "config/lootintegrations.json"
+hash = "5e09b4b8c4f3291041fc941099a087ee0c5d8a45aeb2c1768e24cc74508c6eea"
 
 [[files]]
 file = "config/maidsoulkitchen-common.toml"
@@ -8685,6 +8689,14 @@ file = "kubejs/assets/berrytrip/textures/gui/chapters/crossover_mark.png"
 hash = "76429a6390c10f3831744052f9cefe904ef364cb5c39792e3fd0ca3ec570e6ee"
 
 [[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/deeperdarker.png"
+hash = "7b2a27667d0934f944f6f0260a8bd2a78b022864e612db31e54888e3617281c0"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/deeperdarker_mark.png"
+hash = "3a8f814d556c1ef5d07ff12006df64b4dfee839c6b748c17586c675030bfc229"
+
+[[files]]
 file = "kubejs/assets/berrytrip/textures/gui/chapters/exploration.png"
 hash = "01193b503d33e89d40e2191d27c6cba8905f45c52e66f1e979c073d9201a39e5"
 
@@ -8709,12 +8721,28 @@ file = "kubejs/assets/berrytrip/textures/gui/chapters/first_steps_mark.png"
 hash = "538574180d7ca61a48506caa6fff195a78c0d959804ccc58658dd2f398676b6c"
 
 [[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/fishing.png"
+hash = "0ba3c72a76f75d4806369eab7302de173e74d11db81d4d835cb350086f45e6bd"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/fishing_mark.png"
+hash = "565b42f07f3d032bad4af6b1aac4352d2dd57e240e02888bbac710071f9c666f"
+
+[[files]]
 file = "kubejs/assets/berrytrip/textures/gui/chapters/gaze.png"
 hash = "bccbcaafb67d440a9aec7d2e70d3adaafe2ca3b09f789deeaf56fd44cb191039"
 
 [[files]]
 file = "kubejs/assets/berrytrip/textures/gui/chapters/gaze_mark.png"
 hash = "6f1e0870582528554c2c9aa8565318267cb2e55a6d9d86ef30701ca3b37a23dd"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/ichor.png"
+hash = "28f615d56682e1c703a197e66e797497faf6abd3003cfcc159e14e79a75cec82"
+
+[[files]]
+file = "kubejs/assets/berrytrip/textures/gui/chapters/ichor_mark.png"
+hash = "ea190124e6926a97ba29d2fef1eef310bbfd6e4214ecb5d0c41938fdfd112b49"
 
 [[files]]
 file = "kubejs/assets/berrytrip/textures/gui/chapters/kitchen.png"
@@ -10062,7 +10090,63 @@ hash = "445a7521a58e7d23c87ad18502b170f1c7e67eaf4b638c240fbde8f6a92b4a2e"
 
 [[files]]
 file = "kubejs/client_scripts/renaissance_parallax.js"
-hash = "60e0ddfc2b23a46dc4f2efdb8ec670bce5905bac91dee31ae0bccc10876b7ef5"
+hash = "6784cd60ac621f1abde72c04f363b1ae69177318ff0fbcf17a3e6f001cab2cb4"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/abandoned_mineshaft.json"
+hash = "5fb28db67852e1fe64263cdd71e37deb457716a2f4691ea156bf26dd131ea689"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/ancient_city.json"
+hash = "872f8cd2d0c7d9f0a98a973e0a6c1ae8e7b7c8271cf18c35c0916b10fad6aa42"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/buried_treasure.json"
+hash = "0e7766b57bf46017e300d96a29ef15865e64cd8728e4f965b395e3336f628d90"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/desert_pyramid.json"
+hash = "feaef3e20a5267f01a06c935a2dabbeacbc1dc239fd4d65eb0684695fce8befa"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/jungle_temple.json"
+hash = "37c4922508d11bb240643e66cb4b30ce60261dfb609b318d990c4cda80422669"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/nether_bridge.json"
+hash = "221778bede0996fed47fd58de5d1c61b81681aad3a0e10eb0356d74b5cd0a09b"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/pillager_outpost.json"
+hash = "bd47e6a2c574cd49ad66679b029e2b60fb6fe269f5f600222c54823b2eae7f11"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/shipwreck_supply.json"
+hash = "52c81e1cb5492fa1fcdf97f2c89ecb53c823e2717a8abddb3a8638002ad711ea"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/shipwreck_treasure.json"
+hash = "28dddbfdfd0d3a2c5575b42a44e784ab759922e611947ed12dd2ba982956c0d5"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/simple_dungeon.json"
+hash = "488f3ddd95b0382e45fa194a616cd5fac097b9900066049ca1519aa6cf39debb"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/stronghold_corridor.json"
+hash = "562728df20c92c49865b90b14128ad34efec21c96d9096609941b23ec89dbf2c"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/stronghold_crossing.json"
+hash = "1d58ded9fa8ce1d884f3627c82a3560b2755391ae5ef64a415edaa8915eb9278"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/stronghold_library.json"
+hash = "8f5188bd584c79fb1ab89a461033d452832846d1694808046f23070f7cc4f0c9"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/woodland_mansion.json"
+hash = "7d826e8ff048691e45cac5e9f1953f0292da7c4386d5d45b61eb8e9488b080b0"
 
 [[files]]
 file = "kubejs/server_scripts/berry_recipe_fixes.js"
@@ -10075,6 +10159,10 @@ hash = "b60b9a438bd39f8748c3d9a73b5b6618795d0395fd5a23a474b3dcf9214f5588"
 [[files]]
 file = "kubejs/server_scripts/berry_server.js"
 hash = "6c840054d7faa6ff5ff2e92da6643900f8a265ce64cbd5b27ee16ef2340ff7b1"
+
+[[files]]
+file = "kubejs/startup_scripts/berry_stack_sizes.js"
+hash = "3b811f3616e0457ef5015cbaf30697522b2c4d30dbb92f92d6cca35e642aaa44"
 
 [[files]]
 file = "mods/BadOptimizations-2.4.1-1.21.1.pw.toml"
@@ -11220,7 +11308,7 @@ hash = "dd95c82e9308f5231ec14fac4b397512071efb8b11f52f725adb931636c95db9"
 
 [[files]]
 file = "resourcepacks/BerryTrip-QuestTheme.zip"
-hash = "0ecef7fcf72dc1b2e9c7d9772ffb160a41d572b55a42e08aa6511045c0fd8cc3"
+hash = "aba5fd0baf5c7a04333958f467d12883f907ee28c3c313f3bf16942c840d900c"
 
 [[files]]
 file = "resourcepacks/BerryTrip-RU.zip"
