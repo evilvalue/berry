@@ -318,7 +318,7 @@ hash = "6c912488de0b6d5ec1af638d0d88d4d9f4b3b2caa9c91c92c58e5bcfc12f4ae4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_basics.snbt"
-hash = "dd72822076734fe137bb7aa2cfa441009a02e2bc485f6bfa6f4b21b63fd7d43b"
+hash = "30309a8a00e154e255bf4a76fc1afa0d17423a4bac8d432c9ff3668852bbb965"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_devices.snbt"
@@ -338,11 +338,11 @@ hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3c9d09b75d8ec8f8c46e6682e616e34b4eccc54076c452bbc6807b8ad03f059f"
+hash = "db4c7f49581b7df90b238133aabd0db5af6bd91f6cb87188487d3219058e3538"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "8368f9643001db3f14400e0f33847bf03d8e181988ef0c1ff3c1954a4a635973"
+hash = "6fb1bb5dd1a9f6d31a8b056c8a2cd1792144d920db2245a65605d1670b330051"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_bees_d2.snbt"

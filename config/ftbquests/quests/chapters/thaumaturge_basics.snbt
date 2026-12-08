@@ -615,15 +615,6 @@
 			tasks: [
 				{
 					count: 1L
-					id: "4A4C4DCFD564E017"
-					item: {
-						count: 1
-						id: "thaumaturgetinker:protoclay"
-					}
-					type: "item"
-				}
-				{
-					count: 1L
 					id: "4CB7A255A5D9199C"
 					item: {
 						count: 1
@@ -644,7 +635,7 @@
 			x: -1.43d
 			y: -5.52d
 			icon: {
-				id: "thaumaturgetinker:protoclay"
+				id: "thaumaturgetinker:spell_cloth"
 			}
 		}
 		{
@@ -2312,6 +2303,68 @@
 			y: -1.25d
 			icon: {
 				id: "thaumaturgetinker:blood_sword"
+			}
+		},
+		{
+			id: "4F9A2C7D1E6B8053"
+			dependencies: [
+				"145F85D030FE9F55"
+			]
+			rewards: [
+				{
+					id: "D3A7E5C19B4F6082"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			tasks: [
+				{
+					count: 1L
+					id: "8C1D4B7A2E9F6035"
+					item: {
+						count: 1
+						id: "thaumaturge:thaumonomicon"
+					}
+					type: "item"
+				}
+			]
+			x: -4.60d
+			y: 3.60d
+			icon: {
+				id: "minecraft:written_book"
+			}
+		},
+		{
+			id: "6A2E9C4B7D1F5083"
+			dependencies: [
+				"672229EDF2EF45CC"
+			]
+			rewards: [
+				{
+					id: "A7C3E9B15D2F4068"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1D7B3E9A5C2F8046"
+					item: {
+						count: 1
+						id: "thaumaturgetinker:protoclay"
+					}
+					type: "item"
+				}
+			]
+			x: -12.90d
+			y: 11.20d
+			icon: {
+				id: "thaumaturgetinker:protoclay"
 			}
 		}
 	]
