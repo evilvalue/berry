@@ -1609,7 +1609,7 @@
 					id: "12C7DBA0F24B2971"
 					item: {
 						count: 1
-						id: "thaumaturgetinker:share_tome"
+						id: "minecraft:book"
 					}
 					type: "item"
 				}
@@ -1617,7 +1617,7 @@
 			x: -1.43d
 			y: -8.52d
 			icon: {
-				id: "thaumaturgetinker:share_tome"
+				id: "minecraft:book"
 			}
 		}
 		{

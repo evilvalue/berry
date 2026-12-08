@@ -924,7 +924,7 @@
     },
     {
       "source": "thaumictinkerer:share_tome",
-      "target": "thaumaturgetinker:share_tome",
+      "target": "minecraft:book",
       "types": [
         "item"
       ]

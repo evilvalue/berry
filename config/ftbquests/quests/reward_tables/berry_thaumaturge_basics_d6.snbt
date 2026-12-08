@@ -529,7 +529,7 @@
 			id: "75D878A8747E40FD"
 			item: {
 				count: 1
-				id: "thaumaturgetinker:share_tome"
+				id: "minecraft:book"
 			}
 			count: 2
 			weight: 1.0f

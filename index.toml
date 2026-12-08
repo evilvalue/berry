@@ -318,7 +318,7 @@ hash = "6c912488de0b6d5ec1af638d0d88d4d9f4b3b2caa9c91c92c58e5bcfc12f4ae4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_basics.snbt"
-hash = "40bc1c2eed6cb27462b4d5dfed23a30aa350cb28dade71383af7a81f9267a35d"
+hash = "dd72822076734fe137bb7aa2cfa441009a02e2bc485f6bfa6f4b21b63fd7d43b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_devices.snbt"
@@ -722,11 +722,11 @@ hash = "b010343fb152590f7d63847b3a20813c0d742639f455aaa201ad57531bfb6c30"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d6.snbt"
-hash = "9d2f05e0e1586928006d0e6ea8be6b6e8a7a8765df414539906c18e16d2d38d5"
+hash = "6e5cf0ed23246aeda9495d52cd5101398c03a2b00a164722dd3bd9d4d920017f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d7.snbt"
-hash = "26b5fed0330357604734a304748b31dd3c3ffe96cf553d6150767c817bff4522"
+hash = "31578cdcacca849419e46374bbdf457ded6ac5f8f529a989778b425d456a6ddd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_devices_d2.snbt"
@@ -1106,7 +1106,7 @@ hash = "a7198e48aea06a8cfa320c25deb24bc32651763dee34418dbf82ff507a18f347"
 
 [[files]]
 file = "config/remapids/remaps/thaumictinkerer_to_thaumaturgetinker.json"
-hash = "f45db971fac3b73deea6ca107d389424e46792e988d8abbd0ba63e5b49d75ccb"
+hash = "bf9e9df845610afd88b132ab1c06bcc5dba3483478b5825f93063fb04626f215"
 
 [[files]]
 file = "config/resourceful-config-web.json"
