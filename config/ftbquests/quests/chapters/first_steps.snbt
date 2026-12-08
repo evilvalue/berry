@@ -1127,7 +1127,7 @@
 			x: -5.65d
 			y: 6.5d
 			icon: {
-				id: "minecraft:chorus_fruit"
+				id: "minecraft:dragon_head"
 			}
 		}
 		{

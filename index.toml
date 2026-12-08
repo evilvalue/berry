@@ -278,7 +278,7 @@ hash = "645975fbdbd893c621b351ecbb2b068eb117af2572d4ff53d2841910a48c74ed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "d914a9bd9ef09f2c773111ab3ec60827283a5b3dd86bbf1d6c62471be7a08682"
+hash = "c7910055f2afa3fc574db59c6c758c5abc71da999c0dc6b94982f534ce20859a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
@@ -298,7 +298,7 @@ hash = "9350f70710c382f6e66bf2f4cd4fa1ed4d381422fed19bb2e0b4f15cb5a0b76f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "3e55888171238509a5a6048167794419ff7d87c81b858e530c9b138371bbfc77"
+hash = "1ffcb917f136aeed87e0cf9279ad14f7992ee8e12edf1067c18a25d8d1b9f5d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
@@ -306,7 +306,7 @@ hash = "cb97cff184f91f079be5ef08261ffb349ce7fa7022b41863beb425f6d0b1b434"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "7208f0fb70c891f331193177c7d1f0c2d52d1c04e24482ab8ba75a16eaabc8f6"
+hash = "5aeaf710b4ce6c8a8134d6fc12ea04ddf435d1ccebad08b04c3a903d17aab33f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

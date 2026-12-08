@@ -2651,7 +2651,7 @@
 			dependencies: ["1F1A77110CE4A8E6"]
 			id: "59F83FF9042284DD"
 			icon: {
-				id: "thaumaturge:golem_bell"
+				id: "thaumaturge:seal_blank"
 			}
 			shape: "trq_thaum_base2"
 			size: 1.25d
