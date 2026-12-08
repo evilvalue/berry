@@ -10162,7 +10162,7 @@ hash = "6c840054d7faa6ff5ff2e92da6643900f8a265ce64cbd5b27ee16ef2340ff7b1"
 
 [[files]]
 file = "kubejs/startup_scripts/berry_stack_sizes.js"
-hash = "942837eb5a121246ac834665680482d373365855214e694924090a3cc688f4ad"
+hash = "53942f3e3dc7e4e9b60dfe961f682776cbe236e2c8762eebf341875367b4684e"
 
 [[files]]
 file = "mods/BadOptimizations-2.4.1-1.21.1.pw.toml"

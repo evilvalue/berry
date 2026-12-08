@@ -1,12 +1,12 @@
 name = "BerryTrip"
 author = "NEO server"
-version = "4.2.68"
+version = "4.2.69"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5207c5f01d324edfecbac45e2e220b008de51cb9cdfe56a68d87e1e342b1100b"
+hash = "55326cd7df491faf50c903215d7dc05f8ee6e573af47bf0633032adaa33250f4"
 
 [versions]
 minecraft = "1.21.1"
