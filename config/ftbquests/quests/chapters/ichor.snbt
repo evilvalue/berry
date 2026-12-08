@@ -7,6 +7,29 @@
 		id: "thaumaturgetinker:ichor"
 	}
 	id: "9C1B7F3A2D4E5086"
+	images: [
+		{
+			height: 17.39d
+			id: "6393110F413E932D"
+			image: "renaissance:textures/quests/px/bg_apotheosis.png"
+			order: -19
+			rotation: 0.0d
+			width: 16.0d
+			x: 0.0d
+			y: 2.0d
+		},
+		{
+			height: 17.39d
+			id: "0F7A6066C8573BED"
+			image: "renaissance:block/qpx/frame_apotheosis"
+			order: -18
+			rotation: 0.0d
+			width: 16.0d
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+
 	order_index: 3
 	quests: [
 		{
@@ -58,7 +81,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_thaum_base3"
+			shape: "trq_thaum_base1"
 			size: 1.05d
 			tasks: [
 				{

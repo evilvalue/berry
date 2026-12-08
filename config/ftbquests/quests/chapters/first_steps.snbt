@@ -1,7 +1,10 @@
 {
 	filename: "first_steps"
 	icon: {
-		id: "minecraft:sweet_berries"
+		components: {
+			"ftbquests:icon": "berrytrip:textures/gui/chapters/first_steps_mark.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "5D145EF72236D4E4"
 	title: "Первые шаги"
@@ -16,7 +19,7 @@
 			width: 12.0d
 			x: -18.15d
 			y: 25.07d
-		}
+		},
 		{
 			height: 7.0d
 			id: "40F7BED5271B43E8"
@@ -26,6 +29,26 @@
 			width: 7.0d
 			x: -5.17d
 			y: 26.57d
+		},
+		{
+			height: 41.72d
+			id: "9F5B53DB6485700E"
+			image: "renaissance:textures/quests/px/bg_apotheosis.png"
+			order: -19
+			rotation: 0.0d
+			width: 38.38d
+			x: -8.21d
+			y: 11.91d
+		},
+		{
+			height: 41.72d
+			id: "AD768EB99B767219"
+			image: "renaissance:block/qpx/frame_apotheosis"
+			order: -18
+			rotation: 0.0d
+			width: 38.38d
+			x: -8.21d
+			y: 11.91d
 		}
 	]
 	quests: [
@@ -45,7 +68,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_start_hub"
 			size: 1.55d
 			tasks: [
 				{
@@ -82,7 +105,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_base1"
 			size: 1.05d
 			tasks: [
 				{
@@ -119,7 +142,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_base2"
 			size: 1.05d
 			tasks: [
 				{
@@ -156,7 +179,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_start_base3"
 			size: 1.18d
 			tasks: [
 				{
@@ -193,7 +216,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -230,7 +253,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_start_base3"
 			size: 1.18d
 			tasks: [
 				{
@@ -267,7 +290,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -304,7 +327,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -341,7 +364,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -378,7 +401,7 @@
 					type: "random"
 				}
 			]
-			shape: "octagon"
+			shape: "trq_start_base3"
 			size: 1.32d
 			tasks: [
 				{
@@ -415,7 +438,7 @@
 					type: "random"
 				}
 			]
-			shape: "octagon"
+			shape: "trq_start_base3"
 			size: 1.32d
 			tasks: [
 				{
@@ -461,7 +484,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -525,7 +548,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -562,7 +585,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -599,7 +622,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_base3"
 			size: 1.05d
 			tasks: [
 				{
@@ -636,7 +659,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -673,7 +696,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -710,7 +733,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -747,7 +770,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -784,7 +807,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_start_base3"
 			size: 1.18d
 			tasks: [
 				{
@@ -821,7 +844,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_sat"
 			size: 1.05d
 			tasks: [
 				{
@@ -858,7 +881,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_start_sat"
 			size: 1.36d
 			tasks: [
 				{
@@ -895,7 +918,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_start_sat"
 			size: 1.36d
 			tasks: [
 				{
@@ -932,7 +955,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_start_base3"
 			size: 1.18d
 			tasks: [
 				{
@@ -969,7 +992,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_base3"
 			size: 1.05d
 			tasks: [
 				{
@@ -1006,7 +1029,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_start_base3"
 			size: 1.18d
 			tasks: [
 				{
@@ -1043,7 +1066,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_start_sat"
 			size: 1.36d
 			tasks: [
 				{
@@ -1080,7 +1103,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_base3"
 			size: 1.05d
 			tasks: [
 				{
@@ -1117,7 +1140,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_start_base3"
 			size: 1.05d
 			tasks: [
 				{
@@ -1154,7 +1177,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_start_sat"
 			size: 1.36d
 			tasks: [
 				{

@@ -4,6 +4,29 @@
 		id: "starcatcher:humble_rod"
 	}
 	id: "02D5430D1DDBF3DD"
+	images: [
+		{
+			height: 8.49d
+			id: "6BF08F9235EF3A08"
+			image: "renaissance:textures/quests/px/bg_malum.png"
+			order: -19
+			rotation: 0.0d
+			width: 16.27d
+			x: -0.18d
+			y: 0.0d
+		},
+		{
+			height: 8.49d
+			id: "CED95021DE819A13"
+			image: "renaissance:block/qpx/frame_malum"
+			order: -18
+			rotation: 0.0d
+			width: 16.27d
+			x: -0.18d
+			y: 0.0d
+		}
+	]
+
 	order_index: 2
 	quests: [
 		{
@@ -39,7 +62,7 @@
 			icon: {
 				id: "starcatcher:humble_rod"
 			}
-			shape: "hexagon"
+			shape: "trq_aquamirae_hub"
 		}
 		{
 			id: "36F84CD819494B70"
@@ -76,7 +99,7 @@
 			icon: {
 				id: "starcatcher:bobber"
 			}
-			shape: "circle"
+			shape: "trq_aquamirae_base1"
 		}
 		{
 			id: "3B9D50E42DA4EC5F"
@@ -113,7 +136,7 @@
 			icon: {
 				id: "starcatcher:hook"
 			}
-			shape: "circle"
+			shape: "trq_aquamirae_sat"
 		}
 		{
 			id: "502DE808B6BE333E"
@@ -150,7 +173,7 @@
 			icon: {
 				id: "starcatcher:almighty_worm"
 			}
-			shape: "circle"
+			shape: "trq_aquamirae_sat"
 		}
 		{
 			id: "3E602671E6E6EF7A"
@@ -187,7 +210,7 @@
 			icon: {
 				id: "starcatcher:lush_bait"
 			}
-			shape: "circle"
+			shape: "trq_aquamirae_base1"
 		}
 		{
 			id: "2441CC56F277EF12"
@@ -224,7 +247,7 @@
 			icon: {
 				id: "starcatcher:aquarium"
 			}
-			shape: "circle"
+			shape: "trq_aquamirae_sat"
 		}
 		{
 			id: "56B95AF5A64349E7"
@@ -261,7 +284,7 @@
 			icon: {
 				id: "starcatcher:oak_fish_plaque"
 			}
-			shape: "circle"
+			shape: "trq_aquamirae_sat"
 		}
 		{
 			id: "1C981B1963CFC12E"
@@ -298,7 +321,7 @@
 			icon: {
 				id: "starcatcher:oak_tackle_box_boat"
 			}
-			shape: "circle"
+			shape: "trq_aquamirae_sat"
 		}
 		{
 			id: "111C874E5713776E"
@@ -335,7 +358,7 @@
 			icon: {
 				id: "starcatcher:glowing_bobber"
 			}
-			shape: "diamond"
+			shape: "trq_aquamirae_sat"
 		}
 		{
 			id: "72CD44A4B31F235E"
@@ -372,7 +395,7 @@
 			icon: {
 				id: "starcatcher:aurora"
 			}
-			shape: "diamond"
+			shape: "trq_aquamirae_sat"
 		}
 	]
 	title: "Рыбалка и уловы"

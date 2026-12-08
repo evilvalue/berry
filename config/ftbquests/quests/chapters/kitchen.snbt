@@ -1,7 +1,10 @@
 {
 	filename: "kitchen"
 	icon: {
-		id: "candlelight:cobblestone_stove"
+		components: {
+			"ftbquests:icon": "berrytrip:textures/gui/chapters/kitchen_mark.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "7FCC78DB976BC3BD"
 	title: "Кухня и погреб"
@@ -16,7 +19,7 @@
 			width: 12.0d
 			x: -11.36d
 			y: 11.41d
-		}
+		},
 		{
 			height: 7.0d
 			id: "5FF3013CDA89D052"
@@ -26,12 +29,32 @@
 			width: 7.0d
 			x: 1.60d
 			y: 12.91d
+		},
+		{
+			height: 27.72d
+			id: "3807215D879A84D3"
+			image: "renaissance:textures/quests/px/bg_cataclysm.png"
+			order: -19
+			rotation: 0.0d
+			width: 27.72d
+			x: -3.61d
+			y: 4.66d
+		},
+		{
+			height: 27.72d
+			id: "EBA0B0C78349C2F0"
+			image: "renaissance:block/qpx/frame_cataclysm"
+			order: -18
+			rotation: 0.0d
+			width: 27.72d
+			x: -3.61d
+			y: 4.66d
 		}
 	]
 	quests: [
 		{
 			id: "6D0332DEF2B1BC36"
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 			rewards: [
 				{
 					id: "38205CC1890AD61C"
@@ -69,7 +92,7 @@
 			dependencies: [
 				"6D0332DEF2B1BC36"
 			]
-			shape: "circle"
+			shape: "trq_cataclysm_sat"
 			rewards: [
 				{
 					id: "0837F98FB619BF8C"
@@ -103,7 +126,7 @@
 		}
 		{
 			id: "51CE4B28575B5C5C"
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 			rewards: [
 				{
 					id: "1D502DBDA31F81C4"
@@ -141,7 +164,7 @@
 			dependencies: [
 				"51CE4B28575B5C5C"
 			]
-			shape: "circle"
+			shape: "trq_cataclysm_sat"
 			rewards: [
 				{
 					id: "177007FC9314A69F"
@@ -178,7 +201,7 @@
 			dependencies: [
 				"0C090716CD200545"
 			]
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 			rewards: [
 				{
 					id: "24F0CFA9B92380DC"
@@ -215,7 +238,7 @@
 			dependencies: [
 				"0C090716CD200545"
 			]
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 			rewards: [
 				{
 					id: "61F4FB5A2CF8F032"
@@ -252,7 +275,7 @@
 			dependencies: [
 				"206A09447A39E9F4"
 			]
-			shape: "circle"
+			shape: "trq_cataclysm_sat"
 			rewards: [
 				{
 					id: "31EEA5CFD52476FB"
@@ -319,7 +342,7 @@
 			icon: {
 				id: "candlelight:cooking_pot"
 			}
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 		}
 		{
 			id: "253382C90C83C6EE"
@@ -356,7 +379,7 @@
 			icon: {
 				id: "brewery:barrel_main"
 			}
-			shape: "circle"
+			shape: "trq_cataclysm_base1"
 		}
 		{
 			id: "13121E2B6C3A2C92"
@@ -393,7 +416,7 @@
 			icon: {
 				id: "brewery:hops"
 			}
-			shape: "diamond"
+			shape: "trq_cataclysm_sat"
 		}
 		{
 			id: "163381687CF52CCE"
@@ -430,7 +453,7 @@
 			icon: {
 				id: "coffee_delight:coffee_beans"
 			}
-			shape: "circle"
+			shape: "trq_cataclysm_base1"
 		}
 		{
 			id: "7330841899A5DDC5"
@@ -467,7 +490,7 @@
 			icon: {
 				id: "coffee_delight:cap_black_coffee"
 			}
-			shape: "diamond"
+			shape: "trq_cataclysm_sat"
 		}
 	]
 	group: "65B288939F3A00D3"

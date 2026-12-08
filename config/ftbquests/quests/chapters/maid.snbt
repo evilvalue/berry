@@ -1,7 +1,10 @@
 {
 	filename: "maid"
 	icon: {
-		id: "touhou_little_maid:chair"
+		components: {
+			"ftbquests:icon": "berrytrip:textures/gui/chapters/maid_mark.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "7C901C2AB87EEDDF"
 	title: "Горничные Touhou"
@@ -16,7 +19,7 @@
 			width: 12.0d
 			x: -12.09d
 			y: 9.56d
-		}
+		},
 		{
 			height: 7.0d
 			id: "47FBBC220B32ADAA"
@@ -26,12 +29,32 @@
 			width: 7.0d
 			x: 0.91d
 			y: 11.06d
+		},
+		{
+			height: 23.02d
+			id: "C5DBFB3A5711B102"
+			image: "renaissance:textures/quests/px/bg_apotheosis.png"
+			order: -19
+			rotation: 0.0d
+			width: 21.18d
+			x: -5.59d
+			y: 3.91d
+		},
+		{
+			height: 23.02d
+			id: "D9ED8A9178533D26"
+			image: "renaissance:block/qpx/frame_apotheosis"
+			order: -18
+			rotation: 0.0d
+			width: 21.18d
+			x: -5.59d
+			y: 3.91d
 		}
 	]
 	quests: [
 		{
 			id: "4B96FD3329191207"
-			shape: "hexagon"
+			shape: "trq_enigmatic_hub"
 			rewards: [
 				{
 					id: "1EC2768E6B5F63F6"
@@ -69,7 +92,7 @@
 			dependencies: [
 				"4B96FD3329191207"
 			]
-			shape: "octagon"
+			shape: "trq_enigmatic_base1"
 			rewards: [
 				{
 					id: "0ED11328B1A64723"
@@ -136,7 +159,7 @@
 			icon: {
 				id: "touhou_little_maid:maid_backpack_small"
 			}
-			shape: "circle"
+			shape: "trq_enigmatic_base2"
 		}
 		{
 			id: "7F66E1D71604A0C2"
@@ -173,7 +196,7 @@
 			icon: {
 				id: "touhou_little_maid:maid_backpack_middle"
 			}
-			shape: "diamond"
+			shape: "trq_enigmatic_sat"
 		}
 		{
 			id: "04E521779B02C69D"
@@ -210,7 +233,7 @@
 			icon: {
 				id: "touhou_little_maid:snack_cabinet"
 			}
-			shape: "circle"
+			shape: "trq_enigmatic_base2"
 		}
 		{
 			id: "7371EA996A6F0FE6"
@@ -247,7 +270,7 @@
 			icon: {
 				id: "touhou_little_maid:gomoku"
 			}
-			shape: "diamond"
+			shape: "trq_enigmatic_sat"
 		}
 		{
 			id: "775540DC0B04FE4E"
@@ -284,7 +307,7 @@
 			icon: {
 				id: "touhou_little_maid:bookshelf"
 			}
-			shape: "diamond"
+			shape: "trq_enigmatic_sat"
 		}
 		{
 			id: "6922035345AF3B80"
@@ -321,7 +344,7 @@
 			icon: {
 				id: "touhou_little_maid:model_switcher"
 			}
-			shape: "diamond"
+			shape: "trq_enigmatic_sat"
 		}
 	]
 	group: "65B288939F3A00D3"

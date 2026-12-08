@@ -1,7 +1,10 @@
 {
 	filename: "exploration"
 	icon: {
-		id: "minecraft:compass"
+		components: {
+			"ftbquests:icon": "berrytrip:textures/gui/chapters/exploration_mark.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "33B94415A694B259"
 	title: "Исследование мира"
@@ -16,7 +19,7 @@
 			width: 12.0d
 			x: -11.38d
 			y: 9.14d
-		}
+		},
 		{
 			height: 7.0d
 			id: "2FC0FB97A074D857"
@@ -26,6 +29,26 @@
 			width: 7.0d
 			x: 1.62d
 			y: 10.64d
+		},
+		{
+			height: 26.71d
+			id: "17F832C696CE3892"
+			image: "renaissance:textures/quests/px/bg_crossroads.png"
+			order: -19
+			rotation: 0.0d
+			width: 26.71d
+			x: -4.22d
+			y: 3.5d
+		},
+		{
+			height: 26.71d
+			id: "7FC3E9C4E3435C0C"
+			image: "renaissance:block/qpx/frame_crossroads"
+			order: -18
+			rotation: 0.0d
+			width: 26.71d
+			x: -4.22d
+			y: 3.5d
 		}
 	]
 	quests: [
@@ -62,14 +85,14 @@
 			icon: {
 				id: "minecraft:compass"
 			}
-			shape: "hexagon"
+			shape: "trq_relics_hub"
 		}
 		{
 			id: "0AB2F38662C17153"
 			dependencies: [
 				"481710A4DE80306F"
 			]
-			shape: "rsquare"
+			shape: "trq_relics_base1"
 			rewards: [
 				{
 					id: "3874CBA5F08CB6EF"
@@ -106,7 +129,7 @@
 			dependencies: [
 				"481710A4DE80306F"
 			]
-			shape: "circle"
+			shape: "trq_relics_base1"
 			rewards: [
 				{
 					id: "7C8A11D0F5707AC5"
@@ -143,7 +166,7 @@
 			dependencies: [
 				"0AB2F38662C17153"
 			]
-			shape: "diamond"
+			shape: "trq_relics_sat"
 			rewards: [
 				{
 					id: "6D76DC135FC73C6D"
@@ -196,7 +219,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_relics_base1"
 			size: 1.05d
 			tasks: [
 				{
@@ -233,7 +256,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_relics_sat"
 			size: 1.36d
 			tasks: [
 				{
@@ -284,7 +307,7 @@
 			icon: {
 				id: "minecraft:oak_boat"
 			}
-			shape: "circle"
+			shape: "trq_relics_sat"
 		}
 		{
 			id: "1D1BC0C4587F9B10"
@@ -321,7 +344,7 @@
 			icon: {
 				id: "minecraft:sculk"
 			}
-			shape: "circle"
+			shape: "trq_relics_base1"
 		}
 		{
 			id: "2671C74343B48E9B"
@@ -358,7 +381,7 @@
 			icon: {
 				id: "deeperdarker:sculk_bone"
 			}
-			shape: "diamond"
+			shape: "trq_relics_sat"
 		}
 		{
 			id: "5041EEDF0A22EDB1"
@@ -395,7 +418,7 @@
 			icon: {
 				id: "deeperdarker:resonarium_sword"
 			}
-			shape: "hexagon"
+			shape: "trq_relics_hub"
 		}
 		{
 			id: "7996032C6F43944D"
@@ -432,7 +455,7 @@
 			icon: {
 				id: "deeperdarker:heart_of_the_deep"
 			}
-			shape: "diamond"
+			shape: "trq_relics_sat"
 		}
 		{
 			id: "63CC391188E7B1D9"
@@ -469,7 +492,7 @@
 			icon: {
 				id: "minecraft:ender_eye"
 			}
-			shape: "diamond"
+			shape: "trq_relics_sat"
 		}
 	]
 	group: "204C74E21BFD3C5E"

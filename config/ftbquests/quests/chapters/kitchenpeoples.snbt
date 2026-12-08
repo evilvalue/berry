@@ -1,7 +1,10 @@
 {
 	filename: "kitchenpeoples"
 	icon: {
-		id: "farmersdelight:cooking_pot"
+		components: {
+			"ftbquests:icon": "berrytrip:textures/gui/chapters/farming_mark.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "505AC50C8795A7AE"
 	title: "Сад и кухни народов"
@@ -40,7 +43,7 @@
 			icon: {
 				id: "farmersdelight:cutting_board"
 			}
-			shape: "hexagon"
+			shape: "trq_starlight_hub"
 		}
 		{
 			id: "19189D0B03763005"
@@ -77,7 +80,7 @@
 			icon: {
 				id: "farmersdelight:cooking_pot"
 			}
-			shape: "octagon"
+			shape: "trq_starlight_base1"
 		}
 		{
 			id: "43A02AA9D7540213"
@@ -114,7 +117,7 @@
 			icon: {
 				id: "farmersdelight:stove"
 			}
-			shape: "octagon"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "0A04B432994EABB4"
@@ -151,7 +154,7 @@
 			icon: {
 				id: "farmersdelight:skillet"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "3ACF723BFF3A501D"
@@ -188,7 +191,7 @@
 			icon: {
 				id: "croptopia:mortar_and_pestle"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "5D0590726BB43835"
@@ -225,7 +228,7 @@
 			icon: {
 				id: "croptopia:food_press"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "0C090716CD200545"
@@ -262,7 +265,7 @@
 			icon: {
 				id: "bakery:bread_knife"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "3FF5804CB638AAB1"
@@ -299,7 +302,7 @@
 			icon: {
 				id: "bakery:rolling_pin"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "6FBE51F5C75B42A5"
@@ -336,7 +339,7 @@
 			icon: {
 				id: "bakery:baker_station"
 			}
-			shape: "diamond"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "304539827D05B457"
@@ -373,7 +376,7 @@
 			icon: {
 				id: "croptopia:tomato"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "7AA33403ECE41C8F"
@@ -410,7 +413,7 @@
 			icon: {
 				id: "croptopia:cucumber"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "44E717CEE610D7ED"
@@ -447,7 +450,7 @@
 			icon: {
 				id: "croptopia:onion"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "3E3D5F78CC343055"
@@ -484,7 +487,7 @@
 			icon: {
 				id: "croptopia:garlic"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "338926E1EFD6C8AA"
@@ -521,7 +524,7 @@
 			icon: {
 				id: "croptopia:bellpepper"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "5D245D3B8EF03093"
@@ -558,7 +561,7 @@
 			icon: {
 				id: "croptopia:chile_pepper"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "0344E9529A986FF8"
@@ -595,7 +598,7 @@
 			icon: {
 				id: "croptopia:eggplant"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "517A616A6EB5E6A7"
@@ -632,7 +635,7 @@
 			icon: {
 				id: "croptopia:zucchini"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "207A9B8C9BEA8F13"
@@ -669,7 +672,7 @@
 			icon: {
 				id: "croptopia:broccoli"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "095B892E4EDC9867"
@@ -706,7 +709,7 @@
 			icon: {
 				id: "croptopia:cauliflower"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "58CADC840E6A5907"
@@ -743,7 +746,7 @@
 			icon: {
 				id: "croptopia:spinach"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "50A9C36BF6EC96E6"
@@ -780,7 +783,7 @@
 			icon: {
 				id: "croptopia:kale"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "6D53BB247332F6C6"
@@ -817,7 +820,7 @@
 			icon: {
 				id: "croptopia:celery"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "62508738F496EEAC"
@@ -854,7 +857,7 @@
 			icon: {
 				id: "croptopia:asparagus"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "3AA264A4AF6CC0E4"
@@ -891,7 +894,7 @@
 			icon: {
 				id: "croptopia:radish"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "7D5352FEAFCF54D4"
@@ -928,7 +931,7 @@
 			icon: {
 				id: "croptopia:turnip"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "363AED7BC119A3CF"
@@ -965,7 +968,7 @@
 			icon: {
 				id: "croptopia:leek"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "7A3DC6049D885A21"
@@ -1002,7 +1005,7 @@
 			icon: {
 				id: "croptopia:corn"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "376FDD8C681574F6"
@@ -1039,7 +1042,7 @@
 			icon: {
 				id: "croptopia:soybean"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "4E555644AC00610B"
@@ -1076,7 +1079,7 @@
 			icon: {
 				id: "croptopia:peanut"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "1E2F296DFB469C97"
@@ -1113,7 +1116,7 @@
 			icon: {
 				id: "croptopia:flour"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "70113E8AAA0ACAF9"
@@ -1150,7 +1153,7 @@
 			icon: {
 				id: "croptopia:dough"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "02B82543B96DA932"
@@ -1187,7 +1190,7 @@
 			icon: {
 				id: "croptopia:butter"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "5010E5E93E911CE7"
@@ -1224,7 +1227,7 @@
 			icon: {
 				id: "croptopia:cheese"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "6A6E86248FA61714"
@@ -1261,7 +1264,7 @@
 			icon: {
 				id: "croptopia:salt"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "5F9A9A8610BE322C"
@@ -1298,7 +1301,7 @@
 			icon: {
 				id: "croptopia:olive_oil"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "50B93125E701852D"
@@ -1335,7 +1338,7 @@
 			icon: {
 				id: "farm_and_charm:yeast"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "5A850ACFA189A6C3"
@@ -1372,7 +1375,7 @@
 			icon: {
 				id: "farmersdelight:tomato_sauce"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "16D02353CD97B713"
@@ -1409,7 +1412,7 @@
 			icon: {
 				id: "croptopia:peanut_butter"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "6F56ABBAF5928D2D"
@@ -1446,7 +1449,7 @@
 			icon: {
 				id: "croptopia:chocolate"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "62B31626CF77F913"
@@ -1483,7 +1486,7 @@
 			icon: {
 				id: "croptopia:caramel"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "24C93F6EEE215612"
@@ -1520,7 +1523,7 @@
 			icon: {
 				id: "croptopia:yoghurt"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "5DC03C55EC481CC9"
@@ -1557,7 +1560,7 @@
 			icon: {
 				id: "croptopia:tofu"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "2E996FBE96ADF6B7"
@@ -1594,7 +1597,7 @@
 			icon: {
 				id: "croptopia:noodle"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "0A750C9A9DE049F6"
@@ -1631,7 +1634,7 @@
 			icon: {
 				id: "croptopia:borscht"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "084E4E992B26419A"
@@ -1668,7 +1671,7 @@
 			icon: {
 				id: "croptopia:goulash"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "725EBF2F96EFEE2B"
@@ -1705,7 +1708,7 @@
 			icon: {
 				id: "croptopia:pizza"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "66759D81ADAF8845"
@@ -1742,7 +1745,7 @@
 			icon: {
 				id: "croptopia:cheeseburger"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "2C3C7011C1CC8C8A"
@@ -1779,7 +1782,7 @@
 			icon: {
 				id: "croptopia:sushi"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "78ADFF2D1014ED02"
@@ -1816,7 +1819,7 @@
 			icon: {
 				id: "croptopia:fried_chicken"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "0BD05C30BC541A61"
@@ -1853,7 +1856,7 @@
 			icon: {
 				id: "croptopia:fish_and_chips"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "5464168BD3626994"
@@ -1890,7 +1893,7 @@
 			icon: {
 				id: "croptopia:beef_stew"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "753B1CFCF5EB314B"
@@ -1927,7 +1930,7 @@
 			icon: {
 				id: "croptopia:ratatouille"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "44C9E26AD2935882"
@@ -1964,7 +1967,7 @@
 			icon: {
 				id: "croptopia:taco"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "3642AED781208EFA"
@@ -2001,7 +2004,7 @@
 			icon: {
 				id: "croptopia:burrito"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "32CD905559A1E774"
@@ -2038,7 +2041,7 @@
 			icon: {
 				id: "farmersdelight:vegetable_soup"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "147B25EEB636B16B"
@@ -2075,7 +2078,7 @@
 			icon: {
 				id: "farmersdelight:dumplings"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "1027727A37C533CD"
@@ -2112,7 +2115,7 @@
 			icon: {
 				id: "farmersdelight:pasta_with_meatballs"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "7C7B106475F4D56D"
@@ -2149,7 +2152,7 @@
 			icon: {
 				id: "farmersdelight:shepherds_pie_block"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "0A6102901F2D670A"
@@ -2186,7 +2189,7 @@
 			icon: {
 				id: "farmersdelight:roast_chicken_block"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "7C68AD590AFDDE10"
@@ -2223,7 +2226,7 @@
 			icon: {
 				id: "candlelight:lasagne"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "385D843CFCA89CE1"
@@ -2260,7 +2263,7 @@
 			icon: {
 				id: "candlelight:bolognese"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "4B95BDD441874DBF"
@@ -2297,7 +2300,7 @@
 			icon: {
 				id: "croptopia:apple_juice"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "2511FE44607FC863"
@@ -2334,7 +2337,7 @@
 			icon: {
 				id: "croptopia:orange_juice"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "7257FEDBE4DC8BB2"
@@ -2371,7 +2374,7 @@
 			icon: {
 				id: "croptopia:lemonade"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "527F83DC2E208812"
@@ -2408,7 +2411,7 @@
 			icon: {
 				id: "croptopia:tea"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "2E9B80D197C630D9"
@@ -2445,7 +2448,7 @@
 			icon: {
 				id: "croptopia:coffee"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "2AB00CC24410528D"
@@ -2482,7 +2485,7 @@
 			icon: {
 				id: "farmersdelight:hot_cocoa"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "16E558301F93BBAD"
@@ -2519,7 +2522,7 @@
 			icon: {
 				id: "farmersdelight:apple_cider"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "641599AB52B34DCD"
@@ -2556,7 +2559,7 @@
 			icon: {
 				id: "croptopia:mead"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "7FE9B1D2F5DA529C"
@@ -2593,7 +2596,7 @@
 			icon: {
 				id: "croptopia:wine"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "4902C0A162774F51"
@@ -2630,7 +2633,7 @@
 			icon: {
 				id: "croptopia:beer"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "642BECC91868D246"
@@ -2667,7 +2670,7 @@
 			icon: {
 				id: "croptopia:rum"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "12C2A37E64ECB793"
@@ -2704,7 +2707,7 @@
 			icon: {
 				id: "farmersdelight:milk_bottle"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base1"
 		}
 		{
 			id: "6F822FDDBF45BD09"
@@ -2741,7 +2744,7 @@
 			icon: {
 				id: "farm_and_charm:dough"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "43FB90AD0E48897A"
@@ -2778,7 +2781,7 @@
 			icon: {
 				id: "bakery:sweet_dough"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "03519D267AB6BA1E"
@@ -2815,7 +2818,7 @@
 			icon: {
 				id: "bakery:cake_dough"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "071455D20D86029D"
@@ -2852,7 +2855,7 @@
 			icon: {
 				id: "bakery:bread"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "73EF0B3E0E0445E9"
@@ -2889,7 +2892,7 @@
 			icon: {
 				id: "bakery:baguette"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "4C7490350ECE251E"
@@ -2926,7 +2929,7 @@
 			icon: {
 				id: "bakery:croissant"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "2222E90ADF31FF3E"
@@ -2963,7 +2966,7 @@
 			icon: {
 				id: "bakery:bun"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "0D573320815BA88C"
@@ -3000,7 +3003,7 @@
 			icon: {
 				id: "bakery:apple_pie"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "4BABDD308242C406"
@@ -3037,7 +3040,7 @@
 			icon: {
 				id: "bakery:chocolate_tart"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "3BBE8D9C403BBA0D"
@@ -3074,7 +3077,7 @@
 			icon: {
 				id: "bakery:linzer_tart"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "10ACD9BFFC7B6731"
@@ -3111,7 +3114,7 @@
 			icon: {
 				id: "bakery:bundt_cake"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "0E5D5A097C6542A0"
@@ -3148,7 +3151,7 @@
 			icon: {
 				id: "bakery:waffle"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "6073B22554C065B1"
@@ -3185,7 +3188,7 @@
 			icon: {
 				id: "bakery:pudding"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "326FCC641D0692BA"
@@ -3222,7 +3225,7 @@
 			icon: {
 				id: "vinery:red_grape"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "4D2623448ED0D003"
@@ -3259,7 +3262,7 @@
 			icon: {
 				id: "vinery:white_grape"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "3BA68535CFEA4B89"
@@ -3296,7 +3299,7 @@
 			icon: {
 				id: "vinery:apple_mash"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "403B44614D158B00"
@@ -3333,7 +3336,7 @@
 			icon: {
 				id: "vinery:apple_cider"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "4EA4457C13C3D666"
@@ -3370,7 +3373,7 @@
 			icon: {
 				id: "vinery:fermentation_barrel"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "7CAB28841A4AA383"
@@ -3407,7 +3410,7 @@
 			icon: {
 				id: "vinery:apple_press"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "63569533141D367C"
@@ -3444,7 +3447,7 @@
 			icon: {
 				id: "vinery:red_wine"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "0D9974A34D0F2BFC"
@@ -3481,7 +3484,7 @@
 			icon: {
 				id: "vinery:white_grape_seeds"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "147AE86B0AD5DF8C"
@@ -3518,7 +3521,7 @@
 			icon: {
 				id: "vinery:wine_bottle"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "1C47C9673012C0FC"
@@ -3555,7 +3558,7 @@
 			icon: {
 				id: "vinery:grapevine_pot"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "12D2FEBE17EC17C2"
@@ -3592,7 +3595,7 @@
 			icon: {
 				id: "vinery:storage_pot"
 			}
-			shape: "diamond"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "241FD21136E75D2A"
@@ -3629,7 +3632,7 @@
 			icon: {
 				id: "brewery:wooden_brewingstation"
 			}
-			shape: "octagon"
+			shape: "trq_starlight_base1"
 		}
 		{
 			id: "3D29EA5057D85D96"
@@ -3666,7 +3669,7 @@
 			icon: {
 				id: "brewery:barrel_main"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "1C1DC06F65E3A793"
@@ -3703,7 +3706,7 @@
 			icon: {
 				id: "brewery:dried_wheat"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "695C635BB84B04D6"
@@ -3740,7 +3743,7 @@
 			icon: {
 				id: "brewery:beer_wheat"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "67538D145FA56DB7"
@@ -3777,7 +3780,7 @@
 			icon: {
 				id: "brewery:beer_barley"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "45182AABE9A65478"
@@ -3814,7 +3817,7 @@
 			icon: {
 				id: "brewery:beer_oat"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "5BC45F16F21A1BAA"
@@ -3851,7 +3854,7 @@
 			icon: {
 				id: "brewery:beer_hops"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "2C5CEDF23C854CF5"
@@ -3888,7 +3891,7 @@
 			icon: {
 				id: "brewery:beer_mug"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "12391558EF099750"
@@ -3925,7 +3928,7 @@
 			icon: {
 				id: "brewery:pretzel"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "1C91723CF8636564"
@@ -3962,7 +3965,7 @@
 			icon: {
 				id: "brewery:whiskey_highland_hearth"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "19C36FF775004E54"
@@ -3999,7 +4002,7 @@
 			icon: {
 				id: "candlelight:cobblestone_stove"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base1"
 		}
 		{
 			id: "54119FCFDDD9F8E3"
@@ -4036,7 +4039,7 @@
 			icon: {
 				id: "candlelight:cooking_pan"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "49D555C1E54B5E3E"
@@ -4073,7 +4076,7 @@
 			icon: {
 				id: "candlelight:plate"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "497C85B0FF977B66"
@@ -4110,7 +4113,7 @@
 			icon: {
 				id: "candlelight:cloche"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "565F7BCBF0067C2E"
@@ -4147,7 +4150,7 @@
 			icon: {
 				id: "candlelight:wine_glass"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "12C23A35A450E85C"
@@ -4184,7 +4187,7 @@
 			icon: {
 				id: "candlelight:omelet"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "31B26ABAE759D403"
@@ -4221,7 +4224,7 @@
 			icon: {
 				id: "candlelight:mushroom_soup"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "1C39229DDEF955CB"
@@ -4258,7 +4261,7 @@
 			icon: {
 				id: "candlelight:tomato_soup"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "0F41990A16FA69F6"
@@ -4295,7 +4298,7 @@
 			icon: {
 				id: "candlelight:chocolate_mousse"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "2AD8A9EBB08E2D1A"
@@ -4332,14 +4335,14 @@
 			icon: {
 				id: "candlelight:cooking_hat"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "5A9A5C5BBEF31E7D"
 			dependencies: [
 				"0EBF8865303F9330"
 			]
-			shape: "octagon"
+			shape: "trq_starlight_base1"
 			rewards: [
 				{
 					id: "30374C56A109FB8D"
@@ -4406,7 +4409,7 @@
 			icon: {
 				id: "minecraft:composter"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "30C5987D0AAEA707"
@@ -4443,7 +4446,7 @@
 			icon: {
 				id: "minecraft:wheat"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base2"
 		}
 		{
 			id: "0D1ED78214E3ABDB"
@@ -4480,7 +4483,7 @@
 			icon: {
 				id: "minecraft:carrot"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "7B47FC6FD784D975"
@@ -4517,7 +4520,7 @@
 			icon: {
 				id: "farmersdelight:rich_soil"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "21C9DB64319764E0"
@@ -4554,7 +4557,7 @@
 			icon: {
 				id: "farm_and_charm:chicken_coop"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "577EEDA40094217D"
@@ -4591,7 +4594,7 @@
 			icon: {
 				id: "farm_and_charm:fertilizer"
 			}
-			shape: "circle"
+			shape: "trq_starlight_base3"
 		}
 		{
 			id: "53BF6DAD2B58691C"
@@ -4628,7 +4631,7 @@
 			icon: {
 				id: "farm_and_charm:scarecrow"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 		{
 			id: "4D60346D419FDA9D"
@@ -4665,7 +4668,7 @@
 			icon: {
 				id: "croptopia:tomato_seed"
 			}
-			shape: "circle"
+			shape: "trq_starlight_sat"
 		}
 	]
 	group: "65B288939F3A00D3"
@@ -4679,7 +4682,7 @@
 			width: 12.0d
 			x: 6.78d
 			y: 37.03d
-		}
+		},
 		{
 			height: 7.0d
 			id: "0D6CAA1CBAE3F1AE"
@@ -4689,6 +4692,26 @@
 			width: 7.0d
 			x: 19.76d
 			y: 38.53d
+		},
+		{
+			height: 114.18d
+			id: "CA9D4A652D868F37"
+			image: "renaissance:textures/quests/px/bg_relics.png"
+			order: -19
+			rotation: 0.0d
+			width: 149.86d
+			x: 16.77d
+			y: 3.01d
+		},
+		{
+			height: 114.18d
+			id: "CA246C24394BF052"
+			image: "renaissance:block/qpx/frame_relics"
+			order: -18
+			rotation: 0.0d
+			width: 149.86d
+			x: 16.77d
+			y: 3.01d
 		}
 	]
 }

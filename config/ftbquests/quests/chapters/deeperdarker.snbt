@@ -1,10 +1,36 @@
 {
 	filename: "deeperdarker"
 	icon: {
-		id: "deeperdarker:heart_of_the_deep"
+		components: {
+			"ftbquests:icon": "berrytrip:textures/gui/chapters/gaze_mark.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "1C4F5B2103833AC5"
 	title: "Глубины и Тьма"
+	images: [
+		{
+			height: 33.34d
+			id: "789D179AB94E23C0"
+			image: "renaissance:textures/quests/px/bg_astral.png"
+			order: -19
+			rotation: 0.0d
+			width: 51.67d
+			x: 19.16d
+			y: 8.29d
+		},
+		{
+			height: 33.34d
+			id: "81521A601D1FC64C"
+			image: "renaissance:block/qpx/frame_astral"
+			order: -18
+			rotation: 0.0d
+			width: 51.67d
+			x: 19.16d
+			y: 8.29d
+		}
+	]
+
 	order_index: 0
 	quests: [
 		{
@@ -40,7 +66,7 @@
 			icon: {
 				id: "minecraft:echo_shard"
 			}
-			shape: "hexagon"
+			shape: "trq_astral_hub"
 		}
 		{
 			id: "098256A85F30AC53"
@@ -77,7 +103,7 @@
 			icon: {
 				id: "deeperdarker:warden_carapace"
 			}
-			shape: "rsquare"
+			shape: "trq_astral_base1"
 		}
 		{
 			id: "3F8A165E639F8F86"
@@ -114,7 +140,7 @@
 			icon: {
 				id: "deeperdarker:reinforced_echo_shard"
 			}
-			shape: "circle"
+			shape: "trq_astral_base2"
 		}
 		{
 			id: "0D4469E2F34214D5"
@@ -151,7 +177,7 @@
 			icon: {
 				id: "deeperdarker:heart_of_the_deep"
 			}
-			shape: "octagon"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "3268F039431644CD"
@@ -188,7 +214,7 @@
 			icon: {
 				id: "deeperdarker:ancient_compass"
 			}
-			shape: "circle"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "783C94EC28FAD758"
@@ -225,7 +251,7 @@
 			icon: {
 				id: "deeperdarker:sculk_gleam"
 			}
-			shape: "octagon"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "6334F11A7A433AAD"
@@ -262,7 +288,7 @@
 			icon: {
 				id: "deeperdarker:grime_ball"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "603D163D5A4B62B5"
@@ -299,7 +325,7 @@
 			icon: {
 				id: "deeperdarker:grime_brick"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "2CDC982849A53782"
@@ -336,7 +362,7 @@
 			icon: {
 				id: "deeperdarker:sculk_grime"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "20D3F239CF3BF2AF"
@@ -373,7 +399,7 @@
 			icon: {
 				id: "deeperdarker:sculk_bone"
 			}
-			shape: "rsquare"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "48211CAF14917DC8"
@@ -410,7 +436,7 @@
 			icon: {
 				id: "deeperdarker:crystallized_amber"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "545BF7A40B17248F"
@@ -447,7 +473,7 @@
 			icon: {
 				id: "deeperdarker:lite"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "43238E42F76BAF32"
@@ -484,7 +510,7 @@
 			icon: {
 				id: "deeperdarker:resonarium"
 			}
-			shape: "octagon"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "4B2AB4DA78027CAB"
@@ -521,7 +547,7 @@
 			icon: {
 				id: "deeperdarker:resonarium_plate"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "30B5FFBE395DF7D1"
@@ -630,7 +656,7 @@
 			icon: {
 				id: "deeperdarker:resonarium_sword"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "78E01FAE22EA30C1"
@@ -667,7 +693,7 @@
 			icon: {
 				id: "deeperdarker:resonarium_upgrade_smithing_template"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "1BC87216FA8A8E62"
@@ -704,7 +730,7 @@
 			icon: {
 				id: "deeperdarker:warden_upgrade_smithing_template"
 			}
-			shape: "circle"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "4A9E22C3D0E98541"
@@ -741,7 +767,7 @@
 			icon: {
 				id: "deeperdarker:sonorous_staff"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "2F2F642138132229"
@@ -778,7 +804,7 @@
 			icon: {
 				id: "deeperdarker:sculk_transmitter"
 			}
-			shape: "circle"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "65D74704F521F487"
@@ -815,7 +841,7 @@
 			icon: {
 				id: "deeperdarker:soul_crystal"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "05F31E90227A2A76"
@@ -852,7 +878,7 @@
 			icon: {
 				id: "deeperdarker:soul_dust"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "0185EE410DF6BAC6"
@@ -889,7 +915,7 @@
 			icon: {
 				id: "deeperdarker:soul_elytra"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "50501EE04A1AF8EF"
@@ -926,7 +952,7 @@
 			icon: {
 				id: "deeperdarker:sculk_jaw"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "13B09A9E310A89A0"
@@ -963,7 +989,7 @@
 			icon: {
 				id: "deeperdarker:echo_sapling"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "5B5F38FD43CF9EDE"
@@ -1000,7 +1026,7 @@
 			icon: {
 				id: "deeperdarker:echo_log"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "489A7C0E99E40C3B"
@@ -1037,7 +1063,7 @@
 			icon: {
 				id: "deeperdarker:blooming_stem"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "2D889E59080878F0"
@@ -1074,7 +1100,7 @@
 			icon: {
 				id: "deeperdarker:bloom_berries"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "28FE674870518A4F"
@@ -1111,7 +1137,7 @@
 			icon: {
 				id: "deeperdarker:ice_lily"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "2082DFD6A19AF4E1"
@@ -1148,7 +1174,7 @@
 			icon: {
 				id: "deeperdarker:lily_flower"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "0205E5020A77785E"
@@ -1185,7 +1211,7 @@
 			icon: {
 				id: "deeperdarker:angler_fish"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "7480CD336B43349A"
@@ -1222,7 +1248,7 @@
 			icon: {
 				id: "deeperdarker:cooked_angler_fish"
 			}
-			shape: "circle"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "50F365E0C9F8D828"
@@ -1259,7 +1285,7 @@
 			icon: {
 				id: "deeperdarker:sculk_stone"
 			}
-			shape: "rsquare"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "2C78AFE4276FB0EF"
@@ -1296,7 +1322,7 @@
 			icon: {
 				id: "deeperdarker:sculk_stone_bricks"
 			}
-			shape: "rsquare"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "2794707C29CC7CC3"
@@ -1333,7 +1359,7 @@
 			icon: {
 				id: "deeperdarker:chiseled_sculk_stone"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "78170AF2A6AC4FAA"
@@ -1370,7 +1396,7 @@
 			icon: {
 				id: "deeperdarker:polished_sculk_stone"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "726A28B7EED0605C"
@@ -1407,7 +1433,7 @@
 			icon: {
 				id: "deeperdarker:gloomslate"
 			}
-			shape: "circle"
+			shape: "trq_astral_base3"
 		}
 		{
 			id: "695A4D69D542EA3C"
@@ -1444,7 +1470,7 @@
 			icon: {
 				id: "deeperdarker:gloomslate_bricks"
 			}
-			shape: "diamond"
+			shape: "trq_astral_sat"
 		}
 		{
 			id: "55444CC0FEBA8ED1"
@@ -1481,7 +1507,7 @@
 			icon: {
 				id: "deeperdarker:soundproof_glass"
 			}
-			shape: "circle"
+			shape: "trq_astral_sat"
 		}
 	]
 	group: "5ACFB93F9C2A7E9B"

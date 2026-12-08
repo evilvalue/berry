@@ -1,7 +1,10 @@
 {
 	filename: "crossover"
 	icon: {
-		id: "botania:mana_pearl"
+		components: {
+			"ftbquests:icon": "berrytrip:textures/gui/chapters/crossover_mark.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "718DA6CF4BB19B0B"
 	title: "Перекрёстки школ"
@@ -16,7 +19,7 @@
 			width: 12.0d
 			x: -0.45d
 			y: 7.15d
-		}
+		},
 		{
 			height: 7.0d
 			id: "460D911A5789569A"
@@ -26,6 +29,26 @@
 			width: 7.0d
 			x: 12.62d
 			y: 8.65d
+		},
+		{
+			height: 20.02d
+			id: "FB079D19F8DE4E46"
+			image: "renaissance:textures/quests/px/bg_eternal_starlight.png"
+			order: -19
+			rotation: 0.0d
+			width: 31.28d
+			x: 7.36d
+			y: 3.66d
+		},
+		{
+			height: 20.02d
+			id: "93916FCC76FE79C5"
+			image: "renaissance:block/qpx/frame_eternal_starlight"
+			order: -18
+			rotation: 0.0d
+			width: 31.28d
+			x: 7.36d
+			y: 3.66d
 		}
 	]
 	quests: [
@@ -34,7 +57,7 @@
 			dependencies: [
 				"21236DAD53D7A045"
 			]
-			shape: "gear"
+			shape: "trq_compass_base2"
 			rewards: [
 				{
 					id: "587821FD9006C8D1"
@@ -68,7 +91,7 @@
 		}
 		{
 			id: "21236DAD53D7A045"
-			shape: "gear"
+			shape: "trq_compass_base1"
 			rewards: [
 				{
 					id: "3C5E0C87221BB974"
@@ -108,7 +131,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "gear"
+			shape: "trq_compass_sat"
 			rewards: [
 				{
 					id: "32F85E9F7FDBE224"
@@ -145,7 +168,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "gear"
+			shape: "trq_compass_sat"
 			rewards: [
 				{
 					id: "6CF8C41DF540B00C"
@@ -182,7 +205,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "gear"
+			shape: "trq_compass_base3"
 			rewards: [
 				{
 					id: "662AB26FA8AA593E"
@@ -216,7 +239,7 @@
 		}
 		{
 			id: "35E453F263C83D66"
-			shape: "gear"
+			shape: "trq_compass_sat"
 			rewards: [
 				{
 					id: "238120CD4348673E"
@@ -260,7 +283,7 @@
 				"069E804F72F94771"
 				"5C56B12FDFC1D8E4"
 			]
-			shape: "gear"
+			shape: "trq_compass_sat"
 			rewards: [
 				{
 					id: "36D1C91EF4A12BAC"
@@ -343,7 +366,7 @@
 			icon: {
 				id: "malum:refined_soulstone"
 			}
-			shape: "hexagon"
+			shape: "trq_compass_hub"
 		}
 	]
 	group: "5ACFB93F9C2A7E9B"

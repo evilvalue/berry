@@ -1,7 +1,10 @@
 {
 	filename: "bees"
 	icon: {
-		id: "productivebees:advanced_oak_beehive"
+		components: {
+			"ftbquests:icon": "berrytrip:textures/gui/chapters/bees_mark.png"
+		}
+		id: "ftbquests:custom_icon"
 	}
 	id: "2D199FCC366459F9"
 	title: "Пчеловодство"
@@ -16,7 +19,7 @@
 			width: 12.0d
 			x: -9.03d
 			y: 10.43d
-		}
+		},
 		{
 			height: 7.0d
 			id: "2B465BA0DFEE8408"
@@ -26,6 +29,26 @@
 			width: 7.0d
 			x: 3.97d
 			y: 11.93d
+		},
+		{
+			height: 20.1d
+			id: "EE4655719E509A3D"
+			image: "renaissance:textures/quests/px/bg_thaumaturge.png"
+			order: -19
+			rotation: 0.0d
+			width: 20.59d
+			x: -1.61d
+			y: 5.17d
+		},
+		{
+			height: 20.1d
+			id: "0EE4BF52ACA5CC15"
+			image: "renaissance:block/qpx/frame_thaumaturge"
+			order: -18
+			rotation: 0.0d
+			width: 20.59d
+			x: -1.61d
+			y: 5.17d
 		}
 	]
 	quests: [
@@ -47,7 +70,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_apotheosis_hub"
 			size: 1.55d
 			tasks: [
 				{
@@ -69,7 +92,7 @@
 			dependencies: [
 				"4505933F2AB9C247"
 			]
-			shape: "octagon"
+			shape: "trq_apotheosis_base1"
 			rewards: [
 				{
 					id: "2DB1EBEA4AE468CC"
@@ -106,7 +129,7 @@
 			dependencies: [
 				"67447DA843CA8CD9"
 			]
-			shape: "octagon"
+			shape: "trq_apotheosis_base2"
 			rewards: [
 				{
 					id: "7A435998D8785CC7"
@@ -143,7 +166,7 @@
 			dependencies: [
 				"67447DA843CA8CD9"
 			]
-			shape: "circle"
+			shape: "trq_apotheosis_base2"
 			rewards: [
 				{
 					id: "21ECF5971AFD9A6B"
@@ -210,7 +233,7 @@
 			icon: {
 				id: "minecraft:honey_bottle"
 			}
-			shape: "circle"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "5750D993519B1E8B"
@@ -247,7 +270,7 @@
 			icon: {
 				id: "minecraft:beehive"
 			}
-			shape: "circle"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "6E0DB58734BD6CF2"
@@ -284,7 +307,7 @@
 			icon: {
 				id: "productivebees:bottler"
 			}
-			shape: "diamond"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "1B3413413F289D1F"
@@ -321,7 +344,7 @@
 			icon: {
 				id: "productivebees:catcher"
 			}
-			shape: "diamond"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "430F6B7AA8A0034C"
@@ -358,7 +381,7 @@
 			icon: {
 				id: "productivebees:expansion_box_oak"
 			}
-			shape: "diamond"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "33256456146CE222"
@@ -395,7 +418,7 @@
 			icon: {
 				id: "productivebees:black_petrified_honey"
 			}
-			shape: "diamond"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "5A059C975615E811"
@@ -432,7 +455,7 @@
 			icon: {
 				id: "productivebees:configurable_honeycomb"
 			}
-			shape: "diamond"
+			shape: "trq_apotheosis_sat"
 		}
 	]
 	group: "65B288939F3A00D3"
