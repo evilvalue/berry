@@ -5,50 +5,50 @@
 	order_index: 12
 	rewards: [
 		{
-			count: 3
+			count: 1
 			id: "5295C4D01AE635DF"
 			item: {
 				count: 1
 				id: "botania:dreadthorn"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "06B5F7DFD4BEFBD4"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_blood"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "D3293CC22FA8D269"
 			item: {
 				count: 1
 				id: "botania:gourmaryllis"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "79A55A5A3B321C74"
 			item: {
 				count: 1
 				id: "botania:hopperhock"
 			}
-			weight: 4.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 1
+			count: 3
 			id: "069A656796D11BFE"
 			item: {
 				count: 1
 				id: "botania:apothecary_default"
 			}
 			weight: 4.0f
-		}
+		},
 		{
 			count: 1
 			id: "15AE355398A7D876"
@@ -56,8 +56,8 @@
 				count: 1
 				id: "botania:mana_powder"
 			}
-			weight: 4.0f
-		}
+			weight: 1.0f
+		},
 		{
 			count: 1
 			id: "9D4D14E00D5A158B"
@@ -66,25 +66,25 @@
 				id: "botania:mana_pool"
 			}
 			weight: 1.0f
-		}
+		},
 		{
-			count: 1
+			count: 3
 			id: "4BD93A3ACB7B775D"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 1.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 1
+			count: 3
 			id: "32E930E7B300D5F7"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 1.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 1
 			id: "EF5F78F63ED42FBD"
@@ -92,7 +92,7 @@
 				count: 1
 				id: "extrabotany:elementium_hammer"
 			}
-			weight: 0.5f
+			weight: 1.0f
 		}
 	]
 }

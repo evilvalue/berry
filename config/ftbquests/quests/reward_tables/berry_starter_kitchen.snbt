@@ -5,14 +5,14 @@
 	order_index: 73
 	rewards: [
 		{
-			count: 6
+			count: 3
 			id: "7C9DC73C4ABD4DD9"
 			item: {
 				count: 1
 				id: "farm_and_charm:yeast"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 4
 			id: "329EDF2F52D4FDB6"
@@ -20,8 +20,8 @@
 				count: 1
 				id: "vinery:white_grape"
 			}
-			weight: 10.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "3D4BE248FEF0A605"
@@ -29,52 +29,52 @@
 				count: 1
 				id: "coffee_delight:cap_black_coffee"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "18383F240DFA4363"
 			item: {
 				count: 1
 				id: "candlelight:chocolate_mousse"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "DE4BC9DA3FE3F6B5"
 			item: {
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "8C6FE87A7C0A855B"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 2.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "62D851B87207632B"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
 			}
-			weight: 2.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "CD29C6749F736717"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 2.0f
+			weight: 5.0f
 		}
 	]
 }

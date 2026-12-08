@@ -5,50 +5,50 @@
 	order_index: 18
 	rewards: [
 		{
-			count: 12
+			count: 1
 			id: "CEA84B4CB3DA8586"
 			item: {
 				count: 1
 				id: "deeperdarker:warden_upgrade_smithing_template"
 			}
-			weight: 12.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "7C0A2E4B81C5420E"
 			item: {
 				count: 1
 				id: "deeperdarker:angler_fish"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 1
 			id: "D9269797592FEC38"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_sapling"
 			}
-			weight: 8.0f
-		}
+			weight: 2.0f
+		},
 		{
-			count: 6
+			count: 1
 			id: "3C437AFE23BCB47E"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_gleam"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 2
 			id: "977F342CAC88007B"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_stone"
 			}
-			weight: 8.0f
-		}
+			weight: 3.0f
+		},
 		{
 			count: 4
 			id: "AF4A7B7F3C95F383"
@@ -56,19 +56,19 @@
 				count: 1
 				id: "deeperdarker:cooked_angler_fish"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "58BCC9D437ED4657"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 4
+			count: 3
 			id: "17D220A7D67893A5"
 			item: {
 				count: 1

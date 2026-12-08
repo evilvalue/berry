@@ -5,14 +5,14 @@
 	order_index: 4
 	rewards: [
 		{
-			count: 3
+			count: 1
 			id: "098B5347C93BFFCC"
 			item: {
 				count: 1
 				id: "botania:bubbell"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
 			count: 1
 			id: "45B5692684D415EE"
@@ -20,26 +20,26 @@
 				count: 1
 				id: "masterfulbotany:alfsteel_sword"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "47FA19B591C7733B"
 			item: {
 				count: 1
 				id: "botania:dreadthorn"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "21CEE2A874278B15"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_blood"
 			}
-			weight: 4.0f
-		}
+			weight: 1.0f
+		},
 		{
 			count: 1
 			id: "F35F76B4D8C83B33"
@@ -47,8 +47,8 @@
 				count: 1
 				id: "botania:gourmaryllis"
 			}
-			weight: 4.0f
-		}
+			weight: 1.0f
+		},
 		{
 			count: 1
 			id: "9A9C5C1CF022F222"
@@ -56,8 +56,8 @@
 				count: 1
 				id: "botania:hopperhock"
 			}
-			weight: 4.0f
-		}
+			weight: 1.0f
+		},
 		{
 			count: 1
 			id: "1B3A91EAD3DCB68C"
@@ -66,25 +66,25 @@
 				id: "botania:pixie_dust"
 			}
 			weight: 1.0f
-		}
+		},
 		{
-			count: 1
+			count: 3
 			id: "EAC695775BB09DF1"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 1.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 1
+			count: 3
 			id: "6E4F6FFC94C598B9"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 1.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 1
 			id: "3B92F28BF67B40A7"
@@ -92,7 +92,7 @@
 				count: 1
 				id: "extrabotany:elementium_hammer"
 			}
-			weight: 0.5f
+			weight: 1.0f
 		}
 	]
 }

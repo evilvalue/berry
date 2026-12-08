@@ -5,41 +5,23 @@
 	order_index: 44
 	rewards: [
 		{
-			count: 12
-			id: "3FF1A55D980548EF"
-			item: {
-				count: 1
-				id: "candlelight:cobblestone_stove"
-			}
-			weight: 12.0f
-		}
-		{
-			count: 8
+			count: 4
 			id: "8220963EAD072EBD"
 			item: {
 				count: 1
 				id: "bakery:cake_dough"
 			}
-			weight: 12.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 8
-			id: "79EFADE3A1655080"
-			item: {
-				count: 1
-				id: "brewery:barrel_main"
-			}
-			weight: 8.0f
-		}
-		{
-			count: 6
+			count: 3
 			id: "2C2B069243807670"
 			item: {
 				count: 1
 				id: "croptopia:rum"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 4
 			id: "029AFDCEDB0AC9F5"
@@ -47,8 +29,8 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "B077403C934214C6"
@@ -56,8 +38,8 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "4F20EB07153E3CB0"
@@ -65,8 +47,8 @@
 				count: 1
 				id: "minecraft:honey_bottle"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "BDE4F9D0DE66678F"
@@ -74,7 +56,7 @@
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 4.0f
+			weight: 5.0f
 		}
 	]
 }

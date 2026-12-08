@@ -5,59 +5,59 @@
 	order_index: 30
 	rewards: [
 		{
-			count: 12
+			count: 2
 			id: "E5BE175DD32C2E5E"
 			item: {
 				count: 1
 				id: "minecraft:oak_log"
 			}
-			weight: 12.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 8
+			count: 2
 			id: "53759C50A7674899"
 			item: {
 				count: 1
 				id: "minecraft:crafting_table"
 			}
-			weight: 12.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 8
+			count: 2
 			id: "43A9242C30EB3E7D"
 			item: {
 				count: 1
 				id: "minecraft:cobblestone"
 			}
-			weight: 8.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 1
+			count: 2
 			id: "4F9E61F72B49857C"
 			item: {
 				count: 1
 				id: "minecraft:white_bed"
 			}
-			weight: 8.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 4
+			count: 2
 			id: "F90B8518A8056EF7"
 			item: {
 				count: 1
 				id: "minecraft:furnace"
 			}
-			weight: 8.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "DF0D6E44FA60A780"
 			item: {
 				count: 1
 				id: "minecraft:torch"
 			}
 			weight: 4.0f
-		}
+		},
 		{
 			count: 4
 			id: "72A633769784D0B6"
@@ -65,8 +65,8 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "0958E5B9117F8CB5"
@@ -74,7 +74,7 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 4.0f
+			weight: 5.0f
 		}
 	]
 }

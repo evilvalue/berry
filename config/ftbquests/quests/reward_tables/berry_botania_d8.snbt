@@ -5,85 +5,85 @@
 	order_index: 11
 	rewards: [
 		{
-			count: 6
+			count: 1
 			id: "5E9FAC85607BD4D7"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pick"
 			}
-			weight: 10.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "21C856617B22CF6F"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
 			}
-			weight: 10.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "B88347E703746800"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_mead"
 			}
-			weight: 10.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 3
+			count: 1
 			id: "1DCC51801BBAE259"
 			item: {
 				count: 1
 				id: "botania:fertilizer"
 			}
-			weight: 6.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 3
+			count: 1
 			id: "F6CC288904218DD7"
 			item: {
 				count: 1
 				id: "botania:bubbell"
 			}
-			weight: 6.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "AACBC6FB3F4F2B64"
 			item: {
 				count: 1
 				id: "botania:dreadthorn"
 			}
-			weight: 6.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "D131B00B3BAA5136"
 			item: {
 				count: 1
 				id: "botania:gourmaryllis"
 			}
-			weight: 2.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "9A0AEE980DEB7435"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "2CBF878AFEA0CC60"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 2.0f
+			weight: 4.0f
 		}
 	]
 }

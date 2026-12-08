@@ -5,32 +5,32 @@
 	order_index: 68
 	rewards: [
 		{
-			count: 6
+			count: 3
 			id: "649AF8B6CF8B3763"
 			item: {
 				count: 1
 				id: "thaumaturge:alumentum"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "454AC95FF6516799"
 			item: {
 				count: 1
 				id: "malum:alchemical_calx"
 			}
-			weight: 10.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "C964AA3F086E110E"
 			item: {
 				count: 1
 				id: "botania:exoflame"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
 			count: 2
 			id: "59BE52BDB8E20CF8"
@@ -38,43 +38,43 @@
 				count: 1
 				id: "thaumaturge:brain_box"
 			}
-			weight: 4.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "BE412199CB98236E"
 			item: {
 				count: 1
 				id: "malum:arcane_charcoal"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 2
+			count: 1
 			id: "A352597C6568AF18"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
 			}
-			weight: 2.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "A04F12037958C42B"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "2405952C96BF0981"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 2.0f
+			weight: 4.0f
 		}
 	]
 }

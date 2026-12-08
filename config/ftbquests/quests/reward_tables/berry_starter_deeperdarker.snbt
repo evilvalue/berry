@@ -5,23 +5,23 @@
 	order_index: 69
 	rewards: [
 		{
-			count: 6
+			count: 1
 			id: "E78B1E0430B21EB4"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_gleam"
 			}
-			weight: 12.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 2
 			id: "CB5A147D41FD2EC2"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_stone"
 			}
-			weight: 10.0f
-		}
+			weight: 3.0f
+		},
 		{
 			count: 4
 			id: "ACEFD8561E227944"
@@ -29,8 +29,8 @@
 				count: 1
 				id: "deeperdarker:cooked_angler_fish"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 2
 			id: "F44BC92BA978F4B1"
@@ -38,43 +38,43 @@
 				count: 1
 				id: "deeperdarker:echo_log"
 			}
-			weight: 4.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "5963C0505D01D34A"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 2
+			count: 3
 			id: "FEBB89A884B6DEBD"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_ball"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "740ECE8DB8C54B1A"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "D72002244B67F7D3"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 2.0f
+			weight: 4.0f
 		}
 	]
 }

@@ -5,70 +5,70 @@
 	order_index: 6
 	rewards: [
 		{
-			count: 12
+			count: 1
 			id: "74B02025C38A14CA"
 			item: {
 				count: 1
 				id: "masterfulbotany:mana_infuser"
 			}
-			weight: 12.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 8
+			count: 1
 			id: "CB24A1CBC74E426C"
 			item: {
 				count: 1
 				id: "extrabotany:aerialite_ingot"
 			}
-			weight: 12.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 8
+			count: 1
 			id: "88B4792862BB49A5"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_ingot"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 6
+			count: 1
 			id: "935860CEC34E94DB"
 			item: {
 				count: 1
 				id: "extrabotany:challenge_ticket"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "EC392C46D37560DD"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pick"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "C0C143FA3341A656"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_mead"
 			}
-			weight: 4.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "D1FACB9FC4565D4C"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 4
+			count: 3
 			id: "A55BA0D2C8CA51F6"
 			item: {
 				count: 1

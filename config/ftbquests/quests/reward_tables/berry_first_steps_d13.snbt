@@ -11,17 +11,17 @@
 				count: 1
 				id: "minecraft:iron_sword"
 			}
-			weight: 8.0f
-		}
+			weight: 2.0f
+		},
 		{
-			count: 1
+			count: 3
 			id: "5BDBDDE18446BDD7"
 			item: {
 				count: 1
 				id: "minecraft:shield"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 1
 			id: "D511FD035D747083"
@@ -29,8 +29,8 @@
 				count: 1
 				id: "minecraft:iron_boots"
 			}
-			weight: 8.0f
-		}
+			weight: 2.0f
+		},
 		{
 			count: 1
 			id: "2825100DB38A5900"
@@ -38,8 +38,8 @@
 				count: 1
 				id: "minecraft:iron_chestplate"
 			}
-			weight: 4.0f
-		}
+			weight: 2.0f
+		},
 		{
 			count: 1
 			id: "940D3375EF7E11A4"
@@ -47,8 +47,8 @@
 				count: 1
 				id: "minecraft:iron_helmet"
 			}
-			weight: 4.0f
-		}
+			weight: 2.0f
+		},
 		{
 			count: 1
 			id: "1DB97F2BE01598AE"
@@ -56,43 +56,43 @@
 				count: 1
 				id: "minecraft:iron_leggings"
 			}
-			weight: 4.0f
-		}
+			weight: 2.0f
+		},
 		{
-			count: 1
+			count: 3
 			id: "DC87279959854FCF"
 			item: {
 				count: 1
 				id: "minecraft:bucket"
 			}
-			weight: 1.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 1
+			count: 2
 			id: "55C55090E97D62FD"
 			item: {
 				count: 1
 				id: "minecraft:barrel"
 			}
-			weight: 1.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 1
+			count: 2
 			id: "36E6138F33A20FD9"
 			item: {
 				count: 1
 				id: "minecraft:chest"
 			}
-			weight: 1.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 1
+			count: 3
 			id: "B4C5372ACA95CE11"
 			item: {
 				count: 1
 				id: "minecraft:diamond"
 			}
-			weight: 0.5f
+			weight: 4.0f
 		}
 	]
 }

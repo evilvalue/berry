@@ -5,41 +5,41 @@
 	order_index: 25
 	rewards: [
 		{
-			count: 12
+			count: 3
 			id: "125925FD7E7502EE"
 			item: {
 				count: 1
 				id: "minecraft:filled_map"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "D78B26DA4A6520F0"
 			item: {
 				count: 1
 				id: "minecraft:compass"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 1
+			count: 3
 			id: "590917DAEE64FED5"
 			item: {
 				count: 1
 				id: "minecraft:oak_boat"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 6
+			count: 3
 			id: "7C7C6CEAE31BE1B4"
 			item: {
 				count: 1
 				id: "minecraft:torch"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 4
 			id: "F89581B33495B079"
@@ -47,8 +47,8 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "A70AB6FA59B979C7"
@@ -56,19 +56,19 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "9B56715D5EB3C559"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 4
+			count: 3
 			id: "BAFCECD977B9094F"
 			item: {
 				count: 1

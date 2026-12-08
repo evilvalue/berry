@@ -95,7 +95,6 @@
 					xp: 40
 				}
 				{
-					exclude_from_claim_all: true
 					id: "33FD59A670B6575D"
 					table_id: 4262347271083304620L
 					type: "random"
@@ -132,7 +131,6 @@
 					xp: 30
 				}
 				{
-					exclude_from_claim_all: true
 					id: "6B1E4C9A2D7F3058"
 					table_id: 4262347271083304620L
 					type: "random"

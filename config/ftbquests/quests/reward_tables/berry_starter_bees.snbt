@@ -5,76 +5,76 @@
 	order_index: 66
 	rewards: [
 		{
-			count: 6
+			count: 3
 			id: "4C3CD9137B5DA378"
 			item: {
 				count: 1
 				id: "productivebees:black_petrified_honey"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "6CDA4E15D22A49E1"
 			item: {
 				count: 1
 				id: "productivebees:bottler"
 			}
-			weight: 10.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "97D0D6D109966F52"
 			item: {
 				count: 1
 				id: "productivebees:catcher"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "46EC2460DB70E92B"
 			item: {
 				count: 1
 				id: "productivebees:configurable_honeycomb"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 2
+			count: 3
 			id: "ACC3A9895BADE7C6"
 			item: {
 				count: 1
 				id: "productivebees:bee_cage"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 2
+			count: 3
 			id: "C790B35FE2C65AC7"
 			item: {
 				count: 1
 				id: "productivebees:centrifuge"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "56C48E60B39468DF"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "2A2FD24DB7D53599"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 2.0f
+			weight: 4.0f
 		}
 	]
 }

@@ -5,14 +5,14 @@
 	order_index: 74
 	rewards: [
 		{
-			count: 6
+			count: 4
 			id: "5FBBA92C8E3EC4A8"
 			item: {
 				count: 1
 				id: "candlelight:chocolate_mousse"
 			}
-			weight: 12.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "FC07C4C60AA886E8"
@@ -20,8 +20,8 @@
 				count: 1
 				id: "bakery:pudding"
 			}
-			weight: 10.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "B01CB4ACED299F35"
@@ -29,52 +29,43 @@
 				count: 1
 				id: "vinery:apple_mash"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
-			id: "F49B5515CD6C3B40"
-			item: {
-				count: 1
-				id: "candlelight:cooking_pan"
-			}
-			weight: 4.0f
-		}
-		{
-			count: 2
+			count: 4
 			id: "5C5CD1CBF87AA407"
 			item: {
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "843B88BD3842C163"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 2.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "4CBA0F7C5E9B8752"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
 			}
-			weight: 2.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "3DC94F3397ABD2BF"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 2.0f
+			weight: 5.0f
 		}
 	]
 }

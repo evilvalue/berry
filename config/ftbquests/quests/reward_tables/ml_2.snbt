@@ -7,94 +7,94 @@
 	order_index: 12
 	rewards: [
 		{
-			count: 4
+			count: 3
 			id: "7317DBB69BC6694E"
 			item: {
 				count: 1
 				id: "malum:soul_stained_steel_ingot"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "5CDC2A2B54BF3EB9"
 			item: {
 				count: 1
 				id: "malum:hallowed_gold_ingot"
 			}
-			weight: 10.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "447808C518D24A8B"
 			item: {
 				count: 1
 				id: "malum:soulwoven_silk"
 			}
-			weight: 6.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "7170D4685B754688"
 			item: {
 				count: 1
 				id: "malum:cthonic_gold"
 			}
-			weight: 6.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "0EBD465A8DFD546B"
 			item: {
 				count: 1
 				id: "malum:eldritch_spirit"
 			}
-			weight: 6.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "1F94C47DA8AB300F"
 			item: {
 				count: 1
 				id: "malum:alchemical_calx"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 16
+			count: 3
 			id: "4CAB7094190FB5FE"
 			item: {
 				count: 1
 				id: "malum:hex_ash"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "24A63A3EF4435F62"
 			item: {
 				count: 1
 				id: "malum:living_flesh"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "55837DC59B1088E9"
 			item: {
 				count: 1
 				id: "malum:arcane_charcoal"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "5AE1EFFDEF9B7C11"
 			item: {
 				count: 1
 				id: "malum:refined_soulstone"
 			}
-			weight: 8.0f
+			weight: 4.0f
 		}
 	]
 }

@@ -13,35 +13,35 @@
 				count: 1
 				id: "thaumaturge:salis_mundus"
 			}
-			weight: 12.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "55B4F73B26B0AEF9"
 			item: {
 				count: 1
 				id: "thaumaturge:quicksilver"
 			}
-			weight: 10.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "77C612B263B55946"
 			item: {
 				count: 1
 				id: "thaumaturge:amber"
 			}
-			weight: 10.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 4
 			id: "6962E6B1BBC75106"
 			item: {
 				count: 1
 				id: "thaumaturge:tallow"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "2DF7AC49F98518AE"
@@ -49,61 +49,61 @@
 				count: 1
 				id: "thaumaturge:vishroom"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "1A79C72B1633DF2D"
 			item: {
 				count: 1
 				id: "thaumaturge:shimmerleaf"
 			}
-			weight: 6.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "478EE4D37BB06129"
 			item: {
 				count: 1
 				id: "thaumaturge:cinderpearl"
 			}
-			weight: 6.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 16
+			count: 3
 			id: "3FF1B5142BDB4FE7"
 			item: {
 				count: 1
 				id: "thaumaturge:plank_greatwood"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "34EA51FBCE0B1256"
 			item: {
 				count: 1
 				id: "thaumaturge:sapling_greatwood"
 			}
-			weight: 6.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "04426F35309E30E8"
 			item: {
 				count: 1
 				id: "thaumaturge:ingot_brass"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "5DA493FF6E4D87E2"
 			item: {
 				count: 1
 				id: "minecraft:experience_bottle"
 			}
-			weight: 8.0f
+			weight: 4.0f
 		}
 	]
 }

@@ -5,86 +5,77 @@
 	order_index: 41
 	rewards: [
 		{
-			count: 3
+			count: 4
 			id: "C6B97E6F72B5C16B"
 			item: {
 				count: 1
 				id: "candlelight:chocolate_mousse"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "2E75BFC9267B222C"
 			item: {
 				count: 1
 				id: "bakery:pudding"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
-			id: "E40D610E39A963D4"
-			item: {
-				count: 1
-				id: "brewery:wooden_brewingstation"
-			}
-			weight: 8.0f
-		}
-		{
-			count: 2
+			count: 4
 			id: "70E20B037367F312"
 			item: {
 				count: 1
 				id: "croptopia:tea"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 1
+			count: 4
 			id: "059CB16EB28AB831"
 			item: {
 				count: 1
 				id: "farmersdelight:milk_bottle"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 1
+			count: 4
 			id: "9594D328ADDF0A6B"
 			item: {
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 1
+			count: 4
 			id: "B2060C35706F859D"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 1.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 1
+			count: 4
 			id: "16AF94F36C775250"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
 			}
-			weight: 1.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 1
+			count: 4
 			id: "D113910D44D21962"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 1.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 1
 			id: "B5FF146594A4533D"
@@ -92,7 +83,7 @@
 				count: 1
 				id: "minecraft:echo_shard"
 			}
-			weight: 0.5f
+			weight: 1.0f
 		}
 	]
 }

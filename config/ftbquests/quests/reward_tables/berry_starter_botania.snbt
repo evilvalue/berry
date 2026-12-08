@@ -5,76 +5,76 @@
 	order_index: 67
 	rewards: [
 		{
-			count: 6
+			count: 1
 			id: "A298D2C6B990B409"
 			item: {
 				count: 1
 				id: "botania:endoflame"
 			}
-			weight: 12.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "A71A29C27407AAA9"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_ingot"
 			}
-			weight: 10.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "5C4ECCB2CB5BD062"
 			item: {
 				count: 1
 				id: "extrabotany:challenge_ticket"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "C55D28FCB724AD35"
 			item: {
 				count: 1
 				id: "botania:exoflame"
 			}
-			weight: 4.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "03A1D7FCC2D58EDF"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pick"
 			}
-			weight: 4.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "EC7CB665480802C0"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
 			}
-			weight: 2.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "E4AFDD1B345C373F"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "BED5BF405EC698EA"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 2.0f
+			weight: 4.0f
 		}
 	]
 }

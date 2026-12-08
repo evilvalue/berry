@@ -5,14 +5,14 @@
 	order_index: 70
 	rewards: [
 		{
-			count: 6
+			count: 3
 			id: "396D64D8ED4129D2"
 			item: {
 				count: 1
 				id: "minecraft:torch"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 4
 			id: "88ED30E66016364C"
@@ -20,8 +20,8 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 10.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "CAA16EC61C284B29"
@@ -29,35 +29,35 @@
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "B069B45BB1AFC557"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 2
+			count: 3
 			id: "523CC3FC87AF014F"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 2
+			count: 3
 			id: "82B3A14C70254303"
 			item: {
 				count: 1
 				id: "minecraft:sculk"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 1
 			id: "E73D8250177FFE5A"
@@ -66,15 +66,15 @@
 				id: "deeperdarker:resonarium_sword"
 			}
 			weight: 2.0f
-		}
+		},
 		{
-			count: 2
+			count: 3
 			id: "8B733104FDA13DA2"
 			item: {
 				count: 1
 				id: "minecraft:filled_map"
 			}
-			weight: 2.0f
+			weight: 4.0f
 		}
 	]
 }

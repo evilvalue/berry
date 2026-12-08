@@ -62,7 +62,6 @@
 					xp: 20
 				}
 				{
-					exclude_from_claim_all: true
 					id: "55C947CE69B2FD4D"
 					table_id: 7555932079111206626L
 					type: "random"
@@ -99,7 +98,6 @@
 					xp: 20
 				}
 				{
-					exclude_from_claim_all: true
 					id: "5875CE75A393C22F"
 					table_id: 7555932079111206626L
 					type: "random"
@@ -136,7 +134,6 @@
 					xp: 20
 				}
 				{
-					exclude_from_claim_all: true
 					id: "1852859CB4549698"
 					table_id: 5659245389772490011L
 					type: "random"
@@ -173,7 +170,6 @@
 					xp: 20
 				}
 				{
-					exclude_from_claim_all: true
 					id: "0F40FFF2BF9CE0F7"
 					table_id: 9008786088191469194L
 					type: "random"
@@ -210,7 +206,6 @@
 					xp: 20
 				}
 				{
-					exclude_from_claim_all: true
 					id: "5F794391216D7DAF"
 					table_id: 4376780820137619780L
 					type: "random"
@@ -247,7 +242,6 @@
 					xp: 20
 				}
 				{
-					exclude_from_claim_all: true
 					id: "29F9844F5C739DA9"
 					table_id: 4376780820137619780L
 					type: "random"
@@ -284,7 +278,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "42333EC8731F84D2"
 					table_id: 3071353679644374523L
 					type: "random"
@@ -321,7 +314,6 @@
 					xp: 20
 				}
 				{
-					exclude_from_claim_all: true
 					id: "5A78191F960C9BDB"
 					table_id: 7555932079111206626L
 					type: "random"
@@ -358,7 +350,6 @@
 					xp: 20
 				}
 				{
-					exclude_from_claim_all: true
 					id: "7612DAD57E27D801"
 					table_id: 7555932079111206626L
 					type: "random"
@@ -395,7 +386,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "2C69C35EA8C3E595"
 					table_id: 3071353679644374523L
 					type: "random"
@@ -432,7 +422,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "09A0C23EEA9F0BD6"
 					table_id: 6466020283738075240L
 					type: "random"
@@ -478,7 +467,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "63C593D4023839C2"
 					table_id: 6466020283738075240L
 					type: "random"
@@ -542,7 +530,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "74939DCC42EF7259"
 					table_id: 6466020283738075240L
 					type: "random"
@@ -579,7 +566,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "128E9308D7683FDD"
 					table_id: 6466020283738075240L
 					type: "random"
@@ -616,7 +602,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "27D1B8711E704E8E"
 					table_id: 6466020283738075240L
 					type: "random"
@@ -653,7 +638,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "2D276E519BD93633"
 					table_id: 9215081435857560082L
 					type: "random"
@@ -690,7 +674,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "4B258B24DE7494A3"
 					table_id: 6466020283738075240L
 					type: "random"
@@ -727,7 +710,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "700BC3639FCC80A9"
 					table_id: 9215081435857560082L
 					type: "random"
@@ -764,7 +746,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "52AA095DA747ED09"
 					table_id: 9215081435857560082L
 					type: "random"
@@ -801,7 +782,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "12F4D00C61DAF00D"
 					table_id: 9215081435857560082L
 					type: "random"
@@ -838,7 +818,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "37C59A108C9225FE"
 					table_id: 6466020283738075240L
 					type: "random"
@@ -875,7 +854,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "18AE781D7F2931A7"
 					table_id: 8447247190173613793L
 					type: "random"
@@ -912,7 +890,6 @@
 					xp: 50
 				}
 				{
-					exclude_from_claim_all: true
 					id: "1A2B4A7D6FF01EE3"
 					table_id: 4441109149320213668L
 					type: "random"
@@ -949,7 +926,6 @@
 					xp: 35
 				}
 				{
-					exclude_from_claim_all: true
 					id: "2E6FE2133EB86C4F"
 					table_id: 8447247190173613793L
 					type: "random"
@@ -986,7 +962,6 @@
 					xp: 50
 				}
 				{
-					exclude_from_claim_all: true
 					id: "6DA617BE2C1ABD39"
 					table_id: 4441109149320213668L
 					type: "random"
@@ -1023,7 +998,6 @@
 					xp: 50
 				}
 				{
-					exclude_from_claim_all: true
 					id: "391E085C4E22DD9B"
 					table_id: 8364559338326213809L
 					type: "random"
@@ -1060,7 +1034,6 @@
 					xp: 50
 				}
 				{
-					exclude_from_claim_all: true
 					id: "147F33E3AB342E84"
 					table_id: 4457821267673290058L
 					type: "random"
@@ -1097,7 +1070,6 @@
 					xp: 50
 				}
 				{
-					exclude_from_claim_all: true
 					id: "05603A8CAEB61E3D"
 					table_id: 4457821267673290058L
 					type: "random"
@@ -1134,7 +1106,6 @@
 					xp: 50
 				}
 				{
-					exclude_from_claim_all: true
 					id: "27014587BF3C43FB"
 					table_id: 3086670599128797186L
 					type: "random"
@@ -1171,7 +1142,6 @@
 					xp: 50
 				}
 				{
-					exclude_from_claim_all: true
 					id: "749E9E27A00D6FCE"
 					table_id: 439674913695395134L
 					type: "random"

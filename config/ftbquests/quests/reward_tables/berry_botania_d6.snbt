@@ -5,59 +5,59 @@
 	order_index: 9
 	rewards: [
 		{
-			count: 6
+			count: 1
 			id: "CAFB2CF32C2D9CD2"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pick"
 			}
-			weight: 10.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "DAE695FEEE9F56CD"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
 			}
-			weight: 10.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "70C6679F927B394D"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_mead"
 			}
-			weight: 10.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 3
+			count: 1
 			id: "F791578876927E3C"
 			item: {
 				count: 1
 				id: "botania:fertilizer"
 			}
-			weight: 6.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 3
+			count: 1
 			id: "1B4352C501FD900C"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pylon"
 			}
-			weight: 6.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 1
 			id: "AC2C633A27663455"
 			item: {
 				count: 1
 				id: "botania:bubbell"
 			}
-			weight: 6.0f
-		}
+			weight: 1.0f
+		},
 		{
 			count: 1
 			id: "614FA04B5B1BC519"
@@ -65,25 +65,25 @@
 				count: 1
 				id: "masterfulbotany:alfsteel_sword"
 			}
-			weight: 2.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "D95DBCEF440556F5"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "92A26E684E615E25"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 2.0f
+			weight: 4.0f
 		}
 	]
 }

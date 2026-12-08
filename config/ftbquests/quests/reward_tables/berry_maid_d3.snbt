@@ -5,41 +5,41 @@
 	order_index: 52
 	rewards: [
 		{
-			count: 12
+			count: 3
 			id: "F1A9A39923DB3DD5"
 			item: {
 				count: 1
 				id: "touhou_little_maid:chair"
 			}
-			weight: 12.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 8
+			count: 1
 			id: "DA57C4A2413F1750"
 			item: {
 				count: 1
 				id: "touhou_little_maid:hakurei_gohei"
 			}
-			weight: 12.0f
-		}
+			weight: 2.0f
+		},
 		{
-			count: 1
+			count: 2
 			id: "58D79E2969AEB156"
 			item: {
 				count: 1
 				id: "touhou_little_maid:bookshelf"
 			}
-			weight: 8.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 6
+			count: 3
 			id: "C83D28393EFB8C80"
 			item: {
 				count: 1
 				id: "touhou_little_maid:gomoku"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 4
 			id: "63A8EA041574D09C"
@@ -47,8 +47,8 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "EF35FCDB28CBBC87"
@@ -56,8 +56,8 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "B55317E3084370AD"
@@ -65,8 +65,8 @@
 				count: 1
 				id: "minecraft:honey_bottle"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "424B698397DF7083"
@@ -74,7 +74,7 @@
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 4.0f
+			weight: 5.0f
 		}
 	]
 }

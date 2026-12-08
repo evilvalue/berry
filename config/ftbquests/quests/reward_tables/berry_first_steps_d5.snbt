@@ -5,14 +5,14 @@
 	order_index: 33
 	rewards: [
 		{
-			count: 6
+			count: 4
 			id: "BE93708AC161C91B"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			weight: 10.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 1
 			id: "D043FA51AB910721"
@@ -20,8 +20,8 @@
 				count: 1
 				id: "minecraft:stone_pickaxe"
 			}
-			weight: 10.0f
-		}
+			weight: 2.0f
+		},
 		{
 			count: 1
 			id: "D24B9C4BAF771561"
@@ -29,8 +29,8 @@
 				count: 1
 				id: "minecraft:wooden_pickaxe"
 			}
-			weight: 10.0f
-		}
+			weight: 2.0f
+		},
 		{
 			count: 1
 			id: "A6146164567F59B0"
@@ -38,8 +38,8 @@
 				count: 1
 				id: "minecraft:iron_pickaxe"
 			}
-			weight: 6.0f
-		}
+			weight: 2.0f
+		},
 		{
 			count: 1
 			id: "574B5005FCE8EF62"
@@ -47,17 +47,17 @@
 				count: 1
 				id: "minecraft:iron_sword"
 			}
-			weight: 6.0f
-		}
+			weight: 2.0f
+		},
 		{
-			count: 1
+			count: 3
 			id: "DE250E48A7FFB198"
 			item: {
 				count: 1
 				id: "minecraft:shield"
 			}
-			weight: 6.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 1
 			id: "C027D83FA047FA36"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_boots"
 			}
 			weight: 2.0f
-		}
+		},
 		{
 			count: 1
 			id: "C0BDD80BFAF2C1D8"
@@ -75,7 +75,7 @@
 				id: "minecraft:iron_chestplate"
 			}
 			weight: 2.0f
-		}
+		},
 		{
 			count: 1
 			id: "1B76DEA83AB67699"

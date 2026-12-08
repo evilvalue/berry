@@ -5,85 +5,67 @@
 	order_index: 46
 	rewards: [
 		{
-			count: 6
-			id: "387DAB6A37DE2DA6"
-			item: {
-				count: 1
-				id: "candlelight:cooking_hat"
-			}
-			weight: 10.0f
-		}
-		{
 			count: 4
 			id: "05C6D19C70FDA0E7"
 			item: {
 				count: 1
 				id: "bakery:sweet_dough"
 			}
-			weight: 10.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 4
+			count: 1
 			id: "DBCC5A73878FB6D5"
 			item: {
 				count: 1
 				id: "brewery:beer_mug"
 			}
-			weight: 10.0f
-		}
+			weight: 2.0f
+		},
 		{
-			count: 3
+			count: 4
 			id: "9FCACE85A352E562"
 			item: {
 				count: 1
 				id: "croptopia:sushi"
 			}
-			weight: 6.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 3
-			id: "BA3A5567D53BF035"
-			item: {
-				count: 1
-				id: "farmersdelight:cutting_board"
-			}
-			weight: 6.0f
-		}
-		{
-			count: 2
+			count: 4
 			id: "AF6ED601558589EC"
 			item: {
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 6.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "D9916A8BC0A10C8D"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 2.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "A85B744D87E5D091"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
 			}
-			weight: 2.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 2
+			count: 4
 			id: "33A54F0F05E56A75"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 2.0f
+			weight: 5.0f
 		}
 	]
 }

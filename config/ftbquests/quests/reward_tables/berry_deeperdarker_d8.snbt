@@ -5,32 +5,32 @@
 	order_index: 23
 	rewards: [
 		{
-			count: 6
+			count: 2
 			id: "3B7EF1AC4B01F619"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_log"
 			}
-			weight: 10.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "BCC7F452486D38FB"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate"
 			}
-			weight: 10.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "02DAD76D83CEE706"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_ball"
 			}
-			weight: 10.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 3
 			id: "8E021BADB5D88E2D"
@@ -38,26 +38,26 @@
 				count: 1
 				id: "deeperdarker:resonarium"
 			}
-			weight: 6.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 3
+			count: 2
 			id: "4F31CCBD4692408A"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_stone_bricks"
 			}
-			weight: 6.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "679BB70AF200D3EE"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_transmitter"
 			}
-			weight: 6.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 2
 			id: "4B6A69D7EE72DFFA"
@@ -65,25 +65,25 @@
 				count: 1
 				id: "deeperdarker:soundproof_glass"
 			}
-			weight: 2.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "8C6CBE2732AAEC04"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			weight: 2.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 2
+			count: 3
 			id: "B46CED78A2DE28AB"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			weight: 2.0f
+			weight: 4.0f
 		}
 	]
 }

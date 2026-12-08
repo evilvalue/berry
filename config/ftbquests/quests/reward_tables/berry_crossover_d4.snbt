@@ -5,70 +5,70 @@
 	order_index: 15
 	rewards: [
 		{
-			count: 12
+			count: 1
 			id: "FE55AF7E00944F6C"
 			item: {
 				count: 1
 				id: "botania:clayconia"
 			}
-			weight: 12.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 8
+			count: 4
 			id: "DE0A498E6BABD64A"
 			item: {
 				count: 1
 				id: "thaumaturge:salis_mundus"
 			}
-			weight: 12.0f
-		}
+			weight: 5.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "4009263AA1C7890B"
 			item: {
 				count: 1
 				id: "malum:soul_stained_steel_ingot"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 6
+			count: 1
 			id: "B009729B18A3A909"
 			item: {
 				count: 1
 				id: "botania:endoflame"
 			}
-			weight: 8.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "F253A90D355E540A"
 			item: {
 				count: 1
 				id: "thaumaturge:alumentum"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 4
+			count: 3
 			id: "69E36F930AFBC367"
 			item: {
 				count: 1
 				id: "malum:alchemical_calx"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 4
+			count: 3
 			id: "9A369DB69A887CBC"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		}
+		},
 		{
-			count: 4
+			count: 3
 			id: "2CD7D6FF09D3C5D5"
 			item: {
 				count: 1

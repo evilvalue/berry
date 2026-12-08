@@ -5,41 +5,41 @@
 	order_index: 38
 	rewards: [
 		{
-			count: 12
+			count: 1
 			id: "828AA1198DED772F"
 			item: {
 				count: 1
 				id: "starcatcher:almighty_worm"
 			}
-			weight: 12.0f
-		}
+			weight: 1.0f
+		},
 		{
-			count: 8
+			count: 2
 			id: "001E1550C3F9BDD0"
 			item: {
 				count: 1
 				id: "starcatcher:aquarium"
 			}
-			weight: 12.0f
-		}
+			weight: 3.0f
+		},
 		{
-			count: 8
+			count: 3
 			id: "8AB399729C120E17"
 			item: {
 				count: 1
 				id: "starcatcher:bobber"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
-			count: 6
+			count: 3
 			id: "FE01C444ED06A4A2"
 			item: {
 				count: 1
 				id: "starcatcher:hook"
 			}
-			weight: 8.0f
-		}
+			weight: 4.0f
+		},
 		{
 			count: 4
 			id: "F63EB1831A2EE43E"
@@ -47,8 +47,8 @@
 				count: 1
 				id: "minecraft:apple"
 			}
-			weight: 8.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "4F7A371897A58D0E"
@@ -56,8 +56,8 @@
 				count: 1
 				id: "minecraft:bread"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "09E79AF501C16D1D"
@@ -65,8 +65,8 @@
 				count: 1
 				id: "minecraft:honey_bottle"
 			}
-			weight: 4.0f
-		}
+			weight: 5.0f
+		},
 		{
 			count: 4
 			id: "E53DF3191C3A83B0"
@@ -74,7 +74,7 @@
 				count: 1
 				id: "minecraft:golden_apple"
 			}
-			weight: 4.0f
+			weight: 5.0f
 		}
 	]
 }
