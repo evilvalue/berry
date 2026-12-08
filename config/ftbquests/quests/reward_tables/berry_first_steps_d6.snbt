@@ -1,103 +1,89 @@
 {
 	id: "59BBEB308AADB068"
 	title: "Первые шаги — после 6 этапов"
-	loot_size: 1
+	loot_size: 2
 	order_index: 34
 	rewards: [
 		{
-			id: "47DD4F9561BF5B30"
+			count: 6
+			id: "73D32A8434E35D5E"
 			item: {
 				count: 1
-				id: "minecraft:oak_log"
+				id: "minecraft:bread"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "4D76185AB941F298"
-			item: {
-				count: 1
-				id: "minecraft:crafting_table"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "1360F6C11E8AD501"
-			item: {
-				count: 1
-				id: "minecraft:white_bed"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "1BDFB86ECD9CC063"
+			count: 4
+			id: "D45103FED8F04E3F"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "3517169ED2250B36"
-			item: {
-				count: 1
-				id: "minecraft:wooden_pickaxe"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "651EA36706BB0B05"
-			item: {
-				count: 1
-				id: "minecraft:cobblestone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "23FFECF35ACC1F08"
-			item: {
-				count: 1
-				id: "minecraft:furnace"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "17A7D6946B7DA058"
+			id: "D9EB3A33EC32686D"
 			item: {
 				count: 1
 				id: "minecraft:stone_pickaxe"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 10.0f
 		}
 		{
-			id: "37B9E1C1AED49C52"
+			count: 1
+			id: "C4C4CA102A6C97A5"
 			item: {
 				count: 1
-				id: "minecraft:torch"
+				id: "minecraft:wooden_pickaxe"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "540C09BCECF3B0EA"
+			count: 3
+			id: "E1FCA7319D05B401"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
+			weight: 6.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			id: "C85C61A6AB0527BB"
+			item: {
+				count: 1
+				id: "minecraft:chest"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "57A2F484E1243F9B"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "020584B704AAE5C3"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "8F3C2FF1E20A9552"
+			item: {
+				count: 1
+				id: "minecraft:bookshelf"
+			}
+			weight: 2.0f
 		}
 	]
 }

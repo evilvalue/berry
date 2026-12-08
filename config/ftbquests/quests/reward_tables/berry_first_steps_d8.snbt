@@ -1,243 +1,89 @@
 {
 	id: "753AA6906436FEE1"
 	title: "Первые шаги — после 8 этапов"
-	loot_size: 1
+	loot_size: 2
 	order_index: 36
 	rewards: [
 		{
-			id: "042C319160F7C0AB"
+			count: 6
+			id: "309ABA39F3DD283B"
 			item: {
 				count: 1
-				id: "minecraft:oak_log"
+				id: "minecraft:bread"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "04C4E41ACF3C74D1"
-			item: {
-				count: 1
-				id: "minecraft:crafting_table"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "7FC06859CAA232B9"
-			item: {
-				count: 1
-				id: "minecraft:white_bed"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "50B2986886722F2A"
+			count: 4
+			id: "4C7DA8F72E9753B2"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "428E5E763E2E1704"
-			item: {
-				count: 1
-				id: "minecraft:wooden_pickaxe"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "3758BB70DEBBB297"
-			item: {
-				count: 1
-				id: "minecraft:cobblestone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7419D392B5804CE4"
-			item: {
-				count: 1
-				id: "minecraft:furnace"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "626B55CEF7724C04"
+			id: "FE11ED638A855331"
 			item: {
 				count: 1
 				id: "minecraft:stone_pickaxe"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 10.0f
 		}
 		{
-			id: "390EBC196682E3CE"
+			count: 1
+			id: "FC277715963B3173"
 			item: {
 				count: 1
-				id: "minecraft:torch"
+				id: "minecraft:wooden_pickaxe"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "3FCC454E8A5CB076"
+			count: 3
+			id: "870A70A71BDE5626"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "6A0364E22C22D174"
-			item: {
-				count: 1
-				id: "minecraft:iron_boots"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "2BD8227530F259DC"
-			item: {
-				count: 1
-				id: "minecraft:iron_chestplate"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "4C7744703F4ACA04"
-			item: {
-				count: 1
-				id: "minecraft:barrel"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "4200FDB269F7F2B6"
-			item: {
-				count: 1
-				id: "minecraft:iron_leggings"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "45C7273E7C359E67"
+			id: "02C5E3336D9C511E"
 			item: {
 				count: 1
 				id: "minecraft:iron_pickaxe"
 			}
+			weight: 6.0f
+		}
+		{
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "3A8F79A34289FEBC"
-			item: {
-				count: 1
-				id: "minecraft:bucket"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2577849712D5E25B"
-			item: {
-				count: 1
-				id: "minecraft:bundle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "63BD5475D5AA5548"
+			id: "0238D3943B482A5B"
 			item: {
 				count: 1
 				id: "minecraft:iron_sword"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 2.0f
 		}
 		{
-			id: "714E826A9DD63C8A"
-			item: {
-				count: 1
-				id: "minecraft:compass"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "035C161CAD34A425"
-			item: {
-				count: 1
-				id: "minecraft:iron_helmet"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "68A643BE21E3E112"
+			id: "EF008BC70FA7330A"
 			item: {
 				count: 1
 				id: "minecraft:shield"
 			}
+			weight: 2.0f
+		}
+		{
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "4E01FFD73BB7CBE0"
+			id: "194412775A686D69"
 			item: {
 				count: 1
-				id: "minecraft:redstone"
+				id: "minecraft:iron_boots"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5F5335832BDAFB51"
-			item: {
-				count: 1
-				id: "minecraft:diamond"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "561636CB4AB437A2"
-			item: {
-				count: 1
-				id: "minecraft:chest"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "610D298690AD622C"
-			item: {
-				count: 1
-				id: "minecraft:gold_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 2.0f
 		}
 	]
 }

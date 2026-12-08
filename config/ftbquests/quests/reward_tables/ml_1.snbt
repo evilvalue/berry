@@ -1,0 +1,109 @@
+{
+	icon: {
+		id: "malum:arcane_spirit"
+	}
+	id: "2347AA5E1A3342AA"
+	loot_size: 2
+	order_index: 11
+	rewards: [
+		{
+			count: 16
+			id: "45297E155C86635C"
+			item: {
+				count: 1
+				id: "malum:arcane_spirit"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "1F0BFBAC6479EA45"
+			item: {
+				count: 1
+				id: "malum:sacred_spirit"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "0A6192EAB4183B8D"
+			item: {
+				count: 1
+				id: "malum:wicked_spirit"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "632CF5AC63585B6D"
+			item: {
+				count: 1
+				id: "malum:earthen_spirit"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "257BFB71FC086533"
+			item: {
+				count: 1
+				id: "malum:aerial_spirit"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "561CF56494C4C392"
+			item: {
+				count: 1
+				id: "malum:aqueous_spirit"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "0568DE96DB301FD2"
+			item: {
+				count: 1
+				id: "malum:infernal_spirit"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "62B23376EA57ABDF"
+			item: {
+				count: 1
+				id: "malum:raw_soulstone"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "375E44C20652ED25"
+			item: {
+				count: 1
+				id: "malum:natural_quartz"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "40CADCA1B88F470D"
+			item: {
+				count: 1
+				id: "malum:blazing_quartz"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 16
+			id: "789AB7A5A9CF9A8D"
+			item: {
+				count: 1
+				id: "malum:runewood"
+			}
+			weight: 8.0f
+		}
+	]
+}

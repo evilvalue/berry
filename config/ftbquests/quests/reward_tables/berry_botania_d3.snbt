@@ -5,152 +5,76 @@
 	order_index: 6
 	rewards: [
 		{
-			id: "773B21C47FE114D5"
+			count: 12
+			id: "74B02025C38A14CA"
 			item: {
 				count: 1
-				id: "botania:lexicon"
+				id: "masterfulbotany:mana_infuser"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 12.0f
 		}
 		{
-			id: "40C5BE8A1D517A6F"
+			count: 8
+			id: "CB24A1CBC74E426C"
 			item: {
 				count: 1
-				id: "botania:apothecary_default"
+				id: "extrabotany:aerialite_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "403E38C67C4C2EDA"
+			count: 8
+			id: "88B4792862BB49A5"
 			item: {
 				count: 1
-				id: "botania:mana_spreader"
+				id: "masterfulbotany:alfsteel_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "26E06AF43501EDB2"
+			count: 6
+			id: "935860CEC34E94DB"
 			item: {
 				count: 1
-				id: "botania:mana_pool"
+				id: "extrabotany:challenge_ticket"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "258CE6C1B695EFE2"
+			count: 4
+			id: "EC392C46D37560DD"
 			item: {
 				count: 1
-				id: "botania:pure_daisy"
+				id: "masterfulbotany:alfsteel_pick"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "0AE7A9CB669BEB68"
+			count: 4
+			id: "C0C143FA3341A656"
 			item: {
 				count: 1
-				id: "minecraft:bread"
+				id: "masterfulbotany:kvasir_mead"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 4.0f
 		}
 		{
-			id: "3ED424581EB51585"
+			count: 4
+			id: "D1FACB9FC4565D4C"
 			item: {
 				count: 1
-				id: "thaumaturge:salis_mundus"
+				id: "minecraft:iron_ingot"
 			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
+			weight: 4.0f
 		}
 		{
-			id: "6DA86CD464A5E246"
+			count: 4
+			id: "A55BA0D2C8CA51F6"
 			item: {
 				count: 1
-				id: "thaumaturge:essentia_crystal"
+				id: "minecraft:gold_ingot"
 			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "35EACE475D452F89"
-			item: {
-				count: 1
-				id: "thaumaturge:alumentum"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "30B50382CBD60B45"
-			item: {
-				count: 1
-				id: "thaumaturge:fabric"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "13E71D2AEAE3BACB"
-			item: {
-				count: 1
-				id: "thaumaturge:goggles_revealing"
-			}
-			count: 1
-			weight: 1.5f
-		}
-		{
-			id: "7FBE9F6455347773"
-			item: {
-				count: 1
-				id: "thaumaturge:brain_box"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "7115CAA84CD15A8E"
-			item: {
-				count: 1
-				id: "thaumaturge:curio_rites"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "56A025E7F4ED1C92"
-			item: {
-				count: 1
-				id: "thaumaturge:inlay"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "7903A2491BEA532E"
-			item: {
-				count: 1
-				id: "thaumaturge:stabilizer"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
+			weight: 4.0f
 		}
 	]
 }

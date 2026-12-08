@@ -5,64 +5,76 @@
 	order_index: 13
 	rewards: [
 		{
-			id: "7027042298FDFA67"
+			count: 12
+			id: "8FF2868E986CFEAE"
 			item: {
 				count: 1
-				id: "malum:refined_soulstone"
+				id: "botania:clayconia"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "4BD1F55A63306033"
+			count: 8
+			id: "A0025E7A372C34E3"
 			item: {
 				count: 1
-				id: "thaumaturge:amber"
+				id: "thaumaturge:salis_mundus"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "2A37F3A3B5FBBB52"
+			count: 8
+			id: "4CC97C3EC92830F6"
 			item: {
 				count: 1
 				id: "malum:soul_stained_steel_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "38012FB24DF54E8B"
+			count: 6
+			id: "9F8853C09B167A1A"
 			item: {
 				count: 1
-				id: "minecraft:bread"
+				id: "botania:endoflame"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "0B85C6293CAFC50E"
+			count: 4
+			id: "8C1A51AA0BF9E531"
 			item: {
 				count: 1
-				id: "minecraft:coal"
+				id: "thaumaturge:alumentum"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "3A473B26CD2BDEC6"
+			count: 4
+			id: "EE21544F27A29AEA"
 			item: {
 				count: 1
-				id: "minecraft:torch"
+				id: "malum:alchemical_calx"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "B4D777A5D9D3E7AB"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "1EA55D7D9E99328D"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
 		}
 	]
 }

@@ -5,241 +5,76 @@
 	order_index: 7
 	rewards: [
 		{
-			id: "049A7C6B4C904691"
-			item: {
-				count: 1
-				id: "botania:lexicon"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "09BCD96F39F90DDE"
-			item: {
-				count: 1
-				id: "botania:apothecary_default"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5A58268DBD2FD2E7"
-			item: {
-				count: 1
-				id: "botania:mana_spreader"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "42BF1490FF317411"
-			item: {
-				count: 1
-				id: "botania:mana_pool"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "597B97EB79E45B93"
-			item: {
-				count: 1
-				id: "botania:pure_daisy"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0A4350B3EE4382EE"
-			item: {
-				count: 1
-				id: "botania:fertilizer"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "084A3018CC4DFE1C"
-			item: {
-				count: 1
-				id: "botania:munchdew"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "559A0E7C45AD95B5"
-			item: {
-				count: 1
-				id: "botania:runic_altar"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2DC7FEE83E626ACF"
-			item: {
-				count: 1
-				id: "botania:endoflame"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0B33CD33ADB22A54"
-			item: {
-				count: 1
-				id: "botania:fallen_kanade"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "07A749FF47988758"
+			count: 12
+			id: "8D3253ED9199AA56"
 			item: {
 				count: 1
 				id: "botania:clayconia"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "37DA7B63512868CF"
+			count: 8
+			id: "B0971D38B1762B06"
 			item: {
 				count: 1
-				id: "botania:mana_powder"
+				id: "masterfulbotany:mana_infuser"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "7388DB25E424650C"
+			count: 8
+			id: "71AE1FB59038BD19"
 			item: {
 				count: 1
-				id: "botania:mana_distributor"
+				id: "extrabotany:aerialite_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "2031F193789C3EAF"
+			count: 6
+			id: "0FE7E89B9CB5E6BE"
 			item: {
 				count: 1
-				id: "botania:exoflame"
+				id: "botania:endoflame"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "5CE41AD5ACB531A2"
+			count: 4
+			id: "87E334DB8B5F155C"
 			item: {
 				count: 1
-				id: "thaumaturge:thaumonomicon"
+				id: "masterfulbotany:alfsteel_ingot"
 			}
-			count: 1
-			weight: 1.5f
+			weight: 8.0f
 		}
 		{
-			id: "57E1DD92741A2CD4"
+			count: 4
+			id: "A6F90F655197BD6A"
 			item: {
 				count: 1
-				id: "thaumaturge:salis_mundus"
+				id: "extrabotany:challenge_ticket"
 			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
+			weight: 4.0f
 		}
 		{
-			id: "7B8ECBA96B7E263F"
+			count: 4
+			id: "8A0B1909C7CC046C"
 			item: {
 				count: 1
-				id: "thaumaturge:alumentum"
+				id: "minecraft:iron_ingot"
 			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
+			weight: 4.0f
 		}
 		{
-			id: "28547CAFE77BEC61"
+			count: 4
+			id: "833FADAE8634E34E"
 			item: {
 				count: 1
-				id: "thaumaturge:fabric"
+				id: "minecraft:gold_ingot"
 			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "52D353CEE33BC80A"
-			item: {
-				count: 1
-				id: "thaumaturge:candle_holder_brass"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "65576FA8B58FF32E"
-			item: {
-				count: 1
-				id: "thaumaturge:hungry_chest"
-			}
-			count: 1
-			weight: 1.5f
-		}
-		{
-			id: "7B8E1B672E666A7C"
-			item: {
-				count: 1
-				id: "thaumaturge:arcane_bore"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "1238285D73429A0E"
-			item: {
-				count: 1
-				id: "thaumaturge:essentia_input"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "06FF20CF6965212A"
-			item: {
-				count: 1
-				id: "thaumaturge:inlay"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "47CB474ED0B0C3FA"
-			item: {
-				count: 1
-				id: "thaumaturge:stabilizer"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
+			weight: 4.0f
 		}
 	]
 }

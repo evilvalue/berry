@@ -1,0 +1,82 @@
+{
+	icon: {
+		id: "malum:malignant_pewter_ingot"
+	}
+	id: "07E47C93F90642CC"
+	loot_size: 2
+	order_index: 13
+	rewards: [
+		{
+			count: 8
+			id: "1FCACA600B68D971"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "15C47C9AC74E94AD"
+			item: {
+				count: 1
+				id: "malum:malignant_pewter_ingot"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 8
+			id: "4D5D6B0B817BDDEE"
+			item: {
+				count: 1
+				id: "malum:null_slate"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "157E3FFCFB16A773"
+			item: {
+				count: 1
+				id: "malum:void_salts"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "2BA1438F8D4964A1"
+			item: {
+				count: 1
+				id: "malum:mnemonic_fragment"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "482DADA1ACE2AA43"
+			item: {
+				count: 1
+				id: "malum:auric_embers"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 16
+			id: "264539ED0A1975EB"
+			item: {
+				count: 1
+				id: "malum:eldritch_spirit"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "468F9A11B69E70D5"
+			item: {
+				count: 1
+				id: "malum:cthonic_gold"
+			}
+			weight: 6.0f
+		}
+	]
+}

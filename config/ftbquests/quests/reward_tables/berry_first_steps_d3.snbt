@@ -5,61 +5,76 @@
 	order_index: 31
 	rewards: [
 		{
-			id: "117F0A73D153B94E"
+			count: 12
+			id: "950A87A05E11F21A"
 			item: {
 				count: 1
 				id: "minecraft:oak_log"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "1E1C8EC22154EE0E"
+			count: 8
+			id: "51128400A9F078B0"
 			item: {
 				count: 1
 				id: "minecraft:crafting_table"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 12.0f
 		}
 		{
-			id: "150B34DF8705328A"
+			count: 1
+			id: "ADD6CF9F7A7E9A69"
 			item: {
 				count: 1
 				id: "minecraft:white_bed"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 8.0f
 		}
 		{
-			id: "3B496554910E409C"
+			count: 6
+			id: "9E1C8D64B1710E8A"
 			item: {
 				count: 1
-				id: "minecraft:cooked_beef"
+				id: "minecraft:furnace"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "1507420F9AEB8789"
+			count: 4
+			id: "87FC4A4D2A2E7C7B"
 			item: {
 				count: 1
-				id: "minecraft:wooden_pickaxe"
+				id: "minecraft:torch"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 8.0f
 		}
 		{
-			id: "4821B9D6E273AC94"
+			count: 4
+			id: "7CC003330CCEA610"
 			item: {
 				count: 1
 				id: "minecraft:bread"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "CC875462F19F09EA"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 1
+			id: "BFFA60AC6C77E5EA"
+			item: {
+				count: 1
+				id: "minecraft:stone_pickaxe"
+			}
+			weight: 4.0f
 		}
 	]
 }

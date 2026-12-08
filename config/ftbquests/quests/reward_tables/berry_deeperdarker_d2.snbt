@@ -5,64 +5,76 @@
 	order_index: 17
 	rewards: [
 		{
-			id: "0F8F1D593E95CFD5"
+			count: 12
+			id: "563923AA51256842"
 			item: {
 				count: 1
-				id: "minecraft:echo_shard"
+				id: "deeperdarker:angler_fish"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "312CE70B4BF4CA51"
+			count: 8
+			id: "F4B163C5528907D4"
 			item: {
 				count: 1
-				id: "deeperdarker:warden_carapace"
+				id: "deeperdarker:echo_sapling"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "12BA99CF29B7A4CB"
+			count: 8
+			id: "9F39E2FE825A6510"
 			item: {
 				count: 1
-				id: "minecraft:bread"
+				id: "deeperdarker:sculk_gleam"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "5419479D3DDE543C"
+			count: 6
+			id: "2C098C70848BF758"
 			item: {
 				count: 1
-				id: "minecraft:coal"
+				id: "deeperdarker:sculk_stone"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "1D200642A02B5048"
+			count: 4
+			id: "BE3E9AD931366AC4"
 			item: {
 				count: 1
-				id: "minecraft:torch"
+				id: "deeperdarker:cooked_angler_fish"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "2FE318B00DF29DAC"
+			count: 4
+			id: "0AAC473014D70486"
 			item: {
 				count: 1
-				id: "minecraft:apple"
+				id: "deeperdarker:echo_log"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "B1B2D88DD8869F3B"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "34D124356782AE82"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
 		}
 	]
 }

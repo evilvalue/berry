@@ -1,247 +1,80 @@
 {
 	id: "07285AD0A12B6501"
 	title: "Пчеловодство — старт"
-	loot_size: 1
+	loot_size: 2
 	order_index: 66
 	rewards: [
 		{
-			id: "0551E1E879276539"
+			count: 6
+			id: "4C3CD9137B5DA378"
 			item: {
 				count: 1
-				id: "minecraft:bread"
+				id: "productivebees:black_petrified_honey"
 			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "6CDA4E15D22A49E1"
+			item: {
+				count: 1
+				id: "productivebees:bottler"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "97D0D6D109966F52"
+			item: {
+				count: 1
+				id: "productivebees:catcher"
+			}
+			weight: 8.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "56FBABEE1E452D72"
+			id: "46EC2460DB70E92B"
 			item: {
 				count: 1
-				id: "minecraft:coal"
+				id: "productivebees:configurable_honeycomb"
 			}
+			weight: 4.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "236E1AFE6E065683"
+			id: "ACC3A9895BADE7C6"
 			item: {
 				count: 1
-				id: "minecraft:torch"
+				id: "productivebees:bee_cage"
 			}
+			weight: 4.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "452684B57EB1E239"
+			id: "C790B35FE2C65AC7"
 			item: {
 				count: 1
-				id: "minecraft:apple"
+				id: "productivebees:centrifuge"
 			}
+			weight: 2.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "306A1F7F9FC78F37"
-			item: {
-				count: 1
-				id: "minecraft:cooked_beef"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "51E671D113D797B5"
-			item: {
-				count: 1
-				id: "minecraft:string"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "06ED106D70D7E7B8"
-			item: {
-				count: 1
-				id: "minecraft:paper"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "1FE52CECF3E0099A"
-			item: {
-				count: 1
-				id: "minecraft:clay_ball"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0713FC08186635D6"
-			item: {
-				count: 1
-				id: "minecraft:bone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "562C836CEDF2B430"
-			item: {
-				count: 1
-				id: "minecraft:arrow"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5221EDA0D1A6BA39"
-			item: {
-				count: 1
-				id: "minecraft:sugar_cane"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "068E6C1C2679D0E0"
-			item: {
-				count: 1
-				id: "minecraft:leather"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2ECC5630384E7FC4"
-			item: {
-				count: 1
-				id: "minecraft:glowstone_dust"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "21FFA6B3464E0C84"
-			item: {
-				count: 1
-				id: "minecraft:slime_ball"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4B1C40313FFED28F"
+			id: "56C48E60B39468DF"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 2.0f
 		}
 		{
-			id: "70FFFB2A4556D270"
+			count: 2
+			id: "2A2FD24DB7D53599"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "24536445AEDC5A9C"
-			item: {
-				count: 1
-				id: "minecraft:lapis_lazuli"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0AA8D98D894B79A4"
-			item: {
-				count: 1
-				id: "minecraft:redstone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0874E893713E71D3"
-			item: {
-				count: 1
-				id: "minecraft:ender_pearl"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2D03CBFF544CD972"
-			item: {
-				count: 1
-				id: "minecraft:experience_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3F76F6FDD361F712"
-			item: {
-				count: 1
-				id: "minecraft:emerald"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0474BBC05FB42D42"
-			item: {
-				count: 1
-				id: "minecraft:amethyst_shard"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4258E16105D130D5"
-			item: {
-				count: 1
-				id: "minecraft:diamond"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "24F303F450E0076E"
-			item: {
-				count: 1
-				id: "minecraft:golden_apple"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 2.0f
 		}
 	]
 }

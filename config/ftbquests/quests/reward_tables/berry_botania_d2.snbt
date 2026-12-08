@@ -5,132 +5,76 @@
 	order_index: 5
 	rewards: [
 		{
-			id: "08346BAE879B4F0B"
+			count: 12
+			id: "0A443A9DF52E81E7"
 			item: {
 				count: 1
-				id: "botania:lexicon"
+				id: "botania:clayconia"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 12.0f
 		}
 		{
-			id: "04535F9FF0AAAF35"
+			count: 8
+			id: "EB7F1DAE3BFE6D6A"
 			item: {
 				count: 1
-				id: "botania:apothecary_default"
+				id: "masterfulbotany:mana_infuser"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "6C058DCB90EE22F6"
+			count: 8
+			id: "128B755A8A7CEB6E"
 			item: {
 				count: 1
-				id: "minecraft:bread"
+				id: "extrabotany:aerialite_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "3C098C631C2CFF69"
+			count: 6
+			id: "D0281DC913473E7D"
 			item: {
 				count: 1
-				id: "minecraft:coal"
+				id: "botania:endoflame"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "6CDB25B1EDC01AD8"
+			count: 4
+			id: "FA5439A2EC0278C9"
 			item: {
 				count: 1
-				id: "minecraft:torch"
+				id: "masterfulbotany:alfsteel_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "63BEF279878AFAF6"
+			count: 4
+			id: "517B737B18EC2C76"
 			item: {
 				count: 1
-				id: "minecraft:apple"
+				id: "extrabotany:challenge_ticket"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 4.0f
 		}
 		{
-			id: "06B5067E323A8B47"
+			count: 4
+			id: "43CE61A883345AC2"
 			item: {
 				count: 1
-				id: "thaumaturge:salis_mundus"
+				id: "minecraft:iron_ingot"
 			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
+			weight: 4.0f
 		}
 		{
-			id: "20CBA48C1FA02A6C"
+			count: 4
+			id: "042D70F6E6093744"
 			item: {
 				count: 1
-				id: "thaumaturge:essentia_crystal"
+				id: "minecraft:gold_ingot"
 			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "5973E7549D679FD7"
-			item: {
-				count: 1
-				id: "thaumaturge:crucible"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "1EDC5D0E59E44FA3"
-			item: {
-				count: 1
-				id: "thaumaturge:goggles_revealing"
-			}
-			count: 1
-			weight: 1.5f
-		}
-		{
-			id: "7E72C4710F4234F9"
-			item: {
-				count: 1
-				id: "thaumaturge:brain_box"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "0F3EC13DC53565EB"
-			item: {
-				count: 1
-				id: "thaumaturge:curio_rites"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "50CCE39D54D19462"
-			item: {
-				count: 1
-				id: "thaumaturge:vis_resonator"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
+			weight: 4.0f
 		}
 	]
 }

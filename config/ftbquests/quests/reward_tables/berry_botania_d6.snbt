@@ -1,451 +1,89 @@
 {
 	id: "3DF0FE99816B0D63"
 	title: "Ботаника — после 6 этапов"
-	loot_size: 1
+	loot_size: 2
 	order_index: 9
 	rewards: [
 		{
-			id: "7BDC34AF32F3D690"
+			count: 6
+			id: "CAFB2CF32C2D9CD2"
 			item: {
 				count: 1
-				id: "botania:lexicon"
+				id: "masterfulbotany:alfsteel_pick"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 10.0f
 		}
 		{
-			id: "0A2C5EC899B0DDFB"
-			item: {
-				count: 1
-				id: "botania:apothecary_default"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "342220DDCC0CEACE"
-			item: {
-				count: 1
-				id: "botania:mana_spreader"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5DC0CAE16911C48E"
-			item: {
-				count: 1
-				id: "botania:mana_pool"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "328EE23136A40975"
-			item: {
-				count: 1
-				id: "botania:pure_daisy"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2204139B12B80DB0"
-			item: {
-				count: 1
-				id: "botania:fertilizer"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "606DD351E49666B0"
-			item: {
-				count: 1
-				id: "botania:munchdew"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "116DEBC48654E54B"
-			item: {
-				count: 1
-				id: "botania:runic_altar"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3129E1E8F637FC93"
-			item: {
-				count: 1
-				id: "botania:endoflame"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4B58F2299A2C13A5"
+			count: 4
+			id: "DAE695FEEE9F56CD"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
 			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "70C6679F927B394D"
+			item: {
+				count: 1
+				id: "masterfulbotany:kvasir_mead"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "F791578876927E3C"
+			item: {
+				count: 1
+				id: "botania:fertilizer"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 3
+			id: "1B4352C501FD900C"
+			item: {
+				count: 1
+				id: "masterfulbotany:alfsteel_pylon"
+			}
+			weight: 6.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7157C6D5C511A562"
-			item: {
-				count: 1
-				id: "botania:clayconia"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "14C7285CDF1D1B64"
-			item: {
-				count: 1
-				id: "botania:mana_powder"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2C875BDF68ED84AE"
-			item: {
-				count: 1
-				id: "botania:mana_distributor"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0659FAEF807FB74D"
-			item: {
-				count: 1
-				id: "botania:exoflame"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6CD8092D7BB6C688"
-			item: {
-				count: 1
-				id: "botania:narslimmus"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "43C74390B24927E1"
-			item: {
-				count: 1
-				id: "botania:spark"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4ED1262B789CCE08"
-			item: {
-				count: 1
-				id: "botania:ender_air_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2285721B57E6F57A"
-			item: {
-				count: 1
-				id: "botania:rune_mana"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4CADA3920D42CC47"
-			item: {
-				count: 1
-				id: "botania:manasteel_chestplate"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "30257397825E27EE"
-			item: {
-				count: 1
-				id: "botania:bellethorn"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0FB3C0BF146B6FC9"
-			item: {
-				count: 1
-				id: "botania:hydroangeas"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "297762860A08E855"
-			item: {
-				count: 1
-				id: "botania:pollidisiac"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0FB0E92932406C2B"
-			item: {
-				count: 1
-				id: "botania:mana_mirror"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "21BD6AD7FFA8EE9A"
-			item: {
-				count: 1
-				id: "botania:agricarnation"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "12D6F6B1652FFE00"
-			item: {
-				count: 1
-				id: "botania:alchemy_catalyst"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2DDBA6E9FF95F539"
-			item: {
-				count: 1
-				id: "botania:terrasteel_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2E3664661A79FAEB"
-			item: {
-				count: 1
-				id: "botania:dreadthorn"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "47CCD37193821DBE"
-			item: {
-				count: 1
-				id: "botania:gourmaryllis"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "15A9660F4FFD530A"
-			item: {
-				count: 1
-				id: "botania:mana_pylon"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "15C57FD558041909"
+			id: "AC2C633A27663455"
 			item: {
 				count: 1
 				id: "botania:bubbell"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "3D8BD92EF3CC3DB0"
-			item: {
-				count: 1
-				id: "botania:rune_air"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2B6A63C4F7ED4C30"
-			item: {
-				count: 1
-				id: "botania:rosa_arcana"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "187CEA76A3B665A0"
-			item: {
-				count: 1
-				id: "botania:hopperhock"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "657B965D1118153A"
-			item: {
-				count: 1
-				id: "botania:elementium_ingot"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3A23F0B20A748B39"
-			item: {
-				count: 1
-				id: "botania:mana_ring"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "634A6150368475EC"
+			id: "614FA04B5B1BC519"
 			item: {
 				count: 1
-				id: "thaumaturge:arcane_workbench"
+				id: "masterfulbotany:alfsteel_sword"
 			}
+			weight: 2.0f
+		}
+		{
 			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "101063A6321265F6"
+			id: "D95DBCEF440556F5"
 			item: {
 				count: 1
-				id: "thaumaturge:table_wood"
+				id: "minecraft:iron_ingot"
 			}
-			count: 1
-			weight: 1.5f
+			weight: 2.0f
 		}
 		{
-			id: "6306277D2B147A66"
-			item: {
-				count: 1
-				id: "thaumaturge:alembic"
-			}
 			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "3D865E47A5D2A1CF"
+			id: "92A26E684E615E25"
 			item: {
 				count: 1
-				id: "thaumaturge:amulet_mundane"
+				id: "minecraft:gold_ingot"
 			}
-			count: 1
-			weight: 1.5f
-		}
-		{
-			id: "19F16ACFFAB15DA8"
-			item: {
-				count: 1
-				id: "thaumaturge:candle_holder_brass"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "70D4B627FB2EE227"
-			item: {
-				count: 1
-				id: "thaumaturge:hungry_chest"
-			}
-			count: 1
-			weight: 1.5f
-		}
-		{
-			id: "60F85DB5CCD40193"
-			item: {
-				count: 1
-				id: "thaumaturge:ingot_void"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "5092F4B3BF15AABA"
-			item: {
-				count: 1
-				id: "thaumaturge:module_aggression"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "65657079E5DDD30A"
-			item: {
-				count: 1
-				id: "thaumaturge:focal_manipulator"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
-		}
-		{
-			id: "7B3BEE3A9B0F2DDD"
-			item: {
-				count: 1
-				id: "thaumaturge:focus_1"
-			}
-			count: 2
-			weight: 1.5f
-			random_bonus: 2
+			weight: 2.0f
 		}
 	]
 }

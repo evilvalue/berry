@@ -5,74 +5,76 @@
 	order_index: 1
 	rewards: [
 		{
-			id: "775DBB590CD608BA"
-			item: {
-				count: 1
-				id: "minecraft:honeycomb"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "36B2F220C69E6185"
-			item: {
-				count: 1
-				id: "minecraft:honey_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6DF6F465349E7888"
+			count: 12
+			id: "6732D3E34ED09890"
 			item: {
 				count: 1
 				id: "productivebees:advanced_oak_beehive"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "3267C46D6791653D"
-			item: {
-				count: 1
-				id: "minecraft:beehive"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7D8C5801579D4D52"
-			item: {
-				count: 1
-				id: "productivebees:centrifuge"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "20EF3A5A6E03A92E"
-			item: {
-				count: 1
-				id: "productivebees:expansion_box_oak"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7597EFE83CAFFA3D"
+			count: 8
+			id: "617A48D22EAFE098"
 			item: {
 				count: 1
 				id: "productivebees:bee_cage"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "B80740DF9AF26753"
+			item: {
+				count: 1
+				id: "productivebees:centrifuge"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 6
+			id: "D2149E0BC844EAA8"
+			item: {
+				count: 1
+				id: "productivebees:expansion_box_oak"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "B3AE8F65EE1E2FED"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "1B86D15540950AEA"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "AC5472CF8E10FC08"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "E2BCE4CD8244E828"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 4.0f
 		}
 	]
 }

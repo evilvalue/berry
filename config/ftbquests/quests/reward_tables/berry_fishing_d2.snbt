@@ -5,84 +5,76 @@
 	order_index: 38
 	rewards: [
 		{
-			id: "1C85A4A1E1908C89"
-			item: {
-				count: 1
-				id: "starcatcher:humble_rod"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "09F4608AE522F967"
+			count: 12
+			id: "828AA1198DED772F"
 			item: {
 				count: 1
 				id: "starcatcher:almighty_worm"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "3B0360367333ED62"
-			item: {
-				count: 1
-				id: "starcatcher:oak_tackle_box_boat"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0BAEF7001F2AD2DE"
-			item: {
-				count: 1
-				id: "starcatcher:oak_fish_plaque"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0554F6B506B4241E"
-			item: {
-				count: 1
-				id: "starcatcher:hook"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "793DF555C6E956B4"
-			item: {
-				count: 1
-				id: "starcatcher:bobber"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "667658DF2F837EFE"
-			item: {
-				count: 1
-				id: "starcatcher:lush_bait"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "18BB11E721D07367"
+			count: 8
+			id: "001E1550C3F9BDD0"
 			item: {
 				count: 1
 				id: "starcatcher:aquarium"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "8AB399729C120E17"
+			item: {
+				count: 1
+				id: "starcatcher:bobber"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 6
+			id: "FE01C444ED06A4A2"
+			item: {
+				count: 1
+				id: "starcatcher:hook"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "F63EB1831A2EE43E"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "4F7A371897A58D0E"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "09E79AF501C16D1D"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "E53DF3191C3A83B0"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 4.0f
 		}
 	]
 }

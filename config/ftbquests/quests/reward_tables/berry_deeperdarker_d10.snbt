@@ -1,447 +1,98 @@
 {
 	id: "79BA717B2B2A08E2"
 	title: "Глубины и Тьма — после 10 этапов"
-	loot_size: 1
+	loot_size: 3
 	order_index: 16
 	rewards: [
 		{
-			id: "415C0EB5D54315F9"
-			item: {
-				count: 1
-				id: "minecraft:echo_shard"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4EDCBD064B9C5EDB"
-			item: {
-				count: 1
-				id: "deeperdarker:warden_carapace"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5A984BC0D3123116"
-			item: {
-				count: 1
-				id: "deeperdarker:reinforced_echo_shard"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "56C1A22848AC4A33"
-			item: {
-				count: 1
-				id: "deeperdarker:warden_upgrade_smithing_template"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "070FE09C59160B4C"
-			item: {
-				count: 1
-				id: "deeperdarker:heart_of_the_deep"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0C96788A27D570BD"
-			item: {
-				count: 1
-				id: "deeperdarker:ancient_compass"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "267DC70895D7F882"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_stone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5AD49DD196EDEA97"
-			item: {
-				count: 1
-				id: "deeperdarker:echo_sapling"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3B0BCCA0ED2C49FB"
-			item: {
-				count: 1
-				id: "deeperdarker:angler_fish"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7F779EA549E00FE7"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_gleam"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "5F2C8CAAD17D5C91"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_stone_bricks"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7A415A41A014907B"
-			item: {
-				count: 1
-				id: "deeperdarker:grime_ball"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "52579302482BAC20"
-			item: {
-				count: 1
-				id: "deeperdarker:cooked_angler_fish"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "01F56CE3020ACCF5"
+			count: 3
+			id: "0B5144FC1F40796D"
 			item: {
 				count: 1
 				id: "deeperdarker:soundproof_glass"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "0C8F8C8C4E47E3AB"
-			item: {
-				count: 1
-				id: "deeperdarker:gloomslate"
-			}
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "260EFCBF74CA009A"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "40249FBF9C0F0312"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_transmitter"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0AD8C3C2F88181FB"
-			item: {
-				count: 1
-				id: "deeperdarker:echo_log"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2EF981FCA4F0A18E"
-			item: {
-				count: 1
-				id: "deeperdarker:chiseled_sculk_stone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "272C98B3A0F44E82"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_upgrade_smithing_template"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "69F8966D3BA85DAA"
-			item: {
-				count: 1
-				id: "deeperdarker:grime_brick"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4C4F8D39BAEE9978"
-			item: {
-				count: 1
-				id: "deeperdarker:polished_sculk_stone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4FE88D3DA877BCFB"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_plate"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2565AE63DCA7D320"
+			id: "D787B5FBFC509ECA"
 			item: {
 				count: 1
 				id: "deeperdarker:blooming_stem"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "6909F3E23921D1A3"
+			count: 2
+			id: "8D9C2F25221518CE"
 			item: {
 				count: 1
-				id: "deeperdarker:sonorous_staff"
+				id: "deeperdarker:chiseled_sculk_stone"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 8.0f
 		}
 		{
-			id: "6ABA50850C2BEDBF"
+			count: 2
+			id: "32E9D351EC5C6764"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate_bricks"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 4.0f
 		}
 		{
-			id: "5D4361113BD45022"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_leggings"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "59E288F19DDFCCAC"
+			id: "561EA0BC6001D65F"
 			item: {
 				count: 1
-				id: "deeperdarker:resonarium_axe"
+				id: "deeperdarker:grime_brick"
 			}
+			weight: 4.0f
+		}
+		{
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "4DB00589AB9DB9DE"
+			id: "EA03C3BC8C6FBF1B"
 			item: {
 				count: 1
-				id: "deeperdarker:resonarium_helmet"
+				id: "deeperdarker:polished_sculk_stone"
 			}
+			weight: 4.0f
+		}
+		{
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "18C86FE39AA55A59"
+			id: "4980108ED027AC33"
 			item: {
 				count: 1
-				id: "deeperdarker:bloom_berries"
+				id: "deeperdarker:resonarium_plate"
 			}
-			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "4FA75EE132DEB8B5"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_pickaxe"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "7A1C00C5A6467F47"
+			id: "035896D9CC32CF17"
 			item: {
 				count: 1
-				id: "deeperdarker:sculk_grime"
+				id: "minecraft:iron_ingot"
 			}
-			count: 2
 			weight: 1.0f
-			random_bonus: 2
 		}
 		{
-			id: "4F2B15693D5A35EB"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_sword"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "4F401C71FC2AFEA3"
+			id: "97A9C22AF7462C87"
 			item: {
 				count: 1
-				id: "deeperdarker:resonarium_shovel"
+				id: "minecraft:gold_ingot"
 			}
+			weight: 1.0f
+		}
+		{
 			count: 1
+			id: "C3E4A0F2F6EDA80F"
+			item: {
+				count: 1
+				id: "deeperdarker:ancient_compass"
+			}
 			weight: 0.5f
-		}
-		{
-			id: "64DC1268047E13B5"
-			item: {
-				count: 1
-				id: "deeperdarker:soul_crystal"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "746FCC7CFE31D4D5"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_hoe"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "252CA8C7908F7D84"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_chestplate"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "0185303B776EFD89"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_boots"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "0C506B8E13426972"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_bone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "125037CBE2167517"
-			item: {
-				count: 1
-				id: "deeperdarker:soul_dust"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6EBFF591BFA50758"
-			item: {
-				count: 1
-				id: "deeperdarker:ice_lily"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3CA244925C6E2D79"
-			item: {
-				count: 1
-				id: "deeperdarker:soul_elytra"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "763169235BBA12D8"
-			item: {
-				count: 1
-				id: "deeperdarker:lily_flower"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4ED0CF3D2D6ECC0F"
-			item: {
-				count: 1
-				id: "deeperdarker:sculk_jaw"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0D6E2EBA9A052463"
-			item: {
-				count: 1
-				id: "deeperdarker:crystallized_amber"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
 		}
 	]
 }

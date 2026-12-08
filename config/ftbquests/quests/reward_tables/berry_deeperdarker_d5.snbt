@@ -1,107 +1,89 @@
 {
 	id: "6C9BA4B5CA0CCD8E"
 	title: "Глубины и Тьма — после 5 этапов"
-	loot_size: 1
+	loot_size: 2
 	order_index: 20
 	rewards: [
 		{
-			id: "5721476F5A327FE8"
+			count: 6
+			id: "8610410D19C2C7F9"
 			item: {
 				count: 1
-				id: "minecraft:echo_shard"
+				id: "deeperdarker:chiseled_sculk_stone"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "4F1F7F391B025CDE"
+			count: 4
+			id: "0A5473DECB0DC2EF"
 			item: {
 				count: 1
-				id: "deeperdarker:warden_carapace"
+				id: "deeperdarker:gloomslate_bricks"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "766F1985104BBB4C"
+			count: 4
+			id: "C1923F24816B3E07"
 			item: {
 				count: 1
-				id: "deeperdarker:reinforced_echo_shard"
+				id: "deeperdarker:grime_brick"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "1F87EE852B95264A"
+			count: 3
+			id: "BC5CF3310D4758F8"
 			item: {
 				count: 1
-				id: "deeperdarker:warden_upgrade_smithing_template"
+				id: "deeperdarker:polished_sculk_stone"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "2F0E4C072355A047"
+			count: 3
+			id: "B17192C10B48AC2B"
 			item: {
 				count: 1
-				id: "deeperdarker:heart_of_the_deep"
+				id: "deeperdarker:resonarium_plate"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "6BFD5E419A7A9638"
-			item: {
-				count: 1
-				id: "deeperdarker:ancient_compass"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "06B15BCBC3325031"
+			id: "56FB06EBA57C5E59"
 			item: {
 				count: 1
-				id: "deeperdarker:sculk_stone"
+				id: "deeperdarker:resonarium_sword"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "44073F6CEA71D134"
+			count: 2
+			id: "BBCB5025FD0ED0B0"
 			item: {
 				count: 1
-				id: "deeperdarker:echo_sapling"
+				id: "deeperdarker:resonarium_upgrade_smithing_template"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 2.0f
 		}
 		{
-			id: "0F371315733FCA99"
+			count: 2
+			id: "1A238190A128E499"
 			item: {
 				count: 1
-				id: "deeperdarker:angler_fish"
+				id: "minecraft:iron_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 2.0f
 		}
 		{
-			id: "7E223CD8DD31BAD5"
+			count: 2
+			id: "42CB76F0E137109E"
 			item: {
 				count: 1
-				id: "deeperdarker:sculk_gleam"
+				id: "minecraft:gold_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 2.0f
 		}
 	]
 }

@@ -36,7 +36,7 @@
 				{
 					id: "38205CC1890AD61C"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -74,7 +74,7 @@
 				{
 					id: "0837F98FB619BF8C"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -108,7 +108,7 @@
 				{
 					id: "1D502DBDA31F81C4"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -183,7 +183,7 @@
 				{
 					id: "24F0CFA9B92380DC"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -220,7 +220,7 @@
 				{
 					id: "61F4FB5A2CF8F032"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -257,7 +257,7 @@
 				{
 					id: "31EEA5CFD52476FB"
 					type: "xp"
-					xp: 15
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -293,7 +293,7 @@
 				{
 					id: "266F2AB22A13233D"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -330,7 +330,7 @@
 				{
 					id: "6FB756990DA1ED5C"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -367,7 +367,7 @@
 				{
 					id: "36C22EFAA848CC2C"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -404,7 +404,7 @@
 				{
 					id: "4D2F18EC188A83F0"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -441,7 +441,7 @@
 				{
 					id: "2E4DEEE886C5E541"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true

@@ -1,257 +1,80 @@
 {
 	id: "738428E0B664AEAB"
 	title: "Ботаника — старт"
-	loot_size: 1
+	loot_size: 2
 	order_index: 67
 	rewards: [
 		{
-			id: "138863607BDBDC42"
+			count: 6
+			id: "A298D2C6B990B409"
 			item: {
 				count: 1
-				id: "minecraft:bread"
+				id: "botania:endoflame"
 			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "A71A29C27407AAA9"
+			item: {
+				count: 1
+				id: "masterfulbotany:alfsteel_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "5C4ECCB2CB5BD062"
+			item: {
+				count: 1
+				id: "extrabotany:challenge_ticket"
+			}
+			weight: 8.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6EF7EC19D19EB563"
+			id: "C55D28FCB724AD35"
 			item: {
 				count: 1
-				id: "minecraft:coal"
+				id: "botania:exoflame"
 			}
+			weight: 4.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0111FE4E19E4B0D4"
+			id: "03A1D7FCC2D58EDF"
 			item: {
 				count: 1
-				id: "minecraft:torch"
+				id: "masterfulbotany:alfsteel_pick"
 			}
+			weight: 4.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "41A2A58648F8E447"
+			id: "EC7CB665480802C0"
 			item: {
 				count: 1
-				id: "minecraft:apple"
+				id: "botania:fallen_kanade"
 			}
+			weight: 2.0f
+		}
+		{
 			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "55A7784A1E0E3388"
-			item: {
-				count: 1
-				id: "minecraft:cooked_beef"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "32AB6D485246E28A"
-			item: {
-				count: 1
-				id: "minecraft:string"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "3067035DBA3E8968"
-			item: {
-				count: 1
-				id: "minecraft:paper"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "26C229E0BF34A614"
-			item: {
-				count: 1
-				id: "minecraft:clay_ball"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6DA72A65C5EDA28E"
-			item: {
-				count: 1
-				id: "minecraft:bone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2C910E2BB059A32E"
-			item: {
-				count: 1
-				id: "minecraft:arrow"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "222CCA43B8D578AC"
-			item: {
-				count: 1
-				id: "minecraft:sugar_cane"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6D97190E2B3608B2"
-			item: {
-				count: 1
-				id: "minecraft:leather"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "79D368E3B930DA0A"
-			item: {
-				count: 1
-				id: "minecraft:glowstone_dust"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "27E28336AE44110A"
-			item: {
-				count: 1
-				id: "minecraft:slime_ball"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3EE55C1CDB06B443"
+			id: "E4AFDD1B345C373F"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 2.0f
 		}
 		{
-			id: "155051C11FD3AFF9"
+			count: 2
+			id: "BED5BF405EC698EA"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3EAAB41D1BD6C479"
-			item: {
-				count: 1
-				id: "minecraft:lapis_lazuli"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "2A4C1C1487319ED3"
-			item: {
-				count: 1
-				id: "minecraft:redstone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "17EB3A810E9CAD7B"
-			item: {
-				count: 1
-				id: "minecraft:ender_pearl"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "6DAC8A0CBFE10D3E"
-			item: {
-				count: 1
-				id: "minecraft:experience_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7C1ECF01FE419F0E"
-			item: {
-				count: 1
-				id: "minecraft:emerald"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "23F394EF464D78FF"
-			item: {
-				count: 1
-				id: "minecraft:amethyst_shard"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4CACC5596B876D54"
-			item: {
-				count: 1
-				id: "minecraft:honey_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "12B2C22839D8F6DA"
-			item: {
-				count: 1
-				id: "minecraft:diamond"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "05B00A35EBAF846D"
-			item: {
-				count: 1
-				id: "minecraft:golden_apple"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 2.0f
 		}
 	]
 }

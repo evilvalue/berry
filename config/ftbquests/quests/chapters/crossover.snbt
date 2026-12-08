@@ -113,7 +113,7 @@
 				{
 					id: "32F85E9F7FDBE224"
 					type: "xp"
-					xp: 25
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -150,7 +150,7 @@
 				{
 					id: "6CF8C41DF540B00C"
 					type: "xp"
-					xp: 25
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -187,7 +187,7 @@
 				{
 					id: "662AB26FA8AA593E"
 					type: "xp"
-					xp: 25
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -221,7 +221,7 @@
 				{
 					id: "238120CD4348673E"
 					type: "xp"
-					xp: 25
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -245,7 +245,7 @@
 			x: 6.06d
 			y: 2.54d
 			dependencies: [
-				"4C5BB4A737DCFE4E"
+				"43F8E273E718F053"
 				"366E97505BE1C63D"
 			]
 			icon: {
@@ -257,15 +257,15 @@
 			dependencies: [
 				"526CD97B585DE6E8"
 				"1635774F1F2B5D74"
-				"10522D9C96BC64BF"
-				"17D071A93890B64F"
+				"069E804F72F94771"
+				"5C56B12FDFC1D8E4"
 			]
 			shape: "gear"
 			rewards: [
 				{
 					id: "36D1C91EF4A12BAC"
 					type: "xp"
-					xp: 150
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true
@@ -317,7 +317,7 @@
 				{
 					id: "7342CBD9E5C6742B"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 				{
 					exclude_from_claim_all: true

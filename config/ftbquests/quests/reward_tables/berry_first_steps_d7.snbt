@@ -1,204 +1,89 @@
 {
 	id: "7FE28BBE08962212"
 	title: "Первые шаги — после 7 этапов"
-	loot_size: 1
+	loot_size: 2
 	order_index: 35
 	rewards: [
 		{
-			id: "2070256D4BD0861A"
+			count: 6
+			id: "46D5F1B31D16561A"
 			item: {
 				count: 1
-				id: "minecraft:oak_log"
+				id: "minecraft:bread"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "0100BBD4CD951071"
-			item: {
-				count: 1
-				id: "minecraft:crafting_table"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "213DD5F88A046F64"
-			item: {
-				count: 1
-				id: "minecraft:white_bed"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "0F0BEF463EEE0503"
+			count: 4
+			id: "627C6D615B251EC1"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 10.0f
 		}
 		{
-			id: "338000E68382E980"
-			item: {
-				count: 1
-				id: "minecraft:wooden_pickaxe"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "51D49D66FABFEEBE"
-			item: {
-				count: 1
-				id: "minecraft:cobblestone"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4A3EC62B57FF00D5"
-			item: {
-				count: 1
-				id: "minecraft:furnace"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "41AC64AE03228417"
+			id: "53AB6F9FC8CC6BA0"
 			item: {
 				count: 1
 				id: "minecraft:stone_pickaxe"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 10.0f
 		}
 		{
-			id: "154FF26D2F7C7825"
+			count: 1
+			id: "C9E3CED8708C9BFC"
 			item: {
 				count: 1
-				id: "minecraft:torch"
+				id: "minecraft:wooden_pickaxe"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "6CDC4EEBB6B8A879"
+			count: 3
+			id: "7A4D63364E98696A"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 6.0f
 		}
 		{
-			id: "262093F28C227AD8"
-			item: {
-				count: 1
-				id: "minecraft:iron_boots"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "3397F37A883B2E7B"
-			item: {
-				count: 1
-				id: "minecraft:iron_chestplate"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "24E0627C78411D03"
-			item: {
-				count: 1
-				id: "minecraft:barrel"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "36CD0C5A3119A4FB"
-			item: {
-				count: 1
-				id: "minecraft:iron_leggings"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "6DA722FA24AAE563"
+			id: "5BC0CBD378F078AF"
 			item: {
 				count: 1
 				id: "minecraft:iron_pickaxe"
 			}
+			weight: 6.0f
+		}
+		{
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "61614FB65142D0F1"
-			item: {
-				count: 1
-				id: "minecraft:bucket"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7642D65B2F068D6D"
-			item: {
-				count: 1
-				id: "minecraft:bundle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "0A8A2D1FDBED6C41"
+			id: "A076543424B6E912"
 			item: {
 				count: 1
 				id: "minecraft:iron_sword"
 			}
-			count: 1
-			weight: 0.5f
+			weight: 2.0f
 		}
 		{
-			id: "1EFF3348E0ABB0FC"
-			item: {
-				count: 1
-				id: "minecraft:compass"
-			}
 			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "017470DB9C129ED1"
-			item: {
-				count: 1
-				id: "minecraft:iron_helmet"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "1C46A631DD69EACE"
+			id: "0D4FF6FC43F9CD70"
 			item: {
 				count: 1
 				id: "minecraft:shield"
 			}
+			weight: 2.0f
+		}
+		{
 			count: 1
-			weight: 0.5f
+			id: "93531EF448F57C7F"
+			item: {
+				count: 1
+				id: "minecraft:iron_boots"
+			}
+			weight: 2.0f
 		}
 	]
 }

@@ -5,72 +5,76 @@
 	order_index: 25
 	rewards: [
 		{
-			id: "07B0967610F21DB1"
-			item: {
-				count: 1
-				id: "deeperdarker:resonarium_sword"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "329C06D43FF5E056"
-			item: {
-				count: 1
-				id: "minecraft:compass"
-			}
-			count: 1
-			weight: 0.5f
-		}
-		{
-			id: "6606FB7CB93647BC"
-			item: {
-				count: 1
-				id: "deeperdarker:warden_carapace"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "3F2EA36BBAEAF16D"
-			item: {
-				count: 1
-				id: "minecraft:sculk"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "41A6C1E10DB06119"
-			item: {
-				count: 1
-				id: "minecraft:oak_boat"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "7480152626D66AF1"
-			item: {
-				count: 1
-				id: "minecraft:ender_pearl"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "77BAD859B7F6A3A9"
+			count: 12
+			id: "125925FD7E7502EE"
 			item: {
 				count: 1
 				id: "minecraft:filled_map"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
+		}
+		{
+			count: 8
+			id: "D78B26DA4A6520F0"
+			item: {
+				count: 1
+				id: "minecraft:compass"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 1
+			id: "590917DAEE64FED5"
+			item: {
+				count: 1
+				id: "minecraft:oak_boat"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 6
+			id: "7C7C6CEAE31BE1B4"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "F89581B33495B079"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "A70AB6FA59B979C7"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "9B56715D5EB3C559"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "BAFCECD977B9094F"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			weight: 4.0f
 		}
 	]
 }

@@ -5,64 +5,76 @@
 	order_index: 0
 	rewards: [
 		{
-			id: "669A5414DC41BA51"
-			item: {
-				count: 1
-				id: "minecraft:honeycomb"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "4324237914EF3EEE"
-			item: {
-				count: 1
-				id: "minecraft:honey_bottle"
-			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
-		}
-		{
-			id: "24EACAC62EF5F9D8"
+			count: 12
+			id: "67C06458B15E522B"
 			item: {
 				count: 1
 				id: "productivebees:advanced_oak_beehive"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "0ACD99A62B73E033"
+			count: 8
+			id: "E9CAC70671EDC23E"
 			item: {
 				count: 1
-				id: "minecraft:beehive"
+				id: "productivebees:black_petrified_honey"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 12.0f
 		}
 		{
-			id: "7DB809200A2CBDDC"
+			count: 8
+			id: "5F0E701F5D5D4FE4"
 			item: {
 				count: 1
-				id: "minecraft:bread"
+				id: "productivebees:bottler"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
 		}
 		{
-			id: "3949CD61AD2CFC59"
+			count: 6
+			id: "6608CFF94CBC3E0D"
 			item: {
 				count: 1
-				id: "minecraft:coal"
+				id: "productivebees:catcher"
 			}
-			count: 2
-			weight: 1.0f
-			random_bonus: 2
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "0EA2395CC7764F1E"
+			item: {
+				count: 1
+				id: "productivebees:configurable_honeycomb"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "6B8E0464FA732A56"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "546F2E0F93CEA45A"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "3E5528FCC3ED12D4"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 4.0f
 		}
 	]
 }
