@@ -3,7 +3,7 @@
 	chapter_group.65B288939F3A00D3.title: "Дом и кухня"
 	chapter_group.31DE0D05866A3E72.title: "Магия"
 	chapter_group.5ACFB93F9C2A7E9B.title: "Приключения"
-	chapter.2D199FCC366459F9.title: ["",{"text":"П","color":"#FFF3B0"},{"text":"ч","color":"#F9E9A1"},{"text":"е","color":"#F2DF92"},{"text":"л","color":"#ECD583"},{"text":"о","color":"#E5CB74"},{"text":"в","color":"#DFC165"},{"text":"о","color":"#D8B856"},{"text":"д","color":"#D2AE47"},{"text":"с","color":"#CBA438"},{"text":"т","color":"#C59A29"},{"text":"в","color":"#BE901A"},{"text":"о","color":"#B8860B"}]
+	chapter.2D199FCC366459F9.title: '["",{"text":"П","color":"#FFF3B0"},{"text":"ч","color":"#F9E9A1"},{"text":"е","color":"#F2DF92"},{"text":"л","color":"#ECD583"},{"text":"о","color":"#E5CB74"},{"text":"в","color":"#DFC165"},{"text":"о","color":"#D8B856"},{"text":"д","color":"#D2AE47"},{"text":"с","color":"#CBA438"},{"text":"т","color":"#C59A29"},{"text":"в","color":"#BE901A"},{"text":"о","color":"#B8860B"}]'
 	chapter.2D199FCC366459F9.chapter_subtitle: [
 		"Ульи, соты и продуктивная пасека."
 	]
@@ -43,7 +43,7 @@
 	quest.5A059C975615E811.quest_desc: [
 		"Особые соты нужны для продвинутых пчёл и апгрейдов."
 	]
-	chapter.4F5660F36BEBD8DF.title: ["",{"text":"Б","color":"#E6F9D9"},{"text":"о","color":"#CEEAC1"},{"text":"т","color":"#B6DBA8"},{"text":"а","color":"#9ECC90"},{"text":"н","color":"#87BC77"},{"text":"и","color":"#6FAD5F"},{"text":"к","color":"#579E46"},{"text":"а","color":"#3F8F2E"}]
+	chapter.4F5660F36BEBD8DF.title: '["",{"text":"Б","color":"#E6F9D9"},{"text":"о","color":"#CEEAC1"},{"text":"т","color":"#B6DBA8"},{"text":"а","color":"#9ECC90"},{"text":"н","color":"#87BC77"},{"text":"и","color":"#6FAD5F"},{"text":"к","color":"#579E46"},{"text":"а","color":"#3F8F2E"}]'
 	chapter.4F5660F36BEBD8DF.chapter_subtitle: [
 		"Мана, руны и террасталь."
 	]
@@ -368,7 +368,7 @@
 	quest.5D903155F564E6C0.quest_desc: [
 		"Напиток мудрости: даёт опыт и открывает рецепты северных рун."
 	]
-	chapter.718DA6CF4BB19B0B.title: ["",{"text":"П","color":"#FFE3C7"},{"text":"е","color":"#F9DBBD"},{"text":"р","color":"#F3D2B2"},{"text":"е","color":"#EDCAA8"},{"text":"к","color":"#E7C19D"},{"text":"р","color":"#E1B993"},{"text":"ё","color":"#DBB088"},{"text":"с","color":"#D5A87E"},{"text":"т","color":"#CF9F73"},{"text":"к","color":"#C99769"},{"text":"и","color":"#C38E5E"},{"text":" ","color":"#BD8654"},{"text":"ш","color":"#B77D49"},{"text":"к","color":"#B1753F"},{"text":"о","color":"#AB6C34"},{"text":"л","color":"#A5642A"}]
+	chapter.718DA6CF4BB19B0B.title: '["",{"text":"П","color":"#FFE3C7"},{"text":"е","color":"#F9DBBD"},{"text":"р","color":"#F3D2B2"},{"text":"е","color":"#EDCAA8"},{"text":"к","color":"#E7C19D"},{"text":"р","color":"#E1B993"},{"text":"ё","color":"#DBB088"},{"text":"с","color":"#D5A87E"},{"text":"т","color":"#CF9F73"},{"text":"к","color":"#C99769"},{"text":"и","color":"#C38E5E"},{"text":" ","color":"#BD8654"},{"text":"ш","color":"#B77D49"},{"text":"к","color":"#B1753F"},{"text":"о","color":"#AB6C34"},{"text":"л","color":"#A5642A"}]'
 	chapter.718DA6CF4BB19B0B.chapter_subtitle: [
 		"Шесть рецептов на стыке Ботаники, Тауматургии и Малума."
 	]
@@ -404,7 +404,7 @@
 	quest.366E97505BE1C63D.quest_desc: [
 		"Раздробите камень душ и промойте дроблёнку в воде — получится &eочищенный камень душ&r. С него начинается мост Малум → Тауматургия: в мана-бассейне с алхимическим катализатором он превращается в янтарь."
 	]
-	chapter.1C4F5B2103833AC5.title: ["",{"text":"Г","color":"#DCD6FF"},{"text":"л","color":"#D0C9F5"},{"text":"у","color":"#C3BCEB"},{"text":"б","color":"#B7AFE2"},{"text":"и","color":"#AAA3D8"},{"text":"н","color":"#9E96CE"},{"text":"ы","color":"#9289C4"},{"text":" ","color":"#857CBB"},{"text":"и","color":"#796FB1"},{"text":" ","color":"#6D62A7"},{"text":"Т","color":"#60569D"},{"text":"ь","color":"#544994"},{"text":"м","color":"#473C8A"},{"text":"а","color":"#3B2F80"}]
+	chapter.1C4F5B2103833AC5.title: '["",{"text":"Г","color":"#DCD6FF"},{"text":"л","color":"#D0C9F5"},{"text":"у","color":"#C3BCEB"},{"text":"б","color":"#B7AFE2"},{"text":"и","color":"#AAA3D8"},{"text":"н","color":"#9E96CE"},{"text":"ы","color":"#9289C4"},{"text":" ","color":"#857CBB"},{"text":"и","color":"#796FB1"},{"text":" ","color":"#6D62A7"},{"text":"Т","color":"#60569D"},{"text":"ь","color":"#544994"},{"text":"м","color":"#473C8A"},{"text":"а","color":"#3B2F80"}]'
 	chapter.1C4F5B2103833AC5.chapter_subtitle: [
 		"Скалк, Потусторонье и его стражи."
 	]
@@ -560,7 +560,7 @@
 	quest.55444CC0FEBA8ED1.quest_desc: [
 		"Стекло не пропускает звук — страж вас не услышит."
 	]
-	chapter.33B94415A694B259.title: ["",{"text":"И","color":"#FFF0C2"},{"text":"с","color":"#FAE9B7"},{"text":"с","color":"#F5E1AD"},{"text":"л","color":"#F0DAA2"},{"text":"е","color":"#EBD298"},{"text":"д","color":"#E6CB8D"},{"text":"о","color":"#E1C482"},{"text":"в","color":"#DCBC78"},{"text":"а","color":"#D8B56D"},{"text":"н","color":"#D3AE62"},{"text":"и","color":"#CEA658"},{"text":"е","color":"#C99F4D"},{"text":" ","color":"#C49842"},{"text":"м","color":"#BF9038"},{"text":"и","color":"#BA892D"},{"text":"р","color":"#B58123"},{"text":"а","color":"#B07A18"}]
+	chapter.33B94415A694B259.title: '["",{"text":"И","color":"#FFF0C2"},{"text":"с","color":"#FAE9B7"},{"text":"с","color":"#F5E1AD"},{"text":"л","color":"#F0DAA2"},{"text":"е","color":"#EBD298"},{"text":"д","color":"#E6CB8D"},{"text":"о","color":"#E1C482"},{"text":"в","color":"#DCBC78"},{"text":"а","color":"#D8B56D"},{"text":"н","color":"#D3AE62"},{"text":"и","color":"#CEA658"},{"text":"е","color":"#C99F4D"},{"text":" ","color":"#C49842"},{"text":"м","color":"#BF9038"},{"text":"и","color":"#BA892D"},{"text":"р","color":"#B58123"},{"text":"а","color":"#B07A18"}]'
 	chapter.33B94415A694B259.chapter_subtitle: [
 		"Биомы, структуры и первые находки."
 	]
@@ -608,7 +608,7 @@
 	quest.63CC391188E7B1D9.quest_desc: [
 		"Глаз Эндера находит крепость — путь к Краю."
 	]
-	chapter.5D145EF72236D4E4.title: ["",{"text":"П","color":"#E8F7C8"},{"text":"е","color":"#D9ECB7"},{"text":"р","color":"#C9E1A6"},{"text":"в","color":"#BAD695"},{"text":"ы","color":"#AACB84"},{"text":"е","color":"#9BC073"},{"text":" ","color":"#8CB662"},{"text":"ш","color":"#7CAB51"},{"text":"а","color":"#6DA040"},{"text":"г","color":"#5D952F"},{"text":"и","color":"#4E8A1E"}]
+	chapter.5D145EF72236D4E4.title: '["",{"text":"П","color":"#E8F7C8"},{"text":"е","color":"#D9ECB7"},{"text":"р","color":"#C9E1A6"},{"text":"в","color":"#BAD695"},{"text":"ы","color":"#AACB84"},{"text":"е","color":"#9BC073"},{"text":" ","color":"#8CB662"},{"text":"ш","color":"#7CAB51"},{"text":"а","color":"#6DA040"},{"text":"г","color":"#5D952F"},{"text":"и","color":"#4E8A1E"}]'
 	chapter.5D145EF72236D4E4.chapter_subtitle: [
 		"Выжить, обустроиться и добыть первый алмаз."
 	]
@@ -732,7 +732,7 @@
 	quest.1D63742B0C44DA3F.quest_desc: [
 		"Ищите в городах Края корабли с &eэлитрами&r."
 	]
-	chapter.02D5430D1DDBF3DD.title: ["",{"text":"Р","color":"#D6F4FF"},{"text":"ы","color":"#CAECF8"},{"text":"б","color":"#BDE3F1"},{"text":"а","color":"#B1DBEA"},{"text":"л","color":"#A5D2E3"},{"text":"к","color":"#99CADC"},{"text":"а","color":"#8CC1D5"},{"text":" ","color":"#80B9CE"},{"text":"и","color":"#74B1C8"},{"text":" ","color":"#67A8C1"},{"text":"у","color":"#5BA0BA"},{"text":"л","color":"#4F97B3"},{"text":"о","color":"#438FAC"},{"text":"в","color":"#3686A5"},{"text":"ы","color":"#2A7E9E"}]
+	chapter.02D5430D1DDBF3DD.title: '["",{"text":"Р","color":"#D6F4FF"},{"text":"ы","color":"#CAECF8"},{"text":"б","color":"#BDE3F1"},{"text":"а","color":"#B1DBEA"},{"text":"л","color":"#A5D2E3"},{"text":"к","color":"#99CADC"},{"text":"а","color":"#8CC1D5"},{"text":" ","color":"#80B9CE"},{"text":"и","color":"#74B1C8"},{"text":" ","color":"#67A8C1"},{"text":"у","color":"#5BA0BA"},{"text":"л","color":"#4F97B3"},{"text":"о","color":"#438FAC"},{"text":"в","color":"#3686A5"},{"text":"ы","color":"#2A7E9E"}]'
 	chapter.02D5430D1DDBF3DD.chapter_subtitle: [
 		"Удочки, наживка и редкие уловы."
 	]
@@ -776,7 +776,7 @@
 	quest.72CD44A4B31F235E.quest_desc: [
 		"Аврора — легендарный улов Starcatcher: базовый шанс 10, но вываживание очень тяжёлое — 500 HP и заморозка при промахе. Берите лучшую удочку, приманку и терпение."
 	]
-	chapter.9C1B7F3A2D4E5086.title: ["",{"text":"И","color":"#FFE9A6"},{"text":"х","color":"#E6BF6F"},{"text":"о","color":"#CC9537"},{"text":"р","color":"#B36B00"}]
+	chapter.9C1B7F3A2D4E5086.title: '["",{"text":"И","color":"#FFE9A6"},{"text":"х","color":"#E6BF6F"},{"text":"о","color":"#CC9537"},{"text":"р","color":"#B36B00"}]'
 	chapter.9C1B7F3A2D4E5086.chapter_subtitle: [
 		"Высшая алхимия: ихор, протоглина и маршрут к 100%."
 	]
@@ -807,7 +807,7 @@
 		"&7Для пути к ихору протоглина не нужна. Она входит в 100% главы и пригодится позже: позволяет автоматически менять инструмент в руке под добываемый блок."
 	]
 }
-	chapter.7FCC78DB976BC3BD.title: ["",{"text":"К","color":"#FFE0C2"},{"text":"у","color":"#F8D6B5"},{"text":"х","color":"#F2CBA9"},{"text":"н","color":"#EBC19C"},{"text":"я","color":"#E4B790"},{"text":" ","color":"#DEAC83"},{"text":"и","color":"#D7A276"},{"text":" ","color":"#D0986A"},{"text":"п","color":"#C98E5D"},{"text":"о","color":"#C38350"},{"text":"г","color":"#BC7944"},{"text":"р","color":"#B56F37"},{"text":"е","color":"#AF642B"},{"text":"б","color":"#A85A1E"}]
+	chapter.7FCC78DB976BC3BD.title: '["",{"text":"К","color":"#FFE0C2"},{"text":"у","color":"#F8D6B5"},{"text":"х","color":"#F2CBA9"},{"text":"н","color":"#EBC19C"},{"text":"я","color":"#E4B790"},{"text":" ","color":"#DEAC83"},{"text":"и","color":"#D7A276"},{"text":" ","color":"#D0986A"},{"text":"п","color":"#C98E5D"},{"text":"о","color":"#C38350"},{"text":"г","color":"#BC7944"},{"text":"р","color":"#B56F37"},{"text":"е","color":"#AF642B"},{"text":"б","color":"#A85A1E"}]'
 	chapter.7FCC78DB976BC3BD.chapter_subtitle: [
 		"Candlelight, вино и домашние заготовки."
 	]
@@ -845,7 +845,7 @@
 	quest.7330841899A5DDC5.quest_desc: [
 		"Кружка кофе согревает в пещерах и на стройке."
 	]
-	chapter.505AC50C8795A7AE.title: ["",{"text":"С","color":"#D9F5C0"},{"text":"а","color":"#D1EEB7"},{"text":"д","color":"#CAE7AE"},{"text":" ","color":"#C2E0A5"},{"text":"и","color":"#BADA9C"},{"text":" ","color":"#B2D393"},{"text":"к","color":"#ABCC8A"},{"text":"у","color":"#A3C581"},{"text":"х","color":"#9BBE78"},{"text":"н","color":"#94B86F"},{"text":"и","color":"#8CB166"},{"text":" ","color":"#84AA5D"},{"text":"н","color":"#7CA354"},{"text":"а","color":"#759C4B"},{"text":"р","color":"#6D9542"},{"text":"о","color":"#658E39"},{"text":"д","color":"#5D8830"},{"text":"о","color":"#568127"},{"text":"в","color":"#4E7A1E"}]
+	chapter.505AC50C8795A7AE.title: '["",{"text":"С","color":"#D9F5C0"},{"text":"а","color":"#D1EEB7"},{"text":"д","color":"#CAE7AE"},{"text":" ","color":"#C2E0A5"},{"text":"и","color":"#BADA9C"},{"text":" ","color":"#B2D393"},{"text":"к","color":"#ABCC8A"},{"text":"у","color":"#A3C581"},{"text":"х","color":"#9BBE78"},{"text":"н","color":"#94B86F"},{"text":"и","color":"#8CB166"},{"text":" ","color":"#84AA5D"},{"text":"н","color":"#7CA354"},{"text":"а","color":"#759C4B"},{"text":"р","color":"#6D9542"},{"text":"о","color":"#658E39"},{"text":"д","color":"#5D8830"},{"text":"о","color":"#568127"},{"text":"в","color":"#4E7A1E"}]'
 	chapter.505AC50C8795A7AE.chapter_subtitle: [
 		"От грядки до тарелки: урожай, специи и блюда со всего мира."
 	]
@@ -1353,7 +1353,7 @@
 	quest.4D60346D419FDA9D.quest_desc: [
 		"Семена Croptopia: томат, огурец, лук, перец, баклажан и другие. Разнообразие нужно кухне."
 	]
-	chapter.7C901C2AB87EEDDF.title: ["",{"text":"Г","color":"#FFD6F6"},{"text":"о","color":"#F8CBF0"},{"text":"р","color":"#F2BFEA"},{"text":"н","color":"#EBB4E4"},{"text":"и","color":"#E5A9DE"},{"text":"ч","color":"#DE9ED8"},{"text":"н","color":"#D792D2"},{"text":"ы","color":"#D187CC"},{"text":"е","color":"#CA7CC6"},{"text":" ","color":"#C471C0"},{"text":"T","color":"#BD65BA"},{"text":"o","color":"#B65AB4"},{"text":"u","color":"#B04FAE"},{"text":"h","color":"#A944A8"},{"text":"o","color":"#A338A2"},{"text":"u","color":"#9C2D9C"}]
+	chapter.7C901C2AB87EEDDF.title: '["",{"text":"Г","color":"#FFD6F6"},{"text":"о","color":"#F8CBF0"},{"text":"р","color":"#F2BFEA"},{"text":"н","color":"#EBB4E4"},{"text":"и","color":"#E5A9DE"},{"text":"ч","color":"#DE9ED8"},{"text":"н","color":"#D792D2"},{"text":"ы","color":"#D187CC"},{"text":"е","color":"#CA7CC6"},{"text":" ","color":"#C471C0"},{"text":"T","color":"#BD65BA"},{"text":"o","color":"#B65AB4"},{"text":"u","color":"#B04FAE"},{"text":"h","color":"#A944A8"},{"text":"o","color":"#A338A2"},{"text":"u","color":"#9C2D9C"}]'
 	chapter.7C901C2AB87EEDDF.chapter_subtitle: [
 		"Дом, уборка и верная помощница."
 	]
