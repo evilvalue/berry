@@ -318,7 +318,7 @@ hash = "6c912488de0b6d5ec1af638d0d88d4d9f4b3b2caa9c91c92c58e5bcfc12f4ae4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_basics.snbt"
-hash = "75a456242c3bd6b60ffe3cf524df1f12b0f675c61587d15642851f3ad08fa38a"
+hash = "40bc1c2eed6cb27462b4d5dfed23a30aa350cb28dade71383af7a81f9267a35d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge_devices.snbt"
@@ -714,19 +714,19 @@ hash = "fe682973ffc1fa1c3d0ffd4e2f12292ca48495147f8fa91e42349f6118f7d74a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d4.snbt"
-hash = "b568fdd2d256985abb462fb3dce4dedf2e58cee4159ca813fcc4df0c81e59b2f"
+hash = "ca3bc7651c925531d0095378aeb9541f972915ce92098193eb7c66d03bd4ef47"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d5.snbt"
-hash = "d1482184738eaeff25fdb1d5b3a4230584c922855103f3b361bd245c713dbf45"
+hash = "b010343fb152590f7d63847b3a20813c0d742639f455aaa201ad57531bfb6c30"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d6.snbt"
-hash = "ccb67298548a7303a4f36b936eb819640c5008bc1b5507c62ffdfd0eed8620a7"
+hash = "9d2f05e0e1586928006d0e6ea8be6b6e8a7a8765df414539906c18e16d2d38d5"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_basics_d7.snbt"
-hash = "1f07ad8c4866d78bac70114b1a0d4c5deec8448fc967da63c27818a1b89e1b76"
+hash = "26b5fed0330357604734a304748b31dd3c3ffe96cf553d6150767c817bff4522"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_thaumaturge_devices_d2.snbt"
@@ -1103,6 +1103,10 @@ hash = "971764da23cbf44f826c8cd0b493c7e4bb82cdc4e34e50b461c978bf63cd3c99"
 [[files]]
 file = "config/productivelib-server.toml"
 hash = "a7198e48aea06a8cfa320c25deb24bc32651763dee34418dbf82ff507a18f347"
+
+[[files]]
+file = "config/remapids/remaps/thaumictinkerer_to_thaumaturgetinker.json"
+hash = "f45db971fac3b73deea6ca107d389424e46792e988d8abbd0ba63e5b49d75ccb"
 
 [[files]]
 file = "config/resourceful-config-web.json"
@@ -8946,7 +8950,7 @@ hash = "3f0e1ee0093b5af1a8761da0cd46fd2213cf307b067fb8c07c3dc6eace67af1f"
 
 [[files]]
 file = "kubejs/server_scripts/berry_recipe_fixes.js"
-hash = "b152ddd46d9b21ca96400a6a64c2a0f54df6b6303df6ba12bfc1640ae40d6bfa"
+hash = "7e3735e8b1afcaa69897bb882fd8cb9d5c9f5a120a992aeb8d9571171c0bb8f1"
 
 [[files]]
 file = "kubejs/server_scripts/berry_recipes.js"
@@ -9896,6 +9900,11 @@ hash = "f5cce71046d82432136116d7ecab117b3d80dce7d15927007f164d03124619dc"
 metafile = true
 
 [[files]]
+file = "mods/remapids-neoforge-1.21.1-2.1.0.pw.toml"
+hash = "3aa911c63c0c12f5e480c6b82d045a907f0627c714bea603964e7bb467084387"
+metafile = true
+
+[[files]]
 file = "mods/resourcefulconfig-neoforge-1.21-3.0.11.pw.toml"
 hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
 metafile = true
@@ -10006,8 +10015,8 @@ hash = "411df30a6396ed5d39eb0ad192f8f724f79996d958c725cab2a8d047b4e07cc8"
 metafile = true
 
 [[files]]
-file = "mods/thaumaturge-tinkerer-2.7-1.21.1.pw.toml"
-hash = "6c9878a2a559255fc57295eb2523f585aeef7fdb778a67b6eb98edee00798768"
+file = "mods/thaumaturge-tinkers-1.21.1-1.1.3.pw.toml"
+hash = "e34e0aab22442052c9d73a838d94aed35f59d9e947a8fb463cc91a1e61084f12"
 metafile = true
 
 [[files]]

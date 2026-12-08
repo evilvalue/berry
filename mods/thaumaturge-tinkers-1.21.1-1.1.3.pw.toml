@@ -1,0 +1,13 @@
+name = "Thaumaturge Tinker"
+filename = "Thaumaturge-Tinkers-1.21.1-1.1.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9687/963/Thaumaturge-Tinkers-1.21.1-1.1.3.jar"
+hash-format = "sha1"
+hash = "72fe9baec8b8850a802406eef3342a6aaa6e73bb"
+
+[update]
+[update.curseforge]
+file-id = 9687963
+project-id = 1792741

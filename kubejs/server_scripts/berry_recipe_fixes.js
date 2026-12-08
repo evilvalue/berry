@@ -598,17 +598,17 @@ ServerEvents.recipes(event => {
         item: "thaumaturge:log_greatwood",
       },
       F: {
-        item: "thaumictinkerer:focus_telekinesis",
+        item: "thaumaturgetinker:focus_telekinesis",
       },
       G: {
         item: "thaumaturge:log_greatwood",
       },
     },
     result: {
-      id: "thaumictinkerer:corporeal_attractor",
+      id: "thaumaturgetinker:mob_magnet",
     },
     research: {
-      entry: "thaumictinkerer:magnets",
+      entry: "thaumaturgetinker:magnets",
     },
   }).id('berry:fixed_thaumictinkerer_arcane_workbench_mob_magnet'),
   event.custom({

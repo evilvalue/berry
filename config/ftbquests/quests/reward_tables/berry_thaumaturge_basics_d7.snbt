@@ -46,7 +46,7 @@
 			id: "412E78FDE4A3AF14"
 			item: {
 				count: 1
-				id: "thaumictinkerer:spellbinding_cloth"
+				id: "thaumaturgetinker:spell_cloth"
 			}
 			count: 2
 			weight: 1.0f
@@ -56,7 +56,7 @@
 			id: "5600AD2EA973ED4F"
 			item: {
 				count: 1
-				id: "thaumictinkerer:protoclay"
+				id: "thaumaturgetinker:protoclay"
 			}
 			count: 2
 			weight: 1.0f
@@ -66,7 +66,7 @@
 			id: "3144AC3379331D42"
 			item: {
 				count: 1
-				id: "thaumictinkerer:soul_mould"
+				id: "thaumaturgetinker:soul_mould"
 			}
 			count: 2
 			weight: 1.0f
@@ -86,7 +86,7 @@
 			id: "341A80DFD38FAE89"
 			item: {
 				count: 1
-				id: "thaumictinkerer:dark_quartz"
+				id: "thaumaturgetinker:dark_quartz"
 			}
 			count: 2
 			weight: 1.0f
@@ -96,7 +96,7 @@
 			id: "164F34F0F5AC469E"
 			item: {
 				count: 1
-				id: "thaumictinkerer:thaumic_restorer"
+				id: "thaumaturgetinker:repairer"
 			}
 			count: 2
 			weight: 1.0f
@@ -106,7 +106,7 @@
 			id: "153F54ABCAA6D9F5"
 			item: {
 				count: 1
-				id: "thaumictinkerer:travel_stairs"
+				id: "thaumaturge:paving_stone_travel"
 			}
 			count: 2
 			weight: 1.0f
@@ -116,7 +116,7 @@
 			id: "40CF8481817198A2"
 			item: {
 				count: 1
-				id: "thaumictinkerer:infused_seeds"
+				id: "thaumaturgetinker:infused_seeds"
 			}
 			count: 2
 			weight: 1.0f
@@ -126,7 +126,7 @@
 			id: "6FDD7C08911A6160"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_recall"
+				id: "thaumaturgetinker:focus_recall"
 			}
 			count: 2
 			weight: 1.0f
@@ -136,7 +136,7 @@
 			id: "65421A70AF1770AF"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ethereal_platform"
+				id: "thaumaturgetinker:platform"
 			}
 			count: 2
 			weight: 1.0f
@@ -156,7 +156,7 @@
 			id: "3F2F7214115296E3"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_dislocation"
+				id: "thaumaturgetinker:focus_dislocation"
 			}
 			count: 2
 			weight: 1.0f
@@ -166,7 +166,7 @@
 			id: "72ED884E7B1D33A3"
 			item: {
 				count: 1
-				id: "thaumictinkerer:blood_sword"
+				id: "thaumaturgetinker:blood_sword"
 			}
 			count: 1
 			weight: 0.5f
@@ -175,7 +175,7 @@
 			id: "19A18B1D10F31E37"
 			item: {
 				count: 1
-				id: "thaumictinkerer:travel_slab"
+				id: "thaumaturge:paving_stone_travel"
 			}
 			count: 2
 			weight: 1.0f
@@ -185,7 +185,7 @@
 			id: "2AB61160D702216E"
 			item: {
 				count: 1
-				id: "thaumictinkerer:gaseous_tenebrae"
+				id: "thaumaturgetinker:gaseous_shadow_bottle"
 			}
 			count: 2
 			weight: 1.0f
@@ -195,7 +195,7 @@
 			id: "1D444C57C0207755"
 			item: {
 				count: 1
-				id: "thaumictinkerer:boots_of_the_horizontal_shield"
+				id: "thaumaturgetinker:ichorcloth_boots_gem"
 			}
 			count: 1
 			weight: 0.5f
@@ -204,7 +204,7 @@
 			id: "5FBE6156B2A084F5"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichor"
+				id: "thaumaturgetinker:ichor"
 			}
 			count: 2
 			weight: 1.0f
@@ -214,7 +214,7 @@
 			id: "6A65BB6CC5563227"
 			item: {
 				count: 1
-				id: "thaumictinkerer:xp_talisman"
+				id: "thaumaturgetinker:xp_talisman"
 			}
 			count: 2
 			weight: 1.0f
@@ -224,7 +224,7 @@
 			id: "04CF7226A73B65E0"
 			item: {
 				count: 1
-				id: "thaumictinkerer:robes_of_the_stratosphere"
+				id: "thaumaturgetinker:ichorcloth_chest_gem"
 			}
 			count: 2
 			weight: 1.0f
@@ -234,7 +234,7 @@
 			id: "038D2DDBC31377FB"
 			item: {
 				count: 1
-				id: "thaumictinkerer:osmotic_enchanter"
+				id: "thaumaturgetinker:enchanter"
 			}
 			count: 2
 			weight: 1.0f
@@ -244,7 +244,7 @@
 			id: "59006E0FF02B12F8"
 			item: {
 				count: 1
-				id: "thaumictinkerer:block_talisman"
+				id: "thaumaturgetinker:block_talisman"
 			}
 			count: 2
 			weight: 1.0f
@@ -254,7 +254,7 @@
 			id: "348A9AC76CD75C25"
 			item: {
 				count: 1
-				id: "thaumictinkerer:bright_nitor"
+				id: "thaumaturgetinker:bright_nitor"
 			}
 			count: 2
 			weight: 1.0f
@@ -264,7 +264,7 @@
 			id: "7E9587259FB71C86"
 			item: {
 				count: 1
-				id: "thaumictinkerer:dynamism_tablet"
+				id: "thaumaturgetinker:animation_tablet"
 			}
 			count: 1
 			weight: 0.5f
@@ -273,7 +273,7 @@
 			id: "1AB5108FEB242121"
 			item: {
 				count: 1
-				id: "thaumictinkerer:leggings_of_the_burning_mantle"
+				id: "thaumaturgetinker:ichorcloth_legs_gem"
 			}
 			count: 1
 			weight: 0.5f
@@ -282,7 +282,7 @@
 			id: "240A792A7E5CEEC7"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_flight"
+				id: "thaumaturgetinker:focus_flight"
 			}
 			count: 2
 			weight: 1.0f
@@ -292,7 +292,7 @@
 			id: "5E8D862BD946B023"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ward_slab"
+				id: "thaumaturge:paving_stone_barrier"
 			}
 			count: 2
 			weight: 1.0f
@@ -302,7 +302,7 @@
 			id: "3B7895A8ED70C693"
 			item: {
 				count: 1
-				id: "thaumictinkerer:cowl_of_the_abyssal_depths"
+				id: "thaumaturgetinker:ichorcloth_helm_gem"
 			}
 			count: 2
 			weight: 1.0f
@@ -312,7 +312,7 @@
 			id: "26130B355F423916"
 			item: {
 				count: 1
-				id: "thaumictinkerer:cat_amulet"
+				id: "thaumaturgetinker:cat_amulet"
 			}
 			count: 1
 			weight: 0.5f
@@ -331,7 +331,7 @@
 			id: "198E05392084D1CE"
 			item: {
 				count: 1
-				id: "thaumictinkerer:infused_messis_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_messis_infused"
 			}
 			count: 2
 			weight: 1.0f
@@ -341,7 +341,7 @@
 			id: "3640D0E29B9E4B9C"
 			item: {
 				count: 1
-				id: "thaumictinkerer:cleansing_talisman"
+				id: "thaumaturgetinker:cleansing_talisman"
 			}
 			count: 2
 			weight: 1.0f
@@ -361,7 +361,7 @@
 			id: "747D07889954D309"
 			item: {
 				count: 1
-				id: "thaumictinkerer:gaseous_illuminae"
+				id: "thaumaturgetinker:gaseous_light_bottle"
 			}
 			count: 2
 			weight: 1.0f
@@ -371,7 +371,7 @@
 			id: "58CA11D540007E65"
 			item: {
 				count: 1
-				id: "thaumictinkerer:necromancy_tablet"
+				id: "thaumaturgetinker:summon_tablet"
 			}
 			count: 1
 			weight: 0.5f
@@ -380,7 +380,7 @@
 			id: "5FC9ADB0BBA0ED24"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ordo_imbued_fire"
+				id: "thaumaturgetinker:fire_order"
 			}
 			count: 2
 			weight: 1.0f
@@ -390,7 +390,7 @@
 			id: "384ED7D873B5C972"
 			item: {
 				count: 1
-				id: "thaumictinkerer:chiseled_dark_quartz_block"
+				id: "thaumaturgetinker:chiseled_dark_quartz"
 			}
 			count: 2
 			weight: 1.0f
@@ -400,7 +400,7 @@
 			id: "34C243AFBE3373A0"
 			item: {
 				count: 1
-				id: "thaumictinkerer:terra_imbued_fire"
+				id: "thaumaturgetinker:fire_earth"
 			}
 			count: 2
 			weight: 1.0f
@@ -410,7 +410,7 @@
 			id: "4C5C8C7F86AABFDA"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_xp_drain"
+				id: "thaumaturgetinker:focus_xp_drain"
 			}
 			count: 2
 			weight: 1.0f
@@ -420,7 +420,7 @@
 			id: "562C86D8E2812720"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_corpus_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_corpus_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -439,7 +439,7 @@
 			id: "1DE8509BDCDEF8B1"
 			item: {
 				count: 1
-				id: "thaumictinkerer:kinetic_attractor"
+				id: "thaumaturgetinker:magnet"
 			}
 			count: 2
 			weight: 1.0f
@@ -449,7 +449,7 @@
 			id: "720E4EC02479B4AC"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ignis_imbued_fire"
+				id: "thaumaturgetinker:fire_fire"
 			}
 			count: 2
 			weight: 1.0f
@@ -459,7 +459,7 @@
 			id: "2A2E82D4349F7D30"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_alienis_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_alienis_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -479,7 +479,7 @@
 			id: "2518D11BB4946903"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_terra_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_terra_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -489,7 +489,7 @@
 			id: "2D24600C6CEB28BA"
 			item: {
 				count: 1
-				id: "thaumictinkerer:dark_quartz_block"
+				id: "thaumaturgetinker:dark_quartz_block"
 			}
 			count: 2
 			weight: 1.0f
@@ -499,7 +499,7 @@
 			id: "268AEEE72F664B48"
 			item: {
 				count: 1
-				id: "thaumictinkerer:levitational_locomotive_relay"
+				id: "thaumaturgetinker:locomotive_relay"
 			}
 			count: 2
 			weight: 1.0f
@@ -509,7 +509,7 @@
 			id: "3E268507BAD46882"
 			item: {
 				count: 1
-				id: "thaumictinkerer:fume_dissipator"
+				id: "thaumaturgetinker:gas_remover"
 			}
 			count: 2
 			weight: 1.0f
@@ -519,7 +519,7 @@
 			id: "7A7C5CBD8ED383C1"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_telekinesis"
+				id: "thaumaturgetinker:focus_telekinesis"
 			}
 			count: 2
 			weight: 1.0f
@@ -529,7 +529,7 @@
 			id: "71407FC1BCA34255"
 			item: {
 				count: 1
-				id: "thaumictinkerer:share_tome"
+				id: "thaumaturgetinker:share_tome"
 			}
 			count: 2
 			weight: 1.0f
@@ -539,7 +539,7 @@
 			id: "7B1AFBDE97F10ECA"
 			item: {
 				count: 1
-				id: "thaumictinkerer:aer_imbued_fire"
+				id: "thaumaturgetinker:fire_air"
 			}
 			count: 2
 			weight: 1.0f
@@ -549,7 +549,7 @@
 			id: "2659A304B3036C0C"
 			item: {
 				count: 1
-				id: "thaumictinkerer:transvector_dislocator"
+				id: "thaumaturgetinker:dislocator"
 			}
 			count: 2
 			weight: 1.0f
@@ -559,7 +559,7 @@
 			id: "594F9A18A40AE812"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_heal"
+				id: "thaumaturgetinker:focus_heal"
 			}
 			count: 2
 			weight: 1.0f
@@ -569,7 +569,7 @@
 			id: "02DCBB3C181B8D3D"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_ender_chest"
+				id: "thaumaturgetinker:focus_ender_chest"
 			}
 			count: 1
 			weight: 0.5f
@@ -588,7 +588,7 @@
 			id: "565D06B12F5D8C7C"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_aqua_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_aqua_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -598,7 +598,7 @@
 			id: "67E8F7B1AB8FE89E"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorium_cap"
+				id: "thaumaturgetinker:ichor_cap"
 			}
 			count: 2
 			weight: 1.0f
@@ -608,7 +608,7 @@
 			id: "5C2E2FA8E3AED5E9"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_deflect"
+				id: "thaumaturgetinker:focus_deflect"
 			}
 			count: 2
 			weight: 1.0f
@@ -618,7 +618,7 @@
 			id: "72F0FAD86616BDBC"
 			item: {
 				count: 1
-				id: "thaumictinkerer:dark_quartz_pillar"
+				id: "thaumaturgetinker:dark_quartz_pillar"
 			}
 			count: 2
 			weight: 1.0f
@@ -628,7 +628,7 @@
 			id: "2B416EA212868035"
 			item: {
 				count: 1
-				id: "thaumictinkerer:transvector_binder"
+				id: "thaumaturgetinker:connector"
 			}
 			count: 2
 			weight: 1.0f
@@ -638,7 +638,7 @@
 			id: "60E943CA5B900E53"
 			item: {
 				count: 1
-				id: "thaumictinkerer:essentia_funnel"
+				id: "thaumaturgetinker:funnel"
 			}
 			count: 2
 			weight: 1.0f
@@ -648,7 +648,7 @@
 			id: "5F61F0EE70C97368"
 			item: {
 				count: 1
-				id: "thaumictinkerer:corporeal_attractor"
+				id: "thaumaturgetinker:mob_magnet"
 			}
 			count: 2
 			weight: 1.0f
@@ -658,7 +658,7 @@
 			id: "3241816B355E8AEC"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_aer_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_aer_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -668,7 +668,7 @@
 			id: "0AC12E543FC0EE6A"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichor_cloth"
+				id: "thaumaturgetinker:ichor_cloth"
 			}
 			count: 2
 			weight: 1.0f
@@ -688,7 +688,7 @@
 			id: "2CA99E5B87D6748C"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_ignis_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_ignis_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -698,7 +698,7 @@
 			id: "37335AF176C1E45E"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_bestia_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_bestia_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -708,7 +708,7 @@
 			id: "6706BDE4DD209178"
 			item: {
 				count: 1
-				id: "thaumictinkerer:aqua_imbued_fire"
+				id: "thaumaturgetinker:fire_water"
 			}
 			count: 2
 			weight: 1.0f
@@ -718,7 +718,7 @@
 			id: "4E3DE2FA5C157F6F"
 			item: {
 				count: 1
-				id: "thaumictinkerer:perditio_imbued_fire"
+				id: "thaumaturgetinker:fire_entropy"
 			}
 			count: 2
 			weight: 1.0f
@@ -728,7 +728,7 @@
 			id: "7FF802A158A0A047"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_shadowbeam"
+				id: "thaumaturgetinker:focus_shadowbeam"
 			}
 			count: 2
 			weight: 1.0f
@@ -738,7 +738,7 @@
 			id: "626F70D2EAC4D6A0"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorium_ingot"
+				id: "thaumaturgetinker:ichorium"
 			}
 			count: 2
 			weight: 1.0f
@@ -748,7 +748,7 @@
 			id: "36F5F651BBFB21D1"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorium_nugget"
+				id: "thaumaturgetinker:ichor_nugget"
 			}
 			count: 2
 			weight: 1.0f
@@ -758,7 +758,7 @@
 			id: "3E2686AD6F6C22C9"
 			item: {
 				count: 1
-				id: "thaumictinkerer:transvector_interface"
+				id: "thaumaturgetinker:transvector_interface"
 			}
 			count: 2
 			weight: 1.0f
@@ -768,7 +768,7 @@
 			id: "121B1DCC5BF0BF83"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_humanus_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_humanus_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -778,7 +778,7 @@
 			id: "076C9A8D53D27738"
 			item: {
 				count: 1
-				id: "thaumictinkerer:focus_smelt"
+				id: "thaumaturgetinker:focus_smelt"
 			}
 			count: 2
 			weight: 1.0f
@@ -788,7 +788,7 @@
 			id: "42DAFDC24B4FDDA2"
 			item: {
 				count: 1
-				id: "thaumictinkerer:dark_quartz_slab"
+				id: "thaumaturgetinker:dark_quartz_slab"
 			}
 			count: 2
 			weight: 1.0f
@@ -808,7 +808,7 @@
 			id: "670126B9277213CE"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_volatus_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_volatus_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -818,7 +818,7 @@
 			id: "3F710E18067CF5DB"
 			item: {
 				count: 1
-				id: "thaumictinkerer:levitational_locomotive"
+				id: "thaumaturgetinker:locomotive"
 			}
 			count: 2
 			weight: 1.0f
@@ -828,7 +828,7 @@
 			id: "333C488FB987DF66"
 			item: {
 				count: 1
-				id: "thaumictinkerer:dark_quartz_stairs"
+				id: "thaumaturgetinker:dark_quartz_stairs"
 			}
 			count: 2
 			weight: 1.0f
@@ -838,7 +838,7 @@
 			id: "05E9EEFE2079302B"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorium_shovel"
+				id: "thaumaturgetinker:ichor_shovel"
 			}
 			count: 1
 			weight: 0.5f
@@ -847,7 +847,7 @@
 			id: "5BB9605B40350D91"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_messis_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_messis_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -857,7 +857,7 @@
 			id: "41FAF3C8F044EE71"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_praecantatio_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_praecantatio_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -867,7 +867,7 @@
 			id: "07B4F2DA518C7067"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_venenum_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_venenum_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -877,7 +877,7 @@
 			id: "2775351397F247F3"
 			item: {
 				count: 1
-				id: "thaumictinkerer:sky_pearl"
+				id: "thaumaturgetinker:sky_pearl"
 			}
 			count: 2
 			weight: 1.0f
@@ -887,7 +887,7 @@
 			id: "1AA7965D2B8153A9"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ignis_infused_potion"
+				id: "thaumaturgetinker:infused_potion_fire"
 			}
 			count: 2
 			weight: 1.0f
@@ -897,7 +897,7 @@
 			id: "6386FFAA6B04FB66"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorium_axe"
+				id: "thaumaturgetinker:ichor_axe"
 			}
 			count: 1
 			weight: 0.5f
@@ -916,7 +916,7 @@
 			id: "656DF16B349179CE"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorcloth_boots"
+				id: "thaumaturgetinker:ichorcloth_boots"
 			}
 			count: 1
 			weight: 0.5f
@@ -925,7 +925,7 @@
 			id: "654633F03D267BBC"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorcloth_leggings"
+				id: "thaumaturgetinker:ichorcloth_legs"
 			}
 			count: 1
 			weight: 0.5f
@@ -934,7 +934,7 @@
 			id: "38DA2654B372AA91"
 			item: {
 				count: 1
-				id: "thaumictinkerer:placement_mirror"
+				id: "thaumaturgetinker:placement_mirror"
 			}
 			count: 1
 			weight: 0.5f
@@ -943,7 +943,7 @@
 			id: "693B736748701FBD"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_pannus_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_pannus_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -953,7 +953,7 @@
 			id: "340C923F62CF8BF7"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_limus_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_limus_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -963,7 +963,7 @@
 			id: "253FD34DECC91D10"
 			item: {
 				count: 1
-				id: "thaumictinkerer:aer_infused_potion"
+				id: "thaumaturgetinker:infused_potion_air"
 			}
 			count: 2
 			weight: 1.0f
@@ -973,7 +973,7 @@
 			id: "44E38473F241F0E2"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_iter_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_iter_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -983,7 +983,7 @@
 			id: "4FEF94A5BF17DD68"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorium_pickaxe"
+				id: "thaumaturgetinker:ichor_pick"
 			}
 			count: 1
 			weight: 0.5f
@@ -1002,7 +1002,7 @@
 			id: "1E2E098710393CA3"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorcloth_robe"
+				id: "thaumaturgetinker:ichorcloth_chest"
 			}
 			count: 2
 			weight: 1.0f
@@ -1012,7 +1012,7 @@
 			id: "1EC82C06A195C0BF"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorcloth_cowl"
+				id: "thaumaturgetinker:ichorcloth_helm"
 			}
 			count: 2
 			weight: 1.0f
@@ -1022,7 +1022,7 @@
 			id: "5DCA7E84AE2E13BE"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_metallum_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_metallum_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -1032,7 +1032,7 @@
 			id: "57034B6E8B0D0794"
 			item: {
 				count: 1
-				id: "thaumictinkerer:terra_infused_potion"
+				id: "thaumaturgetinker:infused_potion_earth"
 			}
 			count: 2
 			weight: 1.0f
@@ -1042,7 +1042,7 @@
 			id: "4F7F9CDDE8E45008"
 			item: {
 				count: 1
-				id: "thaumictinkerer:warp_gate"
+				id: "thaumaturgetinker:warp_gate"
 			}
 			count: 2
 			weight: 1.0f
@@ -1062,7 +1062,7 @@
 			id: "1FF91473CD0EA932"
 			item: {
 				count: 1
-				id: "thaumictinkerer:condensed_exanimis_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_exanimis_condensed"
 			}
 			count: 2
 			weight: 1.0f
@@ -1072,7 +1072,7 @@
 			id: "6FB2B205FA396C8C"
 			item: {
 				count: 1
-				id: "thaumictinkerer:aqua_infused_potion"
+				id: "thaumaturgetinker:infused_potion_water"
 			}
 			count: 2
 			weight: 1.0f
@@ -1082,7 +1082,7 @@
 			id: "241F127EEB3293D7"
 			item: {
 				count: 1
-				id: "thaumictinkerer:ichorium_sword"
+				id: "thaumaturgetinker:ichor_sword"
 			}
 			count: 1
 			weight: 0.5f

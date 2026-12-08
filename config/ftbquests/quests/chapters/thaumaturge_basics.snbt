@@ -618,7 +618,7 @@
 					id: "4A4C4DCFD564E017"
 					item: {
 						count: 1
-						id: "thaumictinkerer:protoclay"
+						id: "thaumaturgetinker:protoclay"
 					}
 					type: "item"
 				}
@@ -627,7 +627,7 @@
 					id: "4CB7A255A5D9199C"
 					item: {
 						count: 1
-						id: "thaumictinkerer:soul_mould"
+						id: "thaumaturgetinker:soul_mould"
 					}
 					type: "item"
 				}
@@ -636,7 +636,7 @@
 					id: "3FAAD421592F32E9"
 					item: {
 						count: 1
-						id: "thaumictinkerer:spellbinding_cloth"
+						id: "thaumaturgetinker:spell_cloth"
 					}
 					type: "item"
 				}
@@ -644,7 +644,7 @@
 			x: -1.43d
 			y: -5.52d
 			icon: {
-				id: "thaumictinkerer:protoclay"
+				id: "thaumaturgetinker:protoclay"
 			}
 		}
 		{
@@ -673,7 +673,7 @@
 					id: "6A4D1A04621E8B86"
 					item: {
 						count: 1
-						id: "thaumictinkerer:dark_quartz"
+						id: "thaumaturgetinker:dark_quartz"
 					}
 					type: "item"
 				}
@@ -681,7 +681,7 @@
 			x: -0.24d
 			y: -3.57d
 			icon: {
-				id: "thaumictinkerer:dark_quartz"
+				id: "thaumaturgetinker:dark_quartz"
 			}
 		}
 		{
@@ -710,7 +710,7 @@
 					id: "219CBD482B27C4E1"
 					item: {
 						count: 1
-						id: "thaumictinkerer:dark_quartz_block"
+						id: "thaumaturgetinker:dark_quartz_block"
 					}
 					type: "item"
 				}
@@ -719,7 +719,7 @@
 					id: "1CC18ACBBD8C89A5"
 					item: {
 						count: 1
-						id: "thaumictinkerer:dark_quartz_pillar"
+						id: "thaumaturgetinker:dark_quartz_pillar"
 					}
 					type: "item"
 				}
@@ -728,7 +728,7 @@
 					id: "285A693DA83B1A8A"
 					item: {
 						count: 1
-						id: "thaumictinkerer:dark_quartz_stairs"
+						id: "thaumaturgetinker:dark_quartz_stairs"
 					}
 					type: "item"
 				}
@@ -737,7 +737,7 @@
 					id: "35278A691F4F63F2"
 					item: {
 						count: 1
-						id: "thaumictinkerer:dark_quartz_slab"
+						id: "thaumaturgetinker:dark_quartz_slab"
 					}
 					type: "item"
 				}
@@ -746,7 +746,7 @@
 					id: "707B1D41438254A0"
 					item: {
 						count: 1
-						id: "thaumictinkerer:chiseled_dark_quartz_block"
+						id: "thaumaturgetinker:chiseled_dark_quartz"
 					}
 					type: "item"
 				}
@@ -754,7 +754,7 @@
 			x: -1.27d
 			y: -1.97d
 			icon: {
-				id: "thaumictinkerer:dark_quartz_block"
+				id: "thaumaturgetinker:dark_quartz_block"
 			}
 		}
 		{
@@ -784,7 +784,7 @@
 					id: "7BE167CFD87C21A3"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichor"
+						id: "thaumaturgetinker:ichor"
 					}
 					type: "item"
 				}
@@ -792,7 +792,7 @@
 			x: -7.39d
 			y: 4.75d
 			icon: {
-				id: "thaumictinkerer:ichor"
+				id: "thaumaturgetinker:ichor"
 			}
 		}
 		{
@@ -821,7 +821,7 @@
 					id: "4EB916BFE5A116F3"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichor_cloth"
+						id: "thaumaturgetinker:ichor_cloth"
 					}
 					type: "item"
 				}
@@ -830,7 +830,7 @@
 					id: "2C43D8127ACB7BAC"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorium_ingot"
+						id: "thaumaturgetinker:ichorium"
 					}
 					type: "item"
 				}
@@ -839,7 +839,7 @@
 					id: "75650C9CB4CC724C"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorium_nugget"
+						id: "thaumaturgetinker:ichor_nugget"
 					}
 					type: "item"
 				}
@@ -848,7 +848,7 @@
 					id: "27671277CC659FDB"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorium_cap"
+						id: "thaumaturgetinker:ichor_cap"
 					}
 					type: "item"
 				}
@@ -856,7 +856,7 @@
 			x: -8.99d
 			y: 5.78d
 			icon: {
-				id: "thaumictinkerer:ichor_cloth"
+				id: "thaumaturgetinker:ichor_cloth"
 			}
 		}
 		{
@@ -885,7 +885,7 @@
 					id: "7B676EDD021E70C2"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorium_pickaxe"
+						id: "thaumaturgetinker:ichor_pick"
 					}
 					type: "item"
 				}
@@ -894,7 +894,7 @@
 					id: "09D5479CCB48E530"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorium_axe"
+						id: "thaumaturgetinker:ichor_axe"
 					}
 					type: "item"
 				}
@@ -903,7 +903,7 @@
 					id: "0324BF4BAEC9CED8"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorium_shovel"
+						id: "thaumaturgetinker:ichor_shovel"
 					}
 					type: "item"
 				}
@@ -912,7 +912,7 @@
 					id: "217E6F45791727F9"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorium_sword"
+						id: "thaumaturgetinker:ichor_sword"
 					}
 					type: "item"
 				}
@@ -920,7 +920,7 @@
 			x: -9.51d
 			y: 8.24d
 			icon: {
-				id: "thaumictinkerer:ichorium_pickaxe"
+				id: "thaumaturgetinker:ichor_pick"
 			}
 		}
 		{
@@ -949,7 +949,7 @@
 					id: "53DE86E2C69DD9E9"
 					item: {
 						count: 1
-						id: "thaumictinkerer:awakened_ichorium_pickaxe"
+						id: "thaumaturgetinker:ichor_pick_gem"
 					}
 					type: "item"
 				}
@@ -958,7 +958,7 @@
 					id: "6446AF77EDED3059"
 					item: {
 						count: 1
-						id: "thaumictinkerer:awakened_ichorium_axe"
+						id: "thaumaturgetinker:ichor_axe_gem"
 					}
 					type: "item"
 				}
@@ -967,7 +967,7 @@
 					id: "3B7FA50A156E0886"
 					item: {
 						count: 1
-						id: "thaumictinkerer:awakened_ichorium_shovel"
+						id: "thaumaturgetinker:ichor_shovel_gem"
 					}
 					type: "item"
 				}
@@ -976,7 +976,7 @@
 					id: "70CA435C121D32F9"
 					item: {
 						count: 1
-						id: "thaumictinkerer:awakened_ichorium_sword"
+						id: "thaumaturgetinker:ichor_sword_gem"
 					}
 					type: "item"
 				}
@@ -984,7 +984,7 @@
 			x: -10.95d
 			y: 9.48d
 			icon: {
-				id: "thaumictinkerer:awakened_ichorium_pickaxe"
+				id: "thaumaturgetinker:ichor_pick_gem"
 			}
 		}
 		{
@@ -1013,7 +1013,7 @@
 					id: "4832B61861C0AA8D"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorcloth_robe"
+						id: "thaumaturgetinker:ichorcloth_chest"
 					}
 					type: "item"
 				}
@@ -1022,7 +1022,7 @@
 					id: "2D343493BB7077DC"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorcloth_leggings"
+						id: "thaumaturgetinker:ichorcloth_legs"
 					}
 					type: "item"
 				}
@@ -1031,7 +1031,7 @@
 					id: "7F69D0BBD1ED3EA4"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorcloth_boots"
+						id: "thaumaturgetinker:ichorcloth_boots"
 					}
 					type: "item"
 				}
@@ -1040,7 +1040,7 @@
 					id: "78AF86227D2BB466"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorcloth_cowl"
+						id: "thaumaturgetinker:ichorcloth_helm"
 					}
 					type: "item"
 				}
@@ -1048,7 +1048,7 @@
 			x: -11.45d
 			y: 5.23d
 			icon: {
-				id: "thaumictinkerer:ichorcloth_robe"
+				id: "thaumaturgetinker:ichorcloth_chest"
 			}
 		}
 		{
@@ -1077,7 +1077,7 @@
 					id: "411389980B0073A3"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichor_pouch"
+						id: "thaumaturgetinker:ichor_pouch"
 					}
 					type: "item"
 				}
@@ -1086,7 +1086,7 @@
 					id: "00073E013F9A92CA"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ichorcloth_rod"
+						id: "thaumaturgetinker:ichorcloth_rod"
 					}
 					type: "item"
 				}
@@ -1095,7 +1095,7 @@
 					id: "7D16C171860321F5"
 					item: {
 						count: 1
-						id: "thaumictinkerer:revealing_helm"
+						id: "thaumaturgetinker:revealing_helm"
 					}
 					type: "item"
 				}
@@ -1103,7 +1103,7 @@
 			x: -13.17d
 			y: 6.02d
 			icon: {
-				id: "thaumictinkerer:ichor_pouch"
+				id: "thaumaturgetinker:ichor_pouch"
 			}
 		}
 		{
@@ -1132,7 +1132,7 @@
 					id: "28EFB9BCFDD45258"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_dislocation"
+						id: "thaumaturgetinker:focus_dislocation"
 					}
 					type: "item"
 				}
@@ -1141,7 +1141,7 @@
 					id: "53320E7AC94F3CBD"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_flight"
+						id: "thaumaturgetinker:focus_flight"
 					}
 					type: "item"
 				}
@@ -1150,7 +1150,7 @@
 					id: "468A8AE7FD7AAB51"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_recall"
+						id: "thaumaturgetinker:focus_recall"
 					}
 					type: "item"
 				}
@@ -1158,7 +1158,7 @@
 			x: -8.69d
 			y: -1.25d
 			icon: {
-				id: "thaumictinkerer:focus_dislocation"
+				id: "thaumaturgetinker:focus_dislocation"
 			}
 		}
 		{
@@ -1187,7 +1187,7 @@
 					id: "03344A9FDF07147C"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_shadowbeam"
+						id: "thaumaturgetinker:focus_shadowbeam"
 					}
 					type: "item"
 				}
@@ -1196,7 +1196,7 @@
 					id: "2F7615C82A4E87BD"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_smelt"
+						id: "thaumaturgetinker:focus_smelt"
 					}
 					type: "item"
 				}
@@ -1205,7 +1205,7 @@
 					id: "0CCA45A87CACDFE7"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_heal"
+						id: "thaumaturgetinker:focus_heal"
 					}
 					type: "item"
 				}
@@ -1214,7 +1214,7 @@
 					id: "1F4397102418F377"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_deflect"
+						id: "thaumaturgetinker:focus_deflect"
 					}
 					type: "item"
 				}
@@ -1222,7 +1222,7 @@
 			x: -10.57d
 			y: 1.52d
 			icon: {
-				id: "thaumictinkerer:focus_shadowbeam"
+				id: "thaumaturgetinker:focus_shadowbeam"
 			}
 		}
 		{
@@ -1251,7 +1251,7 @@
 					id: "7EAED0AF4C1D5307"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_telekinesis"
+						id: "thaumaturgetinker:focus_telekinesis"
 					}
 					type: "item"
 				}
@@ -1260,7 +1260,7 @@
 					id: "573D7FD54068B80D"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_xp_drain"
+						id: "thaumaturgetinker:focus_xp_drain"
 					}
 					type: "item"
 				}
@@ -1269,7 +1269,7 @@
 					id: "12BB874A1D912A1C"
 					item: {
 						count: 1
-						id: "thaumictinkerer:focus_ender_chest"
+						id: "thaumaturgetinker:focus_ender_chest"
 					}
 					type: "item"
 				}
@@ -1277,7 +1277,7 @@
 			x: -10.57d
 			y: -1.52d
 			icon: {
-				id: "thaumictinkerer:focus_telekinesis"
+				id: "thaumaturgetinker:focus_telekinesis"
 			}
 		}
 		{
@@ -1306,7 +1306,7 @@
 					id: "5CA122412FBA4E0A"
 					item: {
 						count: 1
-						id: "thaumictinkerer:transvector_binder"
+						id: "thaumaturgetinker:connector"
 					}
 					type: "item"
 				}
@@ -1315,7 +1315,7 @@
 					id: "7E534F7E829F2A74"
 					item: {
 						count: 1
-						id: "thaumictinkerer:transvector_dislocator"
+						id: "thaumaturgetinker:dislocator"
 					}
 					type: "item"
 				}
@@ -1324,7 +1324,7 @@
 					id: "632950AAB9A91A82"
 					item: {
 						count: 1
-						id: "thaumictinkerer:transvector_interface"
+						id: "thaumaturgetinker:transvector_interface"
 					}
 					type: "item"
 				}
@@ -1332,7 +1332,7 @@
 			x: -9.72d
 			y: -4.44d
 			icon: {
-				id: "thaumictinkerer:transvector_binder"
+				id: "thaumaturgetinker:connector"
 			}
 		}
 		{
@@ -1361,7 +1361,7 @@
 					id: "3711504679A5D3D4"
 					item: {
 						count: 1
-						id: "thaumictinkerer:warp_gate"
+						id: "thaumaturgetinker:warp_gate"
 					}
 					type: "item"
 				}
@@ -1370,7 +1370,7 @@
 					id: "78CC8B5B1828C518"
 					item: {
 						count: 1
-						id: "thaumictinkerer:placement_mirror"
+						id: "thaumaturgetinker:placement_mirror"
 					}
 					type: "item"
 				}
@@ -1378,7 +1378,7 @@
 			x: -11.45d
 			y: -5.23d
 			icon: {
-				id: "thaumictinkerer:warp_gate"
+				id: "thaumaturgetinker:warp_gate"
 			}
 		}
 		{
@@ -1407,7 +1407,7 @@
 					id: "688AA768712DF9EE"
 					item: {
 						count: 1
-						id: "thaumictinkerer:osmotic_enchanter"
+						id: "thaumaturgetinker:enchanter"
 					}
 					type: "item"
 				}
@@ -1416,7 +1416,7 @@
 					id: "04A29A41CBD0941B"
 					item: {
 						count: 1
-						id: "thaumictinkerer:thaumic_restorer"
+						id: "thaumaturgetinker:repairer"
 					}
 					type: "item"
 				}
@@ -1425,7 +1425,7 @@
 					id: "64717808A4CF3259"
 					item: {
 						count: 1
-						id: "thaumictinkerer:dynamism_tablet"
+						id: "thaumaturgetinker:animation_tablet"
 					}
 					type: "item"
 				}
@@ -1433,7 +1433,7 @@
 			x: -3.65d
 			y: -7.99d
 			icon: {
-				id: "thaumictinkerer:osmotic_enchanter"
+				id: "thaumaturgetinker:enchanter"
 			}
 		}
 		{
@@ -1462,7 +1462,7 @@
 					id: "0A3CE645141C8E0F"
 					item: {
 						count: 1
-						id: "thaumictinkerer:corporeal_attractor"
+						id: "thaumaturgetinker:mob_magnet"
 					}
 					type: "item"
 				}
@@ -1471,7 +1471,7 @@
 					id: "5E75E64DC88B8F0F"
 					item: {
 						count: 1
-						id: "thaumictinkerer:kinetic_attractor"
+						id: "thaumaturgetinker:magnet"
 					}
 					type: "item"
 				}
@@ -1480,7 +1480,7 @@
 					id: "67574644D617F897"
 					item: {
 						count: 1
-						id: "thaumictinkerer:necromancy_tablet"
+						id: "thaumaturgetinker:summon_tablet"
 					}
 					type: "item"
 				}
@@ -1488,7 +1488,7 @@
 			x: -6.03d
 			y: -7.46d
 			icon: {
-				id: "thaumictinkerer:corporeal_attractor"
+				id: "thaumaturgetinker:mob_magnet"
 			}
 		}
 		{
@@ -1517,7 +1517,7 @@
 					id: "1CCECFCFB3FB2F43"
 					item: {
 						count: 1
-						id: "thaumictinkerer:levitational_locomotive"
+						id: "thaumaturgetinker:locomotive"
 					}
 					type: "item"
 				}
@@ -1526,7 +1526,7 @@
 					id: "4E394D296537E5E8"
 					item: {
 						count: 1
-						id: "thaumictinkerer:levitational_locomotive_relay"
+						id: "thaumaturgetinker:locomotive_relay"
 					}
 					type: "item"
 				}
@@ -1534,7 +1534,7 @@
 			x: -5.78d
 			y: -8.99d
 			icon: {
-				id: "thaumictinkerer:levitational_locomotive"
+				id: "thaumaturgetinker:locomotive"
 			}
 		}
 		{
@@ -1563,7 +1563,7 @@
 					id: "67A5BFC31006ED5A"
 					item: {
 						count: 1
-						id: "thaumictinkerer:essentia_funnel"
+						id: "thaumaturgetinker:funnel"
 					}
 					type: "item"
 				}
@@ -1572,7 +1572,7 @@
 					id: "476D4779DA6FC91E"
 					item: {
 						count: 1
-						id: "thaumictinkerer:fume_dissipator"
+						id: "thaumaturgetinker:gas_remover"
 					}
 					type: "item"
 				}
@@ -1580,7 +1580,7 @@
 			x: -3.01d
 			y: -10.25d
 			icon: {
-				id: "thaumictinkerer:essentia_funnel"
+				id: "thaumaturgetinker:funnel"
 			}
 		}
 		{
@@ -1609,7 +1609,7 @@
 					id: "12C7DBA0F24B2971"
 					item: {
 						count: 1
-						id: "thaumictinkerer:share_tome"
+						id: "thaumaturgetinker:share_tome"
 					}
 					type: "item"
 				}
@@ -1617,7 +1617,7 @@
 			x: -1.43d
 			y: -8.52d
 			icon: {
-				id: "thaumictinkerer:share_tome"
+				id: "thaumaturgetinker:share_tome"
 			}
 		}
 		{
@@ -1646,7 +1646,7 @@
 					id: "221E187187A330A6"
 					item: {
 						count: 1
-						id: "thaumictinkerer:sky_pearl"
+						id: "thaumaturgetinker:sky_pearl"
 					}
 					type: "item"
 				}
@@ -1654,7 +1654,7 @@
 			x: -1.43d
 			y: -10.42d
 			icon: {
-				id: "thaumictinkerer:sky_pearl"
+				id: "thaumaturgetinker:sky_pearl"
 			}
 		}
 		{
@@ -1683,7 +1683,7 @@
 					id: "3D7429B5336B57CF"
 					item: {
 						count: 1
-						id: "thaumictinkerer:block_talisman"
+						id: "thaumaturgetinker:block_talisman"
 					}
 					type: "item"
 				}
@@ -1692,7 +1692,7 @@
 					id: "435F56B3C591FBD4"
 					item: {
 						count: 1
-						id: "thaumictinkerer:cleansing_talisman"
+						id: "thaumaturgetinker:cleansing_talisman"
 					}
 					type: "item"
 				}
@@ -1701,7 +1701,7 @@
 					id: "0F6D6E8355BB9930"
 					item: {
 						count: 1
-						id: "thaumictinkerer:xp_talisman"
+						id: "thaumaturgetinker:xp_talisman"
 					}
 					type: "item"
 				}
@@ -1710,7 +1710,7 @@
 					id: "53113FB4F2411CBC"
 					item: {
 						count: 1
-						id: "thaumictinkerer:cat_amulet"
+						id: "thaumaturgetinker:cat_amulet"
 					}
 					type: "item"
 				}
@@ -1718,7 +1718,7 @@
 			x: 0.98d
 			y: -5.13d
 			icon: {
-				id: "thaumictinkerer:block_talisman"
+				id: "thaumaturgetinker:block_talisman"
 			}
 		}
 		{
@@ -1747,7 +1747,7 @@
 					id: "28F4F135FDADDBC6"
 					item: {
 						count: 1
-						id: "thaumictinkerer:bright_nitor"
+						id: "thaumaturgetinker:bright_nitor"
 					}
 					type: "item"
 				}
@@ -1756,7 +1756,7 @@
 					id: "60D7356D7A53AEE6"
 					item: {
 						count: 1
-						id: "thaumictinkerer:gaseous_illuminae"
+						id: "thaumaturgetinker:gaseous_light_bottle"
 					}
 					type: "item"
 				}
@@ -1765,7 +1765,7 @@
 					id: "18BC637402145E74"
 					item: {
 						count: 1
-						id: "thaumictinkerer:gaseous_tenebrae"
+						id: "thaumaturgetinker:gaseous_shadow_bottle"
 					}
 					type: "item"
 				}
@@ -1773,7 +1773,7 @@
 			x: 4.75d
 			y: -7.39d
 			icon: {
-				id: "thaumictinkerer:bright_nitor"
+				id: "thaumaturgetinker:bright_nitor"
 			}
 		}
 		{
@@ -1802,7 +1802,7 @@
 					id: "7F7D7B9BCE3841C1"
 					item: {
 						count: 1
-						id: "thaumictinkerer:aer_imbued_fire"
+						id: "thaumaturgetinker:fire_air"
 					}
 					type: "item"
 				}
@@ -1811,7 +1811,7 @@
 					id: "0FA4C27FBC66C4B9"
 					item: {
 						count: 1
-						id: "thaumictinkerer:aqua_imbued_fire"
+						id: "thaumaturgetinker:fire_water"
 					}
 					type: "item"
 				}
@@ -1820,7 +1820,7 @@
 					id: "62780B2FAA532AD6"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ignis_imbued_fire"
+						id: "thaumaturgetinker:fire_fire"
 					}
 					type: "item"
 				}
@@ -1829,7 +1829,7 @@
 					id: "0C39DDA7D9812DCD"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ordo_imbued_fire"
+						id: "thaumaturgetinker:fire_order"
 					}
 					type: "item"
 				}
@@ -1838,7 +1838,7 @@
 					id: "1334536B5611D7E3"
 					item: {
 						count: 1
-						id: "thaumictinkerer:perditio_imbued_fire"
+						id: "thaumaturgetinker:fire_entropy"
 					}
 					type: "item"
 				}
@@ -1847,7 +1847,7 @@
 					id: "77945F5D11138194"
 					item: {
 						count: 1
-						id: "thaumictinkerer:terra_imbued_fire"
+						id: "thaumaturgetinker:fire_earth"
 					}
 					type: "item"
 				}
@@ -1855,7 +1855,7 @@
 			x: 5.78d
 			y: -8.99d
 			icon: {
-				id: "thaumictinkerer:aer_imbued_fire"
+				id: "thaumaturgetinker:fire_air"
 			}
 		}
 		{
@@ -1884,7 +1884,7 @@
 					id: "08788938D79F68D2"
 					item: {
 						count: 1
-						id: "thaumictinkerer:aer_infused_potion"
+						id: "thaumaturgetinker:infused_potion_air"
 					}
 					type: "item"
 				}
@@ -1893,7 +1893,7 @@
 					id: "0E4EFE35F60F9A14"
 					item: {
 						count: 1
-						id: "thaumictinkerer:aqua_infused_potion"
+						id: "thaumaturgetinker:infused_potion_water"
 					}
 					type: "item"
 				}
@@ -1902,7 +1902,7 @@
 					id: "5A62A91F6B3F82E8"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ignis_infused_potion"
+						id: "thaumaturgetinker:infused_potion_fire"
 					}
 					type: "item"
 				}
@@ -1911,7 +1911,7 @@
 					id: "481CB13D861F4C27"
 					item: {
 						count: 1
-						id: "thaumictinkerer:terra_infused_potion"
+						id: "thaumaturgetinker:infused_potion_earth"
 					}
 					type: "item"
 				}
@@ -1919,7 +1919,7 @@
 			x: 6.80d
 			y: -10.59d
 			icon: {
-				id: "thaumictinkerer:aer_infused_potion"
+				id: "thaumaturgetinker:infused_potion_air"
 			}
 		}
 		{
@@ -1948,7 +1948,7 @@
 					id: "5403339A5EE29099"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ethereal_platform"
+						id: "thaumaturgetinker:platform"
 					}
 					type: "item"
 				}
@@ -1957,7 +1957,7 @@
 					id: "75C50543A439D794"
 					item: {
 						count: 1
-						id: "thaumictinkerer:travel_slab"
+						id: "thaumaturge:paving_stone_travel"
 					}
 					type: "item"
 				}
@@ -1966,7 +1966,7 @@
 					id: "50927630FC929F99"
 					item: {
 						count: 1
-						id: "thaumictinkerer:travel_stairs"
+						id: "thaumaturge:paving_stone_travel"
 					}
 					type: "item"
 				}
@@ -1975,7 +1975,7 @@
 					id: "67B1D70DA156F0F6"
 					item: {
 						count: 1
-						id: "thaumictinkerer:ward_slab"
+						id: "thaumaturge:paving_stone_barrier"
 					}
 					type: "item"
 				}
@@ -1983,7 +1983,7 @@
 			x: 0.22d
 			y: -7.32d
 			icon: {
-				id: "thaumictinkerer:ethereal_platform"
+				id: "thaumaturgetinker:platform"
 			}
 		}
 		{
@@ -2012,7 +2012,7 @@
 					id: "2B11941B780F3A82"
 					item: {
 						count: 1
-						id: "thaumictinkerer:infused_seeds"
+						id: "thaumaturgetinker:infused_seeds"
 					}
 					type: "item"
 				}
@@ -2021,7 +2021,7 @@
 					id: "5BA3B64DE894C7EB"
 					item: {
 						count: 1
-						id: "thaumictinkerer:infused_messis_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_messis_infused"
 					}
 					type: "item"
 				}
@@ -2029,7 +2029,7 @@
 			x: 7.99d
 			y: -3.65d
 			icon: {
-				id: "thaumictinkerer:infused_seeds"
+				id: "thaumaturgetinker:infused_seeds"
 			}
 		}
 		{
@@ -2058,7 +2058,7 @@
 					id: "08AA8208FA52F59F"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_aer_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_aer_condensed"
 					}
 					type: "item"
 				}
@@ -2067,7 +2067,7 @@
 					id: "684DA5002BCB787E"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_aqua_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_aqua_condensed"
 					}
 					type: "item"
 				}
@@ -2076,7 +2076,7 @@
 					id: "2F24273E223C6D15"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_ignis_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_ignis_condensed"
 					}
 					type: "item"
 				}
@@ -2085,7 +2085,7 @@
 					id: "5FE8ECAF2E833345"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_terra_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_terra_condensed"
 					}
 					type: "item"
 				}
@@ -2094,7 +2094,7 @@
 					id: "0C8CCFC76BF14563"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_alienis_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_alienis_condensed"
 					}
 					type: "item"
 				}
@@ -2103,7 +2103,7 @@
 					id: "2E2052B2192ED90F"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_volatus_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_volatus_condensed"
 					}
 					type: "item"
 				}
@@ -2112,7 +2112,7 @@
 					id: "43E67955CF27D1C7"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_bestia_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_bestia_condensed"
 					}
 					type: "item"
 				}
@@ -2121,7 +2121,7 @@
 					id: "5099B6F7E9E16017"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_humanus_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_humanus_condensed"
 					}
 					type: "item"
 				}
@@ -2130,7 +2130,7 @@
 					id: "615A62F32C2F77DC"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_corpus_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_corpus_condensed"
 					}
 					type: "item"
 				}
@@ -2138,7 +2138,7 @@
 			x: 9.72d
 			y: -4.44d
 			icon: {
-				id: "thaumictinkerer:condensed_aer_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_aer_condensed"
 			}
 		}
 		{
@@ -2167,7 +2167,7 @@
 					id: "6E4C6C2B729C8D4D"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_exanimis_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_exanimis_condensed"
 					}
 					type: "item"
 				}
@@ -2176,7 +2176,7 @@
 					id: "0A476AEC40EE8C5B"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_iter_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_iter_condensed"
 					}
 					type: "item"
 				}
@@ -2185,7 +2185,7 @@
 					id: "4D2579D854976D79"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_limus_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_limus_condensed"
 					}
 					type: "item"
 				}
@@ -2194,7 +2194,7 @@
 					id: "7524A50D35E2D8A2"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_messis_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_messis_condensed"
 					}
 					type: "item"
 				}
@@ -2203,7 +2203,7 @@
 					id: "40E8973BD1DF3F81"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_metallum_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_metallum_condensed"
 					}
 					type: "item"
 				}
@@ -2212,7 +2212,7 @@
 					id: "068B7D04C135B0E6"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_pannus_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_pannus_condensed"
 					}
 					type: "item"
 				}
@@ -2221,7 +2221,7 @@
 					id: "280D196182BC146B"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_praecantatio_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_praecantatio_condensed"
 					}
 					type: "item"
 				}
@@ -2230,7 +2230,7 @@
 					id: "2EEE35968A12FEFB"
 					item: {
 						count: 1
-						id: "thaumictinkerer:condensed_venenum_soul_aspect"
+						id: "thaumaturgetinker:mob_aspect_venenum_condensed"
 					}
 					type: "item"
 				}
@@ -2238,7 +2238,7 @@
 			x: 11.45d
 			y: -5.23d
 			icon: {
-				id: "thaumictinkerer:condensed_exanimis_soul_aspect"
+				id: "thaumaturgetinker:mob_aspect_exanimis_condensed"
 			}
 		}
 		{
@@ -2267,7 +2267,7 @@
 					id: "2669139E36220C11"
 					item: {
 						count: 1
-						id: "thaumictinkerer:blood_sword"
+						id: "thaumaturgetinker:blood_sword"
 					}
 					type: "item"
 				}
@@ -2276,7 +2276,7 @@
 					id: "7E7F566EB4479AA7"
 					item: {
 						count: 1
-						id: "thaumictinkerer:boots_of_the_horizontal_shield"
+						id: "thaumaturgetinker:ichorcloth_boots_gem"
 					}
 					type: "item"
 				}
@@ -2285,7 +2285,7 @@
 					id: "08780145518E26F2"
 					item: {
 						count: 1
-						id: "thaumictinkerer:leggings_of_the_burning_mantle"
+						id: "thaumaturgetinker:ichorcloth_legs_gem"
 					}
 					type: "item"
 				}
@@ -2294,7 +2294,7 @@
 					id: "6045EE58A257897E"
 					item: {
 						count: 1
-						id: "thaumictinkerer:robes_of_the_stratosphere"
+						id: "thaumaturgetinker:ichorcloth_chest_gem"
 					}
 					type: "item"
 				}
@@ -2303,7 +2303,7 @@
 					id: "3DEAA38AE0FC8230"
 					item: {
 						count: 1
-						id: "thaumictinkerer:cowl_of_the_abyssal_depths"
+						id: "thaumaturgetinker:ichorcloth_helm_gem"
 					}
 					type: "item"
 				}
@@ -2311,7 +2311,7 @@
 			x: 8.69d
 			y: -1.25d
 			icon: {
-				id: "thaumictinkerer:blood_sword"
+				id: "thaumaturgetinker:blood_sword"
 			}
 		}
 	]

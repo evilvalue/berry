@@ -1,0 +1,1067 @@
+{
+  "remaps": [
+    {
+      "source": "thaumictinkerer:aer_imbued_fire",
+      "target": "thaumaturgetinker:fire_air",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:aer_infused_grain",
+      "target": "thaumaturgetinker:infused_grain_air",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:aer_infused_potion",
+      "target": "thaumaturgetinker:infused_potion_air",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:aer_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_aer",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:alienis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_alienis",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:aqua_imbued_fire",
+      "target": "thaumaturgetinker:fire_water",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:aqua_infused_grain",
+      "target": "thaumaturgetinker:infused_grain_water",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:aqua_infused_potion",
+      "target": "thaumaturgetinker:infused_potion_water",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:aqua_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_aqua",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:awakened_ichorium_axe",
+      "target": "thaumaturgetinker:ichor_axe_gem",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:awakened_ichorium_pickaxe",
+      "target": "thaumaturgetinker:ichor_pick_gem",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:awakened_ichorium_shovel",
+      "target": "thaumaturgetinker:ichor_shovel_gem",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:awakened_ichorium_sword",
+      "target": "thaumaturgetinker:ichor_sword_gem",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:bedrock_portal",
+      "target": "thaumaturgetinker:bedrock_portal",
+      "types": [
+        "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:bestia_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_bestia",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:block_talisman",
+      "target": "thaumaturgetinker:block_talisman",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:blood_sword",
+      "target": "thaumaturgetinker:blood_sword",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:boots_of_the_horizontal_shield",
+      "target": "thaumaturgetinker:ichorcloth_boots_gem",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:bright_nitor",
+      "target": "thaumaturgetinker:bright_nitor",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:cat_amulet",
+      "target": "thaumaturgetinker:cat_amulet",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:chiseled_dark_quartz_block",
+      "target": "thaumaturgetinker:chiseled_dark_quartz",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:cleansing_talisman",
+      "target": "thaumaturgetinker:cleansing_talisman",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_aer_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_aer_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_alienis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_alienis_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_aqua_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_aqua_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_bestia_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_bestia_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_corpus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_corpus_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_exanimis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_exanimis_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_humanus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_humanus_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_ignis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_ignis_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_iter_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_iter_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_limus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_limus_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_messis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_messis_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_metallum_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_metallum_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_pannus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_pannus_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_praecantatio_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_praecantatio_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_terra_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_terra_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_venenum_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_venenum_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:condensed_volatus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_volatus_condensed",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:corporeal_attractor",
+      "target": "thaumaturgetinker:mob_magnet",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:corpus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_corpus",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:cowl_of_the_abyssal_depths",
+      "target": "thaumaturgetinker:ichorcloth_helm_gem",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:dark_quartz",
+      "target": "thaumaturgetinker:dark_quartz",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:dark_quartz_block",
+      "target": "thaumaturgetinker:dark_quartz_block",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:dark_quartz_pillar",
+      "target": "thaumaturgetinker:dark_quartz_pillar",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:dark_quartz_slab",
+      "target": "thaumaturgetinker:dark_quartz_slab",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:dark_quartz_stairs",
+      "target": "thaumaturgetinker:dark_quartz_stairs",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:dynamism_tablet",
+      "target": "thaumaturgetinker:animation_tablet",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ender_shard",
+      "target": "thaumaturgetinker:ender_shard",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:essentia_funnel",
+      "target": "thaumaturgetinker:funnel",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ethereal_platform",
+      "target": "thaumaturgetinker:platform",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:exanimis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_exanimis",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_deflect",
+      "target": "thaumaturgetinker:focus_deflect",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_dislocation",
+      "target": "thaumaturgetinker:focus_dislocation",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_ender_chest",
+      "target": "thaumaturgetinker:focus_ender_chest",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_flight",
+      "target": "thaumaturgetinker:focus_flight",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_heal",
+      "target": "thaumaturgetinker:focus_heal",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_recall",
+      "target": "thaumaturgetinker:focus_recall",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_shadowbeam",
+      "target": "thaumaturgetinker:focus_shadowbeam",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_smelt",
+      "target": "thaumaturgetinker:focus_smelt",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_telekinesis",
+      "target": "thaumaturgetinker:focus_telekinesis",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:focus_xp_drain",
+      "target": "thaumaturgetinker:focus_xp_drain",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:forcefield",
+      "target": "thaumaturgetinker:forcefield",
+      "types": [
+        "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:fume_dissipator",
+      "target": "thaumaturgetinker:gas_remover",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:gaseous_illuminae",
+      "target": "thaumaturgetinker:gaseous_light_bottle",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:gaseous_light",
+      "target": "thaumaturgetinker:gaseous_light",
+      "types": [
+        "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:gaseous_shadow",
+      "target": "thaumaturgetinker:gaseous_shadow",
+      "types": [
+        "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:gaseous_tenebrae",
+      "target": "thaumaturgetinker:gaseous_shadow_bottle",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:humanus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_humanus",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichor",
+      "target": "thaumaturgetinker:ichor",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichor_cloth",
+      "target": "thaumaturgetinker:ichor_cloth",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichor_pouch",
+      "target": "thaumaturgetinker:ichor_pouch",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorcloth_boots",
+      "target": "thaumaturgetinker:ichorcloth_boots",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorcloth_cowl",
+      "target": "thaumaturgetinker:ichorcloth_helm",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorcloth_leggings",
+      "target": "thaumaturgetinker:ichorcloth_legs",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorcloth_robe",
+      "target": "thaumaturgetinker:ichorcloth_chest",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorcloth_rod",
+      "target": "thaumaturgetinker:ichorcloth_rod",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorium_axe",
+      "target": "thaumaturgetinker:ichor_axe",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorium_cap",
+      "target": "thaumaturgetinker:ichor_cap",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorium_ingot",
+      "target": "thaumaturgetinker:ichorium",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorium_nugget",
+      "target": "thaumaturgetinker:ichor_nugget",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorium_pickaxe",
+      "target": "thaumaturgetinker:ichor_pick",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorium_shovel",
+      "target": "thaumaturgetinker:ichor_shovel",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ichorium_sword",
+      "target": "thaumaturgetinker:ichor_sword",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ignis_imbued_fire",
+      "target": "thaumaturgetinker:fire_fire",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ignis_infused_grain",
+      "target": "thaumaturgetinker:infused_grain_fire",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ignis_infused_potion",
+      "target": "thaumaturgetinker:infused_potion_fire",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ignis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_ignis",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_aer_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_aer_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_alienis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_alienis_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_aqua_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_aqua_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_bestia_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_bestia_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_corpus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_corpus_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_exanimis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_exanimis_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_farmland",
+      "target": "thaumaturgetinker:infused_farmland",
+      "types": [
+        "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_grain_crop",
+      "target": "thaumaturgetinker:infused_grain",
+      "types": [
+        "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_humanus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_humanus_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_ignis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_ignis_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_inkwell",
+      "target": "thaumaturgetinker:infused_inkwell",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_iter_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_iter_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_limus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_limus_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_messis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_messis_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_metallum_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_metallum_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_pannus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_pannus_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_praecantatio_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_praecantatio_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_seeds",
+      "target": "thaumaturgetinker:infused_seeds",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_terra_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_terra_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_venenum_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_venenum_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_volatus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_volatus_infused",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:iter_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_iter",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:kinetic_attractor",
+      "target": "thaumaturgetinker:magnet",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:leggings_of_the_burning_mantle",
+      "target": "thaumaturgetinker:ichorcloth_legs_gem",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:levitational_locomotive",
+      "target": "thaumaturgetinker:locomotive",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:levitational_locomotive_relay",
+      "target": "thaumaturgetinker:locomotive_relay",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:limus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_limus",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:messis_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_messis",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:metallum_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_metallum",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:necromancy_tablet",
+      "target": "thaumaturgetinker:summon_tablet",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:nether_shard",
+      "target": "thaumaturgetinker:nether_shard",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:nitor_gas",
+      "target": "thaumaturgetinker:nitor_light",
+      "types": [
+        "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ordo_imbued_fire",
+      "target": "thaumaturgetinker:fire_order",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:osmotic_enchanter",
+      "target": "thaumaturgetinker:enchanter",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:pannus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_pannus",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:perditio_imbued_fire",
+      "target": "thaumaturgetinker:fire_entropy",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:placement_mirror",
+      "target": "thaumaturgetinker:placement_mirror",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:praecantatio_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_praecantatio",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:protoclay",
+      "target": "thaumaturgetinker:protoclay",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:revealing_helm",
+      "target": "thaumaturgetinker:revealing_helm",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:robes_of_the_stratosphere",
+      "target": "thaumaturgetinker:ichorcloth_chest_gem",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:share_tome",
+      "target": "thaumaturgetinker:share_tome",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:sky_pearl",
+      "target": "thaumaturgetinker:sky_pearl",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:soul_mould",
+      "target": "thaumaturgetinker:soul_mould",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:spellbinding_cloth",
+      "target": "thaumaturgetinker:spell_cloth",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:terra_imbued_fire",
+      "target": "thaumaturgetinker:fire_earth",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:terra_infused_grain",
+      "target": "thaumaturgetinker:infused_grain_earth",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:terra_infused_potion",
+      "target": "thaumaturgetinker:infused_potion_earth",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:terra_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_terra",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:thaumic_restorer",
+      "target": "thaumaturgetinker:repairer",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:transvector_binder",
+      "target": "thaumaturgetinker:connector",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:transvector_dislocator",
+      "target": "thaumaturgetinker:dislocator",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:transvector_interface",
+      "target": "thaumaturgetinker:transvector_interface",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:travel_slab",
+      "target": "thaumaturge:paving_stone_travel",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:travel_stairs",
+      "target": "thaumaturge:paving_stone_travel",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:venenum_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_venenum",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:volatus_soul_aspect",
+      "target": "thaumaturgetinker:mob_aspect_volatus",
+      "types": [
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:ward_slab",
+      "target": "thaumaturge:paving_stone_barrier",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:warp_gate",
+      "target": "thaumaturgetinker:warp_gate",
+      "types": [
+        "block",
+        "item"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:xp_talisman",
+      "target": "thaumaturgetinker:xp_talisman",
+      "types": [
+        "item"
+      ]
+    }
+  ]
+}
