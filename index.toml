@@ -338,11 +338,11 @@ hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "db4c7f49581b7df90b238133aabd0db5af6bd91f6cb87188487d3219058e3538"
+hash = "b167eda147525ef39c519fd833025630086f92129362f2d209b183ee696c35bf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "6fb1bb5dd1a9f6d31a8b056c8a2cd1792144d920db2245a65605d1670b330051"
+hash = "2731e8fcc7a933d100bb8748b4d50cef76e4570fe23466fcbbe8ed0413922d09"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_bees_d2.snbt"
