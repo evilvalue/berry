@@ -1046,7 +1046,7 @@ hash = "ee63724984aef5cd41bfbf4fb3057f56b4a082a19e293f25ff2aa570cc462ab0"
 
 [[files]]
 file = "config/spice_of_life_berry/server.toml"
-hash = "25280bf851bbe23f4945a05e37e83ba6f73fdc7be8313cf37ae6c38849708e2c"
+hash = "fc974f6469873577479889acba652a21dd911be0c83ebd10cca7dccecc8e5a73"
 
 [[files]]
 file = "config/starcatcher-client.toml"
