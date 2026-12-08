@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -11.36d
-			y: 11.41d
+			x: -4.4d
+			y: 7.1d
 		},
 		{
 			height: 7.0d
@@ -27,28 +27,28 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 1.60d
-			y: 12.91d
+			x: 2.4d
+			y: 4.1d
 		},
 		{
-			height: 27.72d
+			height: 20.8d
 			id: "3807215D879A84D3"
 			image: "renaissance:textures/quests/px/bg_cataclysm.png"
 			order: -19
 			rotation: 0.0d
-			width: 27.72d
-			x: -3.61d
-			y: 4.66d
+			width: 20.8d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
-			height: 27.72d
+			height: 20.8d
 			id: "EBA0B0C78349C2F0"
 			image: "renaissance:block/qpx/frame_cataclysm"
 			order: -18
 			rotation: 0.0d
-			width: 27.72d
-			x: -3.61d
-			y: 4.66d
+			width: 20.8d
+			x: 0.0d
+			y: 0.0d
 		}
 	]
 	quests: [
@@ -79,8 +79,8 @@
 					type: "item"
 				}
 			]
-			x: 1.43d
-			y: 1.80d
+			x: 2.25d
+			y: 0.2d
 			dependencies: [ ]
 			icon: {
 				id: "candlelight:cobblestone_stove"
@@ -116,8 +116,8 @@
 					type: "item"
 				}
 			]
-			x: 4.14d
-			y: 2.00d
+			x: 4.4d
+			y: 0.35d
 			icon: {
 				id: "farm_and_charm:butter"
 			}
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: -2.07d
-			y: 1.00d
+			x: -0.55d
+			y: -0.45d
 			dependencies: [ ]
 			icon: {
 				id: "vinery:red_grape"
@@ -186,8 +186,8 @@
 					type: "item"
 				}
 			]
-			x: -2.87d
-			y: 3.60d
+			x: -1.2d
+			y: 1.65d
 			icon: {
 				id: "vinery:grapevine_pot"
 			}
@@ -204,11 +204,7 @@
 					type: "xp"
 					xp: 20
 				}
-				{
-					id: "4A65763DB6132931"
-					table_id: 5411620494539828257L
-					type: "random"
-				}
+
 			]
 			size: 1.55d
 			tasks: [
@@ -222,8 +218,8 @@
 					type: "item"
 				}
 			]
-			x: -1.43d
-			y: -1.80d
+			x: -0.35d
+			y: -2.55d
 			icon: {
 				id: "moredelight:toast_with_honey"
 			}
@@ -240,11 +236,7 @@
 					type: "xp"
 					xp: 20
 				}
-				{
-					id: "283646B195676C87"
-					table_id: 5411620494539828257L
-					type: "random"
-				}
+
 			]
 			size: 1.55d
 			tasks: [
@@ -258,8 +250,8 @@
 					type: "item"
 				}
 			]
-			x: 0.51d
-			y: -2.24d
+			x: 1.55d
+			y: -3.3d
 			icon: {
 				id: "veggiesdelight:garlic_bread"
 			}
@@ -276,11 +268,7 @@
 					type: "xp"
 					xp: 20
 				}
-				{
-					id: "7896D8D01CD1DBC7"
-					table_id: 5411620494539828257L
-					type: "random"
-				}
+
 			]
 			size: 1.0d
 			tasks: [
@@ -294,8 +282,8 @@
 					type: "item"
 				}
 			]
-			x: -2.87d
-			y: -3.60d
+			x: -1.2d
+			y: -4.1d
 			icon: {
 				id: "sdvf:autumns_bounty"
 			}
@@ -329,8 +317,8 @@
 					type: "item"
 				}
 			]
-			x: 2.07d
-			y: -1.00d
+			x: 3d
+			y: -1.8d
 			icon: {
 				id: "candlelight:cooking_pot"
 			}
@@ -365,8 +353,8 @@
 					type: "item"
 				}
 			]
-			x: -4.60d
-			y: 0.00d
+			x: -2.55d
+			y: -1.25d
 			icon: {
 				id: "brewery:barrel_main"
 			}
@@ -401,8 +389,8 @@
 					type: "item"
 				}
 			]
-			x: -6.90d
-			y: 0.00d
+			x: -4.4d
+			y: -1.25d
 			icon: {
 				id: "brewery:hops"
 			}
@@ -437,8 +425,8 @@
 					type: "item"
 				}
 			]
-			x: 1.02d
-			y: 4.48d
+			x: 1.9d
+			y: 2.35d
 			icon: {
 				id: "coffee_delight:coffee_beans"
 			}
@@ -455,11 +443,7 @@
 					type: "xp"
 					xp: 20
 				}
-				{
-					id: "54FC3267B82A7260"
-					table_id: 7718986449772142355L
-					type: "random"
-				}
+
 			]
 			size: 1.0d
 			tasks: [
@@ -473,8 +457,8 @@
 					type: "item"
 				}
 			]
-			x: 1.54d
-			y: 6.73d
+			x: 2.3d
+			y: 4.1d
 			icon: {
 				id: "coffee_delight:cap_black_coffee"
 			}

@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -11.38d
-			y: 9.14d
+			x: -4.3d
+			y: 7.05d
 		},
 		{
 			height: 7.0d
@@ -27,28 +27,28 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 1.62d
-			y: 10.64d
+			x: 2.3d
+			y: 4.05d
 		},
 		{
-			height: 26.71d
+			height: 20.6d
 			id: "17F832C696CE3892"
 			image: "renaissance:textures/quests/px/bg_crossroads.png"
 			order: -19
 			rotation: 0.0d
-			width: 26.71d
-			x: -4.22d
-			y: 3.5d
+			width: 20.6d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
-			height: 26.71d
+			height: 20.6d
 			id: "7FC3E9C4E3435C0C"
 			image: "renaissance:block/qpx/frame_crossroads"
 			order: -18
 			rotation: 0.0d
-			width: 26.71d
-			x: -4.22d
-			y: 3.5d
+			width: 20.6d
+			x: 0.0d
+			y: 0.0d
 		}
 	]
 	quests: [
@@ -78,8 +78,8 @@
 					type: "item"
 				}
 			]
-			x: -1.89d
-			y: 0.17d
+			x: -0.5d
+			y: -0.25d
 			dependencies: [ ]
 			icon: {
 				id: "minecraft:compass"
@@ -116,8 +116,8 @@
 					type: "item"
 				}
 			]
-			x: 0.17d
-			y: 1.52d
+			x: 1.55d
+			y: 1.1d
 			icon: {
 				id: "minecraft:ender_pearl"
 			}
@@ -152,8 +152,8 @@
 					type: "item"
 				}
 			]
-			x: -2.37d
-			y: 2.97d
+			x: -1d
+			y: 2.55d
 			icon: {
 				id: "deeperdarker:warden_carapace"
 			}
@@ -188,8 +188,8 @@
 					type: "item"
 				}
 			]
-			x: 2.94d
-			y: 1.02d
+			x: 4.3d
+			y: 0.6d
 			icon: {
 				id: "minecraft:anvil"
 			}
@@ -227,8 +227,8 @@
 					type: "item"
 				}
 			]
-			x: -3.80d
-			y: 0.00d
+			x: -2.4d
+			y: -0.4d
 		}
 		{
 			id: "7D80A3C7A4DF03FD"
@@ -263,8 +263,8 @@
 					type: "item"
 				}
 			]
-			x: -5.70d
-			y: 0.00d
+			x: -4.3d
+			y: -0.4d
 		}
 		{
 			id: "31CB7A76772F91A6"
@@ -295,8 +295,8 @@
 					type: "item"
 				}
 			]
-			x: -2.37d
-			y: -2.97d
+			x: -1d
+			y: -3.4d
 			icon: {
 				id: "minecraft:oak_boat"
 			}
@@ -331,8 +331,8 @@
 					type: "item"
 				}
 			]
-			x: -0.50d
-			y: -1.79d
+			x: 0.9d
+			y: -2.2d
 			icon: {
 				id: "minecraft:sculk"
 			}
@@ -367,8 +367,8 @@
 					type: "item"
 				}
 			]
-			x: -0.08d
-			y: -3.65d
+			x: 1.3d
+			y: -4.05d
 			icon: {
 				id: "deeperdarker:sculk_bone"
 			}
@@ -403,8 +403,8 @@
 					type: "item"
 				}
 			]
-			x: 1.71d
-			y: -0.82d
+			x: 3.1d
+			y: -1.2d
 			icon: {
 				id: "deeperdarker:resonarium_sword"
 			}
@@ -439,8 +439,8 @@
 					type: "item"
 				}
 			]
-			x: -3.55d
-			y: 4.46d
+			x: -2.15d
+			y: 4.05d
 			icon: {
 				id: "deeperdarker:heart_of_the_deep"
 			}
@@ -475,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: -0.93d
-			y: 4.11d
+			x: 0.45d
+			y: 3.7d
 			icon: {
 				id: "minecraft:ender_eye"
 			}

@@ -9,24 +9,24 @@
 	id: "9C1B7F3A2D4E5086"
 	images: [
 		{
-			height: 13.04d
+			height: 16.0d
 			id: "6393110F413E932D"
 			image: "renaissance:textures/quests/px/bg_apotheosis.png"
 			order: -19
 			rotation: 0.0d
-			width: 12.0d
-			x: -0.5d
-			y: 3.2d
+			width: 14.72d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
-			height: 13.04d
+			height: 16.0d
 			id: "0F7A6066C8573BED"
 			image: "renaissance:block/qpx/frame_apotheosis"
 			order: -18
 			rotation: 0.0d
-			width: 12.0d
-			x: -0.5d
-			y: 3.2d
+			width: 14.72d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
 			height: 4.0d
@@ -36,7 +36,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 0.0d
-			y: 6.4d
+			y: 5.0d
 		},
 		{
 			height: 7.0d
@@ -45,8 +45,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: -1.0d
-			y: 3.0d
+			x: -2.0d
+			y: 2.0d
 		}
 	]
 
@@ -77,8 +77,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: -2d
 			icon: {
 				id: "minecraft:written_book"
 			}
@@ -113,8 +113,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 0d
+			y: 0d
 			icon: {
 				id: "thaumaturgetinker:ichor"
 			}
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 4.0d
+			x: 0d
+			y: 2d
 			icon: {
 				id: "thaumaturgetinker:protoclay"
 			}

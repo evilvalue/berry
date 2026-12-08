@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -12.09d
-			y: 9.56d
+			x: -2.8d
+			y: 7.05d
 		},
 		{
 			height: 7.0d
@@ -27,28 +27,28 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 0.91d
-			y: 11.06d
+			x: 0.8d
+			y: 4.05d
 		},
 		{
-			height: 26.31d
+			height: 20.1d
 			id: "C5DBFB3A5711B102"
 			image: "renaissance:textures/quests/px/bg_enigmatic.png"
 			order: -19
 			rotation: 0.0d
-			width: 37.27d
-			x: -5.59d
-			y: 3.91d
+			width: 28.48d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
-			height: 26.31d
+			height: 20.1d
 			id: "D9ED8A9178533D26"
 			image: "renaissance:block/qpx/frame_enigmatic"
 			order: -18
 			rotation: 0.0d
-			width: 37.27d
-			x: -5.59d
-			y: 3.91d
+			width: 28.48d
+			x: 0.0d
+			y: 0.0d
 		}
 	]
 	quests: [
@@ -79,8 +79,8 @@
 					type: "item"
 				}
 			]
-			x: 0.00d
-			y: 0.00d
+			x: 2.1d
+			y: -0.8d
 			dependencies: [ ]
 			icon: {
 				id: "touhou_little_maid:chair"
@@ -116,8 +116,8 @@
 					type: "item"
 				}
 			]
-			x: -2.30d
-			y: 0.00d
+			x: -0.2d
+			y: -0.8d
 			icon: {
 				id: "touhou_little_maid:hakurei_gohei"
 			}
@@ -151,8 +151,8 @@
 					type: "item"
 				}
 			]
-			x: -0.93d
-			y: 1.83d
+			x: 1.15d
+			y: 1d
 			icon: {
 				id: "touhou_little_maid:maid_backpack_small"
 			}
@@ -187,8 +187,8 @@
 					type: "item"
 				}
 			]
-			x: 0.70d
-			y: 3.46d
+			x: 2.8d
+			y: 2.65d
 			icon: {
 				id: "touhou_little_maid:maid_backpack_middle"
 			}
@@ -223,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: -3.25d
-			y: 3.25d
+			x: -1.15d
+			y: 2.45d
 			icon: {
 				id: "touhou_little_maid:snack_cabinet"
 			}
@@ -259,8 +259,8 @@
 					type: "item"
 				}
 			]
-			x: -3.25d
-			y: -3.25d
+			x: -1.15d
+			y: -4.05d
 			icon: {
 				id: "touhou_little_maid:gomoku"
 			}
@@ -295,8 +295,8 @@
 					type: "item"
 				}
 			]
-			x: -0.84d
-			y: -1.96d
+			x: 1.25d
+			y: -2.8d
 			icon: {
 				id: "touhou_little_maid:bookshelf"
 			}
@@ -331,8 +331,8 @@
 					type: "item"
 				}
 			]
-			x: -4.88d
-			y: 4.88d
+			x: -2.8d
+			y: 4.05d
 			icon: {
 				id: "touhou_little_maid:model_switcher"
 			}

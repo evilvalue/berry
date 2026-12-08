@@ -6,24 +6,24 @@
 	id: "02D5430D1DDBF3DD"
 	images: [
 		{
-			height: 18.5d
+			height: 15.5d
 			id: "6BF08F9235EF3A08"
 			image: "renaissance:textures/quests/px/bg_aquamirae.png"
 			order: -19
 			rotation: 0.0d
-			width: 24.28d
-			x: -0.18d
-			y: 1.5d
+			width: 20.34d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
-			height: 18.5d
+			height: 15.5d
 			id: "CED95021DE819A13"
 			image: "renaissance:block/qpx/frame_aquamirae"
 			order: -18
 			rotation: 0.0d
-			width: 24.28d
-			x: -0.18d
-			y: 1.5d
+			width: 20.34d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
 			height: 4.0d
@@ -32,7 +32,7 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -3.6d
+			x: -3.4d
 			y: 4.75d
 		},
 		{
@@ -42,8 +42,8 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 2.24d
-			y: 0.75d
+			x: 1.4d
+			y: 1.75d
 		}
 	]
 
@@ -76,8 +76,8 @@
 					type: "item"
 				}
 			]
-			x: -0.00d
-			y: 0.00d
+			x: 0.2d
+			y: -0.05d
 			icon: {
 				id: "starcatcher:humble_rod"
 			}
@@ -112,8 +112,8 @@
 					type: "item"
 				}
 			]
-			x: 1.62d
-			y: 0.78d
+			x: 1.9d
+			y: 0.8d
 			icon: {
 				id: "starcatcher:bobber"
 			}
@@ -148,7 +148,7 @@
 					type: "item"
 				}
 			]
-			x: 0.40d
+			x: 0.55d
 			y: 1.75d
 			icon: {
 				id: "starcatcher:hook"
@@ -184,8 +184,8 @@
 					type: "item"
 				}
 			]
-			x: -1.12d
-			y: 1.41d
+			x: -0.95d
+			y: 1.45d
 			icon: {
 				id: "starcatcher:almighty_worm"
 			}
@@ -220,8 +220,8 @@
 					type: "item"
 				}
 			]
-			x: -1.80d
-			y: 0.00d
+			x: -1.7d
+			y: 0d
 			icon: {
 				id: "starcatcher:lush_bait"
 			}
@@ -256,8 +256,8 @@
 					type: "item"
 				}
 			]
-			x: -1.12d
-			y: -1.41d
+			x: -0.95d
+			y: -1.45d
 			icon: {
 				id: "starcatcher:aquarium"
 			}
@@ -292,7 +292,7 @@
 					type: "item"
 				}
 			]
-			x: 0.40d
+			x: 0.6d
 			y: -1.75d
 			icon: {
 				id: "starcatcher:oak_fish_plaque"
@@ -328,8 +328,8 @@
 					type: "item"
 				}
 			]
-			x: 1.62d
-			y: -0.78d
+			x: 1.8d
+			y: -0.8d
 			icon: {
 				id: "starcatcher:oak_tackle_box_boat"
 			}
@@ -364,8 +364,8 @@
 					type: "item"
 				}
 			]
-			x: 3.24d
-			y: 1.56d
+			x: 3.4d
+			y: 1.55d
 			icon: {
 				id: "starcatcher:glowing_bobber"
 			}
@@ -400,8 +400,8 @@
 					type: "item"
 				}
 			]
-			x: -3.60d
-			y: 0.00d
+			x: -3.4d
+			y: 0d
 			icon: {
 				id: "starcatcher:aurora"
 			}

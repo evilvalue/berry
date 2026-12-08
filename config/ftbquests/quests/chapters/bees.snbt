@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -9.03d
-			y: 10.43d
+			x: -4.65d
+			y: 6.55d
 		},
 		{
 			height: 7.0d
@@ -27,28 +27,28 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 3.97d
-			y: 11.93d
+			x: 2.65d
+			y: 3.55d
 		},
 		{
-			height: 20.1d
+			height: 20.8d
 			id: "EE4655719E509A3D"
 			image: "renaissance:textures/quests/px/bg_thaumaturge.png"
 			order: -19
 			rotation: 0.0d
-			width: 20.59d
-			x: -1.61d
-			y: 5.17d
+			width: 21.3d
+			x: 0.0d
+			y: 0.0d
 		},
 		{
-			height: 20.1d
+			height: 20.8d
 			id: "0EE4BF52ACA5CC15"
 			image: "renaissance:block/qpx/frame_thaumaturge"
 			order: -18
 			rotation: 0.0d
-			width: 20.59d
-			x: -1.61d
-			y: 5.17d
+			width: 21.3d
+			x: 0.0d
+			y: 0.0d
 		}
 	]
 	quests: [
@@ -82,8 +82,8 @@
 					type: "item"
 				}
 			]
-			x: -0.00d
-			y: 0.00d
+			x: -0.95d
+			y: -2d
 			dependencies: [ ]
 		}
 		{
@@ -116,8 +116,8 @@
 					type: "item"
 				}
 			]
-			x: -0.17d
-			y: 1.99d
+			x: -1.1d
+			y: -0.1d
 			icon: {
 				id: "productivebees:advanced_oak_beehive"
 			}
@@ -152,8 +152,8 @@
 					type: "item"
 				}
 			]
-			x: 2.87d
-			y: 2.78d
+			x: 1.85d
+			y: 0.7d
 			icon: {
 				id: "productivebees:centrifuge"
 			}
@@ -188,8 +188,8 @@
 					type: "item"
 				}
 			]
-			x: -1.60d
-			y: 3.66d
+			x: -2.5d
+			y: 1.5d
 			icon: {
 				id: "productivebees:bee_cage"
 			}
@@ -223,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: -1.22d
-			y: -1.59d
+			x: -2.1d
+			y: -3.55d
 			icon: {
 				id: "minecraft:honey_bottle"
 			}
@@ -259,8 +259,8 @@
 					type: "item"
 				}
 			]
-			x: 1.47d
-			y: -1.35d
+			x: 0.5d
+			y: -3.3d
 			icon: {
 				id: "minecraft:beehive"
 			}
@@ -295,8 +295,8 @@
 					type: "item"
 				}
 			]
-			x: 5.80d
-			y: 1.52d
+			x: 4.65d
+			y: -0.55d
 			icon: {
 				id: "productivebees:bottler"
 			}
@@ -331,8 +331,8 @@
 					type: "item"
 				}
 			]
-			x: -2.41d
-			y: 5.50d
+			x: -3.25d
+			y: 3.3d
 			icon: {
 				id: "productivebees:catcher"
 			}
@@ -367,8 +367,8 @@
 					type: "item"
 				}
 			]
-			x: -3.86d
-			y: 1.06d
+			x: -4.65d
+			y: -1d
 			icon: {
 				id: "productivebees:expansion_box_oak"
 			}
@@ -403,8 +403,8 @@
 					type: "item"
 				}
 			]
-			x: 4.31d
-			y: 4.18d
+			x: 3.2d
+			y: 2.05d
 			icon: {
 				id: "productivebees:black_petrified_honey"
 			}
@@ -439,8 +439,8 @@
 					type: "item"
 				}
 			]
-			x: 1.70d
-			y: 5.75d
+			x: 0.7d
+			y: 3.55d
 			icon: {
 				id: "productivebees:configurable_honeycomb"
 			}
