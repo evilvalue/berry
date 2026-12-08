@@ -1106,7 +1106,7 @@ hash = "a7198e48aea06a8cfa320c25deb24bc32651763dee34418dbf82ff507a18f347"
 
 [[files]]
 file = "config/remapids/remaps/thaumictinkerer_to_thaumaturgetinker.json"
-hash = "bf9e9df845610afd88b132ab1c06bcc5dba3483478b5825f93063fb04626f215"
+hash = "18f1976321b1342c92858fceccf3d8c5ea10127258f539b7624525e3f05e963c"
 
 [[files]]
 file = "config/resourceful-config-web.json"

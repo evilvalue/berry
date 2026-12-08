@@ -474,10 +474,24 @@
       ]
     },
     {
+      "source": "thaumictinkerer:gaseous_light",
+      "target": "thaumaturgetinker:gaseous_light_bottle",
+      "types": [
+        "item"
+      ]
+    },
+    {
       "source": "thaumictinkerer:gaseous_shadow",
       "target": "thaumaturgetinker:gaseous_shadow",
       "types": [
         "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:gaseous_shadow",
+      "target": "thaumaturgetinker:gaseous_shadow_bottle",
+      "types": [
+        "item"
       ]
     },
     {
@@ -678,10 +692,24 @@
       ]
     },
     {
+      "source": "thaumictinkerer:infused_farmland",
+      "target": "minecraft:farmland",
+      "types": [
+        "item"
+      ]
+    },
+    {
       "source": "thaumictinkerer:infused_grain_crop",
       "target": "thaumaturgetinker:infused_grain",
       "types": [
         "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:infused_grain_crop",
+      "target": "thaumaturgetinker:infused_seeds",
+      "types": [
+        "item"
       ]
     },
     {
@@ -854,6 +882,13 @@
       "target": "thaumaturgetinker:nitor_light",
       "types": [
         "block"
+      ]
+    },
+    {
+      "source": "thaumictinkerer:nitor_gas",
+      "target": "thaumaturgetinker:bright_nitor",
+      "types": [
+        "item"
       ]
     },
     {
