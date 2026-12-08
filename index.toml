@@ -290,11 +290,11 @@ hash = "32b922fe73d0719ecf7917e9e6e3f18a20d0def19ed27f3ab01c8a6f45cf0ac8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "9da187f6ad35d82fcb86f27d08f28e6f9e08fd39f7dc1c1cf7d0d9156f123553"
+hash = "015a92a325d2117c53aa8ceaa0ba734b30e27cd255cd22272bdc26ec930166cf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "a3b762268eb9374305876501d708b803e8f4f5c83ddf6ec4287cdb9b1587c83a"
+hash = "9350f70710c382f6e66bf2f4cd4fa1ed4d381422fed19bb2e0b4f15cb5a0b76f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
@@ -10162,7 +10162,7 @@ hash = "6c840054d7faa6ff5ff2e92da6643900f8a265ce64cbd5b27ee16ef2340ff7b1"
 
 [[files]]
 file = "kubejs/startup_scripts/berry_stack_sizes.js"
-hash = "53942f3e3dc7e4e9b60dfe961f682776cbe236e2c8762eebf341875367b4684e"
+hash = "b3d8afc23ab19a5e4cf1028b42e8bc0d4ee40eec811f8e7d8771e3bf0e61feac"
 
 [[files]]
 file = "mods/BadOptimizations-2.4.1-1.21.1.pw.toml"

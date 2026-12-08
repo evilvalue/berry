@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -4.4d
-			y: 7.1d
+			x: -3.25d
+			y: 6.25d
 		},
 		{
 			height: 7.0d
@@ -27,26 +27,26 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 2.4d
-			y: 4.1d
+			x: 1.25d
+			y: 3.25d
 		},
 		{
-			height: 20.8d
+			height: 18.5d
 			id: "3807215D879A84D3"
 			image: "renaissance:textures/quests/px/bg_cataclysm.png"
 			order: -19
 			rotation: 0.0d
-			width: 20.8d
+			width: 18.5d
 			x: 0.0d
 			y: 0.0d
 		},
 		{
-			height: 20.8d
+			height: 18.5d
 			id: "EBA0B0C78349C2F0"
 			image: "renaissance:block/qpx/frame_cataclysm"
 			order: -18
 			rotation: 0.0d
-			width: 20.8d
+			width: 18.5d
 			x: 0.0d
 			y: 0.0d
 		}
@@ -79,7 +79,7 @@
 					type: "item"
 				}
 			]
-			x: 2.25d
+			x: 1.6d
 			y: 0.2d
 			dependencies: [ ]
 			icon: {
@@ -116,8 +116,8 @@
 					type: "item"
 				}
 			]
-			x: 4.4d
-			y: 0.35d
+			x: 3.25d
+			y: 0.3d
 			icon: {
 				id: "farm_and_charm:butter"
 			}
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: -0.55d
-			y: -0.45d
+			x: -0.25d
+			y: 0.05d
 			dependencies: [ ]
 			icon: {
 				id: "vinery:red_grape"
@@ -186,8 +186,8 @@
 					type: "item"
 				}
 			]
-			x: -1.2d
-			y: 1.65d
+			x: -0.9d
+			y: 1.45d
 			icon: {
 				id: "vinery:grapevine_pot"
 			}
@@ -219,7 +219,7 @@
 				}
 			]
 			x: -0.35d
-			y: -2.55d
+			y: -1.8d
 			icon: {
 				id: "moredelight:toast_with_honey"
 			}
@@ -250,8 +250,8 @@
 					type: "item"
 				}
 			]
-			x: 1.55d
-			y: -3.3d
+			x: 1.25d
+			y: -2.7d
 			icon: {
 				id: "veggiesdelight:garlic_bread"
 			}
@@ -282,8 +282,8 @@
 					type: "item"
 				}
 			]
-			x: -1.2d
-			y: -4.1d
+			x: -1d
+			y: -3.25d
 			icon: {
 				id: "sdvf:autumns_bounty"
 			}
@@ -317,8 +317,8 @@
 					type: "item"
 				}
 			]
-			x: 3d
-			y: -1.8d
+			x: 2.55d
+			y: -1.35d
 			icon: {
 				id: "candlelight:cooking_pot"
 			}
@@ -353,8 +353,8 @@
 					type: "item"
 				}
 			]
-			x: -2.55d
-			y: -1.25d
+			x: -1.8d
+			y: -0.85d
 			icon: {
 				id: "brewery:barrel_main"
 			}
@@ -389,8 +389,8 @@
 					type: "item"
 				}
 			]
-			x: -4.4d
-			y: -1.25d
+			x: -3.25d
+			y: -0.85d
 			icon: {
 				id: "brewery:hops"
 			}
@@ -425,8 +425,8 @@
 					type: "item"
 				}
 			]
-			x: 1.9d
-			y: 2.35d
+			x: 1.3d
+			y: 1.9d
 			icon: {
 				id: "coffee_delight:coffee_beans"
 			}
@@ -457,8 +457,8 @@
 					type: "item"
 				}
 			]
-			x: 2.3d
-			y: 4.1d
+			x: 1.75d
+			y: 3.25d
 			icon: {
 				id: "coffee_delight:cap_black_coffee"
 			}
