@@ -675,7 +675,7 @@
 			tasks: [{
 				count: 4L
 				id: "5624A6DB67DE2CB6"
-				item: { count: 1, id: "thaumaturge:phial" }
+				item: { count: 1, id: "thaumaturge:phial.empty" }
 				type: "item"
 			}]
 			x: 29.7d
@@ -1327,7 +1327,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "thaumaturge:primordial_pearl"
+				id: "thaumaturge:primordial_pearl.pearl"
 			}
 			id: "1831F1CA8119A536"
 			optional: true
@@ -1609,7 +1609,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "753A0EED464BA108"
-				item: { count: 1, id: "thaumaturge:primordial_pearl" }
+				item: { count: 1, id: "thaumaturge:primordial_pearl.pearl" }
 				type: "item"
 			}]
 			x: 54.75d

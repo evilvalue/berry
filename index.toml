@@ -294,7 +294,7 @@ hash = "718f4f4307c4b46ac3f23d45221ade210ebcc35c3530847afa00c1bae94d944d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "1902982e5ac24e00d49ee38a469ab15f33f2122c700d245d84c349c480a03bc4"
+hash = "3927f9b8bf06c319ac96fdf64dafa8f856b374c57193a02aa99ea106845852c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
@@ -306,7 +306,7 @@ hash = "01cd185c6832422bfb399a1ec2fcbc5beea5c836f937526aac13777b054ccbb5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "d409fcf8f2d9738956717d5a5d49501c02850c15f44e8996a6ab35a0e7b4c112"
+hash = "650a0513fea73a421a0f0c21dc02b9297ee1898fcbfc188f6b0c2450871e8c98"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
