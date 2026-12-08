@@ -302,11 +302,11 @@ hash = "3e55888171238509a5a6048167794419ff7d87c81b858e530c9b138371bbfc77"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "01cd185c6832422bfb399a1ec2fcbc5beea5c836f937526aac13777b054ccbb5"
+hash = "cb97cff184f91f079be5ef08261ffb349ce7fa7022b41863beb425f6d0b1b434"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "650a0513fea73a421a0f0c21dc02b9297ee1898fcbfc188f6b0c2450871e8c98"
+hash = "7208f0fb70c891f331193177c7d1f0c2d52d1c04e24482ab8ba75a16eaabc8f6"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
