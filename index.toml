@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "berry-clients.json"
-hash = "40b14489e5567be95230b30a25085e69431d36c111c534b193d84c8d56ca2da8"
+hash = "f2ff4c20ace79749abec87aaf6f7ac40823851abb99be84d461ced3f76114995"
 
 [[files]]
 file = "berry-retired.txt"
@@ -11300,7 +11300,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "c5c4bb9bda6a3920be493e2df9bce77e1c3c64323b54969fc286cf2225e44d58"
+hash = "49daf702c6d7010d60addbe8c5b3b34822e89f2af6b96c96626729a34fa2e6fa"
 
 [[files]]
 file = "resourcepacks/BerryTrip-QuestBanner.zip"

@@ -77,7 +77,7 @@
   "options": [
     {
       "key": "renderDistance",
-      "value": "10",
+      "value": "12",
       "force": true
     },
     {
@@ -106,8 +106,8 @@
       "force": true
     },
     {
-      "key": "cloudStatus",
-      "value": "1",
+      "key": "renderClouds",
+      "value": "fast",
       "force": true
     },
     {
