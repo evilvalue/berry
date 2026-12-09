@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 4,
+  "revision": 5,
   "mods": [
     {
       "key": "shouldersurfing",
@@ -75,6 +75,51 @@
     "default": false
   },
   "options": [
+    {
+      "key": "renderDistance",
+      "value": "10",
+      "force": true
+    },
+    {
+      "key": "simulationDistance",
+      "value": "8",
+      "force": true
+    },
+    {
+      "key": "entityDistanceScaling",
+      "value": "0.75",
+      "force": true
+    },
+    {
+      "key": "entityShadows",
+      "value": "false",
+      "force": true
+    },
+    {
+      "key": "particles",
+      "value": "1",
+      "force": true
+    },
+    {
+      "key": "biomeBlendRadius",
+      "value": "1",
+      "force": true
+    },
+    {
+      "key": "cloudStatus",
+      "value": "1",
+      "force": true
+    },
+    {
+      "key": "enableVsync",
+      "value": "false",
+      "force": true
+    },
+    {
+      "key": "maxFps",
+      "value": "144",
+      "force": true
+    },
     {
       "key": "key_accessories.key.open_accessories_screen",
       "value": "key.keyboard.h",

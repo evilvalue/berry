@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "berry-clients.json"
-hash = "cb08508c7eed537e771b26a29f626ada3dcdf48b1507f7e25f1c23d6daf5fbe9"
+hash = "40b14489e5567be95230b30a25085e69431d36c111c534b193d84c8d56ca2da8"
 
 [[files]]
 file = "berry-retired.txt"
@@ -626,7 +626,7 @@ hash = "2885a870b53534c8f8d3c580973a1fee8a303e7919b482b7ccf946bb6822d6ba"
 
 [[files]]
 file = "config/immediatelyfast.json"
-hash = "c141817a12fcd1b6e2eb4c20198156230fc6016fb243e29c4314dc78a8a6067f"
+hash = "1fe0d229b7eff89707588558acbd83fe0115343cf846cba6a70b0fd099374ab7"
 
 [[files]]
 file = "config/immersive_paintings/client_config.toml"
@@ -11300,7 +11300,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "7e7bc2fc3640c6e3ba7fefdc810e46bf0400a647a9a10af93f902537a9852992"
+hash = "c5c4bb9bda6a3920be493e2df9bce77e1c3c64323b54969fc286cf2225e44d58"
 
 [[files]]
 file = "resourcepacks/BerryTrip-QuestBanner.zip"
@@ -11317,10 +11317,6 @@ hash = "75d19c553b2da5ceda4f49ac2b26975cf16179f165fd11b3c405096590585cc9"
 [[files]]
 file = "resourcepacks/Clarity-Tooltips.zip"
 hash = "6042056cbd2a4ca57f0c1b5fac48d6d4273fc019c9a9e3870e1f59264aee6463"
-
-[[files]]
-file = "resourcepacks/Create LootR Chest.zip"
-hash = "04bfc424629cbbeeb0d2cfa88cfee388da893b84f55906aba2e8f8136368941c"
 
 [[files]]
 file = "resourcepacks/FA+Player-v1.1.zip"
@@ -11393,10 +11389,6 @@ hash = "adbbd3840e7186c05a9c24fd0cf73e1dca0fa209b96922eb40e882443efeba8a"
 [[files]]
 file = "resourcepacks/mobs-refreshed-fa-v2.2.zip"
 hash = "f5386f79e98c7f82a8ee78c535b4b4c3ffd704cc1a3f01f4e7431368aeaff2e4"
-
-[[files]]
-file = "resourcepacks/waystones_1.21.1.zip"
-hash = "8bf91c6140d71038e0b36b46a12229cd767bea01b8db3d5daf27fc12634fc107"
 
 [[files]]
 file = "servers.dat"
