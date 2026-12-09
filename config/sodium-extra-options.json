@@ -50,7 +50,7 @@
     "painting": true,
     "piston": true,
     "beacon_beam": true,
-    "limit_beacon_beam_height": false,
+    "limit_beacon_beam_height": true,
     "enchanting_table_book": true,
     "item_frame_name_tag": true,
     "player_name_tag": true
