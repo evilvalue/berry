@@ -10169,6 +10169,10 @@ file = "kubejs/data/minecraft/loot_table/chests/desert_pyramid.json"
 hash = "feaef3e20a5267f01a06c935a2dabbeacbc1dc239fd4d65eb0684695fce8befa"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/chests/end_city_treasure.json"
+hash = "ace599711e76455dce123e07aa94bb554cbcc19b1c55669657ea9eb01eeffa56"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/chests/jungle_temple.json"
 hash = "37c4922508d11bb240643e66cb4b30ce60261dfb609b318d990c4cda80422669"
 
