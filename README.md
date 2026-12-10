@@ -10,7 +10,7 @@ Create и все его аддоны (включая физику Sable/Aeronaut
 
 ## Вход через Telegram
 
-`mods/berryauth-1.3.5.jar` (BerryTrip Auth) едет и клиентам, и серверу. Лаунчер
+`mods/berryauth-1.3.6.jar` (BerryTrip Auth) едет и клиентам, и серверу. Лаунчер
 просит у мода одноразовую ссылку, бот @killberriesbot по `/start` сразу привязывает
 ник к Telegram и добавляет его в вайтлист, а лаунчер забирает готовый токен.
 На сервере настройка — в `config/berryauth-server.toml`, ключ подписи создаётся сам;
