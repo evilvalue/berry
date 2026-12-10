@@ -589,7 +589,7 @@
 	quest.1D1BC0C4587F9B10.quest_desc: [
 		"Скалк ведёт в Глубокую тьму — туда, где тишина важнее брони."
 	]
-	quest.2671C74343B48E9B.title: "Скалковая кость"
+	quest.2671C74343B48E9B.title: "Sculk Bone"
 	quest.2671C74343B48E9B.quest_desc: [
 		"Кости стража пригодятся для резонария и эха."
 	]
@@ -805,7 +805,7 @@
 	]
 	quest.6D0332DEF2B1BC36.title: "Плита Candlelight"
 	quest.6D0332DEF2B1BC36.quest_desc: "Три железа, пять булыжника и костёр. На плите готовят в кастрюле и на сковороде Candlelight."
-	quest.09357D345647A5D6.title: "Масло"
+	quest.09357D345647A5D6.title: "Butter (Farm & Charm)"
 	quest.09357D345647A5D6.quest_desc: "Взбивается в миске из молока: ведро даёт четыре куска масла. База для выпечки и жарки."
 	quest.51CE4B28575B5C5C.title: "Виноград"
 	quest.51CE4B28575B5C5C.quest_desc: "Мешок винограда разбирается на девять ягод. Сама лоза растёт на шпалере."
@@ -853,7 +853,7 @@
 	quest.43A02AA9D7540213.quest_desc: [
 		"Плита жарит и коптит: на ней доводят до готовности стейки и подсушивают зерно."
 	]
-	quest.0A04B432994EABB4.title: "Skillet"
+	quest.0A04B432994EABB4.title: "Skillet (Farmers' Delight)"
 	quest.0A04B432994EABB4.quest_desc: [
 		"Сковорода на костре быстро обжаривает яйца, бекон и котлеты прямо на глазах."
 	]
@@ -961,11 +961,11 @@
 	quest.1E2F296DFB469C97.quest_desc: [
 		"Мука получается из молотого зерна — мера всех пекарен."
 	]
-	quest.70113E8AAA0ACAF9.title: "Dough"
+	quest.70113E8AAA0ACAF9.title: "Dough (Croptopia)"
 	quest.70113E8AAA0ACAF9.quest_desc: [
 		"Тесто — мука, вода и время: из него выходят хлеб, пицца и пельмени."
 	]
-	quest.02B82543B96DA932.title: "Butter"
+	quest.02B82543B96DA932.title: "Butter (Croptopia)"
 	quest.02B82543B96DA932.quest_desc: [
 		"Масло сбивают из молока; на нём жарят и замешивают сдобу."
 	]
@@ -1133,7 +1133,7 @@
 	quest.12C2A37E64ECB793.quest_desc: [
 		"Бутылочку молока наливают из ведра — так удобнее нести до кухни."
 	]
-	quest.6F822FDDBF45BD09.title: "Dough"
+	quest.6F822FDDBF45BD09.title: "Dough (Farm & Charm)"
 	quest.6F822FDDBF45BD09.quest_desc: [
 		"Простое тесто для хлеба: мука, вода и дрожжи."
 	]
@@ -1273,7 +1273,7 @@
 	quest.19C36FF775004E54.quest_desc: [
 		"Булыжная печь — сердце ресторана: на ней жарят и кипятят."
 	]
-	quest.54119FCFDDD9F8E3.title: "Cooking Pan"
+	quest.54119FCFDDD9F8E3.title: "Cooking Pan (Candlelight)"
 	quest.54119FCFDDD9F8E3.quest_desc: [
 		"Медная сковорода нагревается быстро и держит жар."
 	]
@@ -1371,7 +1371,7 @@
 	quest.7371EA996A6F0FE6.quest_desc: [
 		"Гомоку развлекает горничную, пока вы на вылазке."
 	]
-	quest.775540DC0B04FE4E.title: "Книжная полка"
+	quest.775540DC0B04FE4E.title: "Maid Bookshelf"
 	quest.775540DC0B04FE4E.quest_desc: [
 		"Полка повышает настроение и обучение помощницы."
 	]

@@ -725,14 +725,14 @@
 			hide_dependency_lines: true
 			id: "2C4422F4E1D11826"
 			icon: {
-				id: "thaumaturge:phial.empty"
+				id: "thaumaturge:phial"
 			}
 			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [{
 				count: 4L
 				id: "5624A6DB67DE2CB6"
-				item: { count: 1, id: "thaumaturge:phial.empty" }
+				item: { count: 1, id: "thaumaturge:phial" }
 				type: "item"
 			}]
 			x: 29.7d
@@ -1495,7 +1495,7 @@
 			]
 			hide_dependency_lines: true
 			icon: {
-				id: "thaumaturge:primordial_pearl.pearl"
+				id: "thaumaturge:primordial_pearl"
 			}
 			id: "1831F1CA8119A536"
 			optional: true
@@ -1822,13 +1822,13 @@
 			hide_dependent_lines: true
 			id: "11C6F91208B3845B"
 			icon: {
-				id: "thaumaturge:primordial_pearl.pearl"
+				id: "thaumaturge:primordial_pearl"
 			}
 			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [{
 				id: "753A0EED464BA108"
-				item: { count: 1, id: "thaumaturge:primordial_pearl.pearl" }
+				item: { count: 1, id: "thaumaturge:primordial_pearl" }
 				type: "item"
 			}]
 			x: 54.75d
