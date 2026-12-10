@@ -302,7 +302,7 @@ hash = "f09bd1132e882d09af817aed386a369e28f72a53528045a9a3225efa0d55bca3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "ea2762a6bfd28339f531c91d07e485438008c7168c49345ff3636ef7a0735648"
+hash = "0d09d8805f93331f04b1de4540a7225d6304acf7fd003265db1409c5ccd40fa0"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -10094,11 +10094,11 @@ hash = "5fb28db67852e1fe64263cdd71e37deb457716a2f4691ea156bf26dd131ea689"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/ancient_city.json"
-hash = "872f8cd2d0c7d9f0a98a973e0a6c1ae8e7b7c8271cf18c35c0916b10fad6aa42"
+hash = "437ec69b2b0df9a72317422d9b0a53e890e600d63582173e6bac0893354186ae"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/buried_treasure.json"
-hash = "0e7766b57bf46017e300d96a29ef15865e64cd8728e4f965b395e3336f628d90"
+hash = "c2fc0849fb1c7fe05c3fbcb3fe28dcf4c387583409f061cf471f20a0ad5e963e"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/desert_pyramid.json"
@@ -10122,7 +10122,7 @@ hash = "52c81e1cb5492fa1fcdf97f2c89ecb53c823e2717a8abddb3a8638002ad711ea"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/shipwreck_treasure.json"
-hash = "28dddbfdfd0d3a2c5575b42a44e784ab759922e611947ed12dd2ba982956c0d5"
+hash = "818b3dc63f9daa251a03201a6e6aa83c1353661297cf9fef635b09d2887165b8"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/simple_dungeon.json"
@@ -10138,11 +10138,11 @@ hash = "1d58ded9fa8ce1d884f3627c82a3560b2755391ae5ef64a415edaa8915eb9278"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/stronghold_library.json"
-hash = "8f5188bd584c79fb1ab89a461033d452832846d1694808046f23070f7cc4f0c9"
+hash = "498fe4b3a4de9216dc036c0598ae09cec7f0d37869f2a0a59d974db36f309e93"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/woodland_mansion.json"
-hash = "7d826e8ff048691e45cac5e9f1953f0292da7c4386d5d45b61eb8e9488b080b0"
+hash = "ce5ee652684ec46d801f82d5a521cf60e98a77cc1249ea8242ad1b3e89b2ce6a"
 
 [[files]]
 file = "kubejs/server_scripts/berry_recipe_fixes.js"

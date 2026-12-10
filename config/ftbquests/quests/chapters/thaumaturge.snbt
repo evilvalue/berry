@@ -3997,7 +3997,7 @@
 				{
 					id: "D3A7E5C19B4F6082"
 					type: "xp"
-					xp: 10
+					xp: 20
 				}
 			]
 			shape: "trq_thaum_hub"
@@ -4028,7 +4028,7 @@
 				{
 					id: "1C0EC9B4E6E657F9"
 					type: "xp"
-					xp: 40
+					xp: 35
 				}
 				{
 					id: "33FD59A670B6575D"
@@ -4064,7 +4064,7 @@
 				{
 					id: "A7C3E9B15D2F4068"
 					type: "xp"
-					xp: 30
+					xp: 50
 				}
 				{
 					id: "6B1E4C9A2D7F3058"
