@@ -6,7 +6,7 @@ hash = "f2ff4c20ace79749abec87aaf6f7ac40823851abb99be84d461ced3f76114995"
 
 [[files]]
 file = "berry-retired.txt"
-hash = "723290b8003d58e77093371181bd46cc967324b060036f5076afa2d2444e8e97"
+hash = "6d691db303cef55a72a0fec07e55ee7fdce6f070b5d42e2b8c22d31ba5c018b7"
 
 [[files]]
 file = "config/BBEConfig.json"

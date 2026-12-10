@@ -840,3 +840,42 @@ emotes/SPE_Yararara.json
 emotes/SPE_Yes.json
 emotes/SPE_Zoro Pose.json
 emotes/SPE_Zweihander strike.json
+
+# Моды, которые пак раздавал раньше (до появления этого списка) и больше не
+# раздаёт. Без этих строк старый jar остаётся у игрока рядом с новым, и
+# NeoForge находит два мода с одним id или мод, которого нет на сервере.
+mods/Botania-Revived-1.21.1-2.0.4-NeoForge.jar
+mods/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar
+mods/ExtraBotany-1.21.1-1.0.4-NeoForge.jar
+mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.12.jar
+mods/MasterfulBotany-1.21.1-1.0.3-NeoForge.jar
+mods/berry-continuity-framedblocks-1.0.0.jar
+mods/berryauth-1.0.0.jar
+mods/berryauth-1.1.0.jar
+mods/berryauth-1.1.1.jar
+mods/berryauth-1.1.2.jar
+mods/berrycasino-1.0.0.jar
+mods/chunksending-1.21-4.1.jar
+mods/configured-neoforge-1.21.1-2.6.3.jar
+mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar
+mods/create_pb_processing-1.0.0-neoforge-1.21.1.jar
+mods/create_thaumaturgy-1.21.1-0.14.0.jar
+mods/croptopia-neoforge-1.21.1-4.2.4.jar
+mods/cupboard-1.21.1-4.2.jar
+mods/deeper_additional_structures_1.0.2.jar
+mods/ftb-library-neoforge-2101.1.40.jar
+mods/ftb-quests-neoforge-2101.1.39.jar
+mods/ftb-teams-neoforge-2101.1.12.jar
+mods/ftb-xmod-compat-neoforge-21.1.14.jar
+mods/ironchest-1.21-neoforge-16.0.7.jar
+mods/lazycat-1.4.2-NeoForge-1.21.1.jar
+mods/lootintegrations-1.21.1-4.9.jar
+mods/lootintegrations_moog-2.2.jar
+mods/lootr-neoforge-1.21.1-1.11.38.127.jar
+mods/productivebees-1.21.1-13.14.0.jar
+mods/samurai_dynasty-0.1.8-1.21.1.jar
+mods/thaumaturge-1.21.1-NeoForge-1.1.0.jar
+mods/thaumaturge-tinkerer-2.7-1.21.1.jar
+mods/thaumaturge_research_helper-1.21.1-1.0.0.jar
+mods/thaumaturgeadditions-1.2.2-NeoForge-1.21.1.jar
+mods/thaumic_aeronautics-1.21.1-1.0.3.jar
