@@ -17,8 +17,8 @@
 			rotation: 0.0d
 			width: 39.21d
 			x: 0.0d
-			y: 0.0d
-		},
+			y: 26.8d
+		}
 		{
 			height: 25.3d
 			id: "81521A601D1FC64C"
@@ -27,8 +27,8 @@
 			rotation: 0.0d
 			width: 39.21d
 			x: 0.0d
-			y: 0.0d
-		},
+			y: 26.8d
+		}
 		{
 			height: 4.0d
 			id: "7DBF51F127A250DD"
@@ -37,8 +37,8 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: -9.1d
-			y: 9.65d
-		},
+			y: 36.4d
+		}
 		{
 			height: 7.0d
 			id: "26D4549ACF7FD07E"
@@ -47,10 +47,9 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 7.1d
-			y: 6.65d
+			y: 33.4d
 		}
 	]
-
 	order_index: 0
 	quests: [
 		{
@@ -80,12 +79,12 @@
 					type: "item"
 				}
 			]
-			x: -9.1d
-			y: 0.5d
+			x: 6.0d
+			y: -0.0d
 			icon: {
 				id: "minecraft:echo_shard"
 			}
-			shape: "trq_astral_hub"
+			shape: "hexagon"
 		}
 		{
 			id: "098256A85F30AC53"
@@ -116,12 +115,12 @@
 					type: "item"
 				}
 			]
-			x: -7.2d
-			y: 0.55d
+			x: 9.8d
+			y: -0.0d
 			icon: {
 				id: "deeperdarker:warden_carapace"
 			}
-			shape: "trq_astral_base1"
+			shape: "circle"
 		}
 		{
 			id: "3F8A165E639F8F86"
@@ -152,12 +151,12 @@
 					type: "item"
 				}
 			]
-			x: -6.7d
-			y: -1.1d
+			x: 13.6d
+			y: 1.5d
 			icon: {
 				id: "deeperdarker:reinforced_echo_shard"
 			}
-			shape: "trq_astral_base2"
+			shape: "circle"
 		}
 		{
 			id: "0D4469E2F34214D5"
@@ -188,12 +187,12 @@
 					type: "item"
 				}
 			]
-			x: -5.05d
-			y: -0.65d
+			x: 17.4d
+			y: -0.0d
 			icon: {
 				id: "deeperdarker:heart_of_the_deep"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "3268F039431644CD"
@@ -224,12 +223,12 @@
 					type: "item"
 				}
 			]
-			x: -4d
-			y: -2.4d
+			x: 21.2d
+			y: 6.0d
 			icon: {
 				id: "deeperdarker:ancient_compass"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "783C94EC28FAD758"
@@ -260,12 +259,12 @@
 					type: "item"
 				}
 			]
-			x: -0.65d
-			y: -2.65d
+			x: 21.2d
+			y: 3.0d
 			icon: {
 				id: "deeperdarker:sculk_gleam"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "6334F11A7A433AAD"
@@ -296,12 +295,12 @@
 					type: "item"
 				}
 			]
-			x: -1.2d
-			y: -4.35d
+			x: 25.0d
+			y: 10.5d
 			icon: {
 				id: "deeperdarker:grime_ball"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "603D163D5A4B62B5"
@@ -332,12 +331,12 @@
 					type: "item"
 				}
 			]
-			x: 0.5d
-			y: -4.75d
+			x: 28.8d
+			y: 10.5d
 			icon: {
 				id: "deeperdarker:grime_brick"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "2CDC982849A53782"
@@ -368,12 +367,12 @@
 					type: "item"
 				}
 			]
-			x: 3.75d
-			y: -5d
+			x: 32.6d
+			y: 4.5d
 			icon: {
 				id: "deeperdarker:sculk_grime"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "20D3F239CF3BF2AF"
@@ -404,12 +403,12 @@
 					type: "item"
 				}
 			]
-			x: 5.65d
-			y: -4.2d
+			x: 36.4d
+			y: 3.0d
 			icon: {
 				id: "deeperdarker:sculk_bone"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "48211CAF14917DC8"
@@ -440,12 +439,12 @@
 					type: "item"
 				}
 			]
-			x: 7.25d
-			y: -4.9d
+			x: 40.2d
+			y: 4.5d
 			icon: {
 				id: "deeperdarker:crystallized_amber"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "545BF7A40B17248F"
@@ -476,12 +475,12 @@
 					type: "item"
 				}
 			]
-			x: 9.1d
-			y: -4.7d
+			x: 44.0d
+			y: -0.0d
 			icon: {
 				id: "deeperdarker:lite"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "43238E42F76BAF32"
@@ -512,12 +511,12 @@
 					type: "item"
 				}
 			]
-			x: 1.05d
-			y: -2.9d
+			x: 25.0d
+			y: -4.5d
 			icon: {
 				id: "deeperdarker:resonarium"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "4B2AB4DA78027CAB"
@@ -548,12 +547,12 @@
 					type: "item"
 				}
 			]
-			x: 2.2d
-			y: -4.25d
+			x: 28.8d
+			y: -4.5d
 			icon: {
 				id: "deeperdarker:resonarium_plate"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "30B5FFBE395DF7D1"
@@ -656,12 +655,12 @@
 					type: "item"
 				}
 			]
-			x: 4.25d
-			y: -3.4d
+			x: 32.6d
+			y: 1.5d
 			icon: {
 				id: "deeperdarker:resonarium_sword"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "78E01FAE22EA30C1"
@@ -692,12 +691,12 @@
 					type: "item"
 				}
 			]
-			x: 2.9d
-			y: -2.75d
+			x: 28.8d
+			y: 7.5d
 			icon: {
 				id: "deeperdarker:resonarium_upgrade_smithing_template"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "1BC87216FA8A8E62"
@@ -728,12 +727,12 @@
 					type: "item"
 				}
 			]
-			x: -6.4d
-			y: 1.95d
+			x: 13.6d
+			y: -1.5d
 			icon: {
 				id: "deeperdarker:warden_upgrade_smithing_template"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "4A9E22C3D0E98541"
@@ -764,12 +763,12 @@
 					type: "item"
 				}
 			]
-			x: 2.6d
-			y: -1.15d
+			x: 28.8d
+			y: -7.5d
 			icon: {
 				id: "deeperdarker:sonorous_staff"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "2F2F642138132229"
@@ -800,12 +799,12 @@
 					type: "item"
 				}
 			]
-			x: -0.45d
-			y: -0.95d
+			x: 25.0d
+			y: 7.5d
 			icon: {
 				id: "deeperdarker:sculk_transmitter"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "65D74704F521F487"
@@ -836,12 +835,12 @@
 					type: "item"
 				}
 			]
-			x: 4.25d
-			y: -1.7d
+			x: 32.6d
+			y: -1.5d
 			icon: {
 				id: "deeperdarker:soul_crystal"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "05F31E90227A2A76"
@@ -872,12 +871,12 @@
 					type: "item"
 				}
 			]
-			x: 6.15d
-			y: -1.75d
+			x: 36.4d
+			y: -0.0d
 			icon: {
 				id: "deeperdarker:soul_dust"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "0185EE410DF6BAC6"
@@ -908,12 +907,12 @@
 					type: "item"
 				}
 			]
-			x: 8.2d
-			y: -1.75d
+			x: 40.2d
+			y: -1.5d
 			icon: {
 				id: "deeperdarker:soul_elytra"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "50501EE04A1AF8EF"
@@ -944,12 +943,12 @@
 					type: "item"
 				}
 			]
-			x: 7.05d
-			y: -3.2d
+			x: 40.2d
+			y: 1.5d
 			icon: {
 				id: "deeperdarker:sculk_jaw"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "13B09A9E310A89A0"
@@ -980,12 +979,12 @@
 					type: "item"
 				}
 			]
-			x: -3.85d
-			y: 0.75d
+			x: 21.2d
+			y: -6.0d
 			icon: {
 				id: "deeperdarker:echo_sapling"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "5B5F38FD43CF9EDE"
@@ -1016,12 +1015,12 @@
 					type: "item"
 				}
 			]
-			x: -2.1d
-			y: 0.65d
+			x: 25.0d
+			y: -10.5d
 			icon: {
 				id: "deeperdarker:echo_log"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "489A7C0E99E40C3B"
@@ -1052,12 +1051,12 @@
 					type: "item"
 				}
 			]
-			x: -0.35d
-			y: 0.7d
+			x: 28.8d
+			y: -10.5d
 			icon: {
 				id: "deeperdarker:blooming_stem"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "2D889E59080878F0"
@@ -1088,12 +1087,12 @@
 					type: "item"
 				}
 			]
-			x: 1.35d
-			y: 0.3d
+			x: 32.6d
+			y: -4.5d
 			icon: {
 				id: "deeperdarker:bloom_berries"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "28FE674870518A4F"
@@ -1124,12 +1123,12 @@
 					type: "item"
 				}
 			]
-			x: 3.4d
-			y: 0.4d
+			x: 36.4d
+			y: -3.0d
 			icon: {
 				id: "deeperdarker:ice_lily"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "2082DFD6A19AF4E1"
@@ -1160,12 +1159,12 @@
 					type: "item"
 				}
 			]
-			x: 5.3d
-			y: 0.1d
+			x: 40.2d
+			y: -4.5d
 			icon: {
 				id: "deeperdarker:lily_flower"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "0205E5020A77785E"
@@ -1196,12 +1195,12 @@
 					type: "item"
 				}
 			]
-			x: -3.3d
-			y: -0.9d
+			x: 21.2d
+			y: -0.0d
 			icon: {
 				id: "deeperdarker:angler_fish"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "7480CD336B43349A"
@@ -1232,12 +1231,12 @@
 					type: "item"
 				}
 			]
-			x: -1.8d
-			y: -1.55d
+			x: 25.0d
+			y: 1.5d
 			icon: {
 				id: "deeperdarker:cooked_angler_fish"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "50F365E0C9F8D828"
@@ -1268,12 +1267,12 @@
 					type: "item"
 				}
 			]
-			x: -2.55d
-			y: 3.7d
+			x: 21.2d
+			y: -3.0d
 			icon: {
 				id: "deeperdarker:sculk_stone"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "2C78AFE4276FB0EF"
@@ -1304,12 +1303,12 @@
 					type: "item"
 				}
 			]
-			x: -1.25d
-			y: 2.55d
+			x: 25.0d
+			y: -1.5d
 			icon: {
 				id: "deeperdarker:sculk_stone_bricks"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "2794707C29CC7CC3"
@@ -1340,12 +1339,12 @@
 					type: "item"
 				}
 			]
-			x: 0.45d
-			y: 2.15d
+			x: 28.8d
+			y: 4.5d
 			icon: {
 				id: "deeperdarker:chiseled_sculk_stone"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "78170AF2A6AC4FAA"
@@ -1376,12 +1375,12 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 3.6d
+			x: 28.8d
+			y: 1.5d
 			icon: {
 				id: "deeperdarker:polished_sculk_stone"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "726A28B7EED0605C"
@@ -1412,12 +1411,12 @@
 					type: "item"
 				}
 			]
-			x: -1.2d
-			y: 4.8d
+			x: 25.0d
+			y: -7.5d
 			icon: {
 				id: "deeperdarker:gloomslate"
 			}
-			shape: "trq_astral_base3"
+			shape: "square"
 		}
 		{
 			id: "695A4D69D542EA3C"
@@ -1448,12 +1447,12 @@
 					type: "item"
 				}
 			]
-			x: 0.45d
-			y: 5d
+			x: 28.8d
+			y: -1.5d
 			icon: {
 				id: "deeperdarker:gloomslate_bricks"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "55444CC0FEBA8ED1"
@@ -1484,12 +1483,12 @@
 					type: "item"
 				}
 			]
-			x: 1d
-			y: -1.25d
+			x: 25.0d
+			y: 4.5d
 			icon: {
 				id: "deeperdarker:soundproof_glass"
 			}
-			shape: "trq_astral_sat"
+			shape: "rsquare"
 		}
 	]
 	group: "5ACFB93F9C2A7E9B"

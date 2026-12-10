@@ -18,8 +18,8 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: -5.6d
-			y: 5.0d
-		},
+			y: 19.5d
+		}
 		{
 			height: 7.0d
 			id: "460D911A5789569A"
@@ -28,8 +28,8 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 3.6d
-			y: 2.0d
-		},
+			y: 16.5d
+		}
 		{
 			height: 16.0d
 			id: "FB079D19F8DE4E46"
@@ -38,8 +38,8 @@
 			rotation: 0.0d
 			width: 25.0d
 			x: 0.0d
-			y: 0.0d
-		},
+			y: 14.5d
+		}
 		{
 			height: 16.0d
 			id: "93916FCC76FE79C5"
@@ -48,7 +48,7 @@
 			rotation: 0.0d
 			width: 25.0d
 			x: 0.0d
-			y: 0.0d
+			y: 14.5d
 		}
 	]
 	quests: [
@@ -57,7 +57,7 @@
 			dependencies: [
 				"21236DAD53D7A045"
 			]
-			shape: "trq_starlight_base2"
+			shape: "circle"
 			rewards: [
 				{
 					id: "587821FD9006C8D1"
@@ -82,15 +82,15 @@
 					type: "item"
 				}
 			]
-			x: -0.1d
-			y: -0.75d
+			x: 13.6d
+			y: -0.0d
 			icon: {
 				id: "botania:mana_powder"
 			}
 		}
 		{
 			id: "21236DAD53D7A045"
-			shape: "trq_starlight_base1"
+			shape: "circle"
 			rewards: [
 				{
 					id: "3C5E0C87221BB974"
@@ -115,8 +115,8 @@
 					type: "item"
 				}
 			]
-			x: -3.55d
-			y: -0.75d
+			x: 9.8d
+			y: 1.5d
 			dependencies: [
 				"366E97505BE1C63D"
 			]
@@ -129,7 +129,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "trq_starlight_sat"
+			shape: "rsquare"
 			rewards: [
 				{
 					id: "32F85E9F7FDBE224"
@@ -154,8 +154,8 @@
 					type: "item"
 				}
 			]
-			x: 1.9d
-			y: -2d
+			x: 17.4d
+			y: 3.0d
 			icon: {
 				id: "thaumaturge:alumentum"
 			}
@@ -165,7 +165,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "trq_starlight_sat"
+			shape: "rsquare"
 			rewards: [
 				{
 					id: "6CF8C41DF540B00C"
@@ -190,8 +190,8 @@
 					type: "item"
 				}
 			]
-			x: 1.45d
-			y: 0.95d
+			x: 17.4d
+			y: -0.0d
 			icon: {
 				id: "botania:manasteel_ingot"
 			}
@@ -201,7 +201,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "trq_starlight_base3"
+			shape: "square"
 			rewards: [
 				{
 					id: "662AB26FA8AA593E"
@@ -226,15 +226,15 @@
 					type: "item"
 				}
 			]
-			x: 2.25d
-			y: -0.45d
+			x: 17.4d
+			y: -3.0d
 			icon: {
 				id: "botania:mana_pearl"
 			}
 		}
 		{
 			id: "35E453F263C83D66"
-			shape: "trq_starlight_sat"
+			shape: "rsquare"
 			rewards: [
 				{
 					id: "238120CD4348673E"
@@ -259,8 +259,8 @@
 					type: "item"
 				}
 			]
-			x: -3.55d
-			y: 2d
+			x: 9.8d
+			y: -1.5d
 			dependencies: [
 				"43F8E273E718F053"
 				"366E97505BE1C63D"
@@ -277,7 +277,7 @@
 				"069E804F72F94771"
 				"5C56B12FDFC1D8E4"
 			]
-			shape: "trq_starlight_sat"
+			shape: "rsquare"
 			rewards: [
 				{
 					id: "36D1C91EF4A12BAC"
@@ -320,8 +320,8 @@
 					type: "item"
 				}
 			]
-			x: 5.6d
-			y: -0.55d
+			x: 21.2d
+			y: -0.0d
 			icon: {
 				id: "botania:terrasteel_ingot"
 			}
@@ -353,12 +353,12 @@
 					type: "item"
 				}
 			]
-			x: -5.6d
-			y: 0.65d
+			x: 6.0d
+			y: -0.0d
 			icon: {
 				id: "malum:refined_soulstone"
 			}
-			shape: "trq_starlight_hub"
+			shape: "hexagon"
 		}
 	]
 	group: "5ACFB93F9C2A7E9B"

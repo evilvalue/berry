@@ -18,8 +18,8 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: -3.25d
-			y: 6.25d
-		},
+			y: 23.8d
+		}
 		{
 			height: 7.0d
 			id: "5FF3013CDA89D052"
@@ -28,8 +28,8 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 1.25d
-			y: 3.25d
-		},
+			y: 20.8d
+		}
 		{
 			height: 18.5d
 			id: "3807215D879A84D3"
@@ -38,8 +38,8 @@
 			rotation: 0.0d
 			width: 18.5d
 			x: 0.0d
-			y: 0.0d
-		},
+			y: 17.5d
+		}
 		{
 			height: 18.5d
 			id: "EBA0B0C78349C2F0"
@@ -48,13 +48,13 @@
 			rotation: 0.0d
 			width: 18.5d
 			x: 0.0d
-			y: 0.0d
+			y: 17.5d
 		}
 	]
 	quests: [
 		{
 			id: "6D0332DEF2B1BC36"
-			shape: "trq_cataclysm_hub"
+			shape: "hexagon"
 			rewards: [
 				{
 					id: "38205CC1890AD61C"
@@ -79,8 +79,8 @@
 					type: "item"
 				}
 			]
-			x: 1.6d
-			y: 0.2d
+			x: 6.0d
+			y: -4.5d
 			dependencies: [ ]
 			icon: {
 				id: "candlelight:cobblestone_stove"
@@ -91,7 +91,7 @@
 			dependencies: [
 				"6D0332DEF2B1BC36"
 			]
-			shape: "trq_cataclysm_sat"
+			shape: "rsquare"
 			rewards: [
 				{
 					id: "0837F98FB619BF8C"
@@ -116,15 +116,15 @@
 					type: "item"
 				}
 			]
-			x: 3.25d
-			y: 0.3d
+			x: 9.8d
+			y: 4.5d
 			icon: {
 				id: "farm_and_charm:butter"
 			}
 		}
 		{
 			id: "51CE4B28575B5C5C"
-			shape: "trq_cataclysm_hub"
+			shape: "hexagon"
 			rewards: [
 				{
 					id: "1D502DBDA31F81C4"
@@ -149,9 +149,11 @@
 					type: "item"
 				}
 			]
-			x: -0.25d
-			y: 0.05d
-			dependencies: [ ]
+			x: 9.8d
+			y: -1.5d
+			dependencies: [
+				"6D0332DEF2B1BC36"
+			]
 			icon: {
 				id: "vinery:red_grape"
 			}
@@ -161,7 +163,7 @@
 			dependencies: [
 				"51CE4B28575B5C5C"
 			]
-			shape: "trq_cataclysm_sat"
+			shape: "rsquare"
 			rewards: [
 				{
 					id: "177007FC9314A69F"
@@ -186,8 +188,8 @@
 					type: "item"
 				}
 			]
-			x: -0.9d
-			y: 1.45d
+			x: 13.6d
+			y: 3.0d
 			icon: {
 				id: "vinery:grapevine_pot"
 			}
@@ -197,14 +199,13 @@
 			dependencies: [
 				"0C090716CD200545"
 			]
-			shape: "trq_cataclysm_hub"
+			shape: "hexagon"
 			rewards: [
 				{
 					id: "24F0CFA9B92380DC"
 					type: "xp"
 					xp: 25
 				}
-
 			]
 			size: 1.55d
 			tasks: [
@@ -218,8 +219,8 @@
 					type: "item"
 				}
 			]
-			x: -0.35d
-			y: -1.8d
+			x: 6.0d
+			y: -1.5d
 			icon: {
 				id: "moredelight:toast_with_honey"
 			}
@@ -229,14 +230,13 @@
 			dependencies: [
 				"0C090716CD200545"
 			]
-			shape: "trq_cataclysm_hub"
+			shape: "hexagon"
 			rewards: [
 				{
 					id: "61F4FB5A2CF8F032"
 					type: "xp"
 					xp: 25
 				}
-
 			]
 			size: 1.55d
 			tasks: [
@@ -250,8 +250,8 @@
 					type: "item"
 				}
 			]
-			x: 1.25d
-			y: -2.7d
+			x: 6.0d
+			y: 4.5d
 			icon: {
 				id: "veggiesdelight:garlic_bread"
 			}
@@ -261,14 +261,13 @@
 			dependencies: [
 				"206A09447A39E9F4"
 			]
-			shape: "trq_cataclysm_sat"
+			shape: "rsquare"
 			rewards: [
 				{
 					id: "31EEA5CFD52476FB"
 					type: "xp"
 					xp: 70
 				}
-
 			]
 			size: 1.0d
 			tasks: [
@@ -282,8 +281,8 @@
 					type: "item"
 				}
 			]
-			x: -1d
-			y: -3.25d
+			x: 9.8d
+			y: 1.5d
 			icon: {
 				id: "sdvf:autumns_bounty"
 			}
@@ -317,12 +316,12 @@
 					type: "item"
 				}
 			]
-			x: 2.55d
-			y: -1.35d
+			x: 6.0d
+			y: 1.5d
 			icon: {
 				id: "candlelight:cooking_pot"
 			}
-			shape: "trq_cataclysm_hub"
+			shape: "hexagon"
 		}
 		{
 			id: "253382C90C83C6EE"
@@ -353,12 +352,12 @@
 					type: "item"
 				}
 			]
-			x: -1.8d
-			y: -0.85d
+			x: 13.6d
+			y: -0.0d
 			icon: {
 				id: "brewery:barrel_main"
 			}
-			shape: "trq_cataclysm_base1"
+			shape: "circle"
 		}
 		{
 			id: "13121E2B6C3A2C92"
@@ -389,12 +388,12 @@
 					type: "item"
 				}
 			]
-			x: -3.25d
-			y: -0.85d
+			x: 17.4d
+			y: -0.0d
 			icon: {
 				id: "brewery:hops"
 			}
-			shape: "trq_cataclysm_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "163381687CF52CCE"
@@ -425,12 +424,12 @@
 					type: "item"
 				}
 			]
-			x: 1.3d
-			y: 1.9d
+			x: 9.8d
+			y: -4.5d
 			icon: {
 				id: "coffee_delight:coffee_beans"
 			}
-			shape: "trq_cataclysm_base1"
+			shape: "circle"
 		}
 		{
 			id: "7330841899A5DDC5"
@@ -443,7 +442,6 @@
 					type: "xp"
 					xp: 100
 				}
-
 			]
 			size: 1.0d
 			tasks: [
@@ -457,12 +455,12 @@
 					type: "item"
 				}
 			]
-			x: 1.75d
-			y: 3.25d
+			x: 13.6d
+			y: -3.0d
 			icon: {
 				id: "coffee_delight:cap_black_coffee"
 			}
-			shape: "trq_cataclysm_sat"
+			shape: "rsquare"
 		}
 	]
 	group: "65B288939F3A00D3"

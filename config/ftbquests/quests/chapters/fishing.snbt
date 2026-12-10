@@ -13,8 +13,8 @@
 			rotation: 0.0d
 			width: 20.34d
 			x: 0.0d
-			y: 0.0d
-		},
+			y: 20.4d
+		}
 		{
 			height: 15.5d
 			id: "CED95021DE819A13"
@@ -23,8 +23,8 @@
 			rotation: 0.0d
 			width: 20.34d
 			x: 0.0d
-			y: 0.0d
-		},
+			y: 20.4d
+		}
 		{
 			height: 4.0d
 			id: "8B358C0A1D986787"
@@ -33,8 +33,8 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: -3.4d
-			y: 4.75d
-		},
+			y: 25.1d
+		}
 		{
 			height: 7.0d
 			id: "8073492637675BD4"
@@ -43,10 +43,9 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 1.4d
-			y: 1.75d
+			y: 22.1d
 		}
 	]
-
 	order_index: 2
 	quests: [
 		{
@@ -76,12 +75,12 @@
 					type: "item"
 				}
 			]
-			x: 0.2d
-			y: -0.05d
+			x: 6.0d
+			y: -0.0d
 			icon: {
 				id: "starcatcher:humble_rod"
 			}
-			shape: "trq_aquamirae_hub"
+			shape: "hexagon"
 		}
 		{
 			id: "36F84CD819494B70"
@@ -112,12 +111,12 @@
 					type: "item"
 				}
 			]
-			x: 1.9d
-			y: 0.8d
+			x: 9.8d
+			y: 9.0d
 			icon: {
 				id: "starcatcher:bobber"
 			}
-			shape: "trq_aquamirae_base1"
+			shape: "circle"
 		}
 		{
 			id: "3B9D50E42DA4EC5F"
@@ -148,12 +147,12 @@
 					type: "item"
 				}
 			]
-			x: 0.55d
-			y: 1.75d
+			x: 9.8d
+			y: 6.0d
 			icon: {
 				id: "starcatcher:hook"
 			}
-			shape: "trq_aquamirae_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "502DE808B6BE333E"
@@ -184,12 +183,12 @@
 					type: "item"
 				}
 			]
-			x: -0.95d
-			y: 1.45d
+			x: 9.8d
+			y: 3.0d
 			icon: {
 				id: "starcatcher:almighty_worm"
 			}
-			shape: "trq_aquamirae_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "3E602671E6E6EF7A"
@@ -220,12 +219,12 @@
 					type: "item"
 				}
 			]
-			x: -1.7d
-			y: 0d
+			x: 9.8d
+			y: -9.0d
 			icon: {
 				id: "starcatcher:lush_bait"
 			}
-			shape: "trq_aquamirae_base1"
+			shape: "circle"
 		}
 		{
 			id: "2441CC56F277EF12"
@@ -256,12 +255,12 @@
 					type: "item"
 				}
 			]
-			x: -0.95d
-			y: -1.45d
+			x: 9.8d
+			y: -0.0d
 			icon: {
 				id: "starcatcher:aquarium"
 			}
-			shape: "trq_aquamirae_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "56B95AF5A64349E7"
@@ -292,12 +291,12 @@
 					type: "item"
 				}
 			]
-			x: 0.6d
-			y: -1.75d
+			x: 9.8d
+			y: -3.0d
 			icon: {
 				id: "starcatcher:oak_fish_plaque"
 			}
-			shape: "trq_aquamirae_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "1C981B1963CFC12E"
@@ -328,12 +327,12 @@
 					type: "item"
 				}
 			]
-			x: 1.8d
-			y: -0.8d
+			x: 9.8d
+			y: -6.0d
 			icon: {
 				id: "starcatcher:oak_tackle_box_boat"
 			}
-			shape: "trq_aquamirae_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "111C874E5713776E"
@@ -364,12 +363,12 @@
 					type: "item"
 				}
 			]
-			x: 3.4d
-			y: 1.55d
+			x: 13.6d
+			y: 1.5d
 			icon: {
 				id: "starcatcher:glowing_bobber"
 			}
-			shape: "trq_aquamirae_sat"
+			shape: "rsquare"
 		}
 		{
 			id: "72CD44A4B31F235E"
@@ -400,12 +399,12 @@
 					type: "item"
 				}
 			]
-			x: -3.4d
-			y: 0d
+			x: 13.6d
+			y: -1.5d
 			icon: {
 				id: "starcatcher:aurora"
 			}
-			shape: "trq_aquamirae_sat"
+			shape: "rsquare"
 		}
 	]
 	title: "Рыбалка и уловы"

@@ -2,7 +2,7 @@
 	icon: {
 		id: "thaumaturge:primordial_pearl"
 	}
-	id: "B0253B9425BCE8C1"
+	id: "30253B9425BCE8C1"
 	title: "Дары Тауматурга VI"
 	loot_size: 2
 	order_index: 7

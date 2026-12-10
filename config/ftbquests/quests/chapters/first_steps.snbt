@@ -18,8 +18,8 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: -6.75d
-			y: 10.65d
-		},
+			y: 37.0d
+		}
 		{
 			height: 7.0d
 			id: "40F7BED5271B43E8"
@@ -28,8 +28,8 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 4.75d
-			y: 7.65d
-		},
+			y: 34.0d
+		}
 		{
 			height: 27.72d
 			id: "9F5B53DB6485700E"
@@ -38,8 +38,8 @@
 			rotation: 0.0d
 			width: 25.5d
 			x: 0.0d
-			y: 0.0d
-		},
+			y: 26.4d
+		}
 		{
 			height: 27.72d
 			id: "AD768EB99B767219"
@@ -48,7 +48,7 @@
 			rotation: 0.0d
 			width: 25.5d
 			x: 0.0d
-			y: 0.0d
+			y: 26.4d
 		}
 	]
 	quests: [
@@ -67,7 +67,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_hub"
+			shape: "hexagon"
 			size: 1.55d
 			tasks: [
 				{
@@ -80,8 +80,8 @@
 					type: "item"
 				}
 			]
-			x: 5.1d
-			y: -5.95d
+			x: 6.0d
+			y: -0.0d
 			icon: {
 				id: "minecraft:oak_log"
 			}
@@ -103,7 +103,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base1"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -116,8 +116,8 @@
 					type: "item"
 				}
 			]
-			x: 4.7d
-			y: -4.1d
+			x: 9.8d
+			y: 3.0d
 			icon: {
 				id: "minecraft:crafting_table"
 			}
@@ -139,7 +139,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base2"
+			shape: "circle"
 			size: 1.25d
 			tasks: [
 				{
@@ -152,8 +152,8 @@
 					type: "item"
 				}
 			]
-			x: 3d
-			y: -3.55d
+			x: 13.6d
+			y: -0.0d
 			icon: {
 				id: "minecraft:wooden_pickaxe"
 			}
@@ -175,7 +175,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -188,8 +188,8 @@
 					type: "item"
 				}
 			]
-			x: 3.45d
-			y: -1.85d
+			x: 17.4d
+			y: -0.0d
 			icon: {
 				id: "minecraft:cobblestone"
 			}
@@ -211,7 +211,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -224,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 5.05d
-			y: -2.5d
+			x: 21.2d
+			y: 1.5d
 			icon: {
 				id: "minecraft:stone_pickaxe"
 			}
@@ -247,7 +247,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -260,8 +260,8 @@
 					type: "item"
 				}
 			]
-			x: 1.2d
-			y: -2.9d
+			x: 21.2d
+			y: -1.5d
 			icon: {
 				id: "minecraft:furnace"
 			}
@@ -283,7 +283,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -296,8 +296,8 @@
 					type: "item"
 				}
 			]
-			x: 1.9d
-			y: -1.4d
+			x: 25.0d
+			y: 1.5d
 			icon: {
 				id: "minecraft:torch"
 			}
@@ -319,7 +319,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -332,8 +332,8 @@
 					type: "item"
 				}
 			]
-			x: 4.7d
-			y: -7.65d
+			x: 9.8d
+			y: -0.0d
 			icon: {
 				id: "minecraft:cooked_beef"
 			}
@@ -355,7 +355,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -368,8 +368,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: -6.5d
+			x: 9.8d
+			y: -3.0d
 			icon: {
 				id: "minecraft:white_bed"
 			}
@@ -391,7 +391,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -404,8 +404,8 @@
 					type: "item"
 				}
 			]
-			x: -0.5d
-			y: -4d
+			x: 25.0d
+			y: -1.5d
 			icon: {
 				id: "minecraft:iron_ingot"
 			}
@@ -427,7 +427,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -449,8 +449,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 0.55d
+			x: 28.8d
+			y: -6.0d
 			icon: {
 				id: "minecraft:iron_pickaxe"
 			}
@@ -472,7 +472,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -512,8 +512,8 @@
 					type: "item"
 				}
 			]
-			x: -0.35d
-			y: -2.3d
+			x: 28.8d
+			y: 9.0d
 			icon: {
 				id: "minecraft:iron_helmet"
 			}
@@ -535,7 +535,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -548,8 +548,8 @@
 					type: "item"
 				}
 			]
-			x: -1.8d
-			y: -3.05d
+			x: 28.8d
+			y: 6.0d
 			icon: {
 				id: "minecraft:shield"
 			}
@@ -571,7 +571,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -584,8 +584,8 @@
 					type: "item"
 				}
 			]
-			x: -2d
-			y: -5.05d
+			x: 28.8d
+			y: 3.0d
 			icon: {
 				id: "minecraft:bucket"
 			}
@@ -607,7 +607,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -620,8 +620,8 @@
 					type: "item"
 				}
 			]
-			x: -1.55d
-			y: -7.05d
+			x: 28.8d
+			y: -9.0d
 			icon: {
 				id: "minecraft:bundle"
 			}
@@ -643,7 +643,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -656,8 +656,8 @@
 					type: "item"
 				}
 			]
-			x: -3.1d
-			y: -7.4d
+			x: 32.6d
+			y: -1.5d
 			icon: {
 				id: "minecraft:chest"
 			}
@@ -679,7 +679,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -692,8 +692,8 @@
 					type: "item"
 				}
 			]
-			x: 0.75d
-			y: -5d
+			x: 28.8d
+			y: -0.0d
 			icon: {
 				id: "minecraft:barrel"
 			}
@@ -715,7 +715,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -728,8 +728,8 @@
 					type: "item"
 				}
 			]
-			x: 4d
-			y: 2.4d
+			x: 32.6d
+			y: 4.5d
 			icon: {
 				id: "minecraft:gold_ingot"
 			}
@@ -751,7 +751,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -764,8 +764,8 @@
 					type: "item"
 				}
 			]
-			x: 2.55d
-			y: 2.2d
+			x: 32.6d
+			y: 1.5d
 			icon: {
 				id: "minecraft:redstone"
 			}
@@ -787,7 +787,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -800,8 +800,8 @@
 					type: "item"
 				}
 			]
-			x: 0.8d
-			y: 0.9d
+			x: 32.6d
+			y: -4.5d
 			icon: {
 				id: "minecraft:diamond"
 			}
@@ -823,7 +823,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -836,8 +836,8 @@
 					type: "item"
 				}
 			]
-			x: -0.6d
-			y: -5.65d
+			x: 28.8d
+			y: -3.0d
 			icon: {
 				id: "minecraft:compass"
 			}
@@ -859,7 +859,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -872,8 +872,8 @@
 					type: "item"
 				}
 			]
-			x: 0.9d
-			y: 2.65d
+			x: 36.4d
+			y: 1.5d
 			icon: {
 				id: "minecraft:bookshelf"
 			}
@@ -895,7 +895,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -908,8 +908,8 @@
 					type: "item"
 				}
 			]
-			x: -0.55d
-			y: 3.3d
+			x: 40.2d
+			y: 1.5d
 			icon: {
 				id: "minecraft:enchanting_table"
 			}
@@ -931,7 +931,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -944,8 +944,8 @@
 					type: "item"
 				}
 			]
-			x: -0.8d
-			y: 1.6d
+			x: 36.4d
+			y: -1.5d
 			icon: {
 				id: "minecraft:obsidian"
 			}
@@ -967,7 +967,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -980,8 +980,8 @@
 					type: "item"
 				}
 			]
-			x: -2.1d
-			y: 2.8d
+			x: 40.2d
+			y: -1.5d
 			icon: {
 				id: "minecraft:flint_and_steel"
 			}
@@ -1003,7 +1003,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1016,8 +1016,8 @@
 					type: "item"
 				}
 			]
-			x: -3.25d
-			y: 4.1d
+			x: 44.0d
+			y: -0.0d
 			icon: {
 				id: "minecraft:blaze_rod"
 			}
@@ -1039,7 +1039,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1052,8 +1052,8 @@
 					type: "item"
 				}
 			]
-			x: -3.2d
-			y: 5.7d
+			x: 47.8d
+			y: 1.5d
 			icon: {
 				id: "minecraft:brewing_stand"
 			}
@@ -1075,7 +1075,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1088,8 +1088,8 @@
 					type: "item"
 				}
 			]
-			x: -4.75d
-			y: 4.95d
+			x: 47.8d
+			y: -1.5d
 			icon: {
 				id: "minecraft:ender_eye"
 			}
@@ -1111,7 +1111,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_base3"
+			shape: "square"
 			size: 1.25d
 			tasks: [
 				{
@@ -1124,8 +1124,8 @@
 					type: "item"
 				}
 			]
-			x: -5.65d
-			y: 6.5d
+			x: 51.6d
+			y: -0.0d
 			icon: {
 				id: "minecraft:dragon_head"
 			}
@@ -1147,7 +1147,7 @@
 					type: "random"
 				}
 			]
-			shape: "trq_apotheosis_sat"
+			shape: "rsquare"
 			size: 1.0d
 			tasks: [
 				{
@@ -1160,8 +1160,8 @@
 					type: "item"
 				}
 			]
-			x: -6.75d
-			y: 7.65d
+			x: 55.4d
+			y: -0.0d
 			icon: {
 				id: "minecraft:elytra"
 			}
