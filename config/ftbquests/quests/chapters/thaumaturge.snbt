@@ -3987,6 +3987,109 @@
 			}]
 			x: 33.25d
 			y: -0.85d
+		},
+		{
+			id: "4F9A2C7D1E6B8053"
+			dependencies: [
+				"64EE12331B108E92"
+			]
+			rewards: [
+				{
+					id: "D3A7E5C19B4F6082"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "trq_thaum_hub"
+			size: 1.55d
+			tasks: [
+				{
+					count: 1L
+					id: "8C1D4B7A2E9F6035"
+					item: {
+						count: 1
+						id: "thaumaturge:thaumonomicon"
+					}
+					type: "item"
+				}
+			]
+			x: 4.6d
+			y: -26.6d
+			icon: {
+				id: "minecraft:written_book"
+			}
+		},
+		{
+			id: "1ACB1FC9961B2CEB"
+			dependencies: [
+				"4F9A2C7D1E6B8053"
+			]
+			rewards: [
+				{
+					id: "1C0EC9B4E6E657F9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "33FD59A670B6575D"
+					table_id: 4262347271083304620L
+					type: "random"
+				}
+			]
+			shape: "trq_thaum_base1"
+			size: 1.25d
+			tasks: [
+				{
+					count: 1L
+					id: "7BE167CFD87C21A3"
+					item: {
+						count: 1
+						id: "thaumaturgetinker:ichor"
+					}
+					type: "item"
+				}
+			]
+			x: 6.6d
+			y: -28.3d
+			icon: {
+				id: "thaumaturgetinker:ichor"
+			}
+		},
+		{
+			id: "6A2E9C4B7D1F5083"
+			dependencies: [
+				"1ACB1FC9961B2CEB"
+			]
+			rewards: [
+				{
+					id: "A7C3E9B15D2F4068"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6B1E4C9A2D7F3058"
+					table_id: 4262347271083304620L
+					type: "random"
+				}
+			]
+			shape: "trq_thaum_sat"
+			size: 1.0d
+			tasks: [
+				{
+					count: 1L
+					id: "1D7B3E9A5C2F8046"
+					item: {
+						count: 1
+						id: "thaumaturgetinker:protoclay"
+					}
+					type: "item"
+				}
+			]
+			x: 5.2d
+			y: -30.2d
+			icon: {
+				id: "thaumaturgetinker:protoclay"
+			}
 		}
 	]
 }
