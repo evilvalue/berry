@@ -8,103 +8,103 @@
 	order_index: 11
 	rewards: [
 		{
-			count: 3
-			id: "45297E155C86635C"
+			count: 4
+			id: "041632DEAE9B9E18"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:arcane_spirit"
 			}
-			weight: 4.0f
-		},
+			weight: 5.0f
+		}
 		{
-			count: 3
-			id: "1F0BFBAC6479EA45"
+			count: 4
+			id: "8EF6049CD4A54973"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:sacred_spirit"
 			}
-			weight: 4.0f
-		},
+			weight: 5.0f
+		}
 		{
-			count: 3
-			id: "0A6192EAB4183B8D"
+			count: 4
+			id: "F29F84C8C61A6350"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:wicked_spirit"
 			}
-			weight: 4.0f
-		},
+			weight: 5.0f
+		}
 		{
-			count: 3
-			id: "632CF5AC63585B6D"
+			count: 4
+			id: "4FE4B7E38E9D6775"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:earthen_spirit"
 			}
-			weight: 4.0f
-		},
+			weight: 5.0f
+		}
 		{
-			count: 3
-			id: "257BFB71FC086533"
+			count: 4
+			id: "BFA97A9E7FEF3860"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:aerial_spirit"
 			}
-			weight: 4.0f
-		},
+			weight: 5.0f
+		}
 		{
-			count: 3
-			id: "561CF56494C4C392"
+			count: 4
+			id: "B4750B02956B248D"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:aqueous_spirit"
 			}
-			weight: 4.0f
-		},
+			weight: 5.0f
+		}
 		{
-			count: 3
-			id: "0568DE96DB301FD2"
+			count: 2
+			id: "240DB70BF60A6644"
 			item: {
 				count: 1
 				id: "malum:infernal_spirit"
 			}
-			weight: 4.0f
-		},
+			weight: 3.0f
+		}
 		{
 			count: 3
-			id: "62B23376EA57ABDF"
+			id: "95F63B6060D49670"
+			item: {
+				count: 2
+				id: "malum:arcane_charcoal"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "964330659FA1CE7F"
+			item: {
+				count: 2
+				id: "malum:grim_talc"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "FDEC6400A94E6CB4"
+			item: {
+				count: 2
+				id: "malum:natural_quartz"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "1BC0963494D4FD7A"
 			item: {
 				count: 1
 				id: "malum:raw_soulstone"
 			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "375E44C20652ED25"
-			item: {
-				count: 1
-				id: "malum:natural_quartz"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "40CADCA1B88F470D"
-			item: {
-				count: 1
-				id: "malum:blazing_quartz"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "789AB7A5A9CF9A8D"
-			item: {
-				count: 1
-				id: "malum:runewood"
-			}
-			weight: 4.0f
+			weight: 3.0f
 		}
 	]
 }

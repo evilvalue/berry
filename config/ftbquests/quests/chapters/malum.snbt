@@ -378,6 +378,16 @@
 			icon: {
 				id: "malum:encyclopedia_arcana"
 			}
+			rewards: [{
+				id: "AF5B3C196B86295E"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "61F13DF9B26F26C7"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 2.0d
 			tasks: [{
@@ -394,6 +404,16 @@
 			icon: {
 				id: "malum:raw_soulstone"
 			}
+			rewards: [{
+				id: "ECF407AE6E797D93"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "1F484F0E4C9F09B3"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [{
@@ -412,6 +432,16 @@
 				id: "malum:raw_brilliance"
 			}
 			optional: true
+			rewards: [{
+				id: "2EE0C5E41015EEF7"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "2AE1FC7676D9BE7E"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -429,6 +459,16 @@
 			icon: {
 				id: "malum:natural_quartz"
 			}
+			rewards: [{
+				id: "C8701116D4E68372"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "92EAD062923F76DB"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [
@@ -454,6 +494,16 @@
 			icon: {
 				id: "malum:runewood_log"
 			}
+			rewards: [{
+				id: "3312696907FDD67E"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "FC9F18BD6D0BB5F6"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [{
@@ -471,6 +521,16 @@
 			icon: {
 				id: "malum:crude_scythe"
 			}
+			rewards: [{
+				id: "AE04CA2808662A64"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "24BDAFA286A2DFDA"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base2"
 			size: 1.25d
 			tasks: [{
@@ -488,6 +548,11 @@
 				id: "malum:arcane_spirit"
 			}
 			rewards: [{
+				id: "2BA03151DBB7EF59"
+				type: "xp"
+				xp: 25
+			}
+			{
 				id: "15E7474AE55F6D50"
 				table_id: 2542187835817149098L
 				type: "random"
@@ -509,6 +574,16 @@
 			icon: {
 				id: "malum:sacred_spirit"
 			}
+			rewards: [{
+				id: "70529860641A800F"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "A42939EF9DD9D915"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 4L
@@ -525,6 +600,16 @@
 			icon: {
 				id: "malum:wicked_spirit"
 			}
+			rewards: [{
+				id: "C33B5B0906B7A566"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "03E917B960AB633A"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 4L
@@ -541,6 +626,16 @@
 			icon: {
 				id: "malum:earthen_spirit"
 			}
+			rewards: [{
+				id: "C47576A98AC512AC"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "83C339098D1BBEDB"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -558,6 +653,16 @@
 			icon: {
 				id: "malum:aerial_spirit"
 			}
+			rewards: [{
+				id: "8A638370A3077395"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "C26340623FFC97BA"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 4L
@@ -574,6 +679,16 @@
 			icon: {
 				id: "malum:aqueous_spirit"
 			}
+			rewards: [{
+				id: "F30DC2672DF0C17C"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "619DC9DE14894CF7"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 4L
@@ -590,6 +705,16 @@
 			icon: {
 				id: "malum:infernal_spirit"
 			}
+			rewards: [{
+				id: "7A6F243E9575DC8D"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "730F5ED71C97EB66"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 4L
@@ -606,6 +731,16 @@
 			icon: {
 				id: "malum:eldritch_spirit"
 			}
+			rewards: [{
+				id: "74CFA1B3FE68B03E"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "E33C87471EE02C0C"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base2"
 			size: 1.25d
 			tasks: [{
@@ -624,6 +759,16 @@
 			icon: {
 				id: "malum:spirit_altar"
 			}
+			rewards: [{
+				id: "7B0006102022BB00"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "95A38E4026974F34"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 2.0d
 			tasks: [{
@@ -640,6 +785,16 @@
 			icon: {
 				id: "malum:runewood_item_pedestal"
 			}
+			rewards: [{
+				id: "2292C99C85A4AD67"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "3254696C1C881E6E"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -657,6 +812,16 @@
 			icon: {
 				id: "malum:hallowed_gold_ingot"
 			}
+			rewards: [{
+				id: "A449120877EF071C"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "A6A975FCBE082C89"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -676,8 +841,13 @@
 				id: "malum:soul_stained_steel_ingot"
 			}
 			rewards: [{
+				id: "AAF9D7A903EB7171"
+				type: "xp"
+				xp: 25
+			}
+			{
 				id: "0441E58775BCF98F"
-				table_id: 3111822835790159736L
+				table_id: 2542187835817149098L
 				type: "random"
 			}]
 			shape: "trq_malum_hub"
@@ -697,6 +867,16 @@
 			icon: {
 				id: "malum:soul_stained_steel_scythe"
 			}
+			rewards: [{
+				id: "F5BD0FB2D7566410"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "72833713A37262A7"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -713,6 +893,16 @@
 			icon: {
 				id: "malum:soul_stained_steel_helmet"
 			}
+			rewards: [{
+				id: "BCF15035AC7D3785"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "A99422EDDE3F669F"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -729,6 +919,16 @@
 			icon: {
 				id: "malum:soul_stained_steel_chestplate"
 			}
+			rewards: [{
+				id: "41D0F7F6E9FB79FD"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "1C134D585244E175"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "3752DD226B4E0848"
@@ -744,6 +944,16 @@
 			icon: {
 				id: "malum:soul_stained_steel_leggings"
 			}
+			rewards: [{
+				id: "5073B689E197A2CC"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "8AB29E77864680F5"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "5309FD231E268382"
@@ -759,6 +969,16 @@
 			icon: {
 				id: "malum:soul_stained_steel_boots"
 			}
+			rewards: [{
+				id: "82DAFC2CE733D6A1"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "7A8913EEED38A3CF"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "7FB75656CE547F0A"
@@ -775,6 +995,16 @@
 				id: "malum:soul_stained_steel_pickaxe"
 			}
 			optional: true
+			rewards: [{
+				id: "F851AA4926F83999"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "A05890F35B9C667A"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -792,6 +1022,16 @@
 				id: "malum:soul_stained_steel_axe"
 			}
 			optional: true
+			rewards: [{
+				id: "6904A832B6EEC787"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "AB6484C8E83A45B4"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "14FD251F3D4EC974"
@@ -808,6 +1048,16 @@
 				id: "malum:soul_stained_steel_sword"
 			}
 			optional: true
+			rewards: [{
+				id: "986378192B7C7628"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "C322FC90E6980D0A"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "562271BCFDB86076"
@@ -827,6 +1077,16 @@
 				id: "malum:soul_hunter_cloak"
 			}
 			optional: true
+			rewards: [{
+				id: "9AD3082815B8E4F6"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "C84857184D58DF46"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -844,6 +1104,16 @@
 				id: "malum:soul_hunter_robe"
 			}
 			optional: true
+			rewards: [{
+				id: "2176CBA0CC52F195"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "9424D763A859F244"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "3463B60629EC81AE"
@@ -860,6 +1130,16 @@
 				id: "malum:soul_hunter_leggings"
 			}
 			optional: true
+			rewards: [{
+				id: "FAF8E91E23E7CFEA"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "A7E434E7CB1AAC08"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "7430D4B574EBC440"
@@ -876,6 +1156,16 @@
 				id: "malum:soul_hunter_boots"
 			}
 			optional: true
+			rewards: [{
+				id: "3D44A88C91791CEB"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "09A6821065D0994E"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "751965AEB0BF5791"
@@ -893,6 +1183,16 @@
 			icon: {
 				id: "malum:soulwoven_silk"
 			}
+			rewards: [{
+				id: "70A2C840E58F3427"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "B529515CE128639B"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -910,6 +1210,16 @@
 			icon: {
 				id: "malum:spirit_jar"
 			}
+			rewards: [{
+				id: "253DA6D43918B978"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "A4234C523B312FBD"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -928,6 +1238,16 @@
 				id: "malum:soulwoven_pouch"
 			}
 			optional: true
+			rewards: [{
+				id: "25DAAB6DB05CB462"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "53889F33E5508D62"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -945,6 +1265,16 @@
 			icon: {
 				id: "malum:ether"
 			}
+			rewards: [{
+				id: "9AFDADFD51238B87"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "983AA277DEDBC630"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -961,6 +1291,16 @@
 			icon: {
 				id: "malum:arcane_charcoal"
 			}
+			rewards: [{
+				id: "85BD95233D37BF4D"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "8D253BF8581E1B25"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -979,6 +1319,16 @@
 			icon: {
 				id: "malum:alchemical_calx"
 			}
+			rewards: [{
+				id: "11A0FE4A888A8BC3"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "E9BA0BDB8E7CD44D"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -996,6 +1346,16 @@
 			icon: {
 				id: "malum:hex_ash"
 			}
+			rewards: [{
+				id: "B6D6DD591C7FE62D"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "6C87F26B1702628F"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 4L
@@ -1012,6 +1372,16 @@
 			icon: {
 				id: "malum:living_flesh"
 			}
+			rewards: [{
+				id: "12C26E19CA34BD54"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "A9FCD27A80C5BCF5"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 4L
@@ -1033,6 +1403,11 @@
 				id: "malum:gilded_ring"
 			}
 			rewards: [{
+				id: "89A94EC2D2C61716"
+				type: "xp"
+				xp: 40
+			}
+			{
 				id: "3AFCE8B3B4663E41"
 				table_id: 3111822835790159736L
 				type: "random"
@@ -1053,6 +1428,16 @@
 			icon: {
 				id: "malum:gilded_belt"
 			}
+			rewards: [{
+				id: "455D705FB12D8C37"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "9AEE849A6004691B"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "113EFB2B811882CC"
@@ -1068,6 +1453,16 @@
 			icon: {
 				id: "malum:ornate_ring"
 			}
+			rewards: [{
+				id: "67FC6F3A9AE739A5"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "814DB85DB5D33309"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "6A07DDA14EA558CB"
@@ -1083,6 +1478,16 @@
 			icon: {
 				id: "malum:ornate_necklace"
 			}
+			rewards: [{
+				id: "34DB02C0672B2AB6"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "0A1C7791E4FB7534"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "45D8101052E0CB08"
@@ -1099,6 +1504,16 @@
 			icon: {
 				id: "malum:runic_brooch"
 			}
+			rewards: [{
+				id: "033998E8E9F3B9D0"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "130449DD23B2C9F4"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [
@@ -1125,6 +1540,16 @@
 			icon: {
 				id: "malum:ring_of_curative_talent"
 			}
+			rewards: [{
+				id: "6D4863D7ED66B0D4"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "A5E5F6A18D80D034"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -1141,6 +1566,16 @@
 			icon: {
 				id: "malum:ring_of_arcane_prowess"
 			}
+			rewards: [{
+				id: "7830C5560AEF98CC"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "DB78A8499C1CAB80"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "05E6F4203E48693E"
@@ -1156,6 +1591,16 @@
 			icon: {
 				id: "malum:ring_of_alchemical_mastery"
 			}
+			rewards: [{
+				id: "28DA62D8935F1B39"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "ED5079465565DB3C"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "66D5829E9607D066"
@@ -1171,6 +1616,16 @@
 			icon: {
 				id: "malum:ring_of_manaweaving"
 			}
+			rewards: [{
+				id: "90F40D3202F5423A"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "56F9104B6AC86E74"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "383F04429B50BDA6"
@@ -1186,6 +1641,16 @@
 			icon: {
 				id: "malum:ring_of_the_hoarder"
 			}
+			rewards: [{
+				id: "039712463CA90EE0"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "61C60FFE4B8302BF"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "78B7A4AD1AE60B77"
@@ -1201,6 +1666,16 @@
 			icon: {
 				id: "malum:ring_of_esoteric_spoils"
 			}
+			rewards: [{
+				id: "09286C3E50267A79"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "9AE0AE950176EBBE"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [{
@@ -1217,6 +1692,16 @@
 			icon: {
 				id: "malum:ring_of_desperate_voracity"
 			}
+			rewards: [{
+				id: "DC19356A7D7AB419"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "316F6D4CE6AF1BA2"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "50921FC57D021AFB"
@@ -1232,6 +1717,16 @@
 			icon: {
 				id: "malum:ring_of_the_demolitionist"
 			}
+			rewards: [{
+				id: "E944BF955398FCA7"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "184F28D483F0B96A"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "61EFD82EF6D8C6C1"
@@ -1247,6 +1742,16 @@
 			icon: {
 				id: "malum:necklace_of_the_mystic_mirror"
 			}
+			rewards: [{
+				id: "37F9BAB2F2C3C9DC"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "27392B4A6ACD9A64"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [{
@@ -1263,6 +1768,16 @@
 			icon: {
 				id: "malum:necklace_of_the_narrow_edge"
 			}
+			rewards: [{
+				id: "95618126FC5836B7"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "676782A733F7C9E0"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "7912B7B42530C6DF"
@@ -1278,6 +1793,16 @@
 			icon: {
 				id: "malum:necklace_of_blissful_harmony"
 			}
+			rewards: [{
+				id: "02888FF6DBC0282F"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "FEF013B03ED37956"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "0C2D78E358873BA7"
@@ -1293,6 +1818,16 @@
 			icon: {
 				id: "malum:belt_of_the_starved"
 			}
+			rewards: [{
+				id: "CA0BC0AE81AF0285"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "9DB8518981566C6A"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [
@@ -1320,6 +1855,16 @@
 			icon: {
 				id: "malum:belt_of_the_magebane"
 			}
+			rewards: [{
+				id: "A8468DA7ED0C8B5E"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "DDA7507E0F8C692E"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [{
@@ -1341,6 +1886,16 @@
 				id: "malum:glass_brooch"
 			}
 			optional: true
+			rewards: [{
+				id: "71E61B6D058BEFAA"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "345E6C4170661CAC"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [
@@ -1368,6 +1923,16 @@
 				id: "malum:wind_nucleus"
 			}
 			optional: true
+			rewards: [{
+				id: "00470B2C682FCA60"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "35E8503293EDFF84"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -1385,6 +1950,16 @@
 				id: "malum:ring_of_the_rising_edge"
 			}
 			optional: true
+			rewards: [{
+				id: "E530B60C2E93EEE1"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "41CC09F300465C51"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "45B023E6C4E9A8D1"
@@ -1401,6 +1976,16 @@
 				id: "malum:ring_of_the_howling_maelstrom"
 			}
 			optional: true
+			rewards: [{
+				id: "4EF9FDE3F5B4EF10"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "7CA6F3F7435C0689"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "713204A84B21B4BF"
@@ -1416,6 +2001,16 @@
 			icon: {
 				id: "malum:runewood_totem_base"
 			}
+			rewards: [{
+				id: "D6572B3A40108329"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "986EFC72F890AB32"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.875d
 			tasks: [
@@ -1443,6 +2038,16 @@
 				id: "malum:totemic_staff"
 			}
 			optional: true
+			rewards: [{
+				id: "17FC2D12BE2162DD"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "D7DD8B9306B5E557"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -1460,6 +2065,16 @@
 			icon: {
 				id: "malum:soulwood_log"
 			}
+			rewards: [{
+				id: "96623AF713BD7F29"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "8571FE7F5DFF59FD"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_base2"
 			size: 1.25d
 			tasks: [{
@@ -1478,6 +2093,16 @@
 				id: "malum:soulwood_totem_base"
 			}
 			optional: true
+			rewards: [{
+				id: "784F6B37176B69F1"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "794E55618E8C57D3"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -1495,6 +2120,11 @@
 				id: "malum:spirit_crucible"
 			}
 			rewards: [{
+				id: "76BDEFB2DFEB194A"
+				type: "xp"
+				xp: 40
+			}
+			{
 				id: "5DDC09BA827F90C2"
 				table_id: 3111822835790159736L
 				type: "random"
@@ -1516,6 +2146,16 @@
 			icon: {
 				id: "malum:iron_impetus"
 			}
+			rewards: [{
+				id: "4914C5D64EA22103"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "9ADBCF4D64D9DE9E"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -1532,6 +2172,16 @@
 			icon: {
 				id: "malum:iron_node"
 			}
+			rewards: [{
+				id: "86CA777967D042A0"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "0D0F7BF6B9FFA9F0"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [
@@ -1557,6 +2207,16 @@
 			icon: {
 				id: "malum:tuning_fork"
 			}
+			rewards: [{
+				id: "08D43B4E57ED3778"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "1F87926DDA1E75AF"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -1576,6 +2236,16 @@
 			icon: {
 				id: "malum:spirit_catalyzer"
 			}
+			rewards: [{
+				id: "977B379AFE887F3E"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "4DC11DE47451080F"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -1595,6 +2265,16 @@
 			icon: {
 				id: "malum:shielding_apparatus"
 			}
+			rewards: [{
+				id: "EF72099FF0A0DEFC"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "9346145D751F27E9"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -1611,6 +2291,16 @@
 			icon: {
 				id: "malum:warping_engine"
 			}
+			rewards: [{
+				id: "3837D21765045F2D"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "CD2D507702B13E5E"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "053D2033E77F5825"
@@ -1626,6 +2316,16 @@
 			icon: {
 				id: "malum:accelerating_inlay"
 			}
+			rewards: [{
+				id: "734FA583E96BB477"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "2F8BFE2DF7A26B0E"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "2D3B490687D5BEAC"
@@ -1641,6 +2341,16 @@
 			icon: {
 				id: "malum:blazing_diode"
 			}
+			rewards: [{
+				id: "F1FF32D4C414451B"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "61DA3CBF3A85647F"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "505CAB6385F020E7"
@@ -1656,6 +2366,16 @@
 			icon: {
 				id: "malum:impurity_stabilizer"
 			}
+			rewards: [{
+				id: "CFA03191EE785183"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "CA296C74179076BA"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -1672,6 +2392,16 @@
 			icon: {
 				id: "malum:prismatic_focus_lens"
 			}
+			rewards: [{
+				id: "A95BA528AA8C4C01"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "16E2F287AF76DDE0"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "50DC41B0BFA346EA"
@@ -1687,6 +2417,16 @@
 			icon: {
 				id: "malum:intricate_assembly"
 			}
+			rewards: [{
+				id: "C597F07EABAC290B"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "0F978BAB8CE11C35"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "0A5E53D510E3B014"
@@ -1702,6 +2442,16 @@
 			icon: {
 				id: "malum:mending_diffuser"
 			}
+			rewards: [{
+				id: "7743502B15AC1BED"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "98F00BFB473BCE2E"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "230349A2030049B7"
@@ -1717,6 +2467,16 @@
 			icon: {
 				id: "malum:sympathy_drive"
 			}
+			rewards: [{
+				id: "9A423AC975A54FFB"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "A24F09C0377DC5D3"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "4B4864EA9508135A"
@@ -1733,6 +2493,16 @@
 				id: "malum:suspicious_device"
 			}
 			optional: true
+			rewards: [{
+				id: "B7A04078CFA802E1"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "E4E7F4B0BA767E96"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -1750,6 +2520,16 @@
 				id: "malum:caustic_catalyst"
 			}
 			optional: true
+			rewards: [{
+				id: "252C1E8328B4611A"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "EAE79C19D3F9EFB5"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "141CA0E8F1B7CD44"
@@ -1766,6 +2546,16 @@
 				id: "malum:resonance_tuner"
 			}
 			optional: true
+			rewards: [{
+				id: "783F97B9B61BB416"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "1EB0C133B099DF46"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "206C048E4607BB78"
@@ -1782,6 +2572,16 @@
 				id: "malum:repair_pylon"
 			}
 			optional: true
+			rewards: [{
+				id: "715939C0913E33A1"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "75DAD9D00A1ECAC0"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -1800,6 +2600,16 @@
 				id: "malum:runewood_obelisk"
 			}
 			optional: true
+			rewards: [{
+				id: "7964D38405B65E21"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "4E6F188908F9334C"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -1817,6 +2627,16 @@
 				id: "malum:brilliant_obelisk"
 			}
 			optional: true
+			rewards: [{
+				id: "6A4116BF9E6F4DD8"
+				type: "xp"
+				xp: 40
+			}
+			{
+				id: "E2782376311605E2"
+				table_id: 3111822835790159736L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -1833,6 +2653,16 @@
 			icon: {
 				id: "malum:runic_workbench"
 			}
+			rewards: [{
+				id: "791A7087D72C7380"
+				type: "xp"
+				xp: 25
+			}
+			{
+				id: "7974CD0003C46180"
+				table_id: 2542187835817149098L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [{
@@ -1850,6 +2680,11 @@
 				id: "malum:rune_of_vitality"
 			}
 			rewards: [{
+				id: "337DC0BF274D64EB"
+				type: "xp"
+				xp: 40
+			}
+			{
 				id: "54F167C81CBBFF54"
 				table_id: 3111822835790159736L
 				type: "random"
@@ -1870,6 +2705,16 @@
 			icon: {
 				id: "malum:rune_of_protection"
 			}
+			rewards: [{
+				id: "6DE0CB4BA8902331"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "C5F8E21D6CC65E3C"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "515134D1766FD675"
@@ -1885,6 +2730,16 @@
 			icon: {
 				id: "malum:rune_of_culling"
 			}
+			rewards: [{
+				id: "345F3008E8F66D49"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "98EA97385722C27F"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "285ADD6E98935B6E"
@@ -1900,6 +2755,16 @@
 			icon: {
 				id: "malum:rune_of_dexterity"
 			}
+			rewards: [{
+				id: "411942DDEDC0DE30"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "32E613BD90CB9800"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "5E08A4543D8EF65F"
@@ -1915,6 +2780,16 @@
 			icon: {
 				id: "malum:rune_of_reinforcement"
 			}
+			rewards: [{
+				id: "51E9FB688F4F161E"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "1A9426166EF28450"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "33A1EF5C4E4E38A9"
@@ -1930,6 +2805,16 @@
 			icon: {
 				id: "malum:rune_of_scorching"
 			}
+			rewards: [{
+				id: "EF6426CD8F8E512E"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "5E5CE2AF81CB13FD"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "788DE6A090C3392B"
@@ -1945,6 +2830,16 @@
 			icon: {
 				id: "malum:rune_of_ailment_cleansing"
 			}
+			rewards: [{
+				id: "9C7E73D40B4401EF"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "50FDE547B9C94526"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "274CEF9BD1B02FD2"
@@ -1960,6 +2855,16 @@
 			icon: {
 				id: "malum:rune_of_volatile_distortion"
 			}
+			rewards: [{
+				id: "807746827613CA1D"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "9DA2910FE4F75824"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "1D2E3FB790141E7B"
@@ -1976,6 +2881,16 @@
 				id: "malum:rune_of_burning_fervor"
 			}
 			optional: true
+			rewards: [{
+				id: "6D4BD427982CAADA"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "6D4E548CCDECD4A5"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -1993,6 +2908,16 @@
 				id: "malum:rune_of_flowing_grasp"
 			}
 			optional: true
+			rewards: [{
+				id: "15315CAC62FE8CCD"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "6FE193840C8BF1A9"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "2F47510E88C84C24"
@@ -2009,6 +2934,16 @@
 				id: "malum:rune_of_howling_gale"
 			}
 			optional: true
+			rewards: [{
+				id: "085B6D5D5A494E61"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "467FBEE6D08094E0"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "3902A8BAC0CD449D"
@@ -2025,6 +2960,16 @@
 				id: "malum:rune_of_stone_ward"
 			}
 			optional: true
+			rewards: [{
+				id: "27B733DDE471B492"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "D90D72D7BEB678E2"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "2DFC29BB8DCA0170"
@@ -2044,6 +2989,16 @@
 				id: "malum:rune_of_fiery_embrace"
 			}
 			optional: true
+			rewards: [{
+				id: "851FC20CB318FCBA"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "A3F42D663E4A7603"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -2061,6 +3016,16 @@
 				id: "malum:rune_of_good_tides"
 			}
 			optional: true
+			rewards: [{
+				id: "F4991E66AA85B6C0"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "6BE84631BEEB4E3D"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "35B9E427C0E1B81A"
@@ -2077,6 +3042,16 @@
 				id: "malum:rune_of_oaken_might"
 			}
 			optional: true
+			rewards: [{
+				id: "D7B3A0F2591335E1"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "7B29FA1033CE0FD5"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "2A6F5F16B2416FF3"
@@ -2093,6 +3068,16 @@
 				id: "malum:rune_of_sky_tether"
 			}
 			optional: true
+			rewards: [{
+				id: "097A7C56D5F7F575"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "8780F785C788FBED"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "42630528D7067FEC"
@@ -2109,6 +3094,16 @@
 				id: "malum:soulbinding_brazier"
 			}
 			optional: true
+			rewards: [{
+				id: "54AD99927E125318"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "02874DDB2154155E"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -2126,6 +3121,16 @@
 				id: "malum:void_conduit"
 			}
 			id: "6797D83874724033"
+			rewards: [{
+				id: "6FB95DFB397B2B24"
+				type: "xp"
+				xp: 55
+			}
+			{
+				id: "1C2A36B2BCF7DFA8"
+				table_id: 568716427935498956L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.875d
 			tasks: [{
@@ -2146,8 +3151,13 @@
 				id: "malum:null_slate"
 			}
 			rewards: [{
+				id: "BE51DD71270B4C28"
+				type: "xp"
+				xp: 70
+			}
+			{
 				id: "03C70B7458EEC67C"
-				table_id: 568716427935498956L
+				table_id: 11720382979852948619L
 				type: "random"
 			}]
 			shape: "trq_malum_base2"
@@ -2167,6 +3177,16 @@
 			icon: {
 				id: "malum:void_salts"
 			}
+			rewards: [{
+				id: "90213109F853FD86"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "F3B86AE04DBFA71D"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 4L
@@ -2183,6 +3203,16 @@
 			icon: {
 				id: "malum:mnemonic_fragment"
 			}
+			rewards: [{
+				id: "E86EC57B91B5A751"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "543EDFBA35B18259"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				count: 2L
@@ -2199,6 +3229,16 @@
 			icon: {
 				id: "malum:encyclopedia_esoterica"
 			}
+			rewards: [{
+				id: "AF61EDA258DE181F"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "EFA93AEEFD5A506F"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_base2"
 			size: 1.25d
 			tasks: [{
@@ -2215,6 +3255,16 @@
 			icon: {
 				id: "malum:auric_embers"
 			}
+			rewards: [{
+				id: "D644778A25B9B054"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "4735D8BAABEF16DC"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_base2"
 			size: 1.25d
 			tasks: [{
@@ -2233,8 +3283,13 @@
 				id: "malum:malignant_pewter_ingot"
 			}
 			rewards: [{
+				id: "B798F60A2CB9BB1E"
+				type: "xp"
+				xp: 85
+			}
+			{
 				id: "0AE086C200086EB1"
-				table_id: 568716427935498956L
+				table_id: 5185613950845071234L
 				type: "random"
 			}]
 			shape: "trq_malum_hub"
@@ -2255,8 +3310,13 @@
 				id: "malum:malignant_stronghold_helmet"
 			}
 			rewards: [{
+				id: "75C768E1B17EAC01"
+				type: "xp"
+				xp: 85
+			}
+			{
 				id: "3674BDFACB68CDA8"
-				table_id: 568716427935498956L
+				table_id: 5185613950845071234L
 				type: "random"
 			}]
 			shape: "trq_malum_hub"
@@ -2275,6 +3335,16 @@
 			icon: {
 				id: "malum:malignant_stronghold_chestplate"
 			}
+			rewards: [{
+				id: "F9B1E4200F5B1529"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "33062254DD2EE1F7"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "55C9C6A03B559915"
@@ -2290,6 +3360,16 @@
 			icon: {
 				id: "malum:malignant_stronghold_leggings"
 			}
+			rewards: [{
+				id: "97FF4F15D2E33552"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "74ADA12192830807"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "4712C385D7ECAAD7"
@@ -2305,6 +3385,16 @@
 			icon: {
 				id: "malum:malignant_stronghold_boots"
 			}
+			rewards: [{
+				id: "872F7B7F095E6244"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "33E89A7652A298D1"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "13DE670191958AC4"
@@ -2321,6 +3411,16 @@
 			icon: {
 				id: "malum:tyrving"
 			}
+			rewards: [{
+				id: "1D411B9E0DED98DD"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "4AF4D577E1A2C640"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_base2"
 			size: 1.25d
 			tasks: [{
@@ -2338,6 +3438,16 @@
 				id: "malum:edge_of_deliverance"
 			}
 			optional: true
+			rewards: [{
+				id: "D4D5BA359EB5E82E"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "945A8FB3CA7DABF0"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [
@@ -2363,8 +3473,13 @@
 			}
 			optional: true
 			rewards: [{
+				id: "38E2D4C04B47B371"
+				type: "xp"
+				xp: 85
+			}
+			{
 				id: "5E00079E6B5F5D3F"
-				table_id: 568716427935498956L
+				table_id: 5185613950845071234L
 				type: "random"
 			}]
 			shape: "trq_malum_opt"
@@ -2383,6 +3498,16 @@
 			icon: {
 				id: "malum:malignant_lead"
 			}
+			rewards: [{
+				id: "F601C2291D731109"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "2B4DE91925A7A045"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -2404,6 +3529,16 @@
 			icon: {
 				id: "malum:necklace_of_the_hidden_blade"
 			}
+			rewards: [{
+				id: "45F5F7185FBE6BD5"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "AAA136B358F221DA"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [
@@ -2433,8 +3568,13 @@
 				id: "malum:ring_of_the_endless_well"
 			}
 			rewards: [{
+				id: "08BF42AD975AF602"
+				type: "xp"
+				xp: 85
+			}
+			{
 				id: "2E6D28977CFA5A04"
-				table_id: 568716427935498956L
+				table_id: 5185613950845071234L
 				type: "random"
 			}]
 			shape: "trq_malum_hub"
@@ -2453,6 +3593,16 @@
 			icon: {
 				id: "malum:ring_of_echoing_arcana"
 			}
+			rewards: [{
+				id: "DA8523EA21B56B78"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "B9E48779970E7113"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "2BD85D9A40A2CF1C"
@@ -2468,6 +3618,16 @@
 			icon: {
 				id: "malum:ring_of_growing_flesh"
 			}
+			rewards: [{
+				id: "638CEE51095E19C1"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "6EA1F5DE213A0BA1"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "058344CF2A719188"
@@ -2483,6 +3643,16 @@
 			icon: {
 				id: "malum:ring_of_gruesome_concentration"
 			}
+			rewards: [{
+				id: "690C640E7AA07979"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "AA8D3361E89972CC"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "69A01DDD3740C10C"
@@ -2498,6 +3668,16 @@
 			icon: {
 				id: "malum:anomalous_design"
 			}
+			rewards: [{
+				id: "EBDAB0C449B7DB55"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "B6D616FAE8F6C75B"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.875d
 			tasks: [{
@@ -2514,6 +3694,16 @@
 			icon: {
 				id: "malum:complete_design"
 			}
+			rewards: [{
+				id: "EBFB2F94031AC3E4"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "CC1FA98E2D6FC3AB"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "2614F92CD4B44746"
@@ -2529,6 +3719,16 @@
 			icon: {
 				id: "malum:fused_consciousness"
 			}
+			rewards: [{
+				id: "F3251AEF88D1BCEF"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "F8A921EEC1C3B2A1"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "11BBD9DBFA18CBB6"
@@ -2548,8 +3748,13 @@
 				id: "malum:belt_of_the_limitless"
 			}
 			rewards: [{
+				id: "AFB4AB75E630FD1D"
+				type: "xp"
+				xp: 85
+			}
+			{
 				id: "3C64A5244D2E2672"
-				table_id: 568716427935498956L
+				table_id: 5185613950845071234L
 				type: "random"
 			}]
 			shape: "trq_malum_hub"
@@ -2572,6 +3777,16 @@
 			icon: {
 				id: "malum:stellar_mechanism"
 			}
+			rewards: [{
+				id: "8C8FCAEDA90C8B80"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "092A9E5334EB6133"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_base3"
 			size: 1.25d
 			tasks: [{
@@ -2593,8 +3808,13 @@
 				id: "malum:rune_of_bolstering"
 			}
 			rewards: [{
+				id: "212CEE7743E69AFD"
+				type: "xp"
+				xp: 85
+			}
+			{
 				id: "73F4F91FDD8734F9"
-				table_id: 568716427935498956L
+				table_id: 5185613950845071234L
 				type: "random"
 			}]
 			shape: "trq_malum_hub"
@@ -2613,6 +3833,16 @@
 			icon: {
 				id: "malum:rune_of_heresy"
 			}
+			rewards: [{
+				id: "E6F211B6B7DD3728"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "FB1A2D6350ECF320"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "62C173E07DBE8FE8"
@@ -2628,6 +3858,16 @@
 			icon: {
 				id: "malum:rune_of_igneous_solace"
 			}
+			rewards: [{
+				id: "88EACA1D5322CD43"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "7D3F28E221F7B93F"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "752C986CE6A8BFDF"
@@ -2643,6 +3883,16 @@
 			icon: {
 				id: "malum:rune_of_indomitability"
 			}
+			rewards: [{
+				id: "7B1954BEEEF22771"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "34B70EBA3C4EEAD9"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "5996FF3D9C5EA417"
@@ -2658,6 +3908,16 @@
 			icon: {
 				id: "malum:rune_of_radial_empowerment"
 			}
+			rewards: [{
+				id: "1D7AB354A358196E"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "E2E75A0839FBAB5E"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "235951201357CD44"
@@ -2673,6 +3933,16 @@
 			icon: {
 				id: "malum:rune_of_spell_mastery"
 			}
+			rewards: [{
+				id: "D13DF486BC31FEA9"
+				type: "xp"
+				xp: 85
+			}
+			{
+				id: "46BF391749AC03BF"
+				table_id: 5185613950845071234L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "7D1B5793AD3B1501"
@@ -2688,6 +3958,16 @@
 			icon: {
 				id: "malum:rune_of_twinned_duration"
 			}
+			rewards: [{
+				id: "846CA236483811FF"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "B9C3E18A25ADE623"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "4BAB61B1E882F4A7"
@@ -2703,6 +3983,16 @@
 			icon: {
 				id: "malum:rune_of_unnatural_stamina"
 			}
+			rewards: [{
+				id: "2700E9FD5469BB06"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "18A836CEEAED5FAA"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "720A9C52EC2326AF"
@@ -2719,6 +4009,16 @@
 				id: "malum:tophat"
 			}
 			optional: true
+			rewards: [{
+				id: "C6D37A51A2ED6737"
+				type: "xp"
+				xp: 70
+			}
+			{
+				id: "278E0FA5621250F8"
+				table_id: 11720382979852948619L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -2736,8 +4036,13 @@
 				id: "gaze:encyclopedia_unveiled"
 			}
 			rewards: [{
+				id: "1622E7A354BEBB02"
+				type: "xp"
+				xp: 85
+			}
+			{
 				id: "7A4B3E0805200FCA"
-				table_id: 568716427935498956L
+				table_id: 5185613950845071234L
 				type: "random"
 			}]
 			shape: "trq_malum_hub"
@@ -2760,6 +4065,16 @@
 				id: "gaze:spirit_channel_pouch"
 			}
 			optional: true
+			rewards: [{
+				id: "8275E23ADC0105C6"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "4F820EF69E13B40C"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -2780,6 +4095,16 @@
 			icon: {
 				id: "gaze:rune_of_eir"
 			}
+			rewards: [{
+				id: "42BE644402810359"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "857FFEC1FD3F34B3"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -2796,6 +4121,16 @@
 			icon: {
 				id: "gaze:rune_of_ymir"
 			}
+			rewards: [{
+				id: "645BA228586FA06C"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "F12683217FE36935"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "502241F24B7B0475"
@@ -2811,6 +4146,16 @@
 			icon: {
 				id: "gaze:rune_of_gymir"
 			}
+			rewards: [{
+				id: "29FC698C7B986BD3"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "A33E5F3040834649"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "4EF8F27166F572F6"
@@ -2826,6 +4171,16 @@
 			icon: {
 				id: "gaze:rune_of_fafnir"
 			}
+			rewards: [{
+				id: "BCB7DAD6081FD904"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "EE6BBDE81A64D3D6"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "4CD81A034C457FEA"
@@ -2841,6 +4196,16 @@
 			icon: {
 				id: "gaze:rune_of_beyond_the_veil"
 			}
+			rewards: [{
+				id: "E983DA249BC5246A"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "FBD4D0690065C090"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "6E5218160C68534B"
@@ -2856,6 +4221,16 @@
 			icon: {
 				id: "gaze:rune_of_out_of_phase"
 			}
+			rewards: [{
+				id: "F2459356F6B12718"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "0AF9A38B79ACD11F"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "297BF2265E5E1F2D"
@@ -2871,6 +4246,16 @@
 			icon: {
 				id: "gaze:rune_of_blighted_presence"
 			}
+			rewards: [{
+				id: "B3B37DBA48F29BC9"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "8735A15F7872EA20"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "5D1783CD870DA93E"
@@ -2886,6 +4271,16 @@
 			icon: {
 				id: "gaze:rune_of_touch_of_void"
 			}
+			rewards: [{
+				id: "F74F953467750E57"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "9DA4E375A118DD3B"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "2564D4BA266A9CEB"
@@ -2905,6 +4300,16 @@
 				id: "gaze:sluggish_brooch"
 			}
 			optional: true
+			rewards: [{
+				id: "9B79026276946385"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "CB6C84E665F3FB8D"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -2927,8 +4332,13 @@
 				id: "gaze:meditation_ring"
 			}
 			rewards: [{
+				id: "A9A985F594CBEE41"
+				type: "xp"
+				xp: 100
+			}
+			{
 				id: "3E6C8165C282FA64"
-				table_id: 568716427935498956L
+				table_id: 5099325229191734188L
 				type: "random"
 			}]
 			shape: "trq_malum_base1"
@@ -2947,6 +4357,16 @@
 			icon: {
 				id: "gaze:compromise_ring"
 			}
+			rewards: [{
+				id: "49639942ABE1DBED"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "9956088ACA33549E"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "42E07592F0ECE1D3"
@@ -2962,6 +4382,16 @@
 			icon: {
 				id: "gaze:charge_necklace"
 			}
+			rewards: [{
+				id: "2AC01EA2C02B286E"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "37528F1098B30FE4"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "12037A48C86A4F38"
@@ -2981,6 +4411,16 @@
 			icon: {
 				id: "gaze:enchantment_workbench"
 			}
+			rewards: [{
+				id: "CAF12108B63DAE9E"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "B57E2A1EDD772D86"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_base1"
 			size: 1.25d
 			tasks: [{
@@ -3003,8 +4443,13 @@
 				id: "gaze:spirit_saber"
 			}
 			rewards: [{
+				id: "C0242527515AAAE3"
+				type: "xp"
+				xp: 100
+			}
+			{
 				id: "54DE005EF7737D9A"
-				table_id: 568716427935498956L
+				table_id: 5099325229191734188L
 				type: "random"
 			}]
 			shape: "trq_malum_hub"
@@ -3028,6 +4473,16 @@
 				id: "gaze:soul_rapier"
 			}
 			optional: true
+			rewards: [{
+				id: "8283519746603180"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "61586C231698BB58"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_hub"
 			size: 1.25d
 			tasks: [{
@@ -3045,6 +4500,16 @@
 				id: "gaze:seidhr"
 			}
 			optional: true
+			rewards: [{
+				id: "B1DB5548EFF5D656"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "080368E1BC966AA6"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "7CD0C89D08FC35A9"
@@ -3061,6 +4526,16 @@
 				id: "gaze:veil_dagger"
 			}
 			optional: true
+			rewards: [{
+				id: "3D5F48C602722110"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "7AD71E5FD900AF75"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "0430F02DF5988EA4"
@@ -3077,6 +4552,16 @@
 				id: "gaze:swift_spiral"
 			}
 			optional: true
+			rewards: [{
+				id: "50D2DAFCD50A033F"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "6E21D0FD514BCF9D"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_sat"
 			tasks: [{
 				id: "6C1ABA1000298AE4"
@@ -3093,6 +4578,16 @@
 				id: "gaze:splintered_world"
 			}
 			optional: true
+			rewards: [{
+				id: "0ED42970EE74AB6D"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "DD0710524EB65D69"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{
@@ -3110,6 +4605,16 @@
 				id: "gaze:adaptive_wheel"
 			}
 			optional: true
+			rewards: [{
+				id: "ADCE94556E2D3E74"
+				type: "xp"
+				xp: 100
+			}
+			{
+				id: "0CE6088386BDF2CF"
+				table_id: 5099325229191734188L
+				type: "random"
+			}]
 			shape: "trq_malum_opt"
 			size: 1.25d
 			tasks: [{

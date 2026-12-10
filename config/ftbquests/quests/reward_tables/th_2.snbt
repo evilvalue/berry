@@ -9,91 +9,100 @@
 	rewards: [
 		{
 			count: 3
-			id: "59E904899DFEA1AE"
+			id: "C29EFEC6B03E26E8"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:ingot_thaumium"
 			}
 			weight: 4.0f
-		},
+		}
 		{
-			count: 4
-			id: "5B97404720E35720"
+			count: 2
+			id: "F48A0A3627DF8368"
 			item: {
 				count: 1
-				id: "thaumaturge:salis_mundus"
+				id: "thaumaturge:nitor"
 			}
-			weight: 5.0f
-		},
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "D69F6FDD632DAE29"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_crystal"
+			}
+			weight: 3.0f
+		}
 		{
 			count: 3
-			id: "3CF02137A6F79B4A"
+			id: "FB102E4DAE73BCD2"
 			item: {
-				count: 1
-				id: "thaumaturge:plate_brass"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "5ED9EA2AB1905838"
-			item: {
-				count: 1
-				id: "thaumaturge:fabric"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "22BAF27565E0D33B"
-			item: {
-				count: 1
-				id: "thaumaturge:mechanism_simple"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "5A8D949164AC5DBF"
-			item: {
-				count: 1
-				id: "thaumaturge:alumentum"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "73EE82E1D6B214AE"
-			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:quicksilver"
 			}
 			weight: 4.0f
-		},
-		{
-			count: 2
-			id: "769F18EF694A502A"
-			item: {
-				count: 1
-				id: "thaumaturge:amber_block"
-			}
-			weight: 3.0f
-		},
+		}
 		{
 			count: 3
-			id: "42AD86C08113D3C5"
+			id: "60963D24F925C9D6"
 			item: {
-				count: 1
-				id: "thaumaturge:nitor_yellow"
+				count: 2
+				id: "thaumaturge:amber"
 			}
 			weight: 4.0f
-		},
+		}
 		{
-			count: 3
-			id: "6619D9306D62FD59"
+			count: 2
+			id: "D791D3EA171D93C1"
 			item: {
 				count: 1
-				id: "minecraft:experience_bottle"
+				id: "thaumaturge:research_note"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 1
+			id: "DDBAA8BD512C63C7"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_workbench"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "CDE15E0017BB62E4"
+			item: {
+				count: 1
+				id: "thaumaturge:goggles_revealing"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "15338CC57DDFC2FF"
+			item: {
+				count: 1
+				id: "thaumaturge:raw_cinnabar"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 3
+			id: "7087738559006CA4"
+			item: {
+				count: 2
+				id: "thaumaturge:ingot_brass"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "BE3B00A48AEE5178"
+			item: {
+				count: 2
+				id: "thaumaturge:salis_mundus"
 			}
 			weight: 4.0f
 		}

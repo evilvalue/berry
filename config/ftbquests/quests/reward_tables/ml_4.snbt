@@ -1,0 +1,101 @@
+{
+	icon: {
+		id: "malum:soul_stained_steel_ingot"
+	}
+	id: "A2A72A3911AB548B"
+	title: "Дары Малума IV"
+	loot_size: 2
+	order_index: 14
+	rewards: [
+		{
+			count: 2
+			id: "112521560333D29C"
+			item: {
+				count: 1
+				id: "malum:eldritch_spirit"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "DCAE6F087DE55389"
+			item: {
+				count: 1
+				id: "malum:hallowed_gold_ingot"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "FB638E25C82ABBE6"
+			item: {
+				count: 1
+				id: "malum:cthonic_gold"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 3
+			id: "EBE71D044915D3C2"
+			item: {
+				count: 2
+				id: "malum:soul_stained_steel_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "4B981DFF5C9B8F3E"
+			item: {
+				count: 2
+				id: "malum:mnemonic_fragment"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 1
+			id: "B5D8C91385CE7C30"
+			item: {
+				count: 1
+				id: "malum:encyclopedia_arcana"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "DEF4550FFA2460D9"
+			item: {
+				count: 1
+				id: "malum:fused_consciousness"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 3
+			id: "D42313AD8251D119"
+			item: {
+				count: 2
+				id: "malum:void_salts"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "6BE12765D1D1B667"
+			item: {
+				count: 2
+				id: "malum:malignant_pewter_ingot"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "FC0E94A341A6C869"
+			item: {
+				count: 2
+				id: "malum:null_slate"
+			}
+			weight: 4.0f
+		}
+	]
+}

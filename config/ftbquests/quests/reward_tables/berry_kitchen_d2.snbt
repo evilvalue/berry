@@ -58,5 +58,59 @@
 			}
 			weight: 5.0f
 		}
+		{
+			count: 4
+			id: "32908862FA423BED"
+			item: {
+				count: 1
+				id: "candlelight:chocolate_mousse"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "1A32006A218BBA65"
+			item: {
+				count: 1
+				id: "bakery:pudding"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "F9A9887ED3BFA5E0"
+			item: {
+				count: 1
+				id: "croptopia:tea"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "7868CFB5F6FD4597"
+			item: {
+				count: 1
+				id: "farmersdelight:milk_bottle"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "A20BECB74B326795"
+			item: {
+				count: 1
+				id: "minecraft:echo_shard"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "E3AA5F2A6DA3AF31"
+			item: {
+				count: 1
+				id: "bakery:cake_dough"
+			}
+			weight: 5.0f
+		}
 	]
 }

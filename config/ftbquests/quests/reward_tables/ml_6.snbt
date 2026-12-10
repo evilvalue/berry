@@ -1,0 +1,119 @@
+{
+	icon: {
+		id: "malum:eldritch_spirit"
+	}
+	id: "46C47147502923AC"
+	title: "Дары Малума VI"
+	loot_size: 2
+	order_index: 16
+	rewards: [
+		{
+			count: 1
+			id: "9FEDD29467C52260"
+			item: {
+				count: 1
+				id: "malum:fused_consciousness"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "088C4229DD7C0D77"
+			item: {
+				count: 1
+				id: "malum:edge_of_deliverance"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "A78D5F001B01FDBC"
+			item: {
+				count: 1
+				id: "malum:mnemonic_hex_staff"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "1CF307EDDE0332A3"
+			item: {
+				count: 1
+				id: "malum:belt_of_the_magebane"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "70DAEF661EBE6B46"
+			item: {
+				count: 1
+				id: "malum:necklace_of_the_mystic_mirror"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "D389C4059DAFC0CD"
+			item: {
+				count: 1
+				id: "malum:encyclopedia_esoterica"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "8DF0D7027DB320A5"
+			item: {
+				count: 1
+				id: "malum:large_strange_crystal"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "E33E111470852AD8"
+			item: {
+				count: 1
+				id: "malum:artificers_claw"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "A980CA8C4014F019"
+			item: {
+				count: 1
+				id: "malum:hallowed_gold_ingot"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "2C64015CD994E6A6"
+			item: {
+				count: 1
+				id: "malum:cthonic_gold"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "50BF07832B9362F9"
+			item: {
+				count: 1
+				id: "malum:eldritch_spirit"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 1
+			id: "D75CDBF0096309D6"
+			item: {
+				count: 1
+				id: "malum:mending_diffuser"
+			}
+			weight: 2.0f
+		}
+	]
+}

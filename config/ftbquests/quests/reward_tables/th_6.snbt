@@ -1,0 +1,119 @@
+{
+	icon: {
+		id: "thaumaturge:primordial_pearl"
+	}
+	id: "B0253B9425BCE8C1"
+	title: "Дары Тауматурга VI"
+	loot_size: 2
+	order_index: 7
+	rewards: [
+		{
+			count: 1
+			id: "3EDF350F1598DFDA"
+			item: {
+				count: 1
+				id: "thaumaturge:primordial_pearl_nodule"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "8A934043F508DDDA"
+			item: {
+				count: 1
+				id: "thaumaturge:loot_crate_rare"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "111FB2BA036D3EC0"
+			item: {
+				count: 1
+				id: "thaumaturge:causality_collapser"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "4114CD0E02AC51FA"
+			item: {
+				count: 1
+				id: "thaumaturge:elemental_sword"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "BB9C14DBCEEDC894"
+			item: {
+				count: 1
+				id: "thaumaturge:fortress_chest"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "BC7AED4A2B38E3DB"
+			item: {
+				count: 1
+				id: "thaumaturge:charm_undying"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "7CA0D5C14A51BE3A"
+			item: {
+				count: 1
+				id: "thaumaturge:eldritch_eye"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "F6E91576D9EDA672"
+			item: {
+				count: 1
+				id: "thaumaturge:occult_armor_trim_smithing_template"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "682CD51AC86E0403"
+			item: {
+				count: 1
+				id: "thaumaturge:primal_crusher"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "29BBA977087A96A4"
+			item: {
+				count: 1
+				id: "thaumaturge:primordial_pearl"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 1
+			id: "5E979A974CE5787D"
+			item: {
+				count: 1
+				id: "thaumaturge:primal_charm"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "1B91E634C744D1C2"
+			item: {
+				count: 1
+				id: "thaumaturge:grapple_gun"
+			}
+			weight: 2.0f
+		}
+	]
+}

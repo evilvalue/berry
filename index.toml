@@ -298,11 +298,11 @@ hash = "db3e9e80248fdc656af8d82bc3164ad54042e9db97c513c6737637cfc5aa0207"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "f09bd1132e882d09af817aed386a369e28f72a53528045a9a3225efa0d55bca3"
+hash = "9831507a4d77e2edadd512b162d043162d2ce07dcce1c7a489da85aed74d713e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "7a73793d2962c7d2386198c9b9b369288b0cd002aa4b82ebb2f35a948022ce2e"
+hash = "2e4f320d274e9ad5a4e7797ead457dab47e59159658a3e1290cc680ea8297d97"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -474,51 +474,51 @@ hash = "7a6f048efcaa8c12ef77212e62674f6721d5aab6aff5b661f5580fa4953470d8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchen_d2.snbt"
-hash = "0e375c2d06096e26402b8871c48021d76666f2e8f892d0e019fb5c8a104db4d1"
+hash = "1b6caab39419d66fe5da7a8736600b63b851814ddfcca74c75ad941e88c2dd15"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d10.snbt"
-hash = "90d1493257ca43ed04e9bb6f4b77a42a5e146fc14f3e43c5623cb65b7b252437"
+hash = "350aaac073e2637f20e5264c1279dc57933ae5b1e4b65a36c29cd5e92b3abe41"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d11.snbt"
-hash = "401d7fc9f7c93c841626be4fa847a4b6713bacf6b682ff413bb1b50c9ef60663"
+hash = "a19222ec5ff728ba8f90f58580dba5b400a3ba1753c9a33d09e230d7389002dd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d12.snbt"
-hash = "c870154111bbad3449ba7775a19e9ddb76163116224916b65191d5b54a7a2382"
+hash = "93cc792a66d19b5a34e3039f153fd1023052b5ee16ba83d69b1464d104786d71"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d2.snbt"
-hash = "c986d86c5576e8d3893e96267698af3afd7bd194f130c8c29c811335b83d86da"
+hash = "e5ab2921549a427a5c27038ef63d3e0e118632255a432dbddae5136b34c8c15e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d3.snbt"
-hash = "409b6ad8556c56b8d065af5d2ba9fa2daeaed78ed61856f99790e98874ae366c"
+hash = "fd41769a0847b73fc574ea4b501302b79ac2d0b06389572149debbac80865b76"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d4.snbt"
-hash = "52e80d9f8437d5b7ef5628e936c6cbb724c69923cb3df399dc4e69746db4ede0"
+hash = "ee06213d77edd542f87f66cc75348f9683bd15e0d131d759a96a88f348da747f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d5.snbt"
-hash = "631217592a4fb3ddb26b8c549d8728135dcf1ecf811b638ee9aad08bc56e5f97"
+hash = "d6c29d319725bd1fc9676be0869f511e7163068e295e4380495bd8ca29b5b1c9"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d6.snbt"
-hash = "540a6bec4026976de557bc510c91c8e987721c1caf883fb37badc82fdfb83640"
+hash = "821a3cb456e02a9738fce9578dc56253894c093df53d3e11ef786d525eb0d9cf"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d7.snbt"
-hash = "78f82ac4435ddeee21b2da0422746a8baae29f6793c94212ebd87103b0cf93e6"
+hash = "ba19a88c953d68778ee3d4cdfbd19e41d42a2a74889fae3eed736f9fb7b4b643"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d8.snbt"
-hash = "69192182a0aaf6f781bbf0107d738efe9ad267a83b0650a719ba613f72815a88"
+hash = "cc32079caa548902969f9622ab4c4de801200fb8b3670fc2d78de7e065c6bd79"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_kitchenpeoples_d9.snbt"
-hash = "61cde0fa0cd7561a04c6ef475f316511b666f80aef120124369be5f10c50dc5a"
+hash = "dd456b9dafcc4c96e6fdd68984ba6543e43e0bd23e693c3a9c18b18cd0275bbd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_maid_d2.snbt"
@@ -570,27 +570,51 @@ hash = "83f564b529667d24369334a745f16d799570d4f6c81521322a26236a480e1751"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ml_1.snbt"
-hash = "060f14cd473f55188539ee44f659b793faff8fa378550a478179e1ecdb0b41e2"
+hash = "f9fdfdd1df5471448d659b396870bbe83078f3ab835d175fb32a956c30631969"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ml_2.snbt"
-hash = "7e2f320b11c4609d02ffb2a8bbddf1c065ae5845b1fb3d52d0ba59b6dfe606b0"
+hash = "0a235bc4a6be20cfd807225566838bdb907ea21d19c1b0ff962edf2cb37dd83e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ml_3.snbt"
-hash = "0cc724e475cc24d7304850ca5871fc8f21232b9de934cf12ebbba0e6c7b1dd42"
+hash = "310d4ab4ed6cf2f4086a3603917dc7260ff266f3efe6a081dc2331ea7598c4fa"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ml_4.snbt"
+hash = "343ce4f4508efe823e2ad77ea51fd880c923ced4b6c44fee862befc7fcb07ed0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ml_5.snbt"
+hash = "abd04ca9a13c1128f69dc103837358dd579c9863592d9361b50f37bd20cdf8cc"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ml_6.snbt"
+hash = "af23d23f2c194118eae34b1951baca2f37550071dafa74dc4f80d542e639a711"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/th_1.snbt"
-hash = "03ba244bbd7eed2efcf41f379c42a8e71e5adc6775577da224d70f97445f1ef4"
+hash = "573d44ce10fadab353e630d1f5f1dc2ba2af4c6fa2578e636581d95a23ccbd88"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/th_2.snbt"
-hash = "97332d0287ad63f58c2ffc3f89695f021404ae6d23974340ea0783e624ef5774"
+hash = "a45fa1dc38acdb32d46c4d510c0a604f6bfdb1a62269656462ea15b79f4a1a0d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/th_3.snbt"
-hash = "3a2b1aa9f77e07657ba09b8a5a7df0a6db42110677d297b6b681933116cc6a75"
+hash = "186f93dc4e19beb4fb3c3f081f6982d77c226da619c20fa03fb5d80cebd11b6f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/th_4.snbt"
+hash = "97e42f0c38dc7f31c8797728eef4a4d9658355e7f31dcfa2611187635a3a45a8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/th_5.snbt"
+hash = "5f88944902ab1d906279bcfb2d18c6cd045a30edbd49cf8bfa502670ad0d53e0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/th_6.snbt"
+hash = "b0c7411d18b051281978010df86b47d35f6f48986a4f7f67484c6e2213ff8d29"
 
 [[files]]
 file = "config/furniture-common.toml"
@@ -8833,18 +8857,6 @@ file = "kubejs/assets/ftbquests/textures/shapes/trq_apotheosis_hub/shape.png"
 hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
 
 [[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_apotheosis_opt/background.png"
-hash = "add35c4e0c327e23f85b9d741746dd8250203d33be5ce7b2fe3f741f95cf4857"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_apotheosis_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_apotheosis_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_apotheosis_sat/background.png"
 hash = "628b8585b8ab9eb3fb528c18a96f5c27f51f8610a8674cb66d82982b8fb0689b"
 
@@ -8869,30 +8881,6 @@ file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_base1/shape.png"
 hash = "7b8bde8e7c92109ea5b60239680b4fa4dae38abeb38d8abeaa6d4096f58e89a5"
 
 [[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_base2/background.png"
-hash = "f1236e19ae26ec0808dc542ecec6d5d1b1260ebbfad45b2425ecbab2fbfbf51a"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_base2/outline.png"
-hash = "e7ccfdf9f7dea8e8f06717108cc95942d4922fd05d08270537df2515300471d4"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_base2/shape.png"
-hash = "b04abfe7aa1f90da0776ab5d8061f684f4cd90d6103f0438d173c134490e47c9"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_base3/background.png"
-hash = "236d6c3a0d82fb62155f87010c9a85183672cabbe87c7ea37d0372b5222e3b8c"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_base3/outline.png"
-hash = "50a692b2f4b608fb2cf5a76ceca1b66cccc2d0a6e5d16fc3b526fc822a08bdc2"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_base3/shape.png"
-hash = "32566618a1ff8671d1a8ac962092e1586796abafbff5f6088f6f8d03c7ff0ba6"
-
-[[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_hub/background.png"
 hash = "e9181df7312da94895393b4655a0b82a158852dfbb22a6ac4f7a505046e7b1de"
 
@@ -8903,18 +8891,6 @@ hash = "2a9ca453476581870bb67c6530425451fa253e6b4e001bd3f2ee9ecec8215a16"
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_hub/shape.png"
 hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_opt/background.png"
-hash = "7321d214cca753b9899b1a87d5b6a0a58d9fa6834533b91a8c5c720e21220024"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
 
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_aquamirae_sat/background.png"
@@ -8977,18 +8953,6 @@ file = "kubejs/assets/ftbquests/textures/shapes/trq_astral_hub/shape.png"
 hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
 
 [[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_astral_opt/background.png"
-hash = "ef2d1cc4ca033058052a42f1a62a094ad4dc322a108ac1dc2bd24c9e4266dd69"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_astral_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_astral_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_astral_sat/background.png"
 hash = "16c33ef6e39db9c2f37ec885c77849e9248bc3d9ed2c02f877d61789395a9608"
 
@@ -9013,30 +8977,6 @@ file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_base1/shape.png"
 hash = "7b8bde8e7c92109ea5b60239680b4fa4dae38abeb38d8abeaa6d4096f58e89a5"
 
 [[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_base2/background.png"
-hash = "8e9b4e097c5d320c40a6a042872798b899e1c4c072efdd0753af248aaf583b8c"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_base2/outline.png"
-hash = "e7ccfdf9f7dea8e8f06717108cc95942d4922fd05d08270537df2515300471d4"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_base2/shape.png"
-hash = "b04abfe7aa1f90da0776ab5d8061f684f4cd90d6103f0438d173c134490e47c9"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_base3/background.png"
-hash = "681f1d03cdf9ceb59f90c1cd9987bdb6682a9cb2c2986b61fc2e0a5048f9101a"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_base3/outline.png"
-hash = "50a692b2f4b608fb2cf5a76ceca1b66cccc2d0a6e5d16fc3b526fc822a08bdc2"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_base3/shape.png"
-hash = "32566618a1ff8671d1a8ac962092e1586796abafbff5f6088f6f8d03c7ff0ba6"
-
-[[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_hub/background.png"
 hash = "9b97b49e1d7810551618872f0c766dad6682cc394107f746e4691f054304ce03"
 
@@ -9049,18 +8989,6 @@ file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_hub/shape.png"
 hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
 
 [[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_opt/background.png"
-hash = "3880eb44ba6e28c6e231b272ed6ce7c279b4536be4b25cc827f4c22140947025"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_sat/background.png"
 hash = "3048d64a73bfba953ea368bf775066be4d15c5c30c80f87607a6b12e7e3e361c"
 
@@ -9070,78 +8998,6 @@ hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
 
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_cataclysm_sat/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base1/background.png"
-hash = "6fa743386379b0fbb633d94ea2c2a9ef6c8e1e88f6f205bc3d9530c1ef3c3747"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base1/outline.png"
-hash = "e832d57b3985a3a7b641d3ea9712463797e48852c66e3ab73386849f5b9dcf33"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base1/shape.png"
-hash = "7b8bde8e7c92109ea5b60239680b4fa4dae38abeb38d8abeaa6d4096f58e89a5"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base2/background.png"
-hash = "76e1cdb3f8a76ab018ccf35c9172e25b4ba243f23593ad00bb08ceba93b7186c"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base2/outline.png"
-hash = "e7ccfdf9f7dea8e8f06717108cc95942d4922fd05d08270537df2515300471d4"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base2/shape.png"
-hash = "b04abfe7aa1f90da0776ab5d8061f684f4cd90d6103f0438d173c134490e47c9"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base3/background.png"
-hash = "5d46702f8cd116db76ae83598ff6b9b4b29d07910a789cf573de973aec0171f5"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base3/outline.png"
-hash = "50a692b2f4b608fb2cf5a76ceca1b66cccc2d0a6e5d16fc3b526fc822a08bdc2"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_base3/shape.png"
-hash = "32566618a1ff8671d1a8ac962092e1586796abafbff5f6088f6f8d03c7ff0ba6"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_hub/background.png"
-hash = "45e583679f73484757b5d08908c4a03b07d748fb06dc056509610e79c0b2f4b5"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_hub/outline.png"
-hash = "2a9ca453476581870bb67c6530425451fa253e6b4e001bd3f2ee9ecec8215a16"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_hub/shape.png"
-hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_opt/background.png"
-hash = "fc17dccfca49c27159d57e6de8256a48a40fce253f3aa92050a12e25b9f0efa0"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_sat/background.png"
-hash = "183c4276ee446259ba27dcb74ba6b0c11f811b254e8726a5ce68bf24d2859dde"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_sat/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_compass_sat/shape.png"
 hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
 
 [[files]]
@@ -9169,18 +9025,6 @@ file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_base2/shape.png"
 hash = "b04abfe7aa1f90da0776ab5d8061f684f4cd90d6103f0438d173c134490e47c9"
 
 [[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_base3/background.png"
-hash = "94e6e93451ed9b2402f54db08a929f48a3de14fabb5a4cc301fb0ff774ff0380"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_base3/outline.png"
-hash = "50a692b2f4b608fb2cf5a76ceca1b66cccc2d0a6e5d16fc3b526fc822a08bdc2"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_base3/shape.png"
-hash = "32566618a1ff8671d1a8ac962092e1586796abafbff5f6088f6f8d03c7ff0ba6"
-
-[[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_hub/background.png"
 hash = "eff809973f6d506d2783fc9cf164d7a6aae92b4b0dd160fe276aa1cb9bab66fd"
 
@@ -9191,18 +9035,6 @@ hash = "2a9ca453476581870bb67c6530425451fa253e6b4e001bd3f2ee9ecec8215a16"
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_hub/shape.png"
 hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_opt/background.png"
-hash = "d37b014d74f2c30098e3ac1558035780755f1dad66cdb8974ce5f402eb60333d"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
 
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_enigmatic_sat/background.png"
@@ -9289,78 +9121,6 @@ file = "kubejs/assets/ftbquests/textures/shapes/trq_malum_sat/shape.png"
 hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
 
 [[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base1/background.png"
-hash = "327d5779aa614ceafa5b0f4dbdfc96a17f7a90212b8942ab2bbcb9ef4455cdf1"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base1/outline.png"
-hash = "e832d57b3985a3a7b641d3ea9712463797e48852c66e3ab73386849f5b9dcf33"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base1/shape.png"
-hash = "7b8bde8e7c92109ea5b60239680b4fa4dae38abeb38d8abeaa6d4096f58e89a5"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base2/background.png"
-hash = "b34e54e0edb17734e686c9b173eb8f869abce450b60a42011e6914b90fa81a0d"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base2/outline.png"
-hash = "e7ccfdf9f7dea8e8f06717108cc95942d4922fd05d08270537df2515300471d4"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base2/shape.png"
-hash = "b04abfe7aa1f90da0776ab5d8061f684f4cd90d6103f0438d173c134490e47c9"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base3/background.png"
-hash = "da786b5a22d96c82f6ba0393a0464a93c2dcfdf43432b16ad6dd829a1701a019"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base3/outline.png"
-hash = "50a692b2f4b608fb2cf5a76ceca1b66cccc2d0a6e5d16fc3b526fc822a08bdc2"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_base3/shape.png"
-hash = "32566618a1ff8671d1a8ac962092e1586796abafbff5f6088f6f8d03c7ff0ba6"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_hub/background.png"
-hash = "fe5a0e102b9dbbc2ad5dc2b7065f07ca0907bd20d0bebdcfa4ae0701aed6039b"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_hub/outline.png"
-hash = "2a9ca453476581870bb67c6530425451fa253e6b4e001bd3f2ee9ecec8215a16"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_hub/shape.png"
-hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_opt/background.png"
-hash = "231ddd4458807dc81db7d7ea1a445ad83b8b5b16af98f60358d7cf51ddff8cca"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_sat/background.png"
-hash = "0045ad14dff720c62921502db4cb1b25cd3bf110977c3b124e3b52716a275792"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_sat/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_neovitae_sat/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_relics_base1/background.png"
 hash = "2e237c41b8c22a5d8e465e979cd62d3676805a374f253c97974320f073bf6d95"
 
@@ -9407,18 +9167,6 @@ hash = "2a9ca453476581870bb67c6530425451fa253e6b4e001bd3f2ee9ecec8215a16"
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_relics_hub/shape.png"
 hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_relics_opt/background.png"
-hash = "1ed60843c06727682a62ce4f5f0ea6cbc81c7afd518a174641b6b8ef43999aba"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_relics_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_relics_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
 
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_relics_sat/background.png"
@@ -9481,18 +9229,6 @@ file = "kubejs/assets/ftbquests/textures/shapes/trq_starlight_hub/shape.png"
 hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
 
 [[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_starlight_opt/background.png"
-hash = "6b937142d76ef9f1841a426c4be161279bfd54ba937e790b2bb643ec46dd2374"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_starlight_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_starlight_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_starlight_sat/background.png"
 hash = "59ce919bc3d30bd7bd89aa2e6c861b16cbc99d5ee5d89ee2808208136b35a6c8"
 
@@ -9502,78 +9238,6 @@ hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
 
 [[files]]
 file = "kubejs/assets/ftbquests/textures/shapes/trq_starlight_sat/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base1/background.png"
-hash = "a1e1309ac015e85fe3c2b47ca38b1a83668fd252a978fa7359a96ad2947db73c"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base1/outline.png"
-hash = "e832d57b3985a3a7b641d3ea9712463797e48852c66e3ab73386849f5b9dcf33"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base1/shape.png"
-hash = "7b8bde8e7c92109ea5b60239680b4fa4dae38abeb38d8abeaa6d4096f58e89a5"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base2/background.png"
-hash = "09ad2c55a07ea92e9201ccdd3a8a6a2888aa0ac3d9a7f7153f5ffba01e76edfd"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base2/outline.png"
-hash = "e7ccfdf9f7dea8e8f06717108cc95942d4922fd05d08270537df2515300471d4"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base2/shape.png"
-hash = "b04abfe7aa1f90da0776ab5d8061f684f4cd90d6103f0438d173c134490e47c9"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base3/background.png"
-hash = "cb6fe79a64c07ca821046c08244604c66d6e5b4815bb7970f4ded4b9a583c1b1"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base3/outline.png"
-hash = "50a692b2f4b608fb2cf5a76ceca1b66cccc2d0a6e5d16fc3b526fc822a08bdc2"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_base3/shape.png"
-hash = "32566618a1ff8671d1a8ac962092e1586796abafbff5f6088f6f8d03c7ff0ba6"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_hub/background.png"
-hash = "7bdf53f2ce13470b633f328a70f0fc23b8273567218935d3632ef6d0d8a780e0"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_hub/outline.png"
-hash = "2a9ca453476581870bb67c6530425451fa253e6b4e001bd3f2ee9ecec8215a16"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_hub/shape.png"
-hash = "aacdf1ad72d20377b93dd2b8bda2cd5ecf49b310c65f3c56fc059681d732adcc"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_opt/background.png"
-hash = "842f887cdd1403b557ddd43600542375fe2b12bd684cd7468f57a7281aa3b557"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_opt/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_opt/shape.png"
-hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_sat/background.png"
-hash = "c06fc28f1d2639edc3c4e9feb57110cd4193fafe1eb4f8de4f56be14391f03cc"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_sat/outline.png"
-hash = "0edbae19c54fdc37c4c7c17498d10b4de58eb0c6cebb208b29a2b38725064ffb"
-
-[[files]]
-file = "kubejs/assets/ftbquests/textures/shapes/trq_start_sat/shape.png"
 hash = "7acdf7bba05a356ee7d1893915f03ac05f3bcc8a312c108bfa8138af227cf31d"
 
 [[files]]

@@ -1,6 +1,6 @@
 {
 	icon: {
-		id: "malum:soul_stained_steel_ingot"
+		id: "malum:null_slate"
 	}
 	id: "2B2F6A61CB389F78"
 	title: "Дары Малума II"
@@ -9,93 +9,102 @@
 	rewards: [
 		{
 			count: 3
-			id: "7317DBB69BC6694E"
+			id: "E8EA62E038BAEA39"
 			item: {
-				count: 1
-				id: "malum:soul_stained_steel_ingot"
+				count: 2
+				id: "malum:void_salts"
 			}
-			weight: 4.0f
-		},
+			weight: 5.0f
+		}
 		{
 			count: 3
-			id: "5CDC2A2B54BF3EB9"
+			id: "92E360484AE14D26"
 			item: {
-				count: 1
-				id: "malum:hallowed_gold_ingot"
+				count: 2
+				id: "malum:mnemonic_fragment"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "447808C518D24A8B"
+			id: "BB14DC0475877204"
 			item: {
-				count: 1
-				id: "malum:soulwoven_silk"
+				count: 2
+				id: "malum:auric_embers"
 			}
 			weight: 4.0f
-		},
+		}
 		{
-			count: 3
-			id: "7170D4685B754688"
+			count: 2
+			id: "91D67A3CB17B3287"
 			item: {
 				count: 1
-				id: "malum:cthonic_gold"
+				id: "malum:null_slate"
 			}
-			weight: 4.0f
-		},
+			weight: 3.0f
+		}
 		{
 			count: 3
-			id: "0EBD465A8DFD546B"
+			id: "96C13D22B3FBE4D1"
 			item: {
-				count: 1
-				id: "malum:eldritch_spirit"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "1F94C47DA8AB300F"
-			item: {
-				count: 1
-				id: "malum:alchemical_calx"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "4CAB7094190FB5FE"
-			item: {
-				count: 1
+				count: 2
 				id: "malum:hex_ash"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "24A63A3EF4435F62"
+			id: "1C756E7F111E8F49"
 			item: {
-				count: 1
-				id: "malum:living_flesh"
+				count: 2
+				id: "malum:alchemical_calx"
 			}
 			weight: 4.0f
-		},
+		}
 		{
-			count: 3
-			id: "55837DC59B1088E9"
+			count: 2
+			id: "21AF1C62241E14F0"
 			item: {
 				count: 1
+				id: "malum:blazing_quartz"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 3
+			id: "FBF478A11C954053"
+			item: {
+				count: 2
 				id: "malum:arcane_charcoal"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "5AE1EFFDEF9B7C11"
+			id: "88DDC1A2584D32A5"
 			item: {
-				count: 1
-				id: "malum:refined_soulstone"
+				count: 2
+				id: "malum:grim_talc"
 			}
 			weight: 4.0f
+		}
+		{
+			count: 4
+			id: "35888803F1A56696"
+			item: {
+				count: 2
+				id: "malum:coal_fragment"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "72AECB11D86685AE"
+			item: {
+				count: 1
+				id: "malum:raw_soulstone"
+			}
+			weight: 3.0f
 		}
 	]
 }

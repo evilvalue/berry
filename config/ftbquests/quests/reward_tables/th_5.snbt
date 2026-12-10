@@ -1,0 +1,110 @@
+{
+	icon: {
+		id: "thaumaturge:research_note_complete"
+	}
+	id: "47B6A6E1BDD7282C"
+	title: "Дары Тауматурга V"
+	loot_size: 2
+	order_index: 6
+	rewards: [
+		{
+			count: 1
+			id: "A7133F551FF98B88"
+			item: {
+				count: 1
+				id: "thaumaturge:primordial_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "F98F6F77E7E9A529"
+			item: {
+				count: 1
+				id: "thaumaturge:primal_crusher"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "2BDCE997267DFF97"
+			item: {
+				count: 1
+				id: "thaumaturge:fortress_helm"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "734F1557CFB00742"
+			item: {
+				count: 1
+				id: "thaumaturge:hand_mirror"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "AAC9CA278FA6624F"
+			item: {
+				count: 1
+				id: "thaumaturge:pech_wand"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "E739EA1DDB6A4263"
+			item: {
+				count: 1
+				id: "thaumaturge:grapple_gun"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "8893E7678114F56C"
+			item: {
+				count: 1
+				id: "thaumaturge:loot_bag_rare"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "D028D975E52CC43A"
+			item: {
+				count: 1
+				id: "thaumaturge:curio_rites"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "5BDFC5FD054388AF"
+			item: {
+				count: 1
+				id: "thaumaturge:occult_armor_trim_smithing_template"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 2
+			id: "3456A4B535EAB996"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_void"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 1
+			id: "40103FE609774751"
+			item: {
+				count: 1
+				id: "thaumaturge:research_note_complete"
+			}
+			weight: 3.0f
+		}
+	]
+}

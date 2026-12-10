@@ -67,5 +67,50 @@
 			}
 			weight: 5.0f
 		}
+		{
+			count: 4
+			id: "443B050DF2DBAED5"
+			item: {
+				count: 1
+				id: "farm_and_charm:dough"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "30E176E2CDF61FB9"
+			item: {
+				count: 1
+				id: "vinery:red_grape"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "B55B8546A244BEB2"
+			item: {
+				count: 1
+				id: "candlelight:chocolate_mousse"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "63F88AD384B40881"
+			item: {
+				count: 1
+				id: "bakery:pudding"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "0EA6AB871F90C211"
+			item: {
+				count: 1
+				id: "croptopia:tea"
+			}
+			weight: 5.0f
+		}
 	]
 }

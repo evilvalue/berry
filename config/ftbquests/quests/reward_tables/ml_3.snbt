@@ -9,73 +9,91 @@
 	rewards: [
 		{
 			count: 3
-			id: "1FCACA600B68D971"
+			id: "A448405664209131"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:soul_stained_steel_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "15C47C9AC74E94AD"
+			id: "EBCB27F1872FF802"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:malignant_pewter_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 2
-			id: "4D5D6B0B817BDDEE"
+			id: "83657CA5E70EA7B8"
+			item: {
+				count: 1
+				id: "malum:cthonic_gold"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "98CC5A9551A3ED17"
 			item: {
 				count: 1
 				id: "malum:null_slate"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
-			id: "157E3FFCFB16A773"
+			id: "E101E7760846D48F"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:void_salts"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "2BA1438F8D4964A1"
+			id: "71FAF4854A4AA822"
 			item: {
-				count: 1
+				count: 2
 				id: "malum:mnemonic_fragment"
 			}
 			weight: 4.0f
-		},
+		}
 		{
-			count: 3
-			id: "482DADA1ACE2AA43"
+			count: 2
+			id: "44213EAC973A3FC1"
 			item: {
 				count: 1
+				id: "malum:hallowed_gold_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 3
+			id: "0C4034094B721B5E"
+			item: {
+				count: 2
+				id: "malum:hex_ash"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "362C760EDD87224A"
+			item: {
+				count: 2
 				id: "malum:auric_embers"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "264539ED0A1975EB"
+			id: "BA611308CADF73EE"
 			item: {
-				count: 1
-				id: "malum:eldritch_spirit"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "468F9A11B69E70D5"
-			item: {
-				count: 1
-				id: "malum:cthonic_gold"
+				count: 2
+				id: "malum:alchemical_calx"
 			}
 			weight: 4.0f
 		}

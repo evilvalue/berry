@@ -9,99 +9,99 @@
 	rewards: [
 		{
 			count: 4
-			id: "6F322BA22EA49D91"
+			id: "C512286CE5D0166F"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:salis_mundus"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 3
-			id: "55B4F73B26B0AEF9"
+			id: "BB5870143D991AA0"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:quicksilver"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "77C612B263B55946"
+			id: "8136C5B0952AFDA6"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:amber"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 4
-			id: "6962E6B1BBC75106"
+			id: "E080AEFF24FF46FF"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:tallow"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
-			id: "2DF7AC49F98518AE"
+			id: "1B5B6DCC0CABCF43"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:vishroom"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
-			id: "1A79C72B1633DF2D"
+			id: "76F5CC3581F0E1F3"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:shimmerleaf"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 3
-			id: "478EE4D37BB06129"
+			id: "F9A2E52E314188AC"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:cinderpearl"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "3FF1B5142BDB4FE7"
+			id: "2AF3BCA9E6226538"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:plank_greatwood"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "34EA51FBCE0B1256"
+			id: "3C0459D20E6D5A80"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:sapling_greatwood"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "04426F35309E30E8"
+			id: "12CD55058BEABD46"
 			item: {
-				count: 1
+				count: 2
 				id: "thaumaturge:ingot_brass"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
-			id: "5DA493FF6E4D87E2"
+			id: "F59F60539AEC4DC4"
 			item: {
-				count: 1
+				count: 2
 				id: "minecraft:experience_bottle"
 			}
 			weight: 4.0f

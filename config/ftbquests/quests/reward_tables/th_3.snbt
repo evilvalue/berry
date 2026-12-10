@@ -8,85 +8,103 @@
 	order_index: 4
 	rewards: [
 		{
-			count: 3
-			id: "4E00E9901B8A4610"
-			item: {
-				count: 1
-				id: "thaumaturge:ingot_thaumium"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "15D562B0C5B4BDE2"
+			count: 2
+			id: "1FD0C464C1823A82"
 			item: {
 				count: 1
 				id: "thaumaturge:ingot_void"
 			}
-			weight: 4.0f
-		},
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "AF1392692E670B85"
+			item: {
+				count: 1
+				id: "thaumaturge:research_note"
+			}
+			weight: 3.0f
+		}
 		{
 			count: 1
-			id: "465572D84B0C09E3"
+			id: "19A75EAE85633D73"
 			item: {
 				count: 1
-				id: "thaumaturge:mechanism_complex"
+				id: "thaumaturge:research_note_complete"
 			}
 			weight: 1.0f
-		},
+		}
+		{
+			count: 2
+			id: "AD42902CF65DF5CE"
+			item: {
+				count: 1
+				id: "thaumaturge:phial"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 1
+			id: "58880F1A56C85261"
+			item: {
+				count: 1
+				id: "thaumaturge:arcane_workbench_charger"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "B3595EF18C7CC28D"
+			item: {
+				count: 1
+				id: "thaumaturge:essentia_crystalizer"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "5894526A3D237F0F"
+			item: {
+				count: 1
+				id: "thaumaturge:infusion_matrix"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "85D680A1E7F0316C"
+			item: {
+				count: 1
+				id: "thaumaturge:primal_charm"
+			}
+			weight: 2.0f
+		}
 		{
 			count: 3
-			id: "6F615CE738BBD158"
+			id: "CDFD718DA195A6FB"
 			item: {
-				count: 1
-				id: "thaumaturge:void_seed"
+				count: 2
+				id: "thaumaturge:ingot_thaumium"
 			}
 			weight: 4.0f
-		},
+		}
 		{
-			count: 3
-			id: "0B67816FC17C8A8A"
+			count: 2
+			id: "4D85E51B2D5BBDBF"
 			item: {
 				count: 1
-				id: "thaumaturge:plate_thaumium"
+				id: "thaumaturge:nitor"
 			}
-			weight: 4.0f
-		},
+			weight: 3.0f
+		}
 		{
-			count: 4
-			id: "36564DC620FA9B84"
+			count: 2
+			id: "E3683119A7905947"
 			item: {
 				count: 1
-				id: "thaumaturge:salis_mundus"
+				id: "thaumaturge:essentia_crystal"
 			}
-			weight: 5.0f
-		},
-		{
-			count: 3
-			id: "47C15165EA5055E6"
-			item: {
-				count: 1
-				id: "thaumaturge:sanity_soap"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "7E23215F30C48B27"
-			item: {
-				count: 1
-				id: "thaumaturge:plank_silverwood"
-			}
-			weight: 4.0f
-		},
-		{
-			count: 3
-			id: "6B4DEC89597D02D6"
-			item: {
-				count: 1
-				id: "minecraft:experience_bottle"
-			}
-			weight: 4.0f
+			weight: 3.0f
 		}
 	]
 }

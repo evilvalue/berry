@@ -85,5 +85,32 @@
 			}
 			weight: 1.0f
 		}
+		{
+			count: 4
+			id: "1A3F4FF10921BF01"
+			item: {
+				count: 1
+				id: "farm_and_charm:dough"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "F20DFC6163CAB04E"
+			item: {
+				count: 1
+				id: "vinery:red_grape"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "A769B89A8DAC380E"
+			item: {
+				count: 1
+				id: "bakery:cake_dough"
+			}
+			weight: 5.0f
+		}
 	]
 }

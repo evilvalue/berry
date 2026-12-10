@@ -1,0 +1,110 @@
+{
+	icon: {
+		id: "malum:cthonic_gold"
+	}
+	id: "47F70069EA6E2F82"
+	title: "Дары Малума V"
+	loot_size: 2
+	order_index: 15
+	rewards: [
+		{
+			count: 2
+			id: "0A05DB56BEB3EDD7"
+			item: {
+				count: 1
+				id: "malum:eldritch_spirit"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "8B62E6DA1A8FC5B3"
+			item: {
+				count: 1
+				id: "malum:cthonic_gold"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 2
+			id: "1AC23059398223FD"
+			item: {
+				count: 1
+				id: "malum:hallowed_gold_ingot"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 1
+			id: "A18BAF51A1B5118F"
+			item: {
+				count: 1
+				id: "malum:encyclopedia_esoterica"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "EC5156D51A40420C"
+			item: {
+				count: 1
+				id: "malum:mending_diffuser"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "DDEE4B9E59F4D552"
+			item: {
+				count: 1
+				id: "malum:artificers_claw"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "20BF79B29F063B5D"
+			item: {
+				count: 1
+				id: "malum:gilded_ring"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "CFC3AA02705BCA83"
+			item: {
+				count: 1
+				id: "malum:fused_consciousness"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "365224FA4F7FDE17"
+			item: {
+				count: 1
+				id: "malum:soul_stained_steel_ingot"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 3
+			id: "7796078CE3EC1560"
+			item: {
+				count: 2
+				id: "malum:mnemonic_fragment"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "F2F9B3D8E379B9FB"
+			item: {
+				count: 2
+				id: "malum:void_salts"
+			}
+			weight: 4.0f
+		}
+	]
+}

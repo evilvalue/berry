@@ -1,0 +1,110 @@
+{
+	icon: {
+		id: "thaumaturge:research_note"
+	}
+	id: "0622FB9329D16802"
+	title: "Дары Тауматурга IV"
+	loot_size: 2
+	order_index: 5
+	rewards: [
+		{
+			count: 2
+			id: "9FEC87B683163247"
+			item: {
+				count: 1
+				id: "thaumaturge:ingot_void"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 1
+			id: "500BBFE5D80B138D"
+			item: {
+				count: 1
+				id: "thaumaturge:primordial_pearl"
+			}
+			weight: 1.0f
+		}
+		{
+			count: 1
+			id: "0D6787B6B3527D09"
+			item: {
+				count: 1
+				id: "thaumaturge:research_note_complete"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "39836B69029DF15E"
+			item: {
+				count: 1
+				id: "thaumaturge:infusion_matrix"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "D026998C4F702535"
+			item: {
+				count: 1
+				id: "thaumaturge:primal_charm"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "D1A43492ACDCA40C"
+			item: {
+				count: 1
+				id: "thaumaturge:goggles_revealing"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "1A85988957605D65"
+			item: {
+				count: 1
+				id: "thaumaturge:curio_rites"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 1
+			id: "4E10A3A1B74923E8"
+			item: {
+				count: 1
+				id: "thaumaturge:everfull_urn"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 2
+			id: "B03CEAB8407C9EF2"
+			item: {
+				count: 1
+				id: "thaumaturge:phial"
+			}
+			weight: 3.0f
+		}
+		{
+			count: 3
+			id: "FE70C4709E5E1915"
+			item: {
+				count: 2
+				id: "thaumaturge:ingot_thaumium"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "1A8CE6E844E1A144"
+			item: {
+				count: 2
+				id: "thaumaturge:essentia_crystal"
+			}
+			weight: 4.0f
+		}
+	]
+}
