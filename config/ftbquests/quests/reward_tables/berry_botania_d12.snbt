@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "F35F76B4D8C83B33"
+			id: "735F76B4D8C83B33"
 			item: {
 				count: 1
 				id: "botania:gourmaryllis"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 1
-			id: "9A9C5C1CF022F222"
+			id: "1A9C5C1CF022F222"
 			item: {
 				count: 1
 				id: "botania:hopperhock"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "EAC695775BB09DF1"
+			id: "6AC695775BB09DF1"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "F8553ADCE1267C5A"
+			id: "78553ADCE1267C5A"
 			item: {
 				count: 1
 				id: "farm_and_charm:dough"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "C29BE72314C1B8A9"
+			id: "429BE72314C1B8A9"
 			item: {
 				count: 1
 				id: "minecraft:apple"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 4
-			id: "F9A9887ED3BFA5E0"
+			id: "79A9887ED3BFA5E0"
 			item: {
 				count: 1
 				id: "croptopia:tea"
@@ -96,7 +96,7 @@
 		}
 		{
 			count: 4
-			id: "A20BECB74B326795"
+			id: "220BECB74B326795"
 			item: {
 				count: 1
 				id: "minecraft:echo_shard"
@@ -105,7 +105,7 @@
 		}
 		{
 			count: 4
-			id: "E3AA5F2A6DA3AF31"
+			id: "63AA5F2A6DA3AF31"
 			item: {
 				count: 1
 				id: "bakery:cake_dough"

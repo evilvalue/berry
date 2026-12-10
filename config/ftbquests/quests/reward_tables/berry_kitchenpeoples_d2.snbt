@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "8BDEC7861089521E"
+			id: "0BDEC7861089521E"
 			item: {
 				count: 1
 				id: "bakery:cake_dough"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 3
-			id: "9339122CA68B5BEE"
+			id: "1339122CA68B5BEE"
 			item: {
 				count: 1
 				id: "croptopia:rum"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 4
-			id: "D6DFA9BC2DCAF3BB"
+			id: "56DFA9BC2DCAF3BB"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 4
-			id: "F491934019CDC247"
+			id: "7491934019CDC247"
 			item: {
 				count: 1
 				id: "vinery:red_grape"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 4
-			id: "E4EE38AC230C614B"
+			id: "64EE38AC230C614B"
 			item: {
 				count: 1
 				id: "bakery:pudding"

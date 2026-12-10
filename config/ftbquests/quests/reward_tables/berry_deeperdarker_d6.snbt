@@ -15,7 +15,7 @@
 		}
 		{
 			count: 3
-			id: "F61BABB60E6144D0"
+			id: "761BABB60E6144D0"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 3
-			id: "AC8D0B45EC1746A8"
+			id: "2C8D0B45EC1746A8"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_ball"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 3
-			id: "EB65DDA212A33FD7"
+			id: "6B65DDA212A33FD7"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 3
-			id: "894BB7C78F77C297"
+			id: "094BB7C78F77C297"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_transmitter"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 2
-			id: "BE3DF172CB541C27"
+			id: "3E3DF172CB541C27"
 			item: {
 				count: 1
 				id: "deeperdarker:soundproof_glass"

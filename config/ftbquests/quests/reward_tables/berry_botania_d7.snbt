@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "CCFC0B2911AF4325"
+			id: "4CFC0B2911AF4325"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pick"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "FC550B861863B680"
+			id: "7C550B861863B680"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_mead"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "F1386A62733A10C2"
+			id: "71386A62733A10C2"
 			item: {
 				count: 1
 				id: "botania:fertilizer"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "89A95D19625FAC12"
+			id: "09A95D19625FAC12"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pylon"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "9AB71800238D8842"
+			id: "1AB71800238D8842"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 3
-			id: "8CB27ADCA717C789"
+			id: "0CB27ADCA717C789"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"

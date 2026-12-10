@@ -18,7 +18,7 @@
 		}
 		{
 			count: 1
-			id: "8A934043F508DDDA"
+			id: "0A934043F508DDDA"
 			item: {
 				count: 1
 				id: "thaumaturge:loot_crate_rare"
@@ -45,7 +45,7 @@
 		}
 		{
 			count: 1
-			id: "BB9C14DBCEEDC894"
+			id: "3B9C14DBCEEDC894"
 			item: {
 				count: 1
 				id: "thaumaturge:fortress_chest"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 1
-			id: "BC7AED4A2B38E3DB"
+			id: "3C7AED4A2B38E3DB"
 			item: {
 				count: 1
 				id: "thaumaturge:charm_undying"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 1
-			id: "F6E91576D9EDA672"
+			id: "76E91576D9EDA672"
 			item: {
 				count: 1
 				id: "thaumaturge:occult_armor_trim_smithing_template"

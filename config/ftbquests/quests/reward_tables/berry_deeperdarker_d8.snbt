@@ -15,7 +15,7 @@
 		}
 		{
 			count: 3
-			id: "BCC7F452486D38FB"
+			id: "3CC7F452486D38FB"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 3
-			id: "8E021BADB5D88E2D"
+			id: "0E021BADB5D88E2D"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "8C6CBE2732AAEC04"
+			id: "0C6CBE2732AAEC04"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 3
-			id: "B46CED78A2DE28AB"
+			id: "346CED78A2DE28AB"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"

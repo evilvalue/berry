@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "F58DFED668387A4D"
+			id: "758DFED668387A4D"
 			item: {
 				count: 1
 				id: "minecraft:iron_chestplate"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "92BE8C6C9A49E4CE"
+			id: "12BE8C6C9A49E4CE"
 			item: {
 				count: 1
 				id: "minecraft:iron_helmet"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 2
-			id: "FD77B37AA14E13A6"
+			id: "7D77B37AA14E13A6"
 			item: {
 				count: 1
 				id: "minecraft:barrel"

@@ -43,7 +43,7 @@
 		{
 			height: 20.8d
 			id: "0EE4BF52ACA5CC15"
-			image: "renaissance:block/qpx/frame_thaumaturge"
+			image: "renaissance:textures/block/qpx/frame_thaumaturge.png"
 			order: -18
 			rotation: 0.0d
 			width: 21.3d

@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "F731A0ED9DF15952"
+			id: "7731A0ED9DF15952"
 			item: {
 				count: 1
 				id: "croptopia:sushi"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "DFF8581C7C980448"
+			id: "5FF8581C7C980448"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 4
-			id: "C6D5E4D358AACAB9"
+			id: "46D5E4D358AACAB9"
 			item: {
 				count: 1
 				id: "vinery:red_grape"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 4
-			id: "F5241D6027BD5385"
+			id: "75241D6027BD5385"
 			item: {
 				count: 1
 				id: "candlelight:chocolate_mousse"

@@ -43,7 +43,7 @@
 		{
 			height: 37.1d
 			id: "1C748594F28EFB2B"
-			image: "renaissance:block/qpx/frame_apotheosis"
+			image: "renaissance:textures/block/qpx/frame_apotheosis.png"
 			order: -18
 			rotation: 0.0d
 			width: 34.13d

@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 2
-			id: "FA94754E17A21B46"
+			id: "7A94754E17A21B46"
 			item: {
 				count: 1
 				id: "deeperdarker:soundproof_glass"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 2
-			id: "9D94C2DE288C86C8"
+			id: "1D94C2DE288C86C8"
 			item: {
 				count: 1
 				id: "deeperdarker:blooming_stem"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 2
-			id: "CB0553757686FD77"
+			id: "4B0553757686FD77"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate_bricks"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "E210867631978DDF"
+			id: "6210867631978DDF"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_plate"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 3
-			id: "EAC1566C122596BA"
+			id: "6AC1566C122596BA"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 1
-			id: "F8D657BB85DE8160"
+			id: "78D657BB85DE8160"
 			item: {
 				count: 1
 				id: "deeperdarker:ancient_compass"

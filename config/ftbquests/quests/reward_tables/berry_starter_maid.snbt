@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "A8E3907893B56067"
+			id: "28E3907893B56067"
 			item: {
 				count: 1
 				id: "touhou_little_maid:snack_cabinet"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 2
-			id: "CBC565A61C4009DD"
+			id: "4BC565A61C4009DD"
 			item: {
 				count: 1
 				id: "touhou_little_maid:bookshelf"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "83384558896317B1"
+			id: "03384558896317B1"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 4
-			id: "8B74F384E8FDDAF9"
+			id: "0B74F384E8FDDAF9"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 4
-			id: "B9F58770236F77BE"
+			id: "39F58770236F77BE"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

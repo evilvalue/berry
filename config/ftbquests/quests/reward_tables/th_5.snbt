@@ -9,7 +9,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "A7133F551FF98B88"
+			id: "27133F551FF98B88"
 			item: {
 				count: 1
 				id: "thaumaturge:primordial_pearl"
@@ -18,7 +18,7 @@
 		}
 		{
 			count: 1
-			id: "F98F6F77E7E9A529"
+			id: "798F6F77E7E9A529"
 			item: {
 				count: 1
 				id: "thaumaturge:primal_crusher"
@@ -45,7 +45,7 @@
 		}
 		{
 			count: 1
-			id: "AAC9CA278FA6624F"
+			id: "2AC9CA278FA6624F"
 			item: {
 				count: 1
 				id: "thaumaturge:pech_wand"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 1
-			id: "E739EA1DDB6A4263"
+			id: "6739EA1DDB6A4263"
 			item: {
 				count: 1
 				id: "thaumaturge:grapple_gun"
@@ -63,7 +63,7 @@
 		}
 		{
 			count: 1
-			id: "8893E7678114F56C"
+			id: "0893E7678114F56C"
 			item: {
 				count: 1
 				id: "thaumaturge:loot_bag_rare"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 1
-			id: "D028D975E52CC43A"
+			id: "5028D975E52CC43A"
 			item: {
 				count: 1
 				id: "thaumaturge:curio_rites"

@@ -4449,7 +4449,7 @@
 		{
 			height: 28.6d
 			id: "4A246C24394BF052"
-			image: "renaissance:block/qpx/frame_relics"
+			image: "renaissance:textures/block/qpx/frame_relics.png"
 			order: -18
 			rotation: 0.0d
 			width: 37.54d

@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 2
-			id: "E5BE175DD32C2E5E"
+			id: "65BE175DD32C2E5E"
 			item: {
 				count: 1
 				id: "minecraft:oak_log"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 2
-			id: "F90B8518A8056EF7"
+			id: "790B8518A8056EF7"
 			item: {
 				count: 1
 				id: "minecraft:furnace"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 3
-			id: "DF0D6E44FA60A780"
+			id: "5F0D6E44FA60A780"
 			item: {
 				count: 1
 				id: "minecraft:torch"

@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "FE55AF7E00944F6C"
+			id: "7E55AF7E00944F6C"
 			item: {
 				count: 1
 				id: "botania:clayconia"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 4
-			id: "DE0A498E6BABD64A"
+			id: "5E0A498E6BABD64A"
 			item: {
 				count: 1
 				id: "thaumaturge:salis_mundus"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "B009729B18A3A909"
+			id: "3009729B18A3A909"
 			item: {
 				count: 1
 				id: "botania:endoflame"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "F253A90D355E540A"
+			id: "7253A90D355E540A"
 			item: {
 				count: 1
 				id: "thaumaturge:alumentum"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "9A369DB69A887CBC"
+			id: "1A369DB69A887CBC"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

@@ -333,7 +333,7 @@
 		{
 			height: 4.0d
 			id: "460A845770B26C65"
-			image: "renaissance:block/qpx/key_thaum"
+			image: "renaissance:textures/block/qpx/key_thaum.png"
 			order: -2
 			rotation: 0.0d
 			width: 4.0d
@@ -343,7 +343,7 @@
 		{
 			height: 4.0d
 			id: "2E6E92958274745E"
-			image: "renaissance:block/qpx/key_thaum"
+			image: "renaissance:textures/block/qpx/key_thaum.png"
 			order: -2
 			rotation: 0.0d
 			width: 4.0d
@@ -353,7 +353,7 @@
 		{
 			height: 4.0d
 			id: "3BAE1D4AF5DB4D7E"
-			image: "renaissance:block/qpx/key_thaum"
+			image: "renaissance:textures/block/qpx/key_thaum.png"
 			order: -2
 			rotation: 0.0d
 			width: 4.0d
@@ -373,7 +373,7 @@
 		{
 			height: 82.0d
 			id: "530E3054D0A4E991"
-			image: "renaissance:block/qpx/frame_thaumaturge"
+			image: "renaissance:textures/block/qpx/frame_thaumaturge.png"
 			order: -18
 			rotation: 0.0d
 			width: 84.0d
@@ -391,7 +391,7 @@
 			}
 			rewards: [
 				{
-					id: "C4B2466178500D57"
+					id: "44B2466178500D57"
 					type: "xp"
 					xp: 25
 				}
@@ -432,7 +432,7 @@
 					xp: 25
 				}
 				{
-					id: "FDA6463E0D2DB03B"
+					id: "7DA6463E0D2DB03B"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -463,7 +463,7 @@
 			}
 			rewards: [
 				{
-					id: "D82594FF52821252"
+					id: "582594FF52821252"
 					type: "xp"
 					xp: 25
 				}
@@ -498,7 +498,7 @@
 			}
 			rewards: [
 				{
-					id: "E177A50B80C569C8"
+					id: "6177A50B80C569C8"
 					type: "xp"
 					xp: 25
 				}
@@ -533,7 +533,7 @@
 			}
 			rewards: [
 				{
-					id: "A40D391575BDBAF9"
+					id: "240D391575BDBAF9"
 					type: "xp"
 					xp: 25
 				}
@@ -573,7 +573,7 @@
 					xp: 25
 				}
 				{
-					id: "D57D5B39983D2423"
+					id: "557D5B39983D2423"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -637,12 +637,12 @@
 			}
 			rewards: [
 				{
-					id: "BFC44B42C2549EB4"
+					id: "3FC44B42C2549EB4"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "E84485D90E0DB956"
+					id: "684485D90E0DB956"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -717,7 +717,7 @@
 					xp: 40
 				}
 				{
-					id: "DF648371584DE8D2"
+					id: "5F648371584DE8D2"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -747,7 +747,7 @@
 			}
 			rewards: [
 				{
-					id: "91A8C907B0C021A6"
+					id: "11A8C907B0C021A6"
 					type: "xp"
 					xp: 25
 				}
@@ -824,7 +824,7 @@
 					xp: 25
 				}
 				{
-					id: "CAE077CF143D0AFE"
+					id: "4AE077CF143D0AFE"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -893,7 +893,7 @@
 					xp: 25
 				}
 				{
-					id: "A63AE29D8E6C9A62"
+					id: "263AE29D8E6C9A62"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -922,12 +922,12 @@
 			}
 			rewards: [
 				{
-					id: "CB1244C0A80AF1BA"
+					id: "4B1244C0A80AF1BA"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "967031E24D162BAF"
+					id: "167031E24D162BAF"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -972,7 +972,7 @@
 					xp: 25
 				}
 				{
-					id: "A9DECE4BEECE87C7"
+					id: "29DECE4BEECE87C7"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -1038,7 +1038,7 @@
 			}
 			rewards: [
 				{
-					id: "E7BC2F7886C2EE1F"
+					id: "67BC2F7886C2EE1F"
 					type: "xp"
 					xp: 25
 				}
@@ -1074,12 +1074,12 @@
 			}
 			rewards: [
 				{
-					id: "E2D492C4BBB3D6F7"
+					id: "62D492C4BBB3D6F7"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "F2629F01B405D2F3"
+					id: "72629F01B405D2F3"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -1115,7 +1115,7 @@
 					xp: 25
 				}
 				{
-					id: "E6891DD290ED7FB9"
+					id: "66891DD290ED7FB9"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -1151,7 +1151,7 @@
 					xp: 25
 				}
 				{
-					id: "DE43B7D834108455"
+					id: "5E43B7D834108455"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -1185,12 +1185,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "AAE370F6898F6E02"
+					id: "2AE370F6898F6E02"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "F9CD871A9FE9268C"
+					id: "79CD871A9FE9268C"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -1226,7 +1226,7 @@
 					xp: 25
 				}
 				{
-					id: "FAB7430EF7DE9A8A"
+					id: "7AB7430EF7DE9A8A"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -1257,7 +1257,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "A1EA48A51C18D5F7"
+					id: "21EA48A51C18D5F7"
 					type: "xp"
 					xp: 25
 				}
@@ -1304,12 +1304,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "AF132A92A1E4BA44"
+					id: "2F132A92A1E4BA44"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "E666D93E0B8E09B6"
+					id: "6666D93E0B8E09B6"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -1342,12 +1342,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "B52C41624EC53B9E"
+					id: "352C41624EC53B9E"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "D4ABB18FA371F8E0"
+					id: "54ABB18FA371F8E0"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -1378,12 +1378,12 @@
 			}
 			rewards: [
 				{
-					id: "DAD69A25EC3A6CE2"
+					id: "5AD69A25EC3A6CE2"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "EE40AAFDF1CB68F8"
+					id: "6E40AAFDF1CB68F8"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -1414,7 +1414,7 @@
 			}
 			rewards: [
 				{
-					id: "802BFDADEDADEDA3"
+					id: "002BFDADEDADEDA3"
 					type: "xp"
 					xp: 25
 				}
@@ -1451,12 +1451,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "C4244A3AF604C868"
+					id: "44244A3AF604C868"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "E96D8E0E45865C7A"
+					id: "696D8E0E45865C7A"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -1492,7 +1492,7 @@
 					xp: 40
 				}
 				{
-					id: "B191939D00C7AF0E"
+					id: "3191939D00C7AF0E"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -1556,7 +1556,7 @@
 			}
 			rewards: [
 				{
-					id: "E278B1DD6FEB60A2"
+					id: "6278B1DD6FEB60A2"
 					type: "xp"
 					xp: 40
 				}
@@ -1593,12 +1593,12 @@
 			}
 			rewards: [
 				{
-					id: "9986AC988C56D0EC"
+					id: "1986AC988C56D0EC"
 					type: "xp"
 					xp: 25
 				}
 				{
-					id: "B4AAA5988C14AA85"
+					id: "34AAA5988C14AA85"
 					table_id: 7116419210863847578L
 					type: "random"
 				}
@@ -1636,7 +1636,7 @@
 			}
 			rewards: [
 				{
-					id: "AC7A485A39D0317B"
+					id: "2C7A485A39D0317B"
 					type: "xp"
 					xp: 40
 				}
@@ -1686,7 +1686,7 @@
 					xp: 40
 				}
 				{
-					id: "C8776D521B41466A"
+					id: "48776D521B41466A"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -1759,7 +1759,7 @@
 					xp: 55
 				}
 				{
-					id: "DD21FC30900C6E84"
+					id: "5D21FC30900C6E84"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -1793,7 +1793,7 @@
 					xp: 55
 				}
 				{
-					id: "818908767A5B5752"
+					id: "018908767A5B5752"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -1823,7 +1823,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "F97314981731BF07"
+					id: "797314981731BF07"
 					type: "xp"
 					xp: 55
 				}
@@ -1860,7 +1860,7 @@
 			}
 			rewards: [
 				{
-					id: "9376ACD522B357AD"
+					id: "1376ACD522B357AD"
 					type: "xp"
 					xp: 100
 				}
@@ -1896,7 +1896,7 @@
 			}
 			rewards: [
 				{
-					id: "EBD995140840CEE3"
+					id: "6BD995140840CEE3"
 					type: "xp"
 					xp: 40
 				}
@@ -2012,12 +2012,12 @@
 			}
 			rewards: [
 				{
-					id: "DB5708BD73E251B1"
+					id: "5B5708BD73E251B1"
 					type: "xp"
 					xp: 55
 				}
 				{
-					id: "B18C239B0F4D06FA"
+					id: "318C239B0F4D06FA"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -2050,7 +2050,7 @@
 			}
 			rewards: [
 				{
-					id: "EC912025D6DCA29C"
+					id: "6C912025D6DCA29C"
 					type: "xp"
 					xp: 70
 				}
@@ -2139,12 +2139,12 @@
 			}
 			rewards: [
 				{
-					id: "8B17DA4A251096DF"
+					id: "0B17DA4A251096DF"
 					type: "xp"
 					xp: 55
 				}
 				{
-					id: "C155C46A781EEE5E"
+					id: "4155C46A781EEE5E"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -2189,7 +2189,7 @@
 					xp: 70
 				}
 				{
-					id: "824614218383E376"
+					id: "024614218383E376"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2222,12 +2222,12 @@
 			}
 			rewards: [
 				{
-					id: "BB41D07AC15C1254"
+					id: "3B41D07AC15C1254"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "A976A1804E11027C"
+					id: "2976A1804E11027C"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -2258,7 +2258,7 @@
 			}
 			rewards: [
 				{
-					id: "D696E1312059891F"
+					id: "5696E1312059891F"
 					type: "xp"
 					xp: 55
 				}
@@ -2380,7 +2380,7 @@
 					xp: 70
 				}
 				{
-					id: "D69405232C00BBE4"
+					id: "569405232C00BBE4"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2410,12 +2410,12 @@
 			}
 			rewards: [
 				{
-					id: "AF96CACD0EEAE687"
+					id: "2F96CACD0EEAE687"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "A18AE11B41C94D1D"
+					id: "218AE11B41C94D1D"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2451,7 +2451,7 @@
 					xp: 70
 				}
 				{
-					id: "E8EEE22EC2448CD2"
+					id: "68EEE22EC2448CD2"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2486,7 +2486,7 @@
 					xp: 70
 				}
 				{
-					id: "8679519367C65B27"
+					id: "0679519367C65B27"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2517,7 +2517,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "ED2CAD1196A883B5"
+					id: "6D2CAD1196A883B5"
 					type: "xp"
 					xp: 85
 				}
@@ -2624,7 +2624,7 @@
 					xp: 70
 				}
 				{
-					id: "F76DC21E829DE07B"
+					id: "776DC21E829DE07B"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2661,7 +2661,7 @@
 					xp: 70
 				}
 				{
-					id: "D9009D01EE448C0D"
+					id: "59009D01EE448C0D"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2768,12 +2768,12 @@
 			}
 			rewards: [
 				{
-					id: "9F13BA118FA1D63C"
+					id: "1F13BA118FA1D63C"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "894F177A54550EAB"
+					id: "094F177A54550EAB"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2803,12 +2803,12 @@
 			id: "7820D9F249B3435C"
 			rewards: [
 				{
-					id: "B7CE296F12748332"
+					id: "37CE296F12748332"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "84543F82136CCA97"
+					id: "04543F82136CCA97"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2835,12 +2835,12 @@
 			}
 			rewards: [
 				{
-					id: "800F57DC53DD56E2"
+					id: "000F57DC53DD56E2"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "A5B3DFF64E636E97"
+					id: "25B3DFF64E636E97"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -2872,7 +2872,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "CB2A293B0A06E1C4"
+					id: "4B2A293B0A06E1C4"
 					type: "xp"
 					xp: 70
 				}
@@ -2908,7 +2908,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "E675D0D5F9B0D6AE"
+					id: "6675D0D5F9B0D6AE"
 					type: "xp"
 					xp: 85
 				}
@@ -2943,12 +2943,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "FDBD0284630472B9"
+					id: "7DBD0284630472B9"
 					type: "xp"
 					xp: 85
 				}
 				{
-					id: "C524E171D006A8C6"
+					id: "4524E171D006A8C6"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -2979,12 +2979,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "A715FC0CD24545C0"
+					id: "2715FC0CD24545C0"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "AE8E1F85F9BEB204"
+					id: "2E8E1F85F9BEB204"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -3020,7 +3020,7 @@
 					xp: 85
 				}
 				{
-					id: "9C2497BCFB04FAE7"
+					id: "1C2497BCFB04FAE7"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -3055,7 +3055,7 @@
 					xp: 85
 				}
 				{
-					id: "D944653B71AFEB7D"
+					id: "5944653B71AFEB7D"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -3085,12 +3085,12 @@
 			}
 			rewards: [
 				{
-					id: "F925FB93B6917119"
+					id: "7925FB93B6917119"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "C404668A56DD030D"
+					id: "4404668A56DD030D"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -3121,7 +3121,7 @@
 			}
 			rewards: [
 				{
-					id: "AB22A2EC34549DE0"
+					id: "2B22A2EC34549DE0"
 					type: "xp"
 					xp: 85
 				}
@@ -3157,12 +3157,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "F1C5CC243DA8646E"
+					id: "71C5CC243DA8646E"
 					type: "xp"
 					xp: 85
 				}
 				{
-					id: "A0B1D2A68F9F6790"
+					id: "20B1D2A68F9F6790"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -3263,7 +3263,7 @@
 			id: "6A30E10CABA12FDA"
 			rewards: [
 				{
-					id: "B243BD8DE3C65470"
+					id: "3243BD8DE3C65470"
 					type: "xp"
 					xp: 70
 				}
@@ -3295,7 +3295,7 @@
 			}
 			rewards: [
 				{
-					id: "A42BEAC872C68CEC"
+					id: "242BEAC872C68CEC"
 					type: "xp"
 					xp: 70
 				}
@@ -3465,12 +3465,12 @@
 			}
 			rewards: [
 				{
-					id: "E63BF96EA0E9C859"
+					id: "663BF96EA0E9C859"
 					type: "xp"
 					xp: 85
 				}
 				{
-					id: "E1C50C38AA009794"
+					id: "61C50C38AA009794"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -3500,12 +3500,12 @@
 			}
 			rewards: [
 				{
-					id: "CAC8D20C6C2CA913"
+					id: "4AC8D20C6C2CA913"
 					type: "xp"
 					xp: 85
 				}
 				{
-					id: "A70C8DA017FCBC65"
+					id: "270C8DA017FCBC65"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -3536,7 +3536,7 @@
 			}
 			rewards: [
 				{
-					id: "BF3CF83338230ED3"
+					id: "3F3CF83338230ED3"
 					type: "xp"
 					xp: 100
 				}
@@ -3574,7 +3574,7 @@
 			}
 			rewards: [
 				{
-					id: "B2CF4B49C2AA3114"
+					id: "32CF4B49C2AA3114"
 					type: "xp"
 					xp: 25
 				}
@@ -3610,7 +3610,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "F1215276F1A025C5"
+					id: "71215276F1A025C5"
 					type: "xp"
 					xp: 40
 				}
@@ -3646,12 +3646,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "88873557CC4034F5"
+					id: "08873557CC4034F5"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "BF4729E63C092226"
+					id: "3F4729E63C092226"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -3684,7 +3684,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "F5A072F7C33BC886"
+					id: "75A072F7C33BC886"
 					type: "xp"
 					xp: 70
 				}
@@ -3720,12 +3720,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "A89B848F782BDC9E"
+					id: "289B848F782BDC9E"
 					type: "xp"
 					xp: 85
 				}
 				{
-					id: "8A22B33519B8604A"
+					id: "0A22B33519B8604A"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -3760,7 +3760,7 @@
 					xp: 85
 				}
 				{
-					id: "807959C9A511542A"
+					id: "007959C9A511542A"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -3790,12 +3790,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "D9BB6E9C11C949B9"
+					id: "59BB6E9C11C949B9"
 					type: "xp"
 					xp: 85
 				}
 				{
-					id: "FEA04D970F639592"
+					id: "7EA04D970F639592"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -3860,7 +3860,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "A90725926E6E0EBF"
+					id: "290725926E6E0EBF"
 					type: "xp"
 					xp: 40
 				}
@@ -3895,7 +3895,7 @@
 			}
 			rewards: [
 				{
-					id: "E4B512BF310C66C9"
+					id: "64B512BF310C66C9"
 					type: "xp"
 					xp: 40
 				}
@@ -3946,7 +3946,7 @@
 					xp: 40
 				}
 				{
-					id: "E5B831AB69F6AFC6"
+					id: "65B831AB69F6AFC6"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -3983,7 +3983,7 @@
 					xp: 40
 				}
 				{
-					id: "DFA423DB5A2BF5C7"
+					id: "5FA423DB5A2BF5C7"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -4051,12 +4051,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "B6F80540D8706138"
+					id: "36F80540D8706138"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "B8D8D1F72C59A3DC"
+					id: "38D8D1F72C59A3DC"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -4093,7 +4093,7 @@
 					xp: 40
 				}
 				{
-					id: "F18FDDBC1CACE5B9"
+					id: "718FDDBC1CACE5B9"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -4129,7 +4129,7 @@
 					xp: 40
 				}
 				{
-					id: "BB70E62F2AFBEE90"
+					id: "3B70E62F2AFBEE90"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -4160,12 +4160,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "8DD41A546CDF3FAF"
+					id: "0DD41A546CDF3FAF"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "9806F5AA12B5E0A1"
+					id: "1806F5AA12B5E0A1"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -4231,12 +4231,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "830D7D7DB4086B0D"
+					id: "030D7D7DB4086B0D"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "C0FCA0D6B9A4B17A"
+					id: "40FCA0D6B9A4B17A"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -4267,7 +4267,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "9523DB47700A2431"
+					id: "1523DB47700A2431"
 					type: "xp"
 					xp: 55
 				}
@@ -4308,7 +4308,7 @@
 					xp: 55
 				}
 				{
-					id: "B3DB9BE13DB95997"
+					id: "33DB9BE13DB95997"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -4338,12 +4338,12 @@
 			}
 			rewards: [
 				{
-					id: "C87592D4B0F04CC6"
+					id: "487592D4B0F04CC6"
 					type: "xp"
 					xp: 40
 				}
 				{
-					id: "E219AEF09DD0160F"
+					id: "6219AEF09DD0160F"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -4374,7 +4374,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "F1289AA5BD048CD2"
+					id: "71289AA5BD048CD2"
 					type: "xp"
 					xp: 55
 				}
@@ -4452,7 +4452,7 @@
 					xp: 55
 				}
 				{
-					id: "A08DF8696AAEAA8A"
+					id: "208DF8696AAEAA8A"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -4489,7 +4489,7 @@
 					xp: 55
 				}
 				{
-					id: "9BE7C61F4BFCC4E5"
+					id: "1BE7C61F4BFCC4E5"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -4521,12 +4521,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "97BC62E3E20E2343"
+					id: "17BC62E3E20E2343"
 					type: "xp"
 					xp: 55
 				}
 				{
-					id: "85CFB0C77ACD1D3A"
+					id: "05CFB0C77ACD1D3A"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -4634,7 +4634,7 @@
 					xp: 85
 				}
 				{
-					id: "E66C2B1635608423"
+					id: "666C2B1635608423"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -4666,7 +4666,7 @@
 			}
 			rewards: [
 				{
-					id: "8371780190019C35"
+					id: "0371780190019C35"
 					type: "xp"
 					xp: 85
 				}
@@ -4735,12 +4735,12 @@
 			}
 			rewards: [
 				{
-					id: "8D038AD4258DEF86"
+					id: "0D038AD4258DEF86"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "D89BF1D7462FD87F"
+					id: "589BF1D7462FD87F"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -4778,7 +4778,7 @@
 			}
 			rewards: [
 				{
-					id: "ADAD867DB2641232"
+					id: "2DAD867DB2641232"
 					type: "xp"
 					xp: 85
 				}
@@ -4813,7 +4813,7 @@
 			}
 			rewards: [
 				{
-					id: "AC7EA54E17B4D830"
+					id: "2C7EA54E17B4D830"
 					type: "xp"
 					xp: 85
 				}
@@ -4862,7 +4862,7 @@
 					xp: 85
 				}
 				{
-					id: "C405BC969A80DDF2"
+					id: "4405BC969A80DDF2"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -4892,7 +4892,7 @@
 			}
 			rewards: [
 				{
-					id: "E22077E8AD1C88CE"
+					id: "622077E8AD1C88CE"
 					type: "xp"
 					xp: 100
 				}
@@ -4932,7 +4932,7 @@
 					xp: 100
 				}
 				{
-					id: "9B49204B806054CB"
+					id: "1B49204B806054CB"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -4997,7 +4997,7 @@
 			}
 			rewards: [
 				{
-					id: "BCA966A090C26FB4"
+					id: "3CA966A090C26FB4"
 					type: "xp"
 					xp: 100
 				}
@@ -5080,7 +5080,7 @@
 					xp: 100
 				}
 				{
-					id: "D02D347636B7B125"
+					id: "502D347636B7B125"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -5111,7 +5111,7 @@
 			}
 			rewards: [
 				{
-					id: "B87C0D3729F04DD2"
+					id: "387C0D3729F04DD2"
 					type: "xp"
 					xp: 85
 				}
@@ -5147,12 +5147,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "A22DED27D945205C"
+					id: "222DED27D945205C"
 					type: "xp"
 					xp: 85
 				}
 				{
-					id: "CDCE88577013674B"
+					id: "4DCE88577013674B"
 					table_id: 5167501110937069612L
 					type: "random"
 				}
@@ -5183,12 +5183,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "EFE75C63FC5138EA"
+					id: "6FE75C63FC5138EA"
 					type: "xp"
 					xp: 100
 				}
 				{
-					id: "CC56A673105D769D"
+					id: "4C56A673105D769D"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -5220,7 +5220,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "BE090917986C6632"
+					id: "3E090917986C6632"
 					type: "xp"
 					xp: 100
 				}
@@ -5262,7 +5262,7 @@
 					xp: 100
 				}
 				{
-					id: "CF9A48227BF1C064"
+					id: "4F9A48227BF1C064"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -5366,7 +5366,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "846180E3A446E7E0"
+					id: "046180E3A446E7E0"
 					type: "xp"
 					xp: 85
 				}
@@ -5439,7 +5439,7 @@
 			}
 			rewards: [
 				{
-					id: "AEB030039F814F79"
+					id: "2EB030039F814F79"
 					type: "xp"
 					xp: 25
 				}
@@ -5476,7 +5476,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "C17B41267E6E73FE"
+					id: "417B41267E6E73FE"
 					type: "xp"
 					xp: 25
 				}
@@ -5552,7 +5552,7 @@
 					xp: 40
 				}
 				{
-					id: "E35A049BA43E68DE"
+					id: "635A049BA43E68DE"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -5581,7 +5581,7 @@
 			}
 			rewards: [
 				{
-					id: "C33365A108CF287B"
+					id: "433365A108CF287B"
 					type: "xp"
 					xp: 40
 				}
@@ -5621,7 +5621,7 @@
 					xp: 40
 				}
 				{
-					id: "D63BFEB2EC0C000B"
+					id: "563BFEB2EC0C000B"
 					table_id: 6534035387187047257L
 					type: "random"
 				}
@@ -5687,7 +5687,7 @@
 			}
 			rewards: [
 				{
-					id: "97872CF71F77856F"
+					id: "17872CF71F77856F"
 					type: "xp"
 					xp: 40
 				}
@@ -5731,7 +5731,7 @@
 			}
 			rewards: [
 				{
-					id: "D7FF289C75D3E876"
+					id: "57FF289C75D3E876"
 					type: "xp"
 					xp: 55
 				}
@@ -5826,7 +5826,7 @@
 					xp: 55
 				}
 				{
-					id: "E1C8D0D03F00E919"
+					id: "61C8D0D03F00E919"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -5857,7 +5857,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "826511AB055EDA16"
+					id: "026511AB055EDA16"
 					type: "xp"
 					xp: 55
 				}
@@ -5897,7 +5897,7 @@
 					xp: 55
 				}
 				{
-					id: "9706A9B3754D3F30"
+					id: "1706A9B3754D3F30"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -5961,12 +5961,12 @@
 			}
 			rewards: [
 				{
-					id: "BB1223864F406E08"
+					id: "3B1223864F406E08"
 					type: "xp"
 					xp: 55
 				}
 				{
-					id: "A8856104A791B974"
+					id: "28856104A791B974"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -6034,7 +6034,7 @@
 					xp: 55
 				}
 				{
-					id: "B4E782BC4705C5E1"
+					id: "34E782BC4705C5E1"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -6068,7 +6068,7 @@
 					xp: 55
 				}
 				{
-					id: "BFA142E900617DC5"
+					id: "3FA142E900617DC5"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -6097,12 +6097,12 @@
 			}
 			rewards: [
 				{
-					id: "82509EB173F24500"
+					id: "02509EB173F24500"
 					type: "xp"
 					xp: 55
 				}
 				{
-					id: "ADDB55A4A5EEAC3B"
+					id: "2DDB55A4A5EEAC3B"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -6169,7 +6169,7 @@
 			}
 			rewards: [
 				{
-					id: "E37E858CB8F15B4F"
+					id: "637E858CB8F15B4F"
 					type: "xp"
 					xp: 55
 				}
@@ -6210,7 +6210,7 @@
 					xp: 55
 				}
 				{
-					id: "D03C2AADF3146C39"
+					id: "503C2AADF3146C39"
 					table_id: 4262347271083304620L
 					type: "random"
 				}
@@ -6312,7 +6312,7 @@
 			}
 			rewards: [
 				{
-					id: "84DAF60CD703C023"
+					id: "04DAF60CD703C023"
 					type: "xp"
 					xp: 55
 				}
@@ -6347,12 +6347,12 @@
 			}
 			rewards: [
 				{
-					id: "F22A3DB8F0FC3540"
+					id: "722A3DB8F0FC3540"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "F6A175C3B7952D93"
+					id: "76A175C3B7952D93"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -6381,12 +6381,12 @@
 			}
 			rewards: [
 				{
-					id: "992B29894CAE2EFA"
+					id: "192B29894CAE2EFA"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "AE53FD07054D244F"
+					id: "2E53FD07054D244F"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -6455,7 +6455,7 @@
 					xp: 70
 				}
 				{
-					id: "CEDE414711478C45"
+					id: "4EDE414711478C45"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -6484,12 +6484,12 @@
 			}
 			rewards: [
 				{
-					id: "9780DD2B377B852A"
+					id: "1780DD2B377B852A"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "8F6AA1B2C4750D8F"
+					id: "0F6AA1B2C4750D8F"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -6523,7 +6523,7 @@
 					xp: 70
 				}
 				{
-					id: "9A304FE2C702713D"
+					id: "1A304FE2C702713D"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -6557,7 +6557,7 @@
 					xp: 70
 				}
 				{
-					id: "AF314A5EF07A4171"
+					id: "2F314A5EF07A4171"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -6632,7 +6632,7 @@
 					xp: 70
 				}
 				{
-					id: "A40EE0978A332118"
+					id: "240EE0978A332118"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -6660,12 +6660,12 @@
 			}
 			rewards: [
 				{
-					id: "FE1391C949F16C9E"
+					id: "7E1391C949F16C9E"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "B1D85D17B802D585"
+					id: "31D85D17B802D585"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -6696,7 +6696,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "FD6380F1F5B7D577"
+					id: "7D6380F1F5B7D577"
 					type: "xp"
 					xp: 85
 				}
@@ -6729,7 +6729,7 @@
 			}
 			rewards: [
 				{
-					id: "8468135CE86FC59B"
+					id: "0468135CE86FC59B"
 					type: "xp"
 					xp: 85
 				}
@@ -6803,7 +6803,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "C5C7E50D4DA4F80D"
+					id: "45C7E50D4DA4F80D"
 					type: "xp"
 					xp: 100
 				}
@@ -6879,7 +6879,7 @@
 					xp: 100
 				}
 				{
-					id: "FB987E7F74DEED02"
+					id: "7B987E7F74DEED02"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -6950,7 +6950,7 @@
 					xp: 100
 				}
 				{
-					id: "D957DEF54609F44F"
+					id: "5957DEF54609F44F"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -7014,12 +7014,12 @@
 			}
 			rewards: [
 				{
-					id: "953B5D5F743D180B"
+					id: "153B5D5F743D180B"
 					type: "xp"
 					xp: 100
 				}
 				{
-					id: "DA7B392EA2C584CF"
+					id: "5A7B392EA2C584CF"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -7093,7 +7093,7 @@
 					xp: 100
 				}
 				{
-					id: "E5494BFACF0CA2BD"
+					id: "65494BFACF0CA2BD"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -7124,12 +7124,12 @@
 			}
 			rewards: [
 				{
-					id: "DB2E9DF58999FA66"
+					id: "5B2E9DF58999FA66"
 					type: "xp"
 					xp: 100
 				}
 				{
-					id: "E5D560D39960B3C5"
+					id: "65D560D39960B3C5"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -7161,12 +7161,12 @@
 			optional: true
 			rewards: [
 				{
-					id: "CB1436911D8C81C8"
+					id: "4B1436911D8C81C8"
 					type: "xp"
 					xp: 100
 				}
 				{
-					id: "A3AAA68557B5EF27"
+					id: "23AAA68557B5EF27"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -7203,7 +7203,7 @@
 					xp: 100
 				}
 				{
-					id: "C40C15280272598A"
+					id: "440C15280272598A"
 					table_id: 3469244595433171137L
 					type: "random"
 				}
@@ -7236,7 +7236,7 @@
 			}
 			rewards: [
 				{
-					id: "CBBB164416B1206F"
+					id: "4BBB164416B1206F"
 					type: "xp"
 					xp: 100
 				}
@@ -7307,7 +7307,7 @@
 			id: "54E6CD95B9A078AF"
 			rewards: [
 				{
-					id: "B2663733EA16A0A4"
+					id: "32663733EA16A0A4"
 					type: "xp"
 					xp: 100
 				}
@@ -7372,7 +7372,7 @@
 			id: "5FDC7E7C3DD822C4"
 			rewards: [
 				{
-					id: "9D48F4C676D09D75"
+					id: "1D48F4C676D09D75"
 					type: "xp"
 					xp: 100
 				}
@@ -7436,12 +7436,12 @@
 			]
 			rewards: [
 				{
-					id: "D3A7E5C19B4F6082"
+					id: "53A7E5C19B4F6082"
 					type: "xp"
 					xp: 70
 				}
 				{
-					id: "9B4E7C1A5D2F8063"
+					id: "1B4E7C1A5D2F8063"
 					table_id: 442192322916083714L
 					type: "random"
 				}
@@ -7451,7 +7451,7 @@
 			tasks: [
 				{
 					count: 1L
-					id: "8C1D4B7A2E9F6035"
+					id: "0C1D4B7A2E9F6035"
 					item: {
 						count: 1
 						id: "thaumaturge:thaumonomicon"
@@ -7508,7 +7508,7 @@
 			]
 			rewards: [
 				{
-					id: "A7C3E9B15D2F4068"
+					id: "27C3E9B15D2F4068"
 					type: "xp"
 					xp: 45
 				}

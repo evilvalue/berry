@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "B022C6C619B2F750"
+			id: "3022C6C619B2F750"
 			item: {
 				count: 1
 				id: "botania:dreadthorn"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "A44FA4AC797D6136"
+			id: "244FA4AC797D6136"
 			item: {
 				count: 1
 				id: "botania:gourmaryllis"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "C9561250D58A508E"
+			id: "49561250D58A508E"
 			item: {
 				count: 1
 				id: "botania:hopperhock"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "AD944BDA9707992F"
+			id: "2D944BDA9707992F"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 3
-			id: "C06A15ABE89AE2EA"
+			id: "406A15ABE89AE2EA"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 1
-			id: "DB48B175EAD99CBF"
+			id: "5B48B175EAD99CBF"
 			item: {
 				count: 1
 				id: "extrabotany:elementium_hammer"

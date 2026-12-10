@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "DE4BC9DA3FE3F6B5"
+			id: "5E4BC9DA3FE3F6B5"
 			item: {
 				count: 1
 				id: "minecraft:apple"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "8C6FE87A7C0A855B"
+			id: "0C6FE87A7C0A855B"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 4
-			id: "CD29C6749F736717"
+			id: "4D29C6749F736717"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

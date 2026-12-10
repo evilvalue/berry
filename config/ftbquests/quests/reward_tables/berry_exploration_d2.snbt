@@ -15,7 +15,7 @@
 		}
 		{
 			count: 3
-			id: "D78B26DA4A6520F0"
+			id: "578B26DA4A6520F0"
 			item: {
 				count: 1
 				id: "minecraft:compass"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "F89581B33495B079"
+			id: "789581B33495B079"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "A70AB6FA59B979C7"
+			id: "270AB6FA59B979C7"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "9B56715D5EB3C559"
+			id: "1B56715D5EB3C559"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "BAFCECD977B9094F"
+			id: "3AFCECD977B9094F"
 			item: {
 				count: 1
 				id: "minecraft:ender_pearl"

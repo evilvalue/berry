@@ -15,7 +15,7 @@
 		}
 		{
 			count: 4
-			id: "D45103FED8F04E3F"
+			id: "545103FED8F04E3F"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "D9EB3A33EC32686D"
+			id: "59EB3A33EC32686D"
 			item: {
 				count: 1
 				id: "minecraft:stone_pickaxe"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "C4C4CA102A6C97A5"
+			id: "44C4CA102A6C97A5"
 			item: {
 				count: 1
 				id: "minecraft:wooden_pickaxe"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "E1FCA7319D05B401"
+			id: "61FCA7319D05B401"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 2
-			id: "C85C61A6AB0527BB"
+			id: "485C61A6AB0527BB"
 			item: {
 				count: 1
 				id: "minecraft:chest"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 2
-			id: "8F3C2FF1E20A9552"
+			id: "0F3C2FF1E20A9552"
 			item: {
 				count: 1
 				id: "minecraft:bookshelf"

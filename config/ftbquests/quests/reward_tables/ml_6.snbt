@@ -9,7 +9,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "9FEDD29467C52260"
+			id: "1FEDD29467C52260"
 			item: {
 				count: 1
 				id: "malum:fused_consciousness"
@@ -27,7 +27,7 @@
 		}
 		{
 			count: 1
-			id: "A78D5F001B01FDBC"
+			id: "278D5F001B01FDBC"
 			item: {
 				count: 1
 				id: "malum:mnemonic_hex_staff"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 1
-			id: "D389C4059DAFC0CD"
+			id: "5389C4059DAFC0CD"
 			item: {
 				count: 1
 				id: "malum:encyclopedia_esoterica"
@@ -63,7 +63,7 @@
 		}
 		{
 			count: 1
-			id: "8DF0D7027DB320A5"
+			id: "0DF0D7027DB320A5"
 			item: {
 				count: 1
 				id: "malum:large_strange_crystal"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 1
-			id: "E33E111470852AD8"
+			id: "633E111470852AD8"
 			item: {
 				count: 1
 				id: "malum:artificers_claw"
@@ -81,7 +81,7 @@
 		}
 		{
 			count: 2
-			id: "A980CA8C4014F019"
+			id: "2980CA8C4014F019"
 			item: {
 				count: 1
 				id: "malum:hallowed_gold_ingot"
@@ -108,7 +108,7 @@
 		}
 		{
 			count: 1
-			id: "D75CDBF0096309D6"
+			id: "575CDBF0096309D6"
 			item: {
 				count: 1
 				id: "malum:mending_diffuser"

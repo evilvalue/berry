@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "BB4227EB4C36FDFF"
+			id: "3B4227EB4C36FDFF"
 			item: {
 				count: 1
 				id: "bakery:sweet_dough"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "9C2BAF94147E6AF7"
+			id: "1C2BAF94147E6AF7"
 			item: {
 				count: 1
 				id: "brewery:beer_mug"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "EE17C2CB9C7F510E"
+			id: "6E17C2CB9C7F510E"
 			item: {
 				count: 1
 				id: "croptopia:sushi"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "A41B60715EB4143E"
+			id: "241B60715EB4143E"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "F6937F4AA83576E3"
+			id: "76937F4AA83576E3"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 4
-			id: "FC5513F1C5A44305"
+			id: "7C5513F1C5A44305"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 4
-			id: "B55B8546A244BEB2"
+			id: "355B8546A244BEB2"
 			item: {
 				count: 1
 				id: "candlelight:chocolate_mousse"

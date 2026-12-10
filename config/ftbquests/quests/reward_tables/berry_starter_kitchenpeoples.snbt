@@ -15,7 +15,7 @@
 		}
 		{
 			count: 4
-			id: "FC07C4C60AA886E8"
+			id: "7C07C4C60AA886E8"
 			item: {
 				count: 1
 				id: "bakery:pudding"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "B01CB4ACED299F35"
+			id: "301CB4ACED299F35"
 			item: {
 				count: 1
 				id: "vinery:apple_mash"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "843B88BD3842C163"
+			id: "043B88BD3842C163"
 			item: {
 				count: 1
 				id: "minecraft:bread"

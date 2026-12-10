@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "A2CFE699E253D6D9"
+			id: "22CFE699E253D6D9"
 			item: {
 				count: 1
 				id: "candlelight:chocolate_mousse"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 4
-			id: "879DADA675256525"
+			id: "079DADA675256525"
 			item: {
 				count: 1
 				id: "bakery:pudding"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "DFE9B2C5F09A3CF0"
+			id: "5FE9B2C5F09A3CF0"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 1
-			id: "C0D466242ED9AD5F"
+			id: "40D466242ED9AD5F"
 			item: {
 				count: 1
 				id: "minecraft:echo_shard"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 4
-			id: "917A764B726534A3"
+			id: "117A764B726534A3"
 			item: {
 				count: 1
 				id: "farm_and_charm:dough"

@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "E78B1E0430B21EB4"
+			id: "678B1E0430B21EB4"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_gleam"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 2
-			id: "CB5A147D41FD2EC2"
+			id: "4B5A147D41FD2EC2"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_stone"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "ACEFD8561E227944"
+			id: "2CEFD8561E227944"
 			item: {
 				count: 1
 				id: "deeperdarker:cooked_angler_fish"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 2
-			id: "F44BC92BA978F4B1"
+			id: "744BC92BA978F4B1"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_log"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 3
-			id: "FEBB89A884B6DEBD"
+			id: "7EBB89A884B6DEBD"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_ball"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "D72002244B67F7D3"
+			id: "572002244B67F7D3"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"

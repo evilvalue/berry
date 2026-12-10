@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "CEA84B4CB3DA8586"
+			id: "4EA84B4CB3DA8586"
 			item: {
 				count: 1
 				id: "deeperdarker:warden_upgrade_smithing_template"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "D9269797592FEC38"
+			id: "59269797592FEC38"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_sapling"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 2
-			id: "977F342CAC88007B"
+			id: "177F342CAC88007B"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_stone"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "AF4A7B7F3C95F383"
+			id: "2F4A7B7F3C95F383"
 			item: {
 				count: 1
 				id: "deeperdarker:cooked_angler_fish"

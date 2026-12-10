@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "828AA1198DED772F"
+			id: "028AA1198DED772F"
 			item: {
 				count: 1
 				id: "starcatcher:almighty_worm"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 3
-			id: "8AB399729C120E17"
+			id: "0AB399729C120E17"
 			item: {
 				count: 1
 				id: "starcatcher:bobber"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 3
-			id: "FE01C444ED06A4A2"
+			id: "7E01C444ED06A4A2"
 			item: {
 				count: 1
 				id: "starcatcher:hook"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "F63EB1831A2EE43E"
+			id: "763EB1831A2EE43E"
 			item: {
 				count: 1
 				id: "minecraft:apple"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 4
-			id: "E53DF3191C3A83B0"
+			id: "653DF3191C3A83B0"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

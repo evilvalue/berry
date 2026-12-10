@@ -15,7 +15,7 @@
 		}
 		{
 			count: 3
-			id: "A2FC9C84EDD26CCC"
+			id: "22FC9C84EDD26CCC"
 			item: {
 				count: 1
 				id: "minecraft:shield"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "E0612E3C03DFCCD3"
+			id: "60612E3C03DFCCD3"
 			item: {
 				count: 1
 				id: "minecraft:iron_chestplate"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 2
-			id: "EE27489237B49DA3"
+			id: "6E27489237B49DA3"
 			item: {
 				count: 1
 				id: "minecraft:barrel"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 2
-			id: "A6DCF4FBF728BE92"
+			id: "26DCF4FBF728BE92"
 			item: {
 				count: 1
 				id: "minecraft:chest"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 3
-			id: "E07C6C0D676EC8E8"
+			id: "607C6C0D676EC8E8"
 			item: {
 				count: 1
 				id: "minecraft:diamond"

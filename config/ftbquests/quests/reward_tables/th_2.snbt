@@ -9,7 +9,7 @@
 	rewards: [
 		{
 			count: 3
-			id: "C29EFEC6B03E26E8"
+			id: "429EFEC6B03E26E8"
 			item: {
 				count: 2
 				id: "thaumaturge:ingot_thaumium"
@@ -18,7 +18,7 @@
 		}
 		{
 			count: 2
-			id: "F48A0A3627DF8368"
+			id: "748A0A3627DF8368"
 			item: {
 				count: 1
 				id: "thaumaturge:nitor"
@@ -27,7 +27,7 @@
 		}
 		{
 			count: 2
-			id: "D69F6FDD632DAE29"
+			id: "569F6FDD632DAE29"
 			item: {
 				count: 1
 				id: "thaumaturge:essentia_crystal"
@@ -36,7 +36,7 @@
 		}
 		{
 			count: 3
-			id: "FB102E4DAE73BCD2"
+			id: "7B102E4DAE73BCD2"
 			item: {
 				count: 2
 				id: "thaumaturge:quicksilver"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 2
-			id: "D791D3EA171D93C1"
+			id: "5791D3EA171D93C1"
 			item: {
 				count: 1
 				id: "thaumaturge:research_note"
@@ -63,7 +63,7 @@
 		}
 		{
 			count: 1
-			id: "DDBAA8BD512C63C7"
+			id: "5DBAA8BD512C63C7"
 			item: {
 				count: 1
 				id: "thaumaturge:arcane_workbench"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 1
-			id: "CDE15E0017BB62E4"
+			id: "4DE15E0017BB62E4"
 			item: {
 				count: 1
 				id: "thaumaturge:goggles_revealing"
@@ -99,7 +99,7 @@
 		}
 		{
 			count: 3
-			id: "BE3B00A48AEE5178"
+			id: "3E3B00A48AEE5178"
 			item: {
 				count: 2
 				id: "thaumaturge:salis_mundus"

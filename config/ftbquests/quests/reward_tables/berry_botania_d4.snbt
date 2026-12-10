@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "8D3253ED9199AA56"
+			id: "0D3253ED9199AA56"
 			item: {
 				count: 1
 				id: "botania:clayconia"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "B0971D38B1762B06"
+			id: "30971D38B1762B06"
 			item: {
 				count: 1
 				id: "masterfulbotany:mana_infuser"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "87E334DB8B5F155C"
+			id: "07E334DB8B5F155C"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_ingot"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 1
-			id: "A6F90F655197BD6A"
+			id: "26F90F655197BD6A"
 			item: {
 				count: 1
 				id: "extrabotany:challenge_ticket"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "8A0B1909C7CC046C"
+			id: "0A0B1909C7CC046C"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "833FADAE8634E34E"
+			id: "033FADAE8634E34E"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"

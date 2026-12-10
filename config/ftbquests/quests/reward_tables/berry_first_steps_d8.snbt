@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "FE11ED638A855331"
+			id: "7E11ED638A855331"
 			item: {
 				count: 1
 				id: "minecraft:stone_pickaxe"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "FC277715963B3173"
+			id: "7C277715963B3173"
 			item: {
 				count: 1
 				id: "minecraft:wooden_pickaxe"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "870A70A71BDE5626"
+			id: "070A70A71BDE5626"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "EF008BC70FA7330A"
+			id: "6F008BC70FA7330A"
 			item: {
 				count: 1
 				id: "minecraft:shield"

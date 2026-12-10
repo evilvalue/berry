@@ -43,7 +43,7 @@
 		{
 			height: 20.6d
 			id: "7FC3E9C4E3435C0C"
-			image: "renaissance:block/qpx/frame_crossroads"
+			image: "renaissance:textures/block/qpx/frame_crossroads.png"
 			order: -18
 			rotation: 0.0d
 			width: 20.6d

@@ -43,7 +43,7 @@
 		{
 			height: 20.1d
 			id: "59ED8A9178533D26"
-			image: "renaissance:block/qpx/frame_enigmatic"
+			image: "renaissance:textures/block/qpx/frame_enigmatic.png"
 			order: -18
 			rotation: 0.0d
 			width: 28.48d

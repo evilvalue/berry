@@ -18,7 +18,7 @@
 		}
 		{
 			count: 4
-			id: "8EF6049CD4A54973"
+			id: "0EF6049CD4A54973"
 			item: {
 				count: 2
 				id: "malum:sacred_spirit"
@@ -27,7 +27,7 @@
 		}
 		{
 			count: 4
-			id: "F29F84C8C61A6350"
+			id: "729F84C8C61A6350"
 			item: {
 				count: 2
 				id: "malum:wicked_spirit"
@@ -45,7 +45,7 @@
 		}
 		{
 			count: 4
-			id: "BFA97A9E7FEF3860"
+			id: "3FA97A9E7FEF3860"
 			item: {
 				count: 2
 				id: "malum:aerial_spirit"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 4
-			id: "B4750B02956B248D"
+			id: "34750B02956B248D"
 			item: {
 				count: 2
 				id: "malum:aqueous_spirit"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 3
-			id: "95F63B6060D49670"
+			id: "15F63B6060D49670"
 			item: {
 				count: 2
 				id: "malum:arcane_charcoal"
@@ -81,7 +81,7 @@
 		}
 		{
 			count: 3
-			id: "964330659FA1CE7F"
+			id: "164330659FA1CE7F"
 			item: {
 				count: 2
 				id: "malum:grim_talc"
@@ -90,7 +90,7 @@
 		}
 		{
 			count: 3
-			id: "FDEC6400A94E6CB4"
+			id: "7DEC6400A94E6CB4"
 			item: {
 				count: 2
 				id: "malum:natural_quartz"

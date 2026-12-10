@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "EB7F1DAE3BFE6D6A"
+			id: "6B7F1DAE3BFE6D6A"
 			item: {
 				count: 1
 				id: "masterfulbotany:mana_infuser"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "D0281DC913473E7D"
+			id: "50281DC913473E7D"
 			item: {
 				count: 1
 				id: "botania:endoflame"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "FA5439A2EC0278C9"
+			id: "7A5439A2EC0278C9"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_ingot"

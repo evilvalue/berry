@@ -24,7 +24,7 @@
 		}
 		{
 			count: 3
-			id: "97D0D6D109966F52"
+			id: "17D0D6D109966F52"
 			item: {
 				count: 1
 				id: "productivebees:catcher"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "ACC3A9895BADE7C6"
+			id: "2CC3A9895BADE7C6"
 			item: {
 				count: 1
 				id: "productivebees:bee_cage"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 3
-			id: "C790B35FE2C65AC7"
+			id: "4790B35FE2C65AC7"
 			item: {
 				count: 1
 				id: "productivebees:centrifuge"

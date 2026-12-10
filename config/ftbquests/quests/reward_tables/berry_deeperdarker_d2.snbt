@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "F4B163C5528907D4"
+			id: "74B163C5528907D4"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_sapling"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "9F39E2FE825A6510"
+			id: "1F39E2FE825A6510"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_gleam"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "BE3E9AD931366AC4"
+			id: "3E3E9AD931366AC4"
 			item: {
 				count: 1
 				id: "deeperdarker:cooked_angler_fish"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "B1B2D88DD8869F3B"
+			id: "31B2D88DD8869F3B"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

@@ -18,7 +18,7 @@
 		}
 		{
 			count: 2
-			id: "DCAE6F087DE55389"
+			id: "5CAE6F087DE55389"
 			item: {
 				count: 1
 				id: "malum:hallowed_gold_ingot"
@@ -27,7 +27,7 @@
 		}
 		{
 			count: 2
-			id: "FB638E25C82ABBE6"
+			id: "7B638E25C82ABBE6"
 			item: {
 				count: 1
 				id: "malum:cthonic_gold"
@@ -36,7 +36,7 @@
 		}
 		{
 			count: 3
-			id: "EBE71D044915D3C2"
+			id: "6BE71D044915D3C2"
 			item: {
 				count: 2
 				id: "malum:soul_stained_steel_ingot"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 1
-			id: "B5D8C91385CE7C30"
+			id: "35D8C91385CE7C30"
 			item: {
 				count: 1
 				id: "malum:encyclopedia_arcana"
@@ -63,7 +63,7 @@
 		}
 		{
 			count: 1
-			id: "DEF4550FFA2460D9"
+			id: "5EF4550FFA2460D9"
 			item: {
 				count: 1
 				id: "malum:fused_consciousness"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 3
-			id: "D42313AD8251D119"
+			id: "542313AD8251D119"
 			item: {
 				count: 2
 				id: "malum:void_salts"
@@ -90,7 +90,7 @@
 		}
 		{
 			count: 3
-			id: "FC0E94A341A6C869"
+			id: "7C0E94A341A6C869"
 			item: {
 				count: 2
 				id: "malum:null_slate"

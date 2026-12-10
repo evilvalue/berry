@@ -9,7 +9,7 @@
 	rewards: [
 		{
 			count: 3
-			id: "E8EA62E038BAEA39"
+			id: "68EA62E038BAEA39"
 			item: {
 				count: 2
 				id: "malum:void_salts"
@@ -18,7 +18,7 @@
 		}
 		{
 			count: 3
-			id: "92E360484AE14D26"
+			id: "12E360484AE14D26"
 			item: {
 				count: 2
 				id: "malum:mnemonic_fragment"
@@ -27,7 +27,7 @@
 		}
 		{
 			count: 3
-			id: "BB14DC0475877204"
+			id: "3B14DC0475877204"
 			item: {
 				count: 2
 				id: "malum:auric_embers"
@@ -36,7 +36,7 @@
 		}
 		{
 			count: 2
-			id: "91D67A3CB17B3287"
+			id: "11D67A3CB17B3287"
 			item: {
 				count: 1
 				id: "malum:null_slate"
@@ -45,7 +45,7 @@
 		}
 		{
 			count: 3
-			id: "96C13D22B3FBE4D1"
+			id: "16C13D22B3FBE4D1"
 			item: {
 				count: 2
 				id: "malum:hex_ash"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 3
-			id: "FBF478A11C954053"
+			id: "7BF478A11C954053"
 			item: {
 				count: 2
 				id: "malum:arcane_charcoal"
@@ -81,7 +81,7 @@
 		}
 		{
 			count: 3
-			id: "88DDC1A2584D32A5"
+			id: "08DDC1A2584D32A5"
 			item: {
 				count: 2
 				id: "malum:grim_talc"

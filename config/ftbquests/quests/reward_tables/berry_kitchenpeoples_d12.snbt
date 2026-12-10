@@ -15,7 +15,7 @@
 		}
 		{
 			count: 4
-			id: "98AD64A83BA687E8"
+			id: "18AD64A83BA687E8"
 			item: {
 				count: 1
 				id: "bakery:pudding"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "F916A9A712551538"
+			id: "7916A9A712551538"
 			item: {
 				count: 1
 				id: "croptopia:tea"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 4
-			id: "86D34B6D7713E427"
+			id: "06D34B6D7713E427"
 			item: {
 				count: 1
 				id: "farmersdelight:milk_bottle"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "C1B54C906858A1E7"
+			id: "41B54C906858A1E7"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 4
-			id: "B268B2869925915A"
+			id: "3268B2869925915A"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 4
-			id: "D26D934A155146AE"
+			id: "526D934A155146AE"
 			item: {
 				count: 1
 				id: "farm_and_charm:dough"

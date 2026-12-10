@@ -18,7 +18,7 @@
 		{
 			height: 15.5d
 			id: "4ED95021DE819A13"
-			image: "renaissance:block/qpx/frame_aquamirae"
+			image: "renaissance:textures/block/qpx/frame_aquamirae.png"
 			order: -18
 			rotation: 0.0d
 			width: 20.34d

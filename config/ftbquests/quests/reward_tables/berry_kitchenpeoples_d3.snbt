@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "8220963EAD072EBD"
+			id: "0220963EAD072EBD"
 			item: {
 				count: 1
 				id: "bakery:cake_dough"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 4
-			id: "B077403C934214C6"
+			id: "3077403C934214C6"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "BDE4F9D0DE66678F"
+			id: "3DE4F9D0DE66678F"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 4
-			id: "A89D06FA69ECDCC4"
+			id: "289D06FA69ECDCC4"
 			item: {
 				count: 1
 				id: "candlelight:chocolate_mousse"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 4
-			id: "E8D626BCF8BC5C44"
+			id: "68D626BCF8BC5C44"
 			item: {
 				count: 1
 				id: "bakery:pudding"

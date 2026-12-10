@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 2
-			id: "A58EF977B8E1BA9F"
+			id: "258EF977B8E1BA9F"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_log"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 3
-			id: "BA1519772D78F594"
+			id: "3A1519772D78F594"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 3
-			id: "9FECE7AA43D8FFF9"
+			id: "1FECE7AA43D8FFF9"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_ball"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 3
-			id: "F2E030D2AF52504E"
+			id: "72E030D2AF52504E"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 2
-			id: "CC748E9777C436A8"
+			id: "4C748E9777C436A8"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_stone_bricks"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 3
-			id: "F65180F9EA42BA01"
+			id: "765180F9EA42BA01"
 			item: {
 				count: 1
 				id: "deeperdarker:sculk_transmitter"

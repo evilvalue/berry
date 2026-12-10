@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "9791D5BC325C4BCC"
+			id: "1791D5BC325C4BCC"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "FE494BB87AB23CD8"
+			id: "7E494BB87AB23CD8"
 			item: {
 				count: 1
 				id: "minecraft:stone_pickaxe"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 3
-			id: "E1C4EA2D8091C3DC"
+			id: "61C4EA2D8091C3DC"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 1
-			id: "BA1C793D192176AF"
+			id: "3A1C793D192176AF"
 			item: {
 				count: 1
 				id: "minecraft:iron_boots"

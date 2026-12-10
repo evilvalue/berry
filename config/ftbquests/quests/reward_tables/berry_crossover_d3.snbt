@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "D2BBD8E3CF17DF5F"
+			id: "52BBD8E3CF17DF5F"
 			item: {
 				count: 1
 				id: "botania:clayconia"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 3
-			id: "FF83F75A04889CD9"
+			id: "7F83F75A04889CD9"
 			item: {
 				count: 1
 				id: "malum:soul_stained_steel_ingot"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "895CBFCEF7A46EF0"
+			id: "095CBFCEF7A46EF0"
 			item: {
 				count: 1
 				id: "botania:endoflame"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "CD4ACCF7B610A148"
+			id: "4D4ACCF7B610A148"
 			item: {
 				count: 1
 				id: "malum:alchemical_calx"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "BF7F82ADE2AC0909"
+			id: "3F7F82ADE2AC0909"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

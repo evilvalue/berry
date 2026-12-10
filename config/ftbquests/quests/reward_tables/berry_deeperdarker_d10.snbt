@@ -15,7 +15,7 @@
 		}
 		{
 			count: 2
-			id: "D787B5FBFC509ECA"
+			id: "5787B5FBFC509ECA"
 			item: {
 				count: 1
 				id: "deeperdarker:blooming_stem"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 2
-			id: "8D9C2F25221518CE"
+			id: "0D9C2F25221518CE"
 			item: {
 				count: 1
 				id: "deeperdarker:chiseled_sculk_stone"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 2
-			id: "EA03C3BC8C6FBF1B"
+			id: "6A03C3BC8C6FBF1B"
 			item: {
 				count: 1
 				id: "deeperdarker:polished_sculk_stone"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 3
-			id: "97A9C22AF7462C87"
+			id: "17A9C22AF7462C87"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 1
-			id: "C3E4A0F2F6EDA80F"
+			id: "43E4A0F2F6EDA80F"
 			item: {
 				count: 1
 				id: "deeperdarker:ancient_compass"

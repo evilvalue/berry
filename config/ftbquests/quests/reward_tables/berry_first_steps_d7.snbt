@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "C9E3CED8708C9BFC"
+			id: "49E3CED8708C9BFC"
 			item: {
 				count: 1
 				id: "minecraft:wooden_pickaxe"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 1
-			id: "A076543424B6E912"
+			id: "2076543424B6E912"
 			item: {
 				count: 1
 				id: "minecraft:iron_sword"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 1
-			id: "93531EF448F57C7F"
+			id: "13531EF448F57C7F"
 			item: {
 				count: 1
 				id: "minecraft:iron_boots"

@@ -24,7 +24,7 @@
 		}
 		{
 			count: 2
-			id: "E4EB70B0EAB45DD4"
+			id: "64EB70B0EAB45DD4"
 			item: {
 				count: 1
 				id: "minecraft:cobblestone"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 4
-			id: "EC7AAF97CC0C6962"
+			id: "6C7AAF97CC0C6962"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 1
-			id: "A862AFA05B7F5480"
+			id: "2862AFA05B7F5480"
 			item: {
 				count: 1
 				id: "minecraft:wooden_pickaxe"

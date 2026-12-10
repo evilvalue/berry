@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "A6A6D44241870F16"
+			id: "26A6D44241870F16"
 			item: {
 				count: 1
 				id: "deeperdarker:warden_upgrade_smithing_template"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 2
-			id: "EF522007E584201E"
+			id: "6F522007E584201E"
 			item: {
 				count: 1
 				id: "deeperdarker:echo_log"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 3
-			id: "D669F86FF653C44A"
+			id: "5669F86FF653C44A"
 			item: {
 				count: 1
 				id: "deeperdarker:gloomslate"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "81EA1BEC9A2CCBD7"
+			id: "01EA1BEC9A2CCBD7"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_ball"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 3
-			id: "E60AD057DB5BC3C9"
+			id: "660AD057DB5BC3C9"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "FA52AA00BBD33DAD"
+			id: "7A52AA00BBD33DAD"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

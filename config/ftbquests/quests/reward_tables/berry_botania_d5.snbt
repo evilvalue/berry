@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "C3D1623475818809"
+			id: "43D1623475818809"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pick"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "D935588D4953E37C"
+			id: "5935588D4953E37C"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "BC6CD4E11F72CAFE"
+			id: "3C6CD4E11F72CAFE"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_mead"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "F3D068590E030D11"
+			id: "73D068590E030D11"
 			item: {
 				count: 1
 				id: "botania:fertilizer"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "9B6389B6A63E1330"
+			id: "1B6389B6A63E1330"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

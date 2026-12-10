@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 3
-			id: "F1A9A39923DB3DD5"
+			id: "71A9A39923DB3DD5"
 			item: {
 				count: 1
 				id: "touhou_little_maid:chair"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "DA57C4A2413F1750"
+			id: "5A57C4A2413F1750"
 			item: {
 				count: 1
 				id: "touhou_little_maid:hakurei_gohei"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 3
-			id: "C83D28393EFB8C80"
+			id: "483D28393EFB8C80"
 			item: {
 				count: 1
 				id: "touhou_little_maid:gomoku"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "EF35FCDB28CBBC87"
+			id: "6F35FCDB28CBBC87"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 4
-			id: "B55317E3084370AD"
+			id: "355317E3084370AD"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"

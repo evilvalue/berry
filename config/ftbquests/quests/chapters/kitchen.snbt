@@ -43,7 +43,7 @@
 		{
 			height: 18.5d
 			id: "6BA0B0C78349C2F0"
-			image: "renaissance:block/qpx/frame_cataclysm"
+			image: "renaissance:textures/block/qpx/frame_cataclysm.png"
 			order: -18
 			rotation: 0.0d
 			width: 18.5d

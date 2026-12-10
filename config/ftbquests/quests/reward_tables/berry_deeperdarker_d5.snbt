@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 2
-			id: "8610410D19C2C7F9"
+			id: "0610410D19C2C7F9"
 			item: {
 				count: 1
 				id: "deeperdarker:chiseled_sculk_stone"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 3
-			id: "C1923F24816B3E07"
+			id: "41923F24816B3E07"
 			item: {
 				count: 1
 				id: "deeperdarker:grime_brick"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 2
-			id: "BC5CF3310D4758F8"
+			id: "3C5CF3310D4758F8"
 			item: {
 				count: 1
 				id: "deeperdarker:polished_sculk_stone"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "B17192C10B48AC2B"
+			id: "317192C10B48AC2B"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_plate"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 1
-			id: "BBCB5025FD0ED0B0"
+			id: "3BCB5025FD0ED0B0"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_upgrade_smithing_template"

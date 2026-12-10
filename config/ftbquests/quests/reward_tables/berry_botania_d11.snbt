@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "ACFA37483772D19F"
+			id: "2CFA37483772D19F"
 			item: {
 				count: 1
 				id: "botania:bubbell"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "9CC6EF24FC54ADDE"
+			id: "1CC6EF24FC54ADDE"
 			item: {
 				count: 1
 				id: "botania:dreadthorn"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "E23476F4CBEDAB75"
+			id: "623476F4CBEDAB75"
 			item: {
 				count: 1
 				id: "botania:gourmaryllis"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 1
-			id: "C95929EDA1BC36FB"
+			id: "495929EDA1BC36FB"
 			item: {
 				count: 1
 				id: "botania:hopperhock"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 1
-			id: "D6616278079ABD7B"
+			id: "56616278079ABD7B"
 			item: {
 				count: 1
 				id: "botania:pixie_dust"
@@ -78,7 +78,7 @@
 		}
 		{
 			count: 3
-			id: "EB89076A823958D1"
+			id: "6B89076A823958D1"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"

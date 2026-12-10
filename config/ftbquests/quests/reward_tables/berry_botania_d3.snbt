@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "CB24A1CBC74E426C"
+			id: "4B24A1CBC74E426C"
 			item: {
 				count: 1
 				id: "extrabotany:aerialite_ingot"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "88B4792862BB49A5"
+			id: "08B4792862BB49A5"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_ingot"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "935860CEC34E94DB"
+			id: "135860CEC34E94DB"
 			item: {
 				count: 1
 				id: "extrabotany:challenge_ticket"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "EC392C46D37560DD"
+			id: "6C392C46D37560DD"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_pick"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 1
-			id: "C0C143FA3341A656"
+			id: "40C143FA3341A656"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_mead"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "D1FACB9FC4565D4C"
+			id: "51FACB9FC4565D4C"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "A55BA0D2C8CA51F6"
+			id: "255BA0D2C8CA51F6"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"

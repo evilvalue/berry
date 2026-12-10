@@ -9,7 +9,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "C512286CE5D0166F"
+			id: "4512286CE5D0166F"
 			item: {
 				count: 2
 				id: "thaumaturge:salis_mundus"
@@ -18,7 +18,7 @@
 		}
 		{
 			count: 3
-			id: "BB5870143D991AA0"
+			id: "3B5870143D991AA0"
 			item: {
 				count: 2
 				id: "thaumaturge:quicksilver"
@@ -27,7 +27,7 @@
 		}
 		{
 			count: 3
-			id: "8136C5B0952AFDA6"
+			id: "0136C5B0952AFDA6"
 			item: {
 				count: 2
 				id: "thaumaturge:amber"
@@ -36,7 +36,7 @@
 		}
 		{
 			count: 4
-			id: "E080AEFF24FF46FF"
+			id: "6080AEFF24FF46FF"
 			item: {
 				count: 2
 				id: "thaumaturge:tallow"
@@ -63,7 +63,7 @@
 		}
 		{
 			count: 3
-			id: "F9A2E52E314188AC"
+			id: "79A2E52E314188AC"
 			item: {
 				count: 2
 				id: "thaumaturge:cinderpearl"
@@ -99,7 +99,7 @@
 		}
 		{
 			count: 3
-			id: "F59F60539AEC4DC4"
+			id: "759F60539AEC4DC4"
 			item: {
 				count: 2
 				id: "minecraft:experience_bottle"

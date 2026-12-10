@@ -9,7 +9,7 @@
 	rewards: [
 		{
 			count: 3
-			id: "A448405664209131"
+			id: "2448405664209131"
 			item: {
 				count: 2
 				id: "malum:soul_stained_steel_ingot"
@@ -18,7 +18,7 @@
 		}
 		{
 			count: 3
-			id: "EBCB27F1872FF802"
+			id: "6BCB27F1872FF802"
 			item: {
 				count: 2
 				id: "malum:malignant_pewter_ingot"
@@ -27,7 +27,7 @@
 		}
 		{
 			count: 2
-			id: "83657CA5E70EA7B8"
+			id: "03657CA5E70EA7B8"
 			item: {
 				count: 1
 				id: "malum:cthonic_gold"
@@ -36,7 +36,7 @@
 		}
 		{
 			count: 2
-			id: "98CC5A9551A3ED17"
+			id: "18CC5A9551A3ED17"
 			item: {
 				count: 1
 				id: "malum:null_slate"
@@ -45,7 +45,7 @@
 		}
 		{
 			count: 3
-			id: "E101E7760846D48F"
+			id: "6101E7760846D48F"
 			item: {
 				count: 2
 				id: "malum:void_salts"
@@ -90,7 +90,7 @@
 		}
 		{
 			count: 3
-			id: "BA611308CADF73EE"
+			id: "3A611308CADF73EE"
 			item: {
 				count: 2
 				id: "malum:alchemical_calx"

@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 2
-			id: "950A87A05E11F21A"
+			id: "150A87A05E11F21A"
 			item: {
 				count: 1
 				id: "minecraft:oak_log"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 2
-			id: "ADD6CF9F7A7E9A69"
+			id: "2DD6CF9F7A7E9A69"
 			item: {
 				count: 1
 				id: "minecraft:white_bed"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 2
-			id: "9E1C8D64B1710E8A"
+			id: "1E1C8D64B1710E8A"
 			item: {
 				count: 1
 				id: "minecraft:furnace"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "87FC4A4D2A2E7C7B"
+			id: "07FC4A4D2A2E7C7B"
 			item: {
 				count: 1
 				id: "minecraft:torch"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 4
-			id: "CC875462F19F09EA"
+			id: "4C875462F19F09EA"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 1
-			id: "BFFA60AC6C77E5EA"
+			id: "3FFA60AC6C77E5EA"
 			item: {
 				count: 1
 				id: "minecraft:stone_pickaxe"

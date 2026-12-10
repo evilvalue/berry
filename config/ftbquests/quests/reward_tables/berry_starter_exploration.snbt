@@ -15,7 +15,7 @@
 		}
 		{
 			count: 4
-			id: "88ED30E66016364C"
+			id: "08ED30E66016364C"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "CAA16EC61C284B29"
+			id: "4AA16EC61C284B29"
 			item: {
 				count: 1
 				id: "minecraft:cooked_beef"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 3
-			id: "B069B45BB1AFC557"
+			id: "3069B45BB1AFC557"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 3
-			id: "82B3A14C70254303"
+			id: "02B3A14C70254303"
 			item: {
 				count: 1
 				id: "minecraft:sculk"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 1
-			id: "E73D8250177FFE5A"
+			id: "673D8250177FFE5A"
 			item: {
 				count: 1
 				id: "deeperdarker:resonarium_sword"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "8B733104FDA13DA2"
+			id: "0B733104FDA13DA2"
 			item: {
 				count: 1
 				id: "minecraft:filled_map"

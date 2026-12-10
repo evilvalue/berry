@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "E60069A50AA46624"
+			id: "660069A50AA46624"
 			item: {
 				count: 1
 				id: "minecraft:iron_sword"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "D511FD035D747083"
+			id: "5511FD035D747083"
 			item: {
 				count: 1
 				id: "minecraft:iron_boots"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "940D3375EF7E11A4"
+			id: "140D3375EF7E11A4"
 			item: {
 				count: 1
 				id: "minecraft:iron_helmet"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "DC87279959854FCF"
+			id: "5C87279959854FCF"
 			item: {
 				count: 1
 				id: "minecraft:bucket"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 3
-			id: "B4C5372ACA95CE11"
+			id: "34C5372ACA95CE11"
 			item: {
 				count: 1
 				id: "minecraft:diamond"

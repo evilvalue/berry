@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "A298D2C6B990B409"
+			id: "2298D2C6B990B409"
 			item: {
 				count: 1
 				id: "botania:endoflame"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "A71A29C27407AAA9"
+			id: "271A29C27407AAA9"
 			item: {
 				count: 1
 				id: "masterfulbotany:alfsteel_ingot"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 1
-			id: "C55D28FCB724AD35"
+			id: "455D28FCB724AD35"
 			item: {
 				count: 1
 				id: "botania:exoflame"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 1
-			id: "EC7CB665480802C0"
+			id: "6C7CB665480802C0"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "E4AFDD1B345C373F"
+			id: "64AFDD1B345C373F"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "BED5BF405EC698EA"
+			id: "3ED5BF405EC698EA"
 			item: {
 				count: 1
 				id: "minecraft:gold_ingot"

@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "B88347E703746800"
+			id: "388347E703746800"
 			item: {
 				count: 1
 				id: "masterfulbotany:kvasir_mead"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 1
-			id: "F6CC288904218DD7"
+			id: "76CC288904218DD7"
 			item: {
 				count: 1
 				id: "botania:bubbell"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 1
-			id: "AACBC6FB3F4F2B64"
+			id: "2ACBC6FB3F4F2B64"
 			item: {
 				count: 1
 				id: "botania:dreadthorn"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 1
-			id: "D131B00B3BAA5136"
+			id: "5131B00B3BAA5136"
 			item: {
 				count: 1
 				id: "botania:gourmaryllis"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "9A0AEE980DEB7435"
+			id: "1A0AEE980DEB7435"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

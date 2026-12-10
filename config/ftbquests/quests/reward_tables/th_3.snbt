@@ -18,7 +18,7 @@
 		}
 		{
 			count: 2
-			id: "AF1392692E670B85"
+			id: "2F1392692E670B85"
 			item: {
 				count: 1
 				id: "thaumaturge:research_note"
@@ -36,7 +36,7 @@
 		}
 		{
 			count: 2
-			id: "AD42902CF65DF5CE"
+			id: "2D42902CF65DF5CE"
 			item: {
 				count: 1
 				id: "thaumaturge:phial"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 1
-			id: "B3595EF18C7CC28D"
+			id: "33595EF18C7CC28D"
 			item: {
 				count: 1
 				id: "thaumaturge:essentia_crystalizer"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 1
-			id: "85D680A1E7F0316C"
+			id: "05D680A1E7F0316C"
 			item: {
 				count: 1
 				id: "thaumaturge:primal_charm"
@@ -81,7 +81,7 @@
 		}
 		{
 			count: 3
-			id: "CDFD718DA195A6FB"
+			id: "4DFD718DA195A6FB"
 			item: {
 				count: 2
 				id: "thaumaturge:ingot_thaumium"
@@ -99,7 +99,7 @@
 		}
 		{
 			count: 2
-			id: "E3683119A7905947"
+			id: "63683119A7905947"
 			item: {
 				count: 1
 				id: "thaumaturge:essentia_crystal"

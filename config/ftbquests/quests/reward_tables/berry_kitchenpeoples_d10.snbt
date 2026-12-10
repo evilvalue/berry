@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "ADD0CDDA886EB952"
+			id: "2DD0CDDA886EB952"
 			item: {
 				count: 1
 				id: "candlelight:chocolate_mousse"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "BAFA516B8C56A912"
+			id: "3AFA516B8C56A912"
 			item: {
 				count: 1
 				id: "croptopia:tea"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 4
-			id: "D6EDC9F14930FE6B"
+			id: "56EDC9F14930FE6B"
 			item: {
 				count: 1
 				id: "farmersdelight:milk_bottle"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "8ED1366A8BE62D1A"
+			id: "0ED1366A8BE62D1A"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 4
-			id: "DE50D8D46754A44E"
+			id: "5E50D8D46754A44E"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 4
-			id: "88240DD1C4350330"
+			id: "08240DD1C4350330"
 			item: {
 				count: 1
 				id: "farm_and_charm:dough"
@@ -96,7 +96,7 @@
 		}
 		{
 			count: 4
-			id: "BBF2BF91E734EC91"
+			id: "3BF2BF91E734EC91"
 			item: {
 				count: 1
 				id: "vinery:red_grape"
@@ -105,7 +105,7 @@
 		}
 		{
 			count: 4
-			id: "CD28A0AE03DA489E"
+			id: "4D28A0AE03DA489E"
 			item: {
 				count: 1
 				id: "bakery:cake_dough"

@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 1
-			id: "9311451ED48EFC34"
+			id: "1311451ED48EFC34"
 			item: {
 				count: 1
 				id: "starcatcher:glowing_bobber"
@@ -15,7 +15,7 @@
 		}
 		{
 			count: 3
-			id: "B8876FAEF20B94E6"
+			id: "38876FAEF20B94E6"
 			item: {
 				count: 1
 				id: "starcatcher:aurora"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "D24937D8ECCB58CE"
+			id: "524937D8ECCB58CE"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

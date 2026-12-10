@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "C964AA3F086E110E"
+			id: "4964AA3F086E110E"
 			item: {
 				count: 1
 				id: "botania:exoflame"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "BE412199CB98236E"
+			id: "3E412199CB98236E"
 			item: {
 				count: 1
 				id: "malum:arcane_charcoal"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 1
-			id: "A352597C6568AF18"
+			id: "2352597C6568AF18"
 			item: {
 				count: 1
 				id: "botania:fallen_kanade"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "A04F12037958C42B"
+			id: "204F12037958C42B"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"

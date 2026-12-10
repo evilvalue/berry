@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "CED075320AE9989F"
+			id: "4ED075320AE9989F"
 			item: {
 				count: 1
 				id: "bakery:sweet_dough"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 4
-			id: "A851A661FF00167B"
+			id: "2851A661FF00167B"
 			item: {
 				count: 1
 				id: "minecraft:apple"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "80E2D40A749FBD9B"
+			id: "00E2D40A749FBD9B"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 4
-			id: "C01952CC97A682D0"
+			id: "401952CC97A682D0"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"

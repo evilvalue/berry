@@ -9,7 +9,7 @@
 	rewards: [
 		{
 			count: 2
-			id: "9FEC87B683163247"
+			id: "1FEC87B683163247"
 			item: {
 				count: 1
 				id: "thaumaturge:ingot_void"
@@ -45,7 +45,7 @@
 		}
 		{
 			count: 1
-			id: "D026998C4F702535"
+			id: "5026998C4F702535"
 			item: {
 				count: 1
 				id: "thaumaturge:primal_charm"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 1
-			id: "D1A43492ACDCA40C"
+			id: "51A43492ACDCA40C"
 			item: {
 				count: 1
 				id: "thaumaturge:goggles_revealing"
@@ -81,7 +81,7 @@
 		}
 		{
 			count: 2
-			id: "B03CEAB8407C9EF2"
+			id: "303CEAB8407C9EF2"
 			item: {
 				count: 1
 				id: "thaumaturge:phial"
@@ -90,7 +90,7 @@
 		}
 		{
 			count: 3
-			id: "FE70C4709E5E1915"
+			id: "7E70C4709E5E1915"
 			item: {
 				count: 2
 				id: "thaumaturge:ingot_thaumium"

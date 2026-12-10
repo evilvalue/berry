@@ -43,7 +43,7 @@
 		{
 			height: 16.0d
 			id: "13916FCC76FE79C5"
-			image: "renaissance:block/qpx/frame_eternal_starlight"
+			image: "renaissance:textures/block/qpx/frame_eternal_starlight.png"
 			order: -18
 			rotation: 0.0d
 			width: 25.0d

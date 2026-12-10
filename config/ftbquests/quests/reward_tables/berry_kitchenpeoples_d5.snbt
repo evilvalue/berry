@@ -15,7 +15,7 @@
 		}
 		{
 			count: 1
-			id: "DBCC5A73878FB6D5"
+			id: "5BCC5A73878FB6D5"
 			item: {
 				count: 1
 				id: "brewery:beer_mug"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "9FCACE85A352E562"
+			id: "1FCACE85A352E562"
 			item: {
 				count: 1
 				id: "croptopia:sushi"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 4
-			id: "AF6ED601558589EC"
+			id: "2F6ED601558589EC"
 			item: {
 				count: 1
 				id: "minecraft:apple"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "D9916A8BC0A10C8D"
+			id: "59916A8BC0A10C8D"
 			item: {
 				count: 1
 				id: "minecraft:bread"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "A85B744D87E5D091"
+			id: "285B744D87E5D091"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 4
-			id: "D69EAC6534947F62"
+			id: "569EAC6534947F62"
 			item: {
 				count: 1
 				id: "farm_and_charm:dough"
@@ -105,7 +105,7 @@
 		}
 		{
 			count: 4
-			id: "CD9828B23E7DDD1F"
+			id: "4D9828B23E7DDD1F"
 			item: {
 				count: 1
 				id: "croptopia:tea"

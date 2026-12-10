@@ -6,7 +6,7 @@
 	rewards: [
 		{
 			count: 4
-			id: "CD1FF8A25FA6AD66"
+			id: "4D1FF8A25FA6AD66"
 			item: {
 				count: 1
 				id: "bakery:cake_dough"
@@ -24,7 +24,7 @@
 		}
 		{
 			count: 4
-			id: "E116AE8B0C6A29D2"
+			id: "6116AE8B0C6A29D2"
 			item: {
 				count: 1
 				id: "minecraft:apple"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 4
-			id: "925B0D2845CE1FF1"
+			id: "125B0D2845CE1FF1"
 			item: {
 				count: 1
 				id: "minecraft:honey_bottle"
@@ -51,7 +51,7 @@
 		}
 		{
 			count: 4
-			id: "9D3AC6FDC6427293"
+			id: "1D3AC6FDC6427293"
 			item: {
 				count: 1
 				id: "minecraft:golden_apple"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 4
-			id: "C2832D1A074ABA8E"
+			id: "42832D1A074ABA8E"
 			item: {
 				count: 1
 				id: "farm_and_charm:dough"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 4
-			id: "C22DC64958EFE7DA"
+			id: "422DC64958EFE7DA"
 			item: {
 				count: 1
 				id: "bakery:pudding"
@@ -96,7 +96,7 @@
 		}
 		{
 			count: 4
-			id: "B1D5A2DB6577BED0"
+			id: "31D5A2DB6577BED0"
 			item: {
 				count: 1
 				id: "croptopia:tea"
@@ -105,7 +105,7 @@
 		}
 		{
 			count: 4
-			id: "8E79CDAFE92D43C9"
+			id: "0E79CDAFE92D43C9"
 			item: {
 				count: 1
 				id: "farmersdelight:milk_bottle"

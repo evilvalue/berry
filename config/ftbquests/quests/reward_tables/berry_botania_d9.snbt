@@ -24,7 +24,7 @@
 		}
 		{
 			count: 1
-			id: "D3293CC22FA8D269"
+			id: "53293CC22FA8D269"
 			item: {
 				count: 1
 				id: "botania:gourmaryllis"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 1
-			id: "9D4D14E00D5A158B"
+			id: "1D4D14E00D5A158B"
 			item: {
 				count: 1
 				id: "botania:mana_pool"
@@ -87,7 +87,7 @@
 		}
 		{
 			count: 1
-			id: "EF5F78F63ED42FBD"
+			id: "6F5F78F63ED42FBD"
 			item: {
 				count: 1
 				id: "extrabotany:elementium_hammer"

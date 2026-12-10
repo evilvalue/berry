@@ -22,7 +22,7 @@
 		{
 			height: 25.3d
 			id: "01521A601D1FC64C"
-			image: "renaissance:block/qpx/frame_astral"
+			image: "renaissance:textures/block/qpx/frame_astral.png"
 			order: -18
 			rotation: 0.0d
 			width: 39.21d

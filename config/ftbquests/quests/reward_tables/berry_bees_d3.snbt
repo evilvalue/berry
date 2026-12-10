@@ -24,7 +24,7 @@
 		}
 		{
 			count: 3
-			id: "B80740DF9AF26753"
+			id: "380740DF9AF26753"
 			item: {
 				count: 1
 				id: "productivebees:centrifuge"
@@ -33,7 +33,7 @@
 		}
 		{
 			count: 2
-			id: "D2149E0BC844EAA8"
+			id: "52149E0BC844EAA8"
 			item: {
 				count: 1
 				id: "productivebees:expansion_box_oak"
@@ -42,7 +42,7 @@
 		}
 		{
 			count: 3
-			id: "B3AE8F65EE1E2FED"
+			id: "33AE8F65EE1E2FED"
 			item: {
 				count: 1
 				id: "minecraft:iron_ingot"
@@ -60,7 +60,7 @@
 		}
 		{
 			count: 3
-			id: "AC5472CF8E10FC08"
+			id: "2C5472CF8E10FC08"
 			item: {
 				count: 1
 				id: "minecraft:redstone"
@@ -69,7 +69,7 @@
 		}
 		{
 			count: 3
-			id: "E2BCE4CD8244E828"
+			id: "62BCE4CD8244E828"
 			item: {
 				count: 1
 				id: "minecraft:lapis_lazuli"

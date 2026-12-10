@@ -18,7 +18,7 @@
 		}
 		{
 			count: 2
-			id: "8B62E6DA1A8FC5B3"
+			id: "0B62E6DA1A8FC5B3"
 			item: {
 				count: 1
 				id: "malum:cthonic_gold"
@@ -36,7 +36,7 @@
 		}
 		{
 			count: 1
-			id: "A18BAF51A1B5118F"
+			id: "218BAF51A1B5118F"
 			item: {
 				count: 1
 				id: "malum:encyclopedia_esoterica"
@@ -45,7 +45,7 @@
 		}
 		{
 			count: 1
-			id: "EC5156D51A40420C"
+			id: "6C5156D51A40420C"
 			item: {
 				count: 1
 				id: "malum:mending_diffuser"
@@ -54,7 +54,7 @@
 		}
 		{
 			count: 1
-			id: "DDEE4B9E59F4D552"
+			id: "5DEE4B9E59F4D552"
 			item: {
 				count: 1
 				id: "malum:artificers_claw"
@@ -72,7 +72,7 @@
 		}
 		{
 			count: 1
-			id: "CFC3AA02705BCA83"
+			id: "4FC3AA02705BCA83"
 			item: {
 				count: 1
 				id: "malum:fused_consciousness"
@@ -99,7 +99,7 @@
 		}
 		{
 			count: 3
-			id: "F2F9B3D8E379B9FB"
+			id: "72F9B3D8E379B9FB"
 			item: {
 				count: 2
 				id: "malum:void_salts"
