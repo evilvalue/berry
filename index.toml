@@ -11136,8 +11136,8 @@ file = "mods/berryauth-1.3.6.jar"
 hash = "5d6a6e76b0ee385bd7dc45dbe58e2c7d7f527dbdda286b844ef4a292843c14cb"
 
 [[files]]
-file = "mods/berrycasino-1.0.0.jar"
-hash = "8db24f3f8574a6f87bb40af264f7d948e2d7d5b50129a5e9c616ac0920ff3e78"
+file = "mods/berrycasino-1.0.1.jar"
+hash = "c10c8c1e205343abc059a7505d821fa795bade8765b66a0f20f87094de49398e"
 
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
