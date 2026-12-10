@@ -3,6 +3,7 @@
 		id: "malum:malignant_pewter_ingot"
 	}
 	id: "07E47C93F90642CC"
+	title: "Дары Малума III"
 	loot_size: 2
 	order_index: 13
 	rewards: [

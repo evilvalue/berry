@@ -3,6 +3,7 @@
 		id: "malum:soul_stained_steel_ingot"
 	}
 	id: "2B2F6A61CB389F78"
+	title: "Дары Малума II"
 	loot_size: 2
 	order_index: 12
 	rewards: [

@@ -3,6 +3,7 @@
 		id: "thaumaturge:salis_mundus"
 	}
 	id: "62C29991604E289A"
+	title: "Дары Тауматурга I"
 	loot_size: 2
 	order_index: 2
 	rewards: [

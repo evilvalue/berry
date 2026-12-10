@@ -3,6 +3,7 @@
 		id: "thaumaturge:ingot_thaumium"
 	}
 	id: "5AAD8E90DB1DAB59"
+	title: "Дары Тауматурга II"
 	loot_size: 2
 	order_index: 3
 	rewards: [

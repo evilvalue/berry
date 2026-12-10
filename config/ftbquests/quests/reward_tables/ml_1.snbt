@@ -3,6 +3,7 @@
 		id: "malum:arcane_spirit"
 	}
 	id: "2347AA5E1A3342AA"
+	title: "Дары Малума I"
 	loot_size: 2
 	order_index: 11
 	rewards: [

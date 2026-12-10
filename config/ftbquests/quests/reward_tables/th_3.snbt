@@ -3,6 +3,7 @@
 		id: "thaumaturge:ingot_void"
 	}
 	id: "3B26E6429A46A6AC"
+	title: "Дары Тауматурга III"
 	loot_size: 2
 	order_index: 4
 	rewards: [

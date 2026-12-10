@@ -302,7 +302,7 @@ hash = "1ffcb917f136aeed87e0cf9279ad14f7992ee8e12edf1067c18a25d8d1b9f5d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "cb97cff184f91f079be5ef08261ffb349ce7fa7022b41863beb425f6d0b1b434"
+hash = "f09bd1132e882d09af817aed386a369e28f72a53528045a9a3225efa0d55bca3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
@@ -314,11 +314,11 @@ hash = "58720b13b7fbc65a18e7d640d5ec08e9b87c33118f44ab38574fa79b372b46f8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7bd3908b8fdd847e6a62b47587d88352376d48630108a1c8ba7db78eca98c302"
+hash = "d7f1ccd89fd33abeed33d6759be0cd5c58f5820dd0494fbef9247b4e04fbdbd8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "023a18ecc6e023e5b4e0b21a00da1ef70b84508c8dd2fad17a41738fec53612f"
+hash = "55ea6ab44c835e86c0cab591e6279160a7215e3d2cc19d515c6956ab39844275"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_bees_d2.snbt"
@@ -574,27 +574,27 @@ hash = "83f564b529667d24369334a745f16d799570d4f6c81521322a26236a480e1751"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ml_1.snbt"
-hash = "2f3753193f60d08325de333b3fbd4b1cc6ef4255c7b2850ab8fb14f2230d9662"
+hash = "060f14cd473f55188539ee44f659b793faff8fa378550a478179e1ecdb0b41e2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ml_2.snbt"
-hash = "291c9af26671d84b40f33f2a752a830b1e583f857fdd7038ec77a38e88445446"
+hash = "7e2f320b11c4609d02ffb2a8bbddf1c065ae5845b1fb3d52d0ba59b6dfe606b0"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/ml_3.snbt"
-hash = "5db8d57a1abb6d4ee475c2578ee2eca17dd25f6dca1542da5f392f3f9fca69e3"
+hash = "0cc724e475cc24d7304850ca5871fc8f21232b9de934cf12ebbba0e6c7b1dd42"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/th_1.snbt"
-hash = "3a303c726b45908965da9c43eb5e2bb327824596592826cf56b65e62526814f6"
+hash = "03ba244bbd7eed2efcf41f379c42a8e71e5adc6775577da224d70f97445f1ef4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/th_2.snbt"
-hash = "070ae4c0dd9106448e3545ad8c783ffc3ffd16a381e03e3742c239a1219f85eb"
+hash = "97332d0287ad63f58c2ffc3f89695f021404ae6d23974340ea0783e624ef5774"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/th_3.snbt"
-hash = "aa41cbd232c409e92895f2c89723378300d072cf1ebf6d03f4b302fe0a55bb7b"
+hash = "3a2b1aa9f77e07657ba09b8a5a7df0a6db42110677d297b6b681933116cc6a75"
 
 [[files]]
 file = "config/furniture-common.toml"

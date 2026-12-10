@@ -85,8 +85,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 14.8725d
-			y: -36.4113d
+			x: 12.0d
+			y: -37.0d
 		}
 		{
 			alpha: 95
@@ -1876,8 +1876,8 @@
 				item: { count: 1, id: "malum:rune_of_protection" }
 				type: "item"
 			}]
-			x: 18.2838d
-			y: -34.84d
+			x: 17.5d
+			y: -36.45d
 		}
 		{
 			dependencies: ["37881EF2625E4453"]
@@ -1891,8 +1891,8 @@
 				item: { count: 1, id: "malum:rune_of_culling" }
 				type: "item"
 			}]
-			x: 16.9363d
-			y: -35.4525d
+			x: 19.3d
+			y: -35.15d
 		}
 		{
 			dependencies: ["37881EF2625E4453"]
@@ -1906,8 +1906,8 @@
 				item: { count: 1, id: "malum:rune_of_dexterity" }
 				type: "item"
 			}]
-			x: 15.9363d
-			y: -34.2475d
+			x: 16.9d
+			y: -35.15d
 		}
 		{
 			dependencies: ["37881EF2625E4453"]
@@ -1921,8 +1921,8 @@
 				item: { count: 1, id: "malum:rune_of_reinforcement" }
 				type: "item"
 			}]
-			x: 14.085d
-			y: -34.11d
+			x: 15.7d
+			y: -35.15d
 		}
 		{
 			dependencies: ["37881EF2625E4453"]
@@ -1936,8 +1936,8 @@
 				item: { count: 1, id: "malum:rune_of_scorching" }
 				type: "item"
 			}]
-			x: 17.7525d
-			y: -35.4525d
+			x: 16.3d
+			y: -36.45d
 		}
 		{
 			dependencies: ["37881EF2625E4453"]
@@ -1951,8 +1951,8 @@
 				item: { count: 1, id: "malum:rune_of_ailment_cleansing" }
 				type: "item"
 			}]
-			x: 18.6913d
-			y: -34.1663d
+			x: 18.7d
+			y: -36.45d
 		}
 		{
 			dependencies: ["37881EF2625E4453"]
@@ -1966,8 +1966,8 @@
 				item: { count: 1, id: "malum:rune_of_volatile_distortion" }
 				type: "item"
 			}]
-			x: 16.4063d
-			y: -34.86d
+			x: 18.1d
+			y: -35.15d
 		}
 		{
 			dependencies: ["37881EF2625E4453"]
