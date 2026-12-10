@@ -12,7 +12,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 1
 			id: "FE494BB87AB23CD8"
@@ -21,7 +21,7 @@
 				id: "minecraft:stone_pickaxe"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 1
 			id: "798938F4BD8A3C86"
@@ -30,7 +30,7 @@
 				id: "minecraft:wooden_pickaxe"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 3
 			id: "E1C4EA2D8091C3DC"
@@ -39,7 +39,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "785729A87AA323EB"
@@ -48,7 +48,7 @@
 				id: "minecraft:iron_pickaxe"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 1
 			id: "6BD9B2736A69CC99"
@@ -57,7 +57,7 @@
 				id: "minecraft:iron_sword"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 3
 			id: "6C523D78FEDB77DC"
@@ -66,7 +66,7 @@
 				id: "minecraft:shield"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "BA1C793D192176AF"

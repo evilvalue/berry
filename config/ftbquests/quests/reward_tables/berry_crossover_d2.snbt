@@ -12,7 +12,7 @@
 				id: "botania:clayconia"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 4
 			id: "A0025E7A372C34E3"
@@ -21,7 +21,7 @@
 				id: "thaumaturge:salis_mundus"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 3
 			id: "4CC97C3EC92830F6"
@@ -30,7 +30,7 @@
 				id: "malum:soul_stained_steel_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "9F8853C09B167A1A"
@@ -39,7 +39,7 @@
 				id: "botania:endoflame"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "8C1A51AA0BF9E531"
@@ -48,7 +48,7 @@
 				id: "thaumaturge:alumentum"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "EE21544F27A29AEA"
@@ -57,7 +57,7 @@
 				id: "malum:alchemical_calx"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "B4D777A5D9D3E7AB"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "1EA55D7D9E99328D"

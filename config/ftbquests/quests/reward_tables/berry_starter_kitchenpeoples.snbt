@@ -12,7 +12,7 @@
 				id: "candlelight:chocolate_mousse"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "FC07C4C60AA886E8"
@@ -21,7 +21,7 @@
 				id: "bakery:pudding"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "B01CB4ACED299F35"
@@ -30,7 +30,7 @@
 				id: "vinery:apple_mash"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "5C5CD1CBF87AA407"
@@ -39,7 +39,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "843B88BD3842C163"
@@ -48,7 +48,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "4CBA0F7C5E9B8752"
@@ -57,7 +57,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "3DC94F3397ABD2BF"

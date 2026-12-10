@@ -12,7 +12,7 @@
 				id: "farm_and_charm:dough"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "388FB8C3A43CE959"
@@ -21,7 +21,7 @@
 				id: "vinery:red_grape"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "C29BE72314C1B8A9"
@@ -30,7 +30,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "130FA35DF8334D3E"
@@ -39,7 +39,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "7141FB2D26284E23"
@@ -48,7 +48,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "07551154785B34D0"

@@ -12,7 +12,7 @@
 				id: "botania:dreadthorn"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "06B5F7DFD4BEFBD4"
@@ -21,7 +21,7 @@
 				id: "masterfulbotany:kvasir_blood"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "D3293CC22FA8D269"
@@ -30,7 +30,7 @@
 				id: "botania:gourmaryllis"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "79A55A5A3B321C74"
@@ -39,7 +39,7 @@
 				id: "botania:hopperhock"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "069A656796D11BFE"
@@ -48,7 +48,7 @@
 				id: "botania:apothecary_default"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "15AE355398A7D876"
@@ -57,7 +57,7 @@
 				id: "botania:mana_powder"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "9D4D14E00D5A158B"
@@ -66,7 +66,7 @@
 				id: "botania:mana_pool"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "4BD93A3ACB7B775D"
@@ -75,7 +75,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "32E930E7B300D5F7"
@@ -84,7 +84,7 @@
 				id: "minecraft:gold_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "EF5F78F63ED42FBD"

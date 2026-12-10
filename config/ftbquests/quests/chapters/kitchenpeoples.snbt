@@ -4438,7 +4438,7 @@
 		}
 		{
 			height: 28.6d
-			id: "CA9D4A652D868F37"
+			id: "4A9D4A652D868F37"
 			image: "renaissance:textures/quests/px/bg_relics.png"
 			order: -19
 			rotation: 0.0d
@@ -4448,7 +4448,7 @@
 		}
 		{
 			height: 28.6d
-			id: "CA246C24394BF052"
+			id: "4A246C24394BF052"
 			image: "renaissance:block/qpx/frame_relics"
 			order: -18
 			rotation: 0.0d

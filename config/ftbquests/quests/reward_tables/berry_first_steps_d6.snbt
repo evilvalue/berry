@@ -12,7 +12,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "D45103FED8F04E3F"
@@ -21,7 +21,7 @@
 				id: "minecraft:cooked_beef"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 1
 			id: "D9EB3A33EC32686D"
@@ -30,7 +30,7 @@
 				id: "minecraft:stone_pickaxe"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 1
 			id: "C4C4CA102A6C97A5"
@@ -39,7 +39,7 @@
 				id: "minecraft:wooden_pickaxe"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 3
 			id: "E1FCA7319D05B401"
@@ -48,7 +48,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 2
 			id: "C85C61A6AB0527BB"
@@ -57,7 +57,7 @@
 				id: "minecraft:chest"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "57A2F484E1243F9B"
@@ -66,7 +66,7 @@
 				id: "minecraft:redstone"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "020584B704AAE5C3"
@@ -75,7 +75,7 @@
 				id: "minecraft:gold_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 2
 			id: "8F3C2FF1E20A9552"

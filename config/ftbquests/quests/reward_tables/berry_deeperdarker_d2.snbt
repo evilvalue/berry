@@ -12,7 +12,7 @@
 				id: "deeperdarker:angler_fish"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "F4B163C5528907D4"
@@ -21,7 +21,7 @@
 				id: "deeperdarker:echo_sapling"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 1
 			id: "9F39E2FE825A6510"
@@ -30,7 +30,7 @@
 				id: "deeperdarker:sculk_gleam"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 2
 			id: "2C098C70848BF758"
@@ -39,7 +39,7 @@
 				id: "deeperdarker:sculk_stone"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 4
 			id: "BE3E9AD931366AC4"
@@ -48,7 +48,7 @@
 				id: "deeperdarker:cooked_angler_fish"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 2
 			id: "0AAC473014D70486"
@@ -57,7 +57,7 @@
 				id: "deeperdarker:echo_log"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "B1B2D88DD8869F3B"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "34D124356782AE82"

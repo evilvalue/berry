@@ -12,7 +12,7 @@
 				id: "botania:endoflame"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "A71A29C27407AAA9"
@@ -21,7 +21,7 @@
 				id: "masterfulbotany:alfsteel_ingot"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "5C4ECCB2CB5BD062"
@@ -30,7 +30,7 @@
 				id: "extrabotany:challenge_ticket"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "C55D28FCB724AD35"
@@ -39,7 +39,7 @@
 				id: "botania:exoflame"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "03A1D7FCC2D58EDF"
@@ -48,7 +48,7 @@
 				id: "masterfulbotany:alfsteel_pick"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "EC7CB665480802C0"
@@ -57,7 +57,7 @@
 				id: "botania:fallen_kanade"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "E4AFDD1B345C373F"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "BED5BF405EC698EA"

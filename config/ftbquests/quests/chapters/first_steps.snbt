@@ -32,7 +32,7 @@
 		}
 		{
 			height: 27.72d
-			id: "9F5B53DB6485700E"
+			id: "1F5B53DB6485700E"
 			image: "renaissance:textures/quests/px/bg_apotheosis.png"
 			order: -19
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		}
 		{
 			height: 27.72d
-			id: "AD768EB99B767219"
+			id: "2D768EB99B767219"
 			image: "renaissance:block/qpx/frame_apotheosis"
 			order: -18
 			rotation: 0.0d

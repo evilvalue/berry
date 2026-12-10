@@ -17,7 +17,7 @@
 		}
 		{
 			height: 15.5d
-			id: "CED95021DE819A13"
+			id: "4ED95021DE819A13"
 			image: "renaissance:block/qpx/frame_aquamirae"
 			order: -18
 			rotation: 0.0d
@@ -27,7 +27,7 @@
 		}
 		{
 			height: 4.0d
-			id: "8B358C0A1D986787"
+			id: "0B358C0A1D986787"
 			image: "berrytrip:textures/gui/chapters/fishing.png"
 			order: 2
 			rotation: 0.0d
@@ -37,7 +37,7 @@
 		}
 		{
 			height: 7.0d
-			id: "8073492637675BD4"
+			id: "0073492637675BD4"
 			image: "berrytrip:textures/gui/chapters/fishing_mark.png"
 			order: 0
 			rotation: 0.0d

@@ -12,7 +12,7 @@
 				id: "deeperdarker:echo_log"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "BA1519772D78F594"
@@ -21,7 +21,7 @@
 				id: "deeperdarker:gloomslate"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "9FECE7AA43D8FFF9"
@@ -30,7 +30,7 @@
 				id: "deeperdarker:grime_ball"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "F2E030D2AF52504E"
@@ -39,7 +39,7 @@
 				id: "deeperdarker:resonarium"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 2
 			id: "CC748E9777C436A8"
@@ -48,7 +48,7 @@
 				id: "deeperdarker:sculk_stone_bricks"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "F65180F9EA42BA01"
@@ -57,7 +57,7 @@
 				id: "deeperdarker:sculk_transmitter"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 2
 			id: "33E3E1A625E5892B"
@@ -66,7 +66,7 @@
 				id: "deeperdarker:soundproof_glass"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "3069FC49FD4DAA08"
@@ -75,7 +75,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "400BD8E3A60E6F13"

@@ -12,7 +12,7 @@
 				id: "productivebees:black_petrified_honey"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "6CDA4E15D22A49E1"
@@ -21,7 +21,7 @@
 				id: "productivebees:bottler"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "97D0D6D109966F52"
@@ -30,7 +30,7 @@
 				id: "productivebees:catcher"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "46EC2460DB70E92B"
@@ -39,7 +39,7 @@
 				id: "productivebees:configurable_honeycomb"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "ACC3A9895BADE7C6"
@@ -48,7 +48,7 @@
 				id: "productivebees:bee_cage"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "C790B35FE2C65AC7"
@@ -57,7 +57,7 @@
 				id: "productivebees:centrifuge"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "56C48E60B39468DF"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "2A2FD24DB7D53599"

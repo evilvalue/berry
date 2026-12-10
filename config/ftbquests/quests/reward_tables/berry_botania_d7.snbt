@@ -12,7 +12,7 @@
 				id: "masterfulbotany:alfsteel_pick"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "7A89FFF90C989094"
@@ -21,7 +21,7 @@
 				id: "botania:fallen_kanade"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "FC550B861863B680"
@@ -30,7 +30,7 @@
 				id: "masterfulbotany:kvasir_mead"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "F1386A62733A10C2"
@@ -39,7 +39,7 @@
 				id: "botania:fertilizer"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "89A95D19625FAC12"
@@ -48,7 +48,7 @@
 				id: "masterfulbotany:alfsteel_pylon"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "590E2DD47AB621AD"
@@ -57,7 +57,7 @@
 				id: "botania:bubbell"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "3744B8A871FDC52D"
@@ -66,7 +66,7 @@
 				id: "masterfulbotany:alfsteel_sword"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "9AB71800238D8842"
@@ -75,7 +75,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "8CB27ADCA717C789"

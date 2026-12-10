@@ -12,7 +12,7 @@
 				id: "farm_and_charm:yeast"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 4
 			id: "329EDF2F52D4FDB6"
@@ -21,7 +21,7 @@
 				id: "vinery:white_grape"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "3D4BE248FEF0A605"
@@ -30,7 +30,7 @@
 				id: "coffee_delight:cap_black_coffee"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "18383F240DFA4363"
@@ -39,7 +39,7 @@
 				id: "candlelight:chocolate_mousse"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "DE4BC9DA3FE3F6B5"
@@ -48,7 +48,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "8C6FE87A7C0A855B"
@@ -57,7 +57,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "62D851B87207632B"
@@ -66,7 +66,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "CD29C6749F736717"

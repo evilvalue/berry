@@ -12,7 +12,7 @@
 				id: "botania:clayconia"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "EB7F1DAE3BFE6D6A"
@@ -21,7 +21,7 @@
 				id: "masterfulbotany:mana_infuser"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "128B755A8A7CEB6E"
@@ -30,7 +30,7 @@
 				id: "extrabotany:aerialite_ingot"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "D0281DC913473E7D"
@@ -39,7 +39,7 @@
 				id: "botania:endoflame"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "FA5439A2EC0278C9"
@@ -48,7 +48,7 @@
 				id: "masterfulbotany:alfsteel_ingot"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "517B737B18EC2C76"
@@ -57,7 +57,7 @@
 				id: "extrabotany:challenge_ticket"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "43CE61A883345AC2"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "042D70F6E6093744"

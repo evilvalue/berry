@@ -12,7 +12,7 @@
 				id: "starcatcher:glowing_bobber"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 3
 			id: "B8876FAEF20B94E6"
@@ -21,7 +21,7 @@
 				id: "starcatcher:aurora"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 4
 			id: "5480AD1397627265"
@@ -30,7 +30,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "2E836C3863E8C031"
@@ -39,7 +39,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "32B3718B93DF8C60"
@@ -48,7 +48,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "46608AECE2DCA61F"
@@ -57,7 +57,7 @@
 				id: "minecraft:golden_apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "1DC5208F8558D668"
@@ -66,7 +66,7 @@
 				id: "minecraft:cooked_beef"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 3
 			id: "D24937D8ECCB58CE"

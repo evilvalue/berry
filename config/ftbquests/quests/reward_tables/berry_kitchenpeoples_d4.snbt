@@ -12,7 +12,7 @@
 				id: "bakery:cake_dough"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 3
 			id: "7512EE620EC7A63A"
@@ -21,7 +21,7 @@
 				id: "croptopia:rum"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 4
 			id: "E116AE8B0C6A29D2"
@@ -30,7 +30,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "6CBAD26A14762376"
@@ -39,7 +39,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "925B0D2845CE1FF1"
@@ -48,7 +48,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "9D3AC6FDC6427293"

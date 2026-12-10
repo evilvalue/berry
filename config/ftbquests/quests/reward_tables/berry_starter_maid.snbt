@@ -12,7 +12,7 @@
 				id: "touhou_little_maid:snack_cabinet"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 1
 			id: "0EA3F5345BE370C5"
@@ -21,7 +21,7 @@
 				id: "touhou_little_maid:maid_backpack_middle"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "29B35A5D63E60FF4"
@@ -30,7 +30,7 @@
 				id: "touhou_little_maid:model_switcher"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 2
 			id: "CBC565A61C4009DD"
@@ -39,7 +39,7 @@
 				id: "touhou_little_maid:bookshelf"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 4
 			id: "6C0F86C988DB5286"
@@ -48,7 +48,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "83384558896317B1"
@@ -57,7 +57,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "8B74F384E8FDDAF9"
@@ -66,7 +66,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "B9F58770236F77BE"

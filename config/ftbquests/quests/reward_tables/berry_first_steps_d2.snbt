@@ -12,7 +12,7 @@
 				id: "minecraft:oak_log"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 2
 			id: "53759C50A7674899"
@@ -21,7 +21,7 @@
 				id: "minecraft:crafting_table"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 2
 			id: "43A9242C30EB3E7D"
@@ -30,7 +30,7 @@
 				id: "minecraft:cobblestone"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 2
 			id: "4F9E61F72B49857C"
@@ -39,7 +39,7 @@
 				id: "minecraft:white_bed"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 2
 			id: "F90B8518A8056EF7"
@@ -48,7 +48,7 @@
 				id: "minecraft:furnace"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "DF0D6E44FA60A780"
@@ -57,7 +57,7 @@
 				id: "minecraft:torch"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 4
 			id: "72A633769784D0B6"
@@ -66,7 +66,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "0958E5B9117F8CB5"

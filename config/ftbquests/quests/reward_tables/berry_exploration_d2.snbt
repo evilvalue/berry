@@ -12,7 +12,7 @@
 				id: "minecraft:filled_map"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "D78B26DA4A6520F0"
@@ -21,7 +21,7 @@
 				id: "minecraft:compass"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "590917DAEE64FED5"
@@ -30,7 +30,7 @@
 				id: "minecraft:oak_boat"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "7C7C6CEAE31BE1B4"
@@ -39,7 +39,7 @@
 				id: "minecraft:torch"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 4
 			id: "F89581B33495B079"
@@ -48,7 +48,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "A70AB6FA59B979C7"
@@ -57,7 +57,7 @@
 				id: "minecraft:cooked_beef"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 3
 			id: "9B56715D5EB3C559"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "BAFCECD977B9094F"

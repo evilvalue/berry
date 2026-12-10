@@ -12,7 +12,7 @@
 				id: "deeperdarker:warden_upgrade_smithing_template"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "7C0A2E4B81C5420E"
@@ -21,7 +21,7 @@
 				id: "deeperdarker:angler_fish"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "D9269797592FEC38"
@@ -30,7 +30,7 @@
 				id: "deeperdarker:echo_sapling"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 1
 			id: "3C437AFE23BCB47E"
@@ -39,7 +39,7 @@
 				id: "deeperdarker:sculk_gleam"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 2
 			id: "977F342CAC88007B"
@@ -48,7 +48,7 @@
 				id: "deeperdarker:sculk_stone"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 4
 			id: "AF4A7B7F3C95F383"
@@ -57,7 +57,7 @@
 				id: "deeperdarker:cooked_angler_fish"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 3
 			id: "58BCC9D437ED4657"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "17D220A7D67893A5"

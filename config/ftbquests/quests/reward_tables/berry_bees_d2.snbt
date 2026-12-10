@@ -12,7 +12,7 @@
 				id: "productivebees:advanced_oak_beehive"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "E9CAC70671EDC23E"
@@ -21,7 +21,7 @@
 				id: "productivebees:black_petrified_honey"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "5F0E701F5D5D4FE4"
@@ -30,7 +30,7 @@
 				id: "productivebees:bottler"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "6608CFF94CBC3E0D"
@@ -39,7 +39,7 @@
 				id: "productivebees:catcher"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "0EA2395CC7764F1E"
@@ -48,7 +48,7 @@
 				id: "productivebees:configurable_honeycomb"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "6B8E0464FA732A56"
@@ -57,7 +57,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "546F2E0F93CEA45A"
@@ -66,7 +66,7 @@
 				id: "minecraft:gold_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "3E5528FCC3ED12D4"

@@ -12,7 +12,7 @@
 				id: "starcatcher:almighty_worm"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 2
 			id: "001E1550C3F9BDD0"
@@ -21,7 +21,7 @@
 				id: "starcatcher:aquarium"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "8AB399729C120E17"
@@ -30,7 +30,7 @@
 				id: "starcatcher:bobber"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "FE01C444ED06A4A2"
@@ -39,7 +39,7 @@
 				id: "starcatcher:hook"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 4
 			id: "F63EB1831A2EE43E"
@@ -48,7 +48,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "4F7A371897A58D0E"
@@ -57,7 +57,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "09E79AF501C16D1D"
@@ -66,7 +66,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "E53DF3191C3A83B0"

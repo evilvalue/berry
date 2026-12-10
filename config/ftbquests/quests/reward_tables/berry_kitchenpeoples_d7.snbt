@@ -12,7 +12,7 @@
 				id: "bakery:sweet_dough"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 1
 			id: "5B26F11F39926346"
@@ -21,7 +21,7 @@
 				id: "brewery:beer_mug"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 4
 			id: "F731A0ED9DF15952"
@@ -30,7 +30,7 @@
 				id: "croptopia:sushi"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "60657556A5DED78C"
@@ -39,7 +39,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "7C038B5366013541"
@@ -48,7 +48,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "DFF8581C7C980448"
@@ -57,7 +57,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "49E88A18089AEBF8"

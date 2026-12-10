@@ -32,7 +32,7 @@
 		}
 		{
 			height: 20.1d
-			id: "C5DBFB3A5711B102"
+			id: "45DBFB3A5711B102"
 			image: "renaissance:textures/quests/px/bg_enigmatic.png"
 			order: -19
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		}
 		{
 			height: 20.1d
-			id: "D9ED8A9178533D26"
+			id: "59ED8A9178533D26"
 			image: "renaissance:block/qpx/frame_enigmatic"
 			order: -18
 			rotation: 0.0d

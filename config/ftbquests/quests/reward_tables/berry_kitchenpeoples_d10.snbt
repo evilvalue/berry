@@ -12,7 +12,7 @@
 				id: "candlelight:chocolate_mousse"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "59141384AF2ECD2D"
@@ -21,7 +21,7 @@
 				id: "bakery:pudding"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "BAFA516B8C56A912"
@@ -30,7 +30,7 @@
 				id: "croptopia:tea"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "D6EDC9F14930FE6B"
@@ -39,7 +39,7 @@
 				id: "farmersdelight:milk_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "37833500C3EC7413"
@@ -48,7 +48,7 @@
 				id: "minecraft:apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "8ED1366A8BE62D1A"
@@ -57,7 +57,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "389BF52A9EEC4913"
@@ -66,7 +66,7 @@
 				id: "minecraft:honey_bottle"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "DE50D8D46754A44E"
@@ -75,7 +75,7 @@
 				id: "minecraft:golden_apple"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 1
 			id: "1610A3682E7B0A8E"

@@ -12,7 +12,7 @@
 				id: "masterfulbotany:mana_infuser"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "CB24A1CBC74E426C"
@@ -21,7 +21,7 @@
 				id: "extrabotany:aerialite_ingot"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "88B4792862BB49A5"
@@ -30,7 +30,7 @@
 				id: "masterfulbotany:alfsteel_ingot"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "935860CEC34E94DB"
@@ -39,7 +39,7 @@
 				id: "extrabotany:challenge_ticket"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "EC392C46D37560DD"
@@ -48,7 +48,7 @@
 				id: "masterfulbotany:alfsteel_pick"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "C0C143FA3341A656"
@@ -57,7 +57,7 @@
 				id: "masterfulbotany:kvasir_mead"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "D1FACB9FC4565D4C"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "A55BA0D2C8CA51F6"

@@ -12,7 +12,7 @@
 				id: "deeperdarker:soundproof_glass"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 2
 			id: "9D94C2DE288C86C8"
@@ -21,7 +21,7 @@
 				id: "deeperdarker:blooming_stem"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 2
 			id: "03BA65188E888474"
@@ -30,7 +30,7 @@
 				id: "deeperdarker:chiseled_sculk_stone"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 2
 			id: "CB0553757686FD77"
@@ -39,7 +39,7 @@
 				id: "deeperdarker:gloomslate_bricks"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "49245E568C2E9A27"
@@ -48,7 +48,7 @@
 				id: "deeperdarker:grime_brick"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 2
 			id: "7FDE496A9A6717FA"
@@ -57,7 +57,7 @@
 				id: "deeperdarker:polished_sculk_stone"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "E210867631978DDF"
@@ -66,7 +66,7 @@
 				id: "deeperdarker:resonarium_plate"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "157C98C91BF39624"
@@ -75,7 +75,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "EAC1566C122596BA"
@@ -84,7 +84,7 @@
 				id: "minecraft:gold_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "F8D657BB85DE8160"

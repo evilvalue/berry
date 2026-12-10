@@ -12,7 +12,7 @@
 				id: "botania:bubbell"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "1A7324F72929F628"
@@ -21,7 +21,7 @@
 				id: "masterfulbotany:alfsteel_sword"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "9CC6EF24FC54ADDE"
@@ -30,7 +30,7 @@
 				id: "botania:dreadthorn"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "37A051D7DC527FEC"
@@ -39,7 +39,7 @@
 				id: "masterfulbotany:kvasir_blood"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "E23476F4CBEDAB75"
@@ -48,7 +48,7 @@
 				id: "botania:gourmaryllis"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "C95929EDA1BC36FB"
@@ -57,7 +57,7 @@
 				id: "botania:hopperhock"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 1
 			id: "D6616278079ABD7B"
@@ -66,7 +66,7 @@
 				id: "botania:pixie_dust"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 3
 			id: "5F0D105E0B7F1840"
@@ -75,7 +75,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "EB89076A823958D1"
@@ -84,7 +84,7 @@
 				id: "minecraft:gold_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "588A5434E9B21740"

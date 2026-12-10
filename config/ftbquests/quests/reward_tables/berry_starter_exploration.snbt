@@ -12,7 +12,7 @@
 				id: "minecraft:torch"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 4
 			id: "88ED30E66016364C"
@@ -21,7 +21,7 @@
 				id: "minecraft:bread"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 4
 			id: "CAA16EC61C284B29"
@@ -30,7 +30,7 @@
 				id: "minecraft:cooked_beef"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 3
 			id: "B069B45BB1AFC557"
@@ -39,7 +39,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "523CC3FC87AF014F"
@@ -48,7 +48,7 @@
 				id: "minecraft:ender_pearl"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "82B3A14C70254303"
@@ -57,7 +57,7 @@
 				id: "minecraft:sculk"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 1
 			id: "E73D8250177FFE5A"
@@ -66,7 +66,7 @@
 				id: "deeperdarker:resonarium_sword"
 			}
 			weight: 2.0f
-		},
+		}
 		{
 			count: 3
 			id: "8B733104FDA13DA2"

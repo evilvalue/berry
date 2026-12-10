@@ -12,7 +12,7 @@
 				id: "productivebees:advanced_oak_beehive"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "617A48D22EAFE098"
@@ -21,7 +21,7 @@
 				id: "productivebees:bee_cage"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "B80740DF9AF26753"
@@ -30,7 +30,7 @@
 				id: "productivebees:centrifuge"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 2
 			id: "D2149E0BC844EAA8"
@@ -39,7 +39,7 @@
 				id: "productivebees:expansion_box_oak"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "B3AE8F65EE1E2FED"
@@ -48,7 +48,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "1B86D15540950AEA"
@@ -57,7 +57,7 @@
 				id: "minecraft:gold_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "AC5472CF8E10FC08"
@@ -66,7 +66,7 @@
 				id: "minecraft:redstone"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "E2BCE4CD8244E828"

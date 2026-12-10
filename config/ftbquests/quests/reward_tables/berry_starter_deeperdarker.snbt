@@ -12,7 +12,7 @@
 				id: "deeperdarker:sculk_gleam"
 			}
 			weight: 1.0f
-		},
+		}
 		{
 			count: 2
 			id: "CB5A147D41FD2EC2"
@@ -21,7 +21,7 @@
 				id: "deeperdarker:sculk_stone"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 4
 			id: "ACEFD8561E227944"
@@ -30,7 +30,7 @@
 				id: "deeperdarker:cooked_angler_fish"
 			}
 			weight: 5.0f
-		},
+		}
 		{
 			count: 2
 			id: "F44BC92BA978F4B1"
@@ -39,7 +39,7 @@
 				id: "deeperdarker:echo_log"
 			}
 			weight: 3.0f
-		},
+		}
 		{
 			count: 3
 			id: "5963C0505D01D34A"
@@ -48,7 +48,7 @@
 				id: "deeperdarker:gloomslate"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "FEBB89A884B6DEBD"
@@ -57,7 +57,7 @@
 				id: "deeperdarker:grime_ball"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "740ECE8DB8C54B1A"
@@ -66,7 +66,7 @@
 				id: "minecraft:iron_ingot"
 			}
 			weight: 4.0f
-		},
+		}
 		{
 			count: 3
 			id: "D72002244B67F7D3"

@@ -32,7 +32,7 @@
 		}
 		{
 			height: 16.0d
-			id: "FB079D19F8DE4E46"
+			id: "7B079D19F8DE4E46"
 			image: "renaissance:textures/quests/px/bg_eternal_starlight.png"
 			order: -19
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		}
 		{
 			height: 16.0d
-			id: "93916FCC76FE79C5"
+			id: "13916FCC76FE79C5"
 			image: "renaissance:block/qpx/frame_eternal_starlight"
 			order: -18
 			rotation: 0.0d
