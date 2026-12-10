@@ -165,7 +165,7 @@
       <svg class="pxicon" viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="1" width="2" height="8" fill="currentColor"/><rect x="4" y="7" width="2" height="2" fill="currentColor"/><rect x="10" y="7" width="2" height="2" fill="currentColor"/><rect x="6" y="9" width="4" height="2" fill="currentColor"/><rect x="7" y="11" width="2" height="2" fill="currentColor"/><rect x="2" y="14" width="12" height="2" fill="currentColor"/></svg>
       Скачать лаунчер
     </a>
-    <p class="note">Windows 10/11 x64 · <b id="hero-size">≈ 14 МБ</b> · <b id="hero-version">v0.9.27</b></p>
+    <p class="note">Windows 10/11 x64 · <b id="hero-size">≈ 14 МБ</b><span id="hero-version-wrap" style="display:none"> · <b id="hero-version"></b></span></p>
     <span class="count" data-downloads aria-live="polite" title="Скачивания с GitHub"></span>
     <figure class="shot">
       <img src="img/launcher-home.png" alt="Главный экран BerryTrip Launcher" width="1240" height="760">
@@ -198,7 +198,7 @@
     <h2>Скачать</h2>
     <p class="sub">Одна актуальная версия. Данные берутся из последнего релиза на GitHub.</p>
     <div class="dl">
-      <h3>BerryTrip Launcher <span id="dl-version">0.9.27</span></h3>
+      <h3>BerryTrip Launcher <span id="dl-version"></span></h3>
       <div class="meta">Windows 10/11 x64 · установщик · <span id="dl-size">≈ 14 МБ</span></div>
       <a class="btn btn-lg" id="dl-setup" href="https://github.com/evilvalue/prism-berry/releases/latest">
         <svg class="pxicon" viewBox="0 0 16 16" aria-hidden="true"><rect x="7" y="1" width="2" height="8" fill="currentColor"/><rect x="4" y="7" width="2" height="2" fill="currentColor"/><rect x="10" y="7" width="2" height="2" fill="currentColor"/><rect x="6" y="9" width="4" height="2" fill="currentColor"/><rect x="7" y="11" width="2" height="2" fill="currentColor"/><rect x="2" y="14" width="12" height="2" fill="currentColor"/></svg>
@@ -310,10 +310,14 @@
         var assets = release.assets || [];
         var setup = assets.filter(function(a){ return /^BerryTrip-Setup-.*\.exe$/i.test(a.name || ''); })[0];
         var zip = assets.filter(function(a){ return (a.name || '') === 'BerryTrip-win64.zip'; })[0];
-        var version = (release.tag_name || '').replace(/^v/i, '') || '0.9.27';
+        var version = (release.tag_name || '').replace(/^v/i, '');
 
-        set('dl-version', version);
-        set('hero-version', 'v' + version);
+        if (version) {
+          set('dl-version', version);
+          set('hero-version', 'v' + version);
+          var wrap = document.getElementById('hero-version-wrap');
+          if (wrap) wrap.style.display = '';
+        }
         if (setup) {
           set('dl-size', mb(setup.size));
           set('hero-size', mb(setup.size));
@@ -327,6 +331,8 @@
         }
       })
       .catch(function(){
+        // Без ответа GitHub номер версии не рисуем: на сайте не должно быть
+        // старой версии рядом с новой. Кнопки ведут на страницу релиза.
         each('#dl-setup, #hero-download', function(a){ a.href = api; });
         set('dl-hash', 'открой страницу релиза');
       });
