@@ -473,17 +473,6 @@
         }
       ],
       "rolls": 1.0
-    },
-    {
-      "rolls": 1,
-      "bonus_rolls": 0.0,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "thaumaturge:loot_bag_common",
-          "weight": 2
-        }
-      ]
     }
   ],
   "random_sequence": "thaumaturge:gameplay/loot_bag_uncommon"

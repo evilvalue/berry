@@ -514,22 +514,12 @@
       "rolls": 1.0
     },
     {
-      "rolls": 2,
+      "rolls": 1,
       "bonus_rolls": 0.0,
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "thaumaturge:loot_bag_common",
-          "weight": 2
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:enchanted_book",
-          "weight": 2
-        },
-        {
-          "type": "minecraft:item",
-          "name": "thaumaturge:loot_bag_uncommon",
           "weight": 2
         },
         {

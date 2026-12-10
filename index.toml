@@ -10382,15 +10382,15 @@ hash = "b7679b97b90bb3c1ac1b75d0369f4590686f67aca0187e22aab59efbbe061b4e"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_common.json"
-hash = "ada6c73a5bb75a56c49bad2639a030ec8f876bd4608904a3846c05b19cda0218"
+hash = "4890eea9e27a71fff764904fcd7508102d771025a8c6262c729eaab91aa46768"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_rare.json"
-hash = "43ab4a8289be3b7e03bd86d5717447589221518ef7b0398677af38455c2cc465"
+hash = "0703c80c1f043487655c2760d5e29ae81b97a33676acd53ab75899449ffcaa16"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_uncommon.json"
-hash = "cc5f4bdeae463721fef56ed29ac24091aa5dd677c6ead6e0df3251df57a978eb"
+hash = "083a56f0883beb351365caa279dd0c5a81a30f62af5d7d6e0ea6d8ae668f7697"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/gameplay/lore_book.json"
