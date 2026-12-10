@@ -1386,7 +1386,7 @@
 	quest.6922035345AF3B80.quest_desc: [
 		"Смена модели меняет облик горничной."
 	]
-	chapter.5A99FB572DFFA756.title: "[\"\",{\"text\":\"M\",\"color\":\"#FFD6F6\"},{\"text\":\"a\",\"color\":\"#F0A3E3\"},{\"text\":\"l\",\"color\":\"#E070D0\"},{\"text\":\"u\",\"color\":\"#BE4EB6\"},{\"text\":\"m\",\"color\":\"#9C2D9C\"}]"
+	chapter.5A99FB572DFFA756.title: "[\"\",{\"text\":\"М\",\"color\":\"#FFD6F6\"},{\"text\":\"а\",\"color\":\"#F0A3E3\"},{\"text\":\"л\",\"color\":\"#E070D0\"},{\"text\":\"у\",\"color\":\"#BE4EB6\"},{\"text\":\"м\",\"color\":\"#9C2D9C\"}]"
 	chapter.5A99FB572DFFA756.chapter_subtitle: ["Раскалывайте души, собирайте духов, проводите обряды и слушайте Плачущий колодец."]
 	quest.2D7B6821ED620341.title: "Encyclopedia Arcana"
 	quest.2D7B6821ED620341.quest_desc: [
@@ -1862,7 +1862,7 @@
 		"Слитое сознание, золотые угли и большой странный кристалл дают &eКопию Дхармачакры&r."
 	]
 	quest.46C79E5DCAC84020.quest_subtitle: "Украшение на голову."
-	chapter.3B7469E2CA27647D.title: "[\"\",{\"text\":\"T\",\"color\":\"#E6C76B\"},{\"text\":\"h\",\"color\":\"#E0C189\"},{\"text\":\"a\",\"color\":\"#DABBA6\"},{\"text\":\"u\",\"color\":\"#D5B4C4\"},{\"text\":\"m\",\"color\":\"#CFAEE1\"},{\"text\":\"a\",\"color\":\"#C9A8FF\"},{\"text\":\"t\",\"color\":\"#BC99FF\"},{\"text\":\"u\",\"color\":\"#B08AFF\"},{\"text\":\"r\",\"color\":\"#A37AFF\"},{\"text\":\"g\",\"color\":\"#976BFF\"},{\"text\":\"e\",\"color\":\"#8A5CFF\"}]"
+	chapter.3B7469E2CA27647D.title: "[\"\",{\"text\":\"Т\",\"color\":\"#E6C76B\"},{\"text\":\"а\",\"color\":\"#E0C189\"},{\"text\":\"у\",\"color\":\"#DABBA6\"},{\"text\":\"м\",\"color\":\"#CFAEE1\"},{\"text\":\"а\",\"color\":\"#C9A8FF\"},{\"text\":\"т\",\"color\":\"#BC99FF\"},{\"text\":\"у\",\"color\":\"#A37AFF\"},{\"text\":\"р\",\"color\":\"#976BFF\"},{\"text\":\"г\",\"color\":\"#8A5CFF\"}]"
 	chapter.3B7469E2CA27647D.chapter_subtitle: ["От щепотки пыли до Внешних Земель: алхимия, ауромантия, артефакты, големы, инфузия и потустороннее."]
 	quest.3A332DFD117A323C.title: "Осколки магии"
 	quest.3A332DFD117A323C.quest_desc: [

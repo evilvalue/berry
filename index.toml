@@ -262,7 +262,7 @@ hash = "6754109c28c3a9dc33ad573941aaa7b2fe79ba1081f0367bd5696e279593df85"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
-hash = "eccacad33f92ea15a7c11eede5e9c3b6b5056002afd36b08b480d8c083de4254"
+hash = "ff8fe19c033390f0225b8c6dcd8766be2b790daa8cb29eb951c6615cad53d0b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
@@ -270,7 +270,7 @@ hash = "d2a30b068812e3e891f9d147e3d5ebcff23701eff5189f17445bc2821cc6627a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "89339b266f4af8468dd436b74f85dcfc9860eed561bca522de9cfa4caf4b7b44"
+hash = "1c49a823ba61322ad80c611db3686d33e389df9bd3099abd4ed7fdf38f747cae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
@@ -318,7 +318,7 @@ hash = "d7f1ccd89fd33abeed33d6759be0cd5c58f5820dd0494fbef9247b4e04fbdbd8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "55ea6ab44c835e86c0cab591e6279160a7215e3d2cc19d515c6956ab39844275"
+hash = "b5e1cb82aac78a444bae2fdaa93f74997948c21e087660622435fa102d2e650c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/berry_bees_d2.snbt"

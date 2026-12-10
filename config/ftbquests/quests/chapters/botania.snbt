@@ -79,7 +79,7 @@
 				}
 			]
 			x: -10.55d
-			y: 4.3d
+			y: 5.2d
 			dependencies: [ ]
 			icon: {
 				id: "botania:lexicon"
@@ -116,7 +116,7 @@
 				}
 			]
 			x: -8.65d
-			y: 4.15d
+			y: 5.05d
 			icon: {
 				id: "botania:apothecary_default"
 			}
@@ -152,7 +152,7 @@
 				}
 			]
 			x: -6.75d
-			y: -2.75d
+			y: -1.85d
 			icon: {
 				id: "botania:mana_pool"
 			}
@@ -189,7 +189,7 @@
 				}
 			]
 			x: -7.5d
-			y: 5.3d
+			y: 6.2d
 			icon: {
 				id: "botania:mana_spreader"
 			}
@@ -224,7 +224,7 @@
 				}
 			]
 			x: -6.5d
-			y: -4.5d
+			y: -3.6d
 			icon: {
 				id: "botania:mana_powder"
 			}
@@ -260,7 +260,7 @@
 				}
 			]
 			x: -5.15d
-			y: -2.05d
+			y: -1.15d
 			icon: {
 				id: "botania:runic_altar"
 			}
@@ -296,7 +296,7 @@
 				}
 			]
 			x: -3.15d
-			y: -5.4d
+			y: -4.5d
 			icon: {
 				id: "botania:rune_mana"
 			}
@@ -333,7 +333,7 @@
 				}
 			]
 			x: -1.2d
-			y: -8.1d
+			y: -7.2d
 			icon: {
 				id: "botania:terrasteel_ingot"
 			}
@@ -369,7 +369,7 @@
 				}
 			]
 			x: -1.05d
-			y: -10.1d
+			y: -9.2d
 			icon: {
 				id: "extrabotany:aerialite_ingot"
 			}
@@ -405,7 +405,7 @@
 				}
 			]
 			x: 0.3d
-			y: -11.5d
+			y: -10.6d
 			icon: {
 				id: "masterfulbotany:alfsteel_ingot"
 			}
@@ -441,7 +441,7 @@
 				}
 			]
 			x: 1.95d
-			y: -12.55d
+			y: -11.65d
 			icon: {
 				id: "masterfulbotany:alfsteel_pylon"
 			}
@@ -475,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: -6.8d
-			y: 11.45d
+			x: -8.55d
+			y: 10.55d
 			icon: {
 				id: "botania:pure_daisy"
 			}
@@ -511,8 +511,8 @@
 					type: "item"
 				}
 			]
-			x: -5.3d
-			y: 10.1d
+			x: -7.05d
+			y: 9.2d
 			icon: {
 				id: "botania:fertilizer"
 			}
@@ -548,7 +548,7 @@
 				}
 			]
 			x: -4.75d
-			y: -5.2d
+			y: -4.3d
 			icon: {
 				id: "botania:ender_air_bottle"
 			}
@@ -584,7 +584,7 @@
 				}
 			]
 			x: -5.05d
-			y: -3.75d
+			y: -2.85d
 			icon: {
 				id: "botania:mana_mirror"
 			}
@@ -620,7 +620,7 @@
 				}
 			]
 			x: -0.85d
-			y: -3.45d
+			y: -2.55d
 			icon: {
 				id: "botania:mana_ring"
 			}
@@ -656,7 +656,7 @@
 				}
 			]
 			x: -3.85d
-			y: -1.1d
+			y: -0.2d
 			icon: {
 				id: "botania:alchemy_catalyst"
 			}
@@ -692,7 +692,7 @@
 				}
 			]
 			x: 1.95d
-			y: -10.95d
+			y: -10.05d
 			icon: {
 				id: "masterfulbotany:kvasir_blood"
 			}
@@ -727,8 +727,8 @@
 					type: "item"
 				}
 			]
-			x: -1.75d
-			y: 2.25d
+			x: -3.5d
+			y: 1.35d
 			icon: {
 				id: "botania:endoflame"
 			}
@@ -763,8 +763,8 @@
 					type: "item"
 				}
 			]
-			x: -0.05d
-			y: 2.25d
+			x: -1.8d
+			y: 1.35d
 			icon: {
 				id: "botania:hydroangeas"
 			}
@@ -799,8 +799,8 @@
 					type: "item"
 				}
 			]
-			x: 1.7d
-			y: 2.25d
+			x: -0.05d
+			y: 1.35d
 			icon: {
 				id: "botania:gourmaryllis"
 			}
@@ -835,8 +835,8 @@
 					type: "item"
 				}
 			]
-			x: 3.45d
-			y: 2.25d
+			x: 1.7d
+			y: 1.35d
 			icon: {
 				id: "botania:thermalily"
 			}
@@ -871,8 +871,8 @@
 					type: "item"
 				}
 			]
-			x: 5.1d
-			y: 2.85d
+			x: 3.35d
+			y: 1.95d
 			icon: {
 				id: "botania:entropinnyum"
 			}
@@ -907,8 +907,8 @@
 					type: "item"
 				}
 			]
-			x: 6.7d
-			y: 3.15d
+			x: 4.95d
+			y: 2.25d
 			icon: {
 				id: "botania:kekimurus"
 			}
@@ -943,8 +943,8 @@
 					type: "item"
 				}
 			]
-			x: -1.8d
-			y: 4d
+			x: -3.55d
+			y: 3.1d
 			icon: {
 				id: "botania:munchdew"
 			}
@@ -979,8 +979,8 @@
 					type: "item"
 				}
 			]
-			x: -0.05d
-			y: 4d
+			x: -1.8d
+			y: 3.1d
 			icon: {
 				id: "botania:narslimmus"
 			}
@@ -1015,8 +1015,8 @@
 					type: "item"
 				}
 			]
-			x: 1.7d
-			y: 4d
+			x: -0.05d
+			y: 3.1d
 			icon: {
 				id: "botania:rosa_arcana"
 			}
@@ -1051,8 +1051,8 @@
 					type: "item"
 				}
 			]
-			x: 3.45d
-			y: 4d
+			x: 1.7d
+			y: 3.1d
 			icon: {
 				id: "botania:dandelifeon"
 			}
@@ -1087,8 +1087,8 @@
 					type: "item"
 				}
 			]
-			x: 5.05d
-			y: 4.6d
+			x: 3.3d
+			y: 3.7d
 			icon: {
 				id: "botania:shulk_me_not"
 			}
@@ -1123,8 +1123,8 @@
 					type: "item"
 				}
 			]
-			x: 6.65d
-			y: 4.6d
+			x: 4.9d
+			y: 3.7d
 			icon: {
 				id: "botania:spectrolus"
 			}
@@ -1159,8 +1159,8 @@
 					type: "item"
 				}
 			]
-			x: -5.45d
-			y: 12.55d
+			x: -7.2d
+			y: 11.65d
 			icon: {
 				id: "botania:clayconia"
 			}
@@ -1195,8 +1195,8 @@
 					type: "item"
 				}
 			]
-			x: -4.2d
-			y: 11.3d
+			x: -5.95d
+			y: 10.4d
 			icon: {
 				id: "botania:agricarnation"
 			}
@@ -1231,8 +1231,8 @@
 					type: "item"
 				}
 			]
-			x: -2.55d
-			y: 11.9d
+			x: -4.3d
+			y: 11d
 			icon: {
 				id: "botania:hopperhock"
 			}
@@ -1267,8 +1267,8 @@
 					type: "item"
 				}
 			]
-			x: -0.85d
-			y: 11.55d
+			x: -2.6d
+			y: 10.65d
 			icon: {
 				id: "botania:rannuncarpus"
 			}
@@ -1303,8 +1303,8 @@
 					type: "item"
 				}
 			]
-			x: 0.9d
-			y: 11.65d
+			x: -0.85d
+			y: 10.75d
 			icon: {
 				id: "botania:orechid"
 			}
@@ -1339,8 +1339,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 11.6d
+			x: 0.75d
+			y: 10.7d
 			icon: {
 				id: "botania:orechid_ignem"
 			}
@@ -1375,8 +1375,8 @@
 					type: "item"
 				}
 			]
-			x: -1.6d
-			y: 5.75d
+			x: -3.35d
+			y: 4.85d
 			icon: {
 				id: "botania:fallen_kanade"
 			}
@@ -1411,8 +1411,8 @@
 					type: "item"
 				}
 			]
-			x: 0.15d
-			y: 5.75d
+			x: -1.6d
+			y: 4.85d
 			icon: {
 				id: "botania:bellethorn"
 			}
@@ -1447,8 +1447,8 @@
 					type: "item"
 				}
 			]
-			x: 1.9d
-			y: 5.75d
+			x: 0.15d
+			y: 4.85d
 			icon: {
 				id: "botania:dreadthorn"
 			}
@@ -1483,8 +1483,8 @@
 					type: "item"
 				}
 			]
-			x: 3.65d
-			y: 5.75d
+			x: 1.9d
+			y: 4.85d
 			icon: {
 				id: "botania:loonium"
 			}
@@ -1519,8 +1519,8 @@
 					type: "item"
 				}
 			]
-			x: 5.2d
-			y: 6.25d
+			x: 3.45d
+			y: 5.35d
 			icon: {
 				id: "botania:jaded_amaranthus"
 			}
@@ -1555,8 +1555,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: 7.5d
+			x: -3.25d
+			y: 6.6d
 			icon: {
 				id: "botania:exoflame"
 			}
@@ -1591,8 +1591,8 @@
 					type: "item"
 				}
 			]
-			x: 0.25d
-			y: 7.5d
+			x: -1.5d
+			y: 6.6d
 			icon: {
 				id: "botania:pollidisiac"
 			}
@@ -1627,8 +1627,8 @@
 					type: "item"
 				}
 			]
-			x: 2d
-			y: 7.5d
+			x: 0.25d
+			y: 6.6d
 			icon: {
 				id: "botania:bubbell"
 			}
@@ -1663,8 +1663,8 @@
 					type: "item"
 				}
 			]
-			x: 3.6d
-			y: 7.35d
+			x: 1.85d
+			y: 6.45d
 			icon: {
 				id: "botania:daffomill"
 			}
@@ -1699,8 +1699,8 @@
 					type: "item"
 				}
 			]
-			x: -1.7d
-			y: 9.2d
+			x: -3.45d
+			y: 8.3d
 			icon: {
 				id: "botania:mana_distributor"
 			}
@@ -1735,8 +1735,8 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 9.2d
+			x: -1.75d
+			y: 8.3d
 			icon: {
 				id: "botania:spark"
 			}
@@ -1771,8 +1771,8 @@
 					type: "item"
 				}
 			]
-			x: 1.75d
-			y: 9.2d
+			x: 0d
+			y: 8.3d
 			icon: {
 				id: "botania:mana_pylon"
 			}
@@ -1807,8 +1807,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 9d
+			x: 1.75d
+			y: 8.1d
 			icon: {
 				id: "botania:mana_tablet"
 			}
@@ -1843,8 +1843,8 @@
 					type: "item"
 				}
 			]
-			x: 5.05d
-			y: 8.15d
+			x: 3.3d
+			y: 7.25d
 			icon: {
 				id: "botania:mana_diamond"
 			}
@@ -1879,8 +1879,8 @@
 					type: "item"
 				}
 			]
-			x: 6.65d
-			y: 8.3d
+			x: 4.9d
+			y: 7.4d
 			icon: {
 				id: "botania:mana_pearl"
 			}
@@ -1916,7 +1916,7 @@
 				}
 			]
 			x: 0.55d
-			y: -4.35d
+			y: -3.45d
 			icon: {
 				id: "botania:mana_ring_greater"
 			}
@@ -1952,7 +1952,7 @@
 				}
 			]
 			x: 1.4d
-			y: -3.15d
+			y: -2.25d
 			icon: {
 				id: "botania:travel_belt"
 			}
@@ -1988,7 +1988,7 @@
 				}
 			]
 			x: -1.45d
-			y: -5.1d
+			y: -4.2d
 			icon: {
 				id: "botania:rune_air"
 			}
@@ -2024,7 +2024,7 @@
 				}
 			]
 			x: 0.05d
-			y: -6.05d
+			y: -5.15d
 			icon: {
 				id: "botania:rune_earth"
 			}
@@ -2060,7 +2060,7 @@
 				}
 			]
 			x: 1.75d
-			y: -5.45d
+			y: -4.55d
 			icon: {
 				id: "botania:rune_water"
 			}
@@ -2096,7 +2096,7 @@
 				}
 			]
 			x: 3.25d
-			y: -4.15d
+			y: -3.25d
 			icon: {
 				id: "botania:rune_fire"
 			}
@@ -2132,7 +2132,7 @@
 				}
 			]
 			x: 5.1d
-			y: -3.65d
+			y: -2.75d
 			icon: {
 				id: "botania:rune_spring"
 			}
@@ -2168,7 +2168,7 @@
 				}
 			]
 			x: 7.15d
-			y: -4.4d
+			y: -3.5d
 			icon: {
 				id: "botania:rune_summer"
 			}
@@ -2204,7 +2204,7 @@
 				}
 			]
 			x: 8.75d
-			y: -5.15d
+			y: -4.25d
 			icon: {
 				id: "botania:rune_autumn"
 			}
@@ -2240,7 +2240,7 @@
 				}
 			]
 			x: 10.55d
-			y: -5.15d
+			y: -4.25d
 			icon: {
 				id: "botania:rune_winter"
 			}
@@ -2276,7 +2276,7 @@
 				}
 			]
 			x: -3.65d
-			y: -2.95d
+			y: -2.05d
 			icon: {
 				id: "botania:manasteel_chestplate"
 			}
@@ -2312,7 +2312,7 @@
 				}
 			]
 			x: -2.2d
-			y: -2d
+			y: -1.1d
 			icon: {
 				id: "botania:elementium_ingot"
 			}
@@ -2348,7 +2348,7 @@
 				}
 			]
 			x: -0.55d
-			y: -1.85d
+			y: -0.95d
 			icon: {
 				id: "botania:elementium_sword"
 			}
@@ -2384,7 +2384,7 @@
 				}
 			]
 			x: 3.5d
-			y: -8.2d
+			y: -7.3d
 			icon: {
 				id: "botania:terra_pick"
 			}
@@ -2420,7 +2420,7 @@
 				}
 			]
 			x: 5.1d
-			y: -8.9d
+			y: -8d
 			icon: {
 				id: "botania:terra_sword"
 			}
@@ -2456,7 +2456,7 @@
 				}
 			]
 			x: 6.8d
-			y: -9.3d
+			y: -8.4d
 			icon: {
 				id: "botania:terra_axe"
 			}
@@ -2492,7 +2492,7 @@
 				}
 			]
 			x: 8.25d
-			y: -8.55d
+			y: -7.65d
 			icon: {
 				id: "botania:terraform_rod"
 			}
@@ -2528,7 +2528,7 @@
 				}
 			]
 			x: 2.1d
-			y: -7.15d
+			y: -6.25d
 			icon: {
 				id: "botania:alfheim_portal"
 			}
@@ -2564,7 +2564,7 @@
 				}
 			]
 			x: 4.85d
-			y: -7.1d
+			y: -6.2d
 			icon: {
 				id: "botania:dreamwood_log"
 			}
@@ -2600,7 +2600,7 @@
 				}
 			]
 			x: 6.5d
-			y: -7.55d
+			y: -6.65d
 			icon: {
 				id: "botania:dragonstone"
 			}
@@ -2636,7 +2636,7 @@
 				}
 			]
 			x: 8.05d
-			y: -7.05d
+			y: -6.15d
 			icon: {
 				id: "botania:pixie_dust"
 			}
@@ -2672,7 +2672,7 @@
 				}
 			]
 			x: 3.4d
-			y: -5.95d
+			y: -5.05d
 			icon: {
 				id: "botania:gaia_pylon"
 			}
@@ -2708,7 +2708,7 @@
 				}
 			]
 			x: 5.05d
-			y: -5.4d
+			y: -4.5d
 			icon: {
 				id: "botania:gaia_ingot"
 			}
@@ -2744,7 +2744,7 @@
 				}
 			]
 			x: 6.6d
-			y: -5.9d
+			y: -5d
 			icon: {
 				id: "botania:gaia_spreader"
 			}
@@ -2780,7 +2780,7 @@
 				}
 			]
 			x: 0.5d
-			y: -7.9d
+			y: -7d
 			icon: {
 				id: "extrabotany:elementium_hammer"
 			}
@@ -2816,7 +2816,7 @@
 				}
 			]
 			x: 1.95d
-			y: -8.8d
+			y: -7.9d
 			icon: {
 				id: "extrabotany:challenge_ticket"
 			}
@@ -2852,7 +2852,7 @@
 				}
 			]
 			x: 0.65d
-			y: -9.75d
+			y: -8.85d
 			icon: {
 				id: "masterfulbotany:alfsteel_sword"
 			}
@@ -2888,7 +2888,7 @@
 				}
 			]
 			x: 3.4d
-			y: -9.95d
+			y: -9.05d
 			icon: {
 				id: "masterfulbotany:alfsteel_pick"
 			}
@@ -2924,7 +2924,7 @@
 				}
 			]
 			x: 5.2d
-			y: -10.5d
+			y: -9.6d
 			icon: {
 				id: "masterfulbotany:mana_infuser"
 			}
@@ -2960,7 +2960,7 @@
 				}
 			]
 			x: 4d
-			y: -11.45d
+			y: -10.55d
 			icon: {
 				id: "masterfulbotany:kvasir_mead"
 			}
