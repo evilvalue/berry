@@ -258,43 +258,43 @@ hash = "7149feec99eebd6c13911bee412d5fadec9f4b4dfceecea10766e359b1512b1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "6754109c28c3a9dc33ad573941aaa7b2fe79ba1081f0367bd5696e279593df85"
+hash = "afe1f882b5125d897ef22daf23053c65544540f5283dd99dd639dba87143446e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
-hash = "ff8fe19c033390f0225b8c6dcd8766be2b790daa8cb29eb951c6615cad53d0b2"
+hash = "83d03b1c6a6738b7c96070df90da2059097b7e1b2aeaa26f10b6dd7394508395"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "d2a30b068812e3e891f9d147e3d5ebcff23701eff5189f17445bc2821cc6627a"
+hash = "6be1c5a25fd8fab100072166d1e3e10d5bbd5be70bb3bcc52da91f692383b245"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "1c49a823ba61322ad80c611db3686d33e389df9bd3099abd4ed7fdf38f747cae"
+hash = "1415dd9833f45c856184e8c5fe5927cc7647cad65922531bc7c18d665c32a6df"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "645975fbdbd893c621b351ecbb2b068eb117af2572d4ff53d2841910a48c74ed"
+hash = "c973bf13dfc5d12f2b641a2e3619376abe3c699a0e7c200670b138d1252682fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "c7910055f2afa3fc574db59c6c758c5abc71da999c0dc6b94982f534ce20859a"
+hash = "88b54da43793669d9145e178a4ea21d42e7c3cfa91ceb78cc96ceee352a1dc02"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "bf2792a00e26980e05d7df66799ea6c0822a84fab13ae2e71ffa8ee8f5580b2d"
+hash = "80089c3eefd45875dd43ffc1facfc5b3d9fc420e8e7758806086f082b3eff9c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "015a92a325d2117c53aa8ceaa0ba734b30e27cd255cd22272bdc26ec930166cf"
+hash = "02d03b4726b793cffb71f2478915bbdef0ade77d0e1e542da6e8e08f40e41bcc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "9350f70710c382f6e66bf2f4cd4fa1ed4d381422fed19bb2e0b4f15cb5a0b76f"
+hash = "7c2dc2b214695c7a7a0580c9232e3c4f74e925e99c501cd60003988408a9057a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "1ffcb917f136aeed87e0cf9279ad14f7992ee8e12edf1067c18a25d8d1b9f5d0"
+hash = "db3e9e80248fdc656af8d82bc3164ad54042e9db97c513c6737637cfc5aa0207"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
@@ -302,7 +302,7 @@ hash = "f09bd1132e882d09af817aed386a369e28f72a53528045a9a3225efa0d55bca3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "0d09d8805f93331f04b1de4540a7225d6304acf7fd003265db1409c5ccd40fa0"
+hash = "7a73793d2962c7d2386198c9b9b369288b0cd002aa4b82ebb2f35a948022ce2e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -10225,6 +10225,22 @@ file = "kubejs/data/minecraft/loot_table/chests/ancient_city.json"
 hash = "437ec69b2b0df9a72317422d9b0a53e890e600d63582173e6bac0893354186ae"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/chests/bastion_bridge.json"
+hash = "d40017892876d3dd8bc5fd554a576103e1966589d45fc39fbf2b4fe7e22ce4a3"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/bastion_hoglin_stable.json"
+hash = "68e48d178887fedc3607a94e32d3e326763cecd347cc91178f05379461325494"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/bastion_other.json"
+hash = "368b7f4ee6ec023307287d279dda2a0e3c42b938c8d8d35f4afd9c7b5b10b720"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/bastion_treasure.json"
+hash = "f2e9f746a51edbdc5ac37610c0075bf74938dea4710344f9db400eb0ff51ad26"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/chests/buried_treasure.json"
 hash = "c2fc0849fb1c7fe05c3fbcb3fe28dcf4c387583409f061cf471f20a0ad5e963e"
 
@@ -10249,6 +10265,10 @@ file = "kubejs/data/minecraft/loot_table/chests/pillager_outpost.json"
 hash = "bd47e6a2c574cd49ad66679b029e2b60fb6fe269f5f600222c54823b2eae7f11"
 
 [[files]]
+file = "kubejs/data/minecraft/loot_table/chests/ruined_portal.json"
+hash = "4798da1345665935c1eb0789b7ea7604a61fcac211a3f524cb1014b94bd40b8d"
+
+[[files]]
 file = "kubejs/data/minecraft/loot_table/chests/shipwreck_supply.json"
 hash = "52c81e1cb5492fa1fcdf97f2c89ecb53c823e2717a8abddb3a8638002ad711ea"
 
@@ -10271,6 +10291,38 @@ hash = "1d58ded9fa8ce1d884f3627c82a3560b2755391ae5ef64a415edaa8915eb9278"
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/stronghold_library.json"
 hash = "498fe4b3a4de9216dc036c0598ae09cec7f0d37869f2a0a59d974db36f309e93"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/corridor.json"
+hash = "163d972085a87ce551c514a14931765a7a85c76857c6f667bc97a6b9ba9ea5ce"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_common.json"
+hash = "e7984d369cd292d635005d8ca285bb9ed3215c690b36fd92b1756a13795c2ae1"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_common.json"
+hash = "98e45ec22006d9f67a787f4f01dfa9a5ded4e6d833f1936051fabc7656ec0caf"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_rare.json"
+hash = "bbf1356352daef068ea073136a145f7b6c97fccf135347c0570f5a701fb99e45"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_unique.json"
+hash = "dc01269d27d69ca576fc0d3a85bf772ee4e7991a4dbf33d15599b27e6c0bfd58"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_rare.json"
+hash = "9d148a4e8a2f9492359fd38ef28325eaa897d88b3071de0fb0be9ad5ccbfab27"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_unique.json"
+hash = "e9c66e281375403cb3e0b19ca0ae407c72197533bdae1140f6df4afd6bfd0ada"
+
+[[files]]
+file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/supply.json"
+hash = "951bb0db0305ebe615a4b8add926580a275398fc2159dc5bd46dae0c27365600"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/woodland_mansion.json"

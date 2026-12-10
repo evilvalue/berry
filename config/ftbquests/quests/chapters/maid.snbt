@@ -59,7 +59,7 @@
 				{
 					id: "1EC2768E6B5F63F6"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 				{
 					id: "7DA98F0A80EC0253"
@@ -96,7 +96,7 @@
 				{
 					id: "0ED11328B1A64723"
 					type: "xp"
-					xp: 20
+					xp: 45
 				}
 				{
 					id: "3A7E7A48969309F6"
@@ -131,7 +131,7 @@
 				{
 					id: "294F72BA9E1E4061"
 					type: "xp"
-					xp: 20
+					xp: 70
 				}
 				{
 					id: "1F7B30C49B57D7DC"
@@ -167,7 +167,7 @@
 				{
 					id: "4F842E1CE1BD01EF"
 					type: "xp"
-					xp: 20
+					xp: 100
 				}
 				{
 					id: "66C3683CF071D5D7"
@@ -203,7 +203,7 @@
 				{
 					id: "5E2F027AAC9E7C47"
 					type: "xp"
-					xp: 20
+					xp: 70
 				}
 				{
 					id: "16B66D83BC633DFD"
@@ -239,7 +239,7 @@
 				{
 					id: "60656299520F2CFE"
 					type: "xp"
-					xp: 20
+					xp: 70
 				}
 				{
 					id: "5D8ED1EEEC556EAD"
@@ -275,7 +275,7 @@
 				{
 					id: "4DA5BF583D3E8DE3"
 					type: "xp"
-					xp: 20
+					xp: 70
 				}
 				{
 					id: "66F4610104EA7848"
@@ -311,7 +311,7 @@
 				{
 					id: "2387DFAAC47AC3A7"
 					type: "xp"
-					xp: 20
+					xp: 100
 				}
 				{
 					id: "0621497C461D8B8B"
