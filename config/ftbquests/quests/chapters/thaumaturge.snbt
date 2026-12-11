@@ -414,8 +414,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -0.0d
+			x: 16.64d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -450,8 +450,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: -0.0d
+			x: 19.29d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -485,8 +485,8 @@
 					type: "item"
 				}
 			]
-			x: 13.6d
-			y: -0.0d
+			x: 21.99d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -520,8 +520,8 @@
 					type: "item"
 				}
 			]
-			x: 17.4d
-			y: -0.0d
+			x: 28.19d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -555,8 +555,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: -0.0d
+			x: 28.19d
+			y: -2.12d
 		}
 		{
 			dependencies: [
@@ -590,8 +590,8 @@
 					type: "item"
 				}
 			]
-			x: 17.4d
-			y: 3.0d
+			x: 21.99d
+			y: -0.87d
 		}
 		{
 			dependencies: [
@@ -624,8 +624,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: 6.0d
+			x: 21.01d
+			y: -1.79d
 		}
 		{
 			dependencies: [
@@ -659,8 +659,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: 3.0d
+			x: 23.29d
+			y: -0.52d
 		}
 		{
 			dependencies: [
@@ -697,8 +697,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 16.5d
+			x: 20.06d
+			y: -0.84d
 		}
 		{
 			dependencies: [
@@ -734,8 +734,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 22.5d
+			x: 21.99d
+			y: 0.83d
 		}
 		{
 			dependencies: [
@@ -770,8 +770,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 13.5d
+			x: 26.49d
+			y: -2.92d
 		}
 		{
 			dependencies: [
@@ -806,8 +806,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 15.0d
+			x: 24.79d
+			y: -2.92d
 		}
 		{
 			dependencies: [
@@ -841,8 +841,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -4.5d
+			x: 28.19d
+			y: -0.52d
 		}
 		{
 			dependencies: [
@@ -875,8 +875,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 12.0d
+			x: 26.93d
+			y: -0.05d
 		}
 		{
 			dependencies: [
@@ -909,8 +909,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 9.0d
+			x: 29.49d
+			y: -0.17d
 		}
 		{
 			dependencies: [
@@ -954,8 +954,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 10.5d
+			x: 26.49d
+			y: -1.32d
 		}
 		{
 			dependencies: [
@@ -989,8 +989,8 @@
 					type: "observation"
 				}
 			]
-			x: 25.0d
-			y: 7.5d
+			x: 56.79d
+			y: 0.63d
 		}
 		{
 			dependencies: [
@@ -1025,8 +1025,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: -6.0d
+			x: 38.89d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -1060,8 +1060,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 4.5d
+			x: 44.79d
+			y: -5.42d
 		}
 		{
 			dependencies: [
@@ -1097,8 +1097,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 1.5d
+			x: 46.34d
+			y: -1.92d
 		}
 		{
 			dependencies: [
@@ -1133,8 +1133,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -10.5d
+			x: 43.64d
+			y: -6.47d
 		}
 		{
 			dependencies: [
@@ -1169,8 +1169,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -7.5d
+			x: 43.24d
+			y: -1.67d
 		}
 		{
 			dependencies: [
@@ -1207,8 +1207,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 6.0d
+			x: 41.54d
+			y: -0.87d
 		}
 		{
 			dependencies: [
@@ -1243,8 +1243,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 3.0d
+			x: 44.89d
+			y: -1.66d
 		}
 		{
 			dependencies: [
@@ -1287,8 +1287,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -0.0d
+			x: 43.24d
+			y: 0.03d
 		}
 		{
 			dependencies: [
@@ -1326,8 +1326,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 28.5d
+			x: 43.24d
+			y: 1.73d
 		}
 		{
 			dependencies: [
@@ -1364,8 +1364,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 25.5d
+			x: 41.54d
+			y: -2.47d
 		}
 		{
 			dependencies: [
@@ -1401,8 +1401,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -16.5d
+			x: 37.74d
+			y: 0.03d
 		}
 		{
 			dependencies: [
@@ -1437,8 +1437,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -15.0d
+			x: 35.09d
+			y: 0.03d
 		}
 		{
 			dependencies: [
@@ -1473,8 +1473,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -15.0d
+			x: 35.09d
+			y: -2.62d
 		}
 		{
 			dependencies: [
@@ -1508,8 +1508,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 7.5d
+			x: 36.34d
+			y: -3.07d
 		}
 		{
 			dependencies: [
@@ -1543,8 +1543,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 4.5d
+			x: 33.79d
+			y: -2.98d
 		}
 		{
 			dependencies: [
@@ -1579,8 +1579,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 12.0d
+			x: 34.29d
+			y: 2.63d
 		}
 		{
 			dependencies: [
@@ -1623,8 +1623,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -6.0d
+			x: 43.64d
+			y: -8.17d
 		}
 		{
 			dependencies: [
@@ -1667,8 +1667,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -12.0d
+			x: 43.64d
+			y: -9.87d
 		}
 		{
 			dependencies: [
@@ -1703,8 +1703,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 10.5d
+			x: 45.34d
+			y: -9.87d
 		}
 		{
 			dependencies: [
@@ -1741,8 +1741,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -1.5d
+			x: 43.64d
+			y: -11.77d
 		}
 		{
 			dependencies: [
@@ -1775,8 +1775,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 43.5d
+			x: 44.79d
+			y: -11.08d
 		}
 		{
 			dependencies: [
@@ -1809,8 +1809,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 40.5d
+			x: 42.55d
+			y: -12.55d
 		}
 		{
 			dependencies: [
@@ -1845,8 +1845,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 37.5d
+			x: 46.54d
+			y: -12.57d
 		}
 		{
 			dependencies: [
@@ -1882,8 +1882,8 @@
 					type: "item"
 				}
 			]
-			x: 63.0d
-			y: 3.0d
+			x: 40.74d
+			y: -12.57d
 		}
 		{
 			dependencies: [
@@ -1918,8 +1918,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 15.0d
+			x: 41.94d
+			y: -8.17d
 		}
 		{
 			dependencies: [
@@ -1962,8 +1962,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 34.5d
+			x: 46.54d
+			y: -10.97d
 		}
 		{
 			dependencies: [
@@ -1998,8 +1998,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 31.5d
+			x: 43.64d
+			y: -13.67d
 		}
 		{
 			dependencies: [
@@ -2034,8 +2034,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 28.5d
+			x: 40.74d
+			y: -10.97d
 		}
 		{
 			dependencies: [
@@ -2080,8 +2080,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 31.5d
+			x: 43.64d
+			y: -16.27d
 		}
 		{
 			dependencies: [
@@ -2123,8 +2123,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 28.5d
+			x: 43.64d
+			y: -18.92d
 		}
 		{
 			dependencies: [
@@ -2169,8 +2169,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 25.5d
+			x: 45.34d
+			y: -8.17d
 		}
 		{
 			dependencies: [
@@ -2206,8 +2206,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: 21.0d
+			x: 47.04d
+			y: -8.17d
 		}
 		{
 			dependencies: [
@@ -2244,8 +2244,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -22.5d
+			x: 49.89d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -2280,8 +2280,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -37.5d
+			x: 57.64d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -2323,8 +2323,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: -6.0d
+			x: 58.49d
+			y: -1.07d
 		}
 		{
 			dependencies: [
@@ -2361,8 +2361,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 28.5d
+			x: 60.19d
+			y: -1.07d
 		}
 		{
 			dependencies: [
@@ -2397,8 +2397,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: 18.0d
+			x: 61.79d
+			y: -1.07d
 		}
 		{
 			dependencies: [
@@ -2432,8 +2432,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: -3.0d
+			x: 60.14d
+			y: -6.57d
 		}
 		{
 			dependencies: [
@@ -2468,8 +2468,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 22.5d
+			x: 58.44d
+			y: -6.57d
 		}
 		{
 			dependencies: [
@@ -2503,8 +2503,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 19.5d
+			x: 61.84d
+			y: -6.57d
 		}
 		{
 			dependencies: [
@@ -2535,8 +2535,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 51.6d
-			y: 25.5d
+			x: 34.14d
+			y: -24.27d
 		}
 		{
 			dependencies: [
@@ -2569,8 +2569,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 59.2d
-			y: 16.5d
+			x: 29.89d
+			y: -2.12d
 		}
 		{
 			dependencies: [
@@ -2605,8 +2605,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: -9.0d
+			x: 55.14d
+			y: -7.37d
 		}
 		{
 			dependencies: [
@@ -2642,8 +2642,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 13.5d
+			x: 56.84d
+			y: -8.17d
 		}
 		{
 			dependencies: [
@@ -2679,8 +2679,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 10.5d
+			x: 53.44d
+			y: -7.37d
 		}
 		{
 			dependencies: [
@@ -2716,8 +2716,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 7.5d
+			x: 55.14d
+			y: -9.07d
 		}
 		{
 			dependencies: [
@@ -2754,8 +2754,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: 16.5d
+			x: 55.14d
+			y: -10.77d
 		}
 		{
 			dependencies: [
@@ -2790,8 +2790,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: -15.0d
+			x: 65.39d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -2821,8 +2821,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 47.8d
-			y: 4.5d
+			x: 71.39d
+			y: -2.12d
 		}
 		{
 			dependencies: [
@@ -2857,8 +2857,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -25.5d
+			x: 67.99d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -2894,8 +2894,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -13.5d
+			x: 65.39d
+			y: -5.52d
 		}
 		{
 			dependencies: [
@@ -2929,8 +2929,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 7.5d
+			x: 66.64d
+			y: -5.97d
 		}
 		{
 			dependencies: [
@@ -2964,8 +2964,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 4.5d
+			x: 64.09d
+			y: -5.88d
 		}
 		{
 			dependencies: [
@@ -3001,8 +3001,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -16.5d
+			x: 64.89d
+			y: -1.87d
 		}
 		{
 			dependencies: [
@@ -3036,8 +3036,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 1.5d
+			x: 63.64d
+			y: -1.42d
 		}
 		{
 			dependencies: [
@@ -3071,8 +3071,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -1.5d
+			x: 66.19d
+			y: -1.51d
 		}
 		{
 			dependencies: [
@@ -3107,8 +3107,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -22.5d
+			x: 56.84d
+			y: -6.57d
 		}
 		{
 			dependencies: [
@@ -3143,8 +3143,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -16.5d
+			x: 69.69d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -3179,8 +3179,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: 13.5d
+			x: 69.69d
+			y: -2.12d
 		}
 		{
 			dependencies: [
@@ -3215,8 +3215,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: 1.5d
+			x: 71.39d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -3250,8 +3250,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: 13.5d
+			x: 74.04d
+			y: -3.82d
 		}
 		{
 			dependencies: [
@@ -3281,8 +3281,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 47.8d
-			y: 25.5d
+			x: 49.89d
+			y: 16.93d
 		}
 		{
 			dependencies: [
@@ -3317,8 +3317,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -4.5d
+			x: 58.49d
+			y: 0.63d
 		}
 		{
 			dependencies: [
@@ -3353,8 +3353,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: 19.5d
+			x: 58.49d
+			y: 2.33d
 		}
 		{
 			dependencies: [
@@ -3384,8 +3384,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 44.0d
-			y: -21.0d
+			x: 53.49d
+			y: 0.63d
 		}
 		{
 			dependencies: [
@@ -3419,8 +3419,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -19.5d
+			x: 55.19d
+			y: 0.63d
 		}
 		{
 			dependencies: [
@@ -3451,8 +3451,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 51.6d
-			y: -4.5d
+			x: 49.89d
+			y: 18.63d
 		}
 		{
 			dependencies: [
@@ -3487,8 +3487,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -25.5d
+			x: 55.19d
+			y: 2.33d
 		}
 		{
 			dependencies: [
@@ -3522,8 +3522,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: -1.5d
+			x: 55.19d
+			y: 4.03d
 		}
 		{
 			dependencies: [
@@ -3559,8 +3559,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: 4.5d
+			x: 55.19d
+			y: 5.73d
 		}
 		{
 			dependencies: [
@@ -3596,8 +3596,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -9.0d
+			x: 37.74d
+			y: 9.18d
 		}
 		{
 			dependencies: [
@@ -3632,8 +3632,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 24.0d
+			x: 35.09d
+			y: 14.13d
 		}
 		{
 			dependencies: [
@@ -3668,8 +3668,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 21.0d
+			x: 40.39d
+			y: 13.33d
 		}
 		{
 			dependencies: [
@@ -3706,8 +3706,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -7.5d
+			x: 32.09d
+			y: 0.03d
 		}
 		{
 			dependencies: [
@@ -3741,8 +3741,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 22.5d
+			x: 31.00d
+			y: -0.75d
 		}
 		{
 			dependencies: [
@@ -3776,8 +3776,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 19.5d
+			x: 32.54d
+			y: -1.22d
 		}
 		{
 			dependencies: [
@@ -3811,8 +3811,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 16.5d
+			x: 32.69d
+			y: 1.23d
 		}
 		{
 			dependencies: [
@@ -3846,8 +3846,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 13.5d
+			x: 31.07d
+			y: 0.90d
 		}
 		{
 			dependencies: [
@@ -3882,8 +3882,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 9.0d
+			x: 35.89d
+			y: 2.63d
 		}
 		{
 			dependencies: [
@@ -3927,8 +3927,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -21.0d
+			x: 35.09d
+			y: 7.63d
 		}
 		{
 			dependencies: [
@@ -3964,8 +3964,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -4.5d
+			x: 35.09d
+			y: 9.33d
 		}
 		{
 			dependencies: [
@@ -4001,8 +4001,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -18.0d
+			x: 40.39d
+			y: 6.73d
 		}
 		{
 			dependencies: [
@@ -4036,8 +4036,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -6.0d
+			x: 40.39d
+			y: 10.03d
 		}
 		{
 			dependencies: [
@@ -4073,8 +4073,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 19.5d
+			x: 40.39d
+			y: 11.73d
 		}
 		{
 			dependencies: [
@@ -4110,8 +4110,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 16.5d
+			x: 42.09d
+			y: 10.03d
 		}
 		{
 			dependencies: [
@@ -4146,8 +4146,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -9.0d
+			x: 35.09d
+			y: 10.93d
 		}
 		{
 			dependencies: [
@@ -4182,8 +4182,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 13.5d
+			x: 33.39d
+			y: 10.93d
 		}
 		{
 			dependencies: [
@@ -4217,8 +4217,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 18.0d
+			x: 35.09d
+			y: 12.53d
 		}
 		{
 			dependencies: [
@@ -4253,8 +4253,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -7.5d
+			x: 33.39d
+			y: 7.63d
 		}
 		{
 			dependencies: [
@@ -4289,8 +4289,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 19.5d
+			x: 33.39d
+			y: 5.93d
 		}
 		{
 			dependencies: [
@@ -4325,8 +4325,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 16.5d
+			x: 31.69d
+			y: 7.63d
 		}
 		{
 			dependencies: [
@@ -4360,8 +4360,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -10.5d
+			x: 35.09d
+			y: 5.93d
 		}
 		{
 			dependencies: [
@@ -4396,8 +4396,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 13.5d
+			x: 35.09d
+			y: 4.23d
 		}
 		{
 			dependencies: [
@@ -4433,8 +4433,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -13.5d
+			x: 42.09d
+			y: 6.73d
 		}
 		{
 			dependencies: [
@@ -4470,8 +4470,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 10.5d
+			x: 42.09d
+			y: 5.03d
 		}
 		{
 			dependencies: [
@@ -4506,8 +4506,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 7.5d
+			x: 42.09d
+			y: 8.43d
 		}
 		{
 			dependencies: [
@@ -4543,8 +4543,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 4.5d
+			x: 43.79d
+			y: 6.73d
 		}
 		{
 			dependencies: [
@@ -4579,8 +4579,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 16.5d
+			x: 60.14d
+			y: -8.27d
 		}
 		{
 			dependencies: [
@@ -4614,8 +4614,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -10.5d
+			x: 36.04d
+			y: 16.93d
 		}
 		{
 			dependencies: [
@@ -4651,8 +4651,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: 10.5d
+			x: 36.04d
+			y: 15.23d
 		}
 		{
 			dependencies: [
@@ -4688,8 +4688,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: 10.5d
+			x: 34.34d
+			y: 16.93d
 		}
 		{
 			dependencies: [
@@ -4721,8 +4721,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 40.2d
-			y: -40.5d
+			x: 45.54d
+			y: 7.13d
 		}
 		{
 			dependencies: [
@@ -4765,8 +4765,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: -12.0d
+			x: 37.74d
+			y: 16.93d
 		}
 		{
 			dependencies: [
@@ -4800,8 +4800,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -28.5d
+			x: 37.74d
+			y: 19.53d
 		}
 		{
 			dependencies: [
@@ -4844,8 +4844,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -28.5d
+			x: 37.74d
+			y: 22.88d
 		}
 		{
 			dependencies: [
@@ -4879,8 +4879,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: -19.5d
+			x: 37.74d
+			y: 24.58d
 		}
 		{
 			dependencies: [
@@ -4914,8 +4914,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: -19.5d
+			x: 37.74d
+			y: 26.28d
 		}
 		{
 			dependencies: [
@@ -4949,8 +4949,8 @@
 					type: "item"
 				}
 			]
-			x: 63.0d
-			y: -0.0d
+			x: 37.74d
+			y: 27.98d
 		}
 		{
 			dependencies: [
@@ -4984,8 +4984,8 @@
 					type: "item"
 				}
 			]
-			x: 66.8d
-			y: 3.0d
+			x: 37.74d
+			y: 29.68d
 		}
 		{
 			dependencies: [
@@ -5019,8 +5019,8 @@
 					type: "item"
 				}
 			]
-			x: 70.6d
-			y: -0.0d
+			x: 37.74d
+			y: 31.38d
 		}
 		{
 			dependencies: [
@@ -5062,8 +5062,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: -4.5d
+			x: 36.04d
+			y: 23.68d
 		}
 		{
 			dependencies: [
@@ -5097,8 +5097,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: -7.5d
+			x: 39.44d
+			y: 22.88d
 		}
 		{
 			dependencies: [
@@ -5133,8 +5133,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -22.5d
+			x: 35.09d
+			y: 20.33d
 		}
 		{
 			dependencies: [
@@ -5169,8 +5169,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: 1.5d
+			x: 39.44d
+			y: 16.93d
 		}
 		{
 			dependencies: [
@@ -5205,8 +5205,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: -4.5d
+			x: 34.34d
+			y: 22.08d
 		}
 		{
 			dependencies: [
@@ -5242,8 +5242,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: -10.5d
+			x: 36.04d
+			y: 22.08d
 		}
 		{
 			dependencies: [
@@ -5279,8 +5279,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: -1.5d
+			x: 41.14d
+			y: 22.88d
 		}
 		{
 			dependencies: [
@@ -5316,8 +5316,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: 1.5d
+			x: 34.34d
+			y: 23.68d
 		}
 		{
 			dependencies: [
@@ -5352,8 +5352,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -7.5d
+			x: 40.39d
+			y: 20.33d
 		}
 		{
 			dependencies: [
@@ -5388,8 +5388,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -10.5d
+			x: 35.09d
+			y: 18.73d
 		}
 		{
 			dependencies: [
@@ -5426,8 +5426,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -13.5d
+			x: 40.39d
+			y: 18.73d
 		}
 		{
 			dependencies: [
@@ -5462,8 +5462,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -13.5d
+			x: 34.14d
+			y: -7.67d
 		}
 		{
 			dependencies: [
@@ -5498,8 +5498,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -3.0d
+			x: 31.49d
+			y: -7.67d
 		}
 		{
 			dependencies: [
@@ -5533,8 +5533,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 6.0d
+			x: 31.02d
+			y: -8.93d
 		}
 		{
 			dependencies: [
@@ -5568,8 +5568,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 3.0d
+			x: 31.14d
+			y: -6.37d
 		}
 		{
 			dependencies: [
@@ -5603,8 +5603,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -12.0d
+			x: 36.74d
+			y: -7.67d
 		}
 		{
 			dependencies: [
@@ -5637,8 +5637,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -0.0d
+			x: 37.19d
+			y: -6.42d
 		}
 		{
 			dependencies: [
@@ -5671,8 +5671,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -3.0d
+			x: 37.10d
+			y: -8.97d
 		}
 		{
 			dependencies: [
@@ -5718,8 +5718,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -24.0d
+			x: 34.14d
+			y: -13.77d
 		}
 		{
 			dependencies: [
@@ -5761,8 +5761,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -16.5d
+			x: 36.74d
+			y: -16.62d
 		}
 		{
 			dependencies: [
@@ -5807,8 +5807,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 22.5d
+			x: 31.54d
+			y: -17.07d
 		}
 		{
 			dependencies: [
@@ -5843,8 +5843,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 1.5d
+			x: 36.74d
+			y: -14.92d
 		}
 		{
 			dependencies: [
@@ -5879,8 +5879,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -1.5d
+			x: 38.44d
+			y: -16.62d
 		}
 		{
 			dependencies: [
@@ -5914,8 +5914,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -19.5d
+			x: 37.94d
+			y: -12.12d
 		}
 		{
 			dependencies: [
@@ -5948,8 +5948,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -4.5d
+			x: 39.14d
+			y: -11.52d
 		}
 		{
 			dependencies: [
@@ -5982,8 +5982,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -7.5d
+			x: 38.04d
+			y: -10.77d
 		}
 		{
 			dependencies: [
@@ -6016,8 +6016,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -10.5d
+			x: 36.84d
+			y: -11.32d
 		}
 		{
 			dependencies: [
@@ -6050,8 +6050,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -13.5d
+			x: 37.94d
+			y: -13.46d
 		}
 		{
 			dependencies: [
@@ -6084,8 +6084,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -16.5d
+			x: 39.11d
+			y: -12.78d
 		}
 		{
 			dependencies: [
@@ -6119,8 +6119,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -28.5d
+			x: 34.14d
+			y: -19.57d
 		}
 		{
 			dependencies: [
@@ -6154,8 +6154,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -19.5d
+			x: 31.49d
+			y: -19.57d
 		}
 		{
 			dependencies: [
@@ -6191,8 +6191,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -25.5d
+			x: 31.54d
+			y: -12.17d
 		}
 		{
 			dependencies: [
@@ -6227,8 +6227,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -22.5d
+			x: 31.54d
+			y: -10.47d
 		}
 		{
 			dependencies: [
@@ -6263,8 +6263,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -25.5d
+			x: 31.54d
+			y: -13.87d
 		}
 		{
 			dependencies: [
@@ -6299,8 +6299,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -28.5d
+			x: 29.84d
+			y: -12.17d
 		}
 		{
 			dependencies: [
@@ -6334,8 +6334,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -31.5d
+			x: 35.84d
+			y: -19.57d
 		}
 		{
 			dependencies: [
@@ -6368,8 +6368,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: 15.0d
+			x: 36.29d
+			y: -18.32d
 		}
 		{
 			dependencies: [
@@ -6402,8 +6402,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: 12.0d
+			x: 36.19d
+			y: -20.87d
 		}
 		{
 			dependencies: [
@@ -6437,8 +6437,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -34.5d
+			x: 34.14d
+			y: -22.57d
 		}
 		{
 			dependencies: [
@@ -6471,8 +6471,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: 9.0d
+			x: 35.39d
+			y: -23.02d
 		}
 		{
 			dependencies: [
@@ -6505,8 +6505,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: 6.0d
+			x: 33.39d
+			y: -21.47d
 		}
 		{
 			dependencies: [
@@ -6539,8 +6539,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: 3.0d
+			x: 32.89d
+			y: -23.02d
 		}
 		{
 			dependencies: [
@@ -6570,8 +6570,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 44.0d
-			y: -0.0d
+			x: 49.89d
+			y: -0.22d
 		}
 		{
 			dependencies: [
@@ -6614,8 +6614,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 1.5d
+			x: 31.54d
+			y: -15.47d
 		}
 		{
 			dependencies: [
@@ -6647,8 +6647,8 @@
 					value: 1L
 				}
 			]
-			x: 40.2d
-			y: -43.5d
+			x: 37.74d
+			y: 13.68d
 		}
 		{
 			dependencies: [
@@ -6682,8 +6682,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: -18.0d
+			x: 49.89d
+			y: 2.38d
 		}
 		{
 			dependencies: [
@@ -6716,8 +6716,8 @@
 					value: 1L
 				}
 			]
-			x: 47.8d
-			y: -1.5d
+			x: 49.89d
+			y: 14.08d
 		}
 		{
 			dependencies: [
@@ -6751,8 +6751,8 @@
 					type: "item"
 				}
 			]
-			x: 47.8d
-			y: -31.5d
+			x: 49.89d
+			y: 4.08d
 		}
 		{
 			dependencies: [
@@ -6789,8 +6789,8 @@
 					type: "item"
 				}
 			]
-			x: 51.6d
-			y: -19.5d
+			x: 49.89d
+			y: 6.73d
 		}
 		{
 			dependencies: [
@@ -6825,8 +6825,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: -13.5d
+			x: 52.84d
+			y: 4.83d
 		}
 		{
 			dependencies: [
@@ -6860,8 +6860,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: -7.5d
+			x: 53.34d
+			y: 6.08d
 		}
 		{
 			dependencies: [
@@ -6895,8 +6895,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: -10.5d
+			x: 53.20d
+			y: 3.53d
 		}
 		{
 			dependencies: [
@@ -6932,8 +6932,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: -16.5d
+			x: 46.04d
+			y: 4.33d
 		}
 		{
 			dependencies: [
@@ -6966,8 +6966,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: -13.5d
+			x: 45.59d
+			y: 3.08d
 		}
 		{
 			dependencies: [
@@ -7000,8 +7000,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: -16.5d
+			x: 45.38d
+			y: 5.50d
 		}
 		{
 			dependencies: [
@@ -7036,8 +7036,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: 19.5d
+			x: 47.32d
+			y: 7.13d
 		}
 		{
 			dependencies: [
@@ -7072,8 +7072,8 @@
 					type: "observation"
 				}
 			]
-			x: 59.2d
-			y: 22.5d
+			x: 47.89d
+			y: 16.93d
 		}
 		{
 			dependencies: [
@@ -7110,8 +7110,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: 22.5d
+			x: 47.24d
+			y: 10.33d
 		}
 		{
 			dependencies: [
@@ -7146,8 +7146,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: 7.5d
+			x: 52.49d
+			y: 10.33d
 		}
 		{
 			dependencies: [
@@ -7183,8 +7183,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: 10.5d
+			x: 52.49d
+			y: 8.73d
 		}
 		{
 			dependencies: [
@@ -7220,8 +7220,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: 4.5d
+			x: 52.49d
+			y: 7.13d
 		}
 		{
 			dependencies: [
@@ -7258,8 +7258,8 @@
 					type: "item"
 				}
 			]
-			x: 59.2d
-			y: 7.5d
+			x: 47.24d
+			y: 8.73d
 		}
 		{
 			dependencies: [
@@ -7294,8 +7294,8 @@
 					type: "item"
 				}
 			]
-			x: 55.4d
-			y: -22.5d
+			x: 49.89d
+			y: 10.28d
 		}
 		{
 			dependencies: [
@@ -7326,8 +7326,8 @@
 					type: "dimension"
 				}
 			]
-			x: 59.2d
-			y: -22.5d
+			x: 56.45d
+			y: -1.55d
 		}
 		{
 			dependencies: [
@@ -7359,8 +7359,8 @@
 					value: 3L
 				}
 			]
-			x: 63.0d
-			y: -3.0d
+			x: 48.19d
+			y: 2.38d
 		}
 		{
 			dependencies: [
@@ -7392,8 +7392,8 @@
 					value: 1L
 				}
 			]
-			x: 66.8d
-			y: -0.0d
+			x: 67.96d
+			y: -0.99d
 		}
 		{
 			dependencies: [
@@ -7426,8 +7426,8 @@
 					value: 1L
 				}
 			]
-			x: 66.8d
-			y: -3.0d
+			x: 54.49d
+			y: -0.80d
 		}
 		{
 			id: "4F9A2C7D1E6B8053"
@@ -7459,8 +7459,8 @@
 					type: "item"
 				}
 			]
-			x: 17.4d
-			y: -3.0d
+			x: 23.69d
+			y: -5.47d
 			icon: {
 				id: "minecraft:written_book"
 			}
@@ -7495,8 +7495,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: -3.0d
+			x: 25.39d
+			y: -5.47d
 			icon: {
 				id: "thaumaturgetinker:ichor"
 			}
@@ -7531,8 +7531,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -1.5d
+			x: 27.09d
+			y: -5.47d
 			icon: {
 				id: "thaumaturgetinker:protoclay"
 			}

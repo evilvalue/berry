@@ -79,8 +79,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -0.0d
+			x: 15.01d
+			y: -4.82d
 			icon: {
 				id: "minecraft:echo_shard"
 			}
@@ -115,8 +115,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: -0.0d
+			x: 17.21d
+			y: -4.82d
 			icon: {
 				id: "deeperdarker:warden_carapace"
 			}
@@ -151,8 +151,8 @@
 					type: "item"
 				}
 			]
-			x: 13.6d
-			y: 1.5d
+			x: 19.41d
+			y: -3.82d
 			icon: {
 				id: "deeperdarker:reinforced_echo_shard"
 			}
@@ -187,8 +187,8 @@
 					type: "item"
 				}
 			]
-			x: 17.4d
-			y: -0.0d
+			x: 21.61d
+			y: -3.82d
 			icon: {
 				id: "deeperdarker:heart_of_the_deep"
 			}
@@ -223,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: 6.0d
+			x: 23.81d
+			y: -3.82d
 			icon: {
 				id: "deeperdarker:ancient_compass"
 			}
@@ -259,8 +259,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: 3.0d
+			x: 23.81d
+			y: 0.18d
 			icon: {
 				id: "deeperdarker:sculk_gleam"
 			}
@@ -295,8 +295,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 10.5d
+			x: 26.01d
+			y: 7.18d
 			icon: {
 				id: "deeperdarker:grime_ball"
 			}
@@ -331,8 +331,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 10.5d
+			x: 28.21d
+			y: 8.18d
 			icon: {
 				id: "deeperdarker:grime_brick"
 			}
@@ -367,8 +367,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 4.5d
+			x: 30.41d
+			y: 8.18d
 			icon: {
 				id: "deeperdarker:sculk_grime"
 			}
@@ -403,8 +403,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: 3.0d
+			x: 32.61d
+			y: 8.18d
 			icon: {
 				id: "deeperdarker:sculk_bone"
 			}
@@ -439,8 +439,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 4.5d
+			x: 34.81d
+			y: 7.18d
 			icon: {
 				id: "deeperdarker:crystallized_amber"
 			}
@@ -475,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: 44.0d
-			y: -0.0d
+			x: 37.01d
+			y: 7.18d
 			icon: {
 				id: "deeperdarker:lite"
 			}
@@ -511,8 +511,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -4.5d
+			x: 26.01d
+			y: 3.18d
 			icon: {
 				id: "deeperdarker:resonarium"
 			}
@@ -547,8 +547,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -4.5d
+			x: 28.21d
+			y: 4.18d
 			icon: {
 				id: "deeperdarker:resonarium_plate"
 			}
@@ -655,8 +655,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: 1.5d
+			x: 30.41d
+			y: 4.18d
 			icon: {
 				id: "deeperdarker:resonarium_sword"
 			}
@@ -691,8 +691,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 7.5d
+			x: 28.21d
+			y: 6.18d
 			icon: {
 				id: "deeperdarker:resonarium_upgrade_smithing_template"
 			}
@@ -727,8 +727,8 @@
 					type: "item"
 				}
 			]
-			x: 13.6d
-			y: -1.5d
+			x: 19.41d
+			y: -5.82d
 			icon: {
 				id: "deeperdarker:warden_upgrade_smithing_template"
 			}
@@ -763,8 +763,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -7.5d
+			x: 28.21d
+			y: 2.18d
 			icon: {
 				id: "deeperdarker:sonorous_staff"
 			}
@@ -799,8 +799,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 7.5d
+			x: 26.01d
+			y: 1.18d
 			icon: {
 				id: "deeperdarker:sculk_transmitter"
 			}
@@ -835,8 +835,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -1.5d
+			x: 30.41d
+			y: 2.18d
 			icon: {
 				id: "deeperdarker:soul_crystal"
 			}
@@ -871,8 +871,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -0.0d
+			x: 32.61d
+			y: 2.18d
 			icon: {
 				id: "deeperdarker:soul_dust"
 			}
@@ -907,8 +907,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -1.5d
+			x: 34.81d
+			y: 2.18d
 			icon: {
 				id: "deeperdarker:soul_elytra"
 			}
@@ -943,8 +943,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: 1.5d
+			x: 34.81d
+			y: 9.18d
 			icon: {
 				id: "deeperdarker:sculk_jaw"
 			}
@@ -979,8 +979,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: -6.0d
+			x: 23.81d
+			y: -5.82d
 			icon: {
 				id: "deeperdarker:echo_sapling"
 			}
@@ -1015,8 +1015,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -10.5d
+			x: 26.01d
+			y: -5.82d
 			icon: {
 				id: "deeperdarker:echo_log"
 			}
@@ -1051,8 +1051,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -10.5d
+			x: 28.21d
+			y: -5.82d
 			icon: {
 				id: "deeperdarker:blooming_stem"
 			}
@@ -1087,8 +1087,8 @@
 					type: "item"
 				}
 			]
-			x: 32.6d
-			y: -4.5d
+			x: 30.41d
+			y: -5.82d
 			icon: {
 				id: "deeperdarker:bloom_berries"
 			}
@@ -1123,8 +1123,8 @@
 					type: "item"
 				}
 			]
-			x: 36.4d
-			y: -3.0d
+			x: 32.61d
+			y: -5.82d
 			icon: {
 				id: "deeperdarker:ice_lily"
 			}
@@ -1159,8 +1159,8 @@
 					type: "item"
 				}
 			]
-			x: 40.2d
-			y: -4.5d
+			x: 34.81d
+			y: -5.82d
 			icon: {
 				id: "deeperdarker:lily_flower"
 			}
@@ -1195,8 +1195,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: -0.0d
+			x: 23.81d
+			y: -7.82d
 			icon: {
 				id: "deeperdarker:angler_fish"
 			}
@@ -1231,8 +1231,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 1.5d
+			x: 26.01d
+			y: -7.82d
 			icon: {
 				id: "deeperdarker:cooked_angler_fish"
 			}
@@ -1267,8 +1267,8 @@
 					type: "item"
 				}
 			]
-			x: 21.2d
-			y: -3.0d
+			x: 23.81d
+			y: -1.82d
 			icon: {
 				id: "deeperdarker:sculk_stone"
 			}
@@ -1303,8 +1303,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -1.5d
+			x: 26.01d
+			y: -2.82d
 			icon: {
 				id: "deeperdarker:sculk_stone_bricks"
 			}
@@ -1339,8 +1339,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 4.5d
+			x: 28.21d
+			y: -3.82d
 			icon: {
 				id: "deeperdarker:chiseled_sculk_stone"
 			}
@@ -1375,8 +1375,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: 1.5d
+			x: 28.21d
+			y: -1.82d
 			icon: {
 				id: "deeperdarker:polished_sculk_stone"
 			}
@@ -1411,8 +1411,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: -7.5d
+			x: 26.01d
+			y: -0.82d
 			icon: {
 				id: "deeperdarker:gloomslate"
 			}
@@ -1447,8 +1447,8 @@
 					type: "item"
 				}
 			]
-			x: 28.8d
-			y: -1.5d
+			x: 28.21d
+			y: 0.18d
 			icon: {
 				id: "deeperdarker:gloomslate_bricks"
 			}
@@ -1483,8 +1483,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 4.5d
+			x: 26.01d
+			y: 5.18d
 			icon: {
 				id: "deeperdarker:soundproof_glass"
 			}

@@ -30,7 +30,7 @@
 			id: "0D6787B6B3527D09"
 			item: {
 				count: 1
-				id: "thaumaturge:research_note_complete"
+				id: "thaumaturge:research_note"
 			}
 			weight: 2.0f
 		}

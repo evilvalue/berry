@@ -75,8 +75,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -0.0d
+			x: 7.76d
+			y: 0.00d
 			icon: {
 				id: "starcatcher:humble_rod"
 			}
@@ -111,8 +111,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: 9.0d
+			x: 9.96d
+			y: -2.00d
 			icon: {
 				id: "starcatcher:bobber"
 			}
@@ -147,8 +147,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: 6.0d
+			x: 9.96d
+			y: 0.00d
 			icon: {
 				id: "starcatcher:hook"
 			}
@@ -183,8 +183,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: 3.0d
+			x: 9.96d
+			y: 4.00d
 			icon: {
 				id: "starcatcher:almighty_worm"
 			}
@@ -219,8 +219,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: -9.0d
+			x: 9.96d
+			y: 2.00d
 			icon: {
 				id: "starcatcher:lush_bait"
 			}
@@ -255,8 +255,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: -0.0d
+			x: 9.96d
+			y: -4.00d
 			icon: {
 				id: "starcatcher:aquarium"
 			}
@@ -291,8 +291,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: -3.0d
+			x: 9.96d
+			y: 6.00d
 			icon: {
 				id: "starcatcher:oak_fish_plaque"
 			}
@@ -327,8 +327,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: -6.0d
+			x: 9.96d
+			y: -6.00d
 			icon: {
 				id: "starcatcher:oak_tackle_box_boat"
 			}
@@ -363,8 +363,8 @@
 					type: "item"
 				}
 			]
-			x: 13.6d
-			y: 1.5d
+			x: 12.16d
+			y: -2.00d
 			icon: {
 				id: "starcatcher:glowing_bobber"
 			}
@@ -399,8 +399,8 @@
 					type: "item"
 				}
 			]
-			x: 13.6d
-			y: -1.5d
+			x: 12.16d
+			y: 2.00d
 			icon: {
 				id: "starcatcher:aurora"
 			}

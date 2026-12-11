@@ -79,8 +79,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -4.5d
+			x: 7.73d
+			y: -1.33d
 			dependencies: [ ]
 			icon: {
 				id: "candlelight:cobblestone_stove"
@@ -116,8 +116,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: 4.5d
+			x: 9.93d
+			y: -1.33d
 			icon: {
 				id: "farm_and_charm:butter"
 			}
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: -1.5d
+			x: 9.93d
+			y: 2.67d
 			dependencies: [
 				"6D0332DEF2B1BC36"
 			]
@@ -188,8 +188,8 @@
 					type: "item"
 				}
 			]
-			x: 13.6d
-			y: 3.0d
+			x: 12.13d
+			y: 4.67d
 			icon: {
 				id: "vinery:grapevine_pot"
 			}
@@ -219,8 +219,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -1.5d
+			x: 7.73d
+			y: -3.33d
 			icon: {
 				id: "moredelight:toast_with_honey"
 			}
@@ -250,8 +250,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 4.5d
+			x: 7.73d
+			y: -5.33d
 			icon: {
 				id: "veggiesdelight:garlic_bread"
 			}
@@ -281,8 +281,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: 1.5d
+			x: 9.93d
+			y: -3.33d
 			icon: {
 				id: "sdvf:autumns_bounty"
 			}
@@ -316,8 +316,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.5d
+			x: 7.73d
+			y: 0.67d
 			icon: {
 				id: "candlelight:cooking_pot"
 			}
@@ -352,8 +352,8 @@
 					type: "item"
 				}
 			]
-			x: 13.6d
-			y: -0.0d
+			x: 12.13d
+			y: 2.67d
 			icon: {
 				id: "brewery:barrel_main"
 			}
@@ -388,8 +388,8 @@
 					type: "item"
 				}
 			]
-			x: 17.4d
-			y: -0.0d
+			x: 14.33d
+			y: 2.67d
 			icon: {
 				id: "brewery:hops"
 			}
@@ -424,8 +424,8 @@
 					type: "item"
 				}
 			]
-			x: 9.8d
-			y: -4.5d
+			x: 9.93d
+			y: 0.67d
 			icon: {
 				id: "coffee_delight:coffee_beans"
 			}
@@ -455,8 +455,8 @@
 					type: "item"
 				}
 			]
-			x: 13.6d
-			y: -3.0d
+			x: 12.13d
+			y: 0.67d
 			icon: {
 				id: "coffee_delight:cap_black_coffee"
 			}

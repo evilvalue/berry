@@ -1,6 +1,6 @@
 {
 	icon: {
-		id: "thaumaturge:research_note_complete"
+		id: "thaumaturge:research_note"
 	}
 	id: "47B6A6E1BDD7282C"
 	title: "Дары Тауматурга V"
@@ -102,7 +102,7 @@
 			id: "40103FE609774751"
 			item: {
 				count: 1
-				id: "thaumaturge:research_note_complete"
+				id: "thaumaturge:research_note"
 			}
 			weight: 3.0f
 		}

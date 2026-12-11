@@ -30,7 +30,7 @@
 			id: "19A75EAE85633D73"
 			item: {
 				count: 1
-				id: "thaumaturge:research_note_complete"
+				id: "thaumaturge:research_note"
 			}
 			weight: 1.0f
 		}
@@ -93,7 +93,7 @@
 			id: "4D85E51B2D5BBDBF"
 			item: {
 				count: 1
-				id: "thaumaturge:nitor"
+				id: "thaumaturge:nitor_white"
 			}
 			weight: 3.0f
 		}
