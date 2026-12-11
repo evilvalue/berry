@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -5.6d
-			y: 19.5d
+			x: 13.66d
+			y: -15.05d
 		}
 		{
 			height: 7.0d
@@ -27,28 +27,28 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 3.6d
-			y: 16.5d
+			x: 24.16d
+			y: -16.55d
 		}
 		{
-			height: 16.0d
+			height: 21.74d
 			id: "7B079D19F8DE4E46"
 			image: "renaissance:textures/quests/px/bg_eternal_starlight.png"
 			order: -19
 			rotation: 0.0d
-			width: 25.0d
-			x: 0.0d
-			y: 14.5d
+			width: 20d
+			x: 13.66d
+			y: -0.18d
 		}
 		{
-			height: 16.0d
+			height: 21.74d
 			id: "13916FCC76FE79C5"
 			image: "renaissance:textures/block/qpx/frame_eternal_starlight.png"
 			order: -18
 			rotation: 0.0d
-			width: 25.0d
-			x: 0.0d
-			y: 14.5d
+			width: 20d
+			x: 13.66d
+			y: -0.18d
 		}
 	]
 	quests: [
@@ -57,7 +57,7 @@
 			dependencies: [
 				"21236DAD53D7A045"
 			]
-			shape: "circle"
+			shape: "trq_starlight_base2"
 			rewards: [
 				{
 					id: "587821FD9006C8D1"
@@ -90,7 +90,7 @@
 		}
 		{
 			id: "21236DAD53D7A045"
-			shape: "circle"
+			shape: "trq_starlight_base1"
 			rewards: [
 				{
 					id: "3C5E0C87221BB974"
@@ -129,7 +129,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "rsquare"
+			shape: "trq_starlight_sat"
 			rewards: [
 				{
 					id: "32F85E9F7FDBE224"
@@ -165,7 +165,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "rsquare"
+			shape: "trq_starlight_sat"
 			rewards: [
 				{
 					id: "6CF8C41DF540B00C"
@@ -201,7 +201,7 @@
 			dependencies: [
 				"06367F430E1CD67E"
 			]
-			shape: "square"
+			shape: "trq_starlight_base3"
 			rewards: [
 				{
 					id: "662AB26FA8AA593E"
@@ -234,7 +234,7 @@
 		}
 		{
 			id: "35E453F263C83D66"
-			shape: "rsquare"
+			shape: "trq_starlight_sat"
 			rewards: [
 				{
 					id: "238120CD4348673E"
@@ -277,7 +277,7 @@
 				"069E804F72F94771"
 				"5C56B12FDFC1D8E4"
 			]
-			shape: "rsquare"
+			shape: "trq_starlight_sat"
 			rewards: [
 				{
 					id: "36D1C91EF4A12BAC"
@@ -358,7 +358,7 @@
 			icon: {
 				id: "malum:refined_soulstone"
 			}
-			shape: "hexagon"
+			shape: "trq_starlight_hub"
 		}
 	]
 	group: "5ACFB93F9C2A7E9B"

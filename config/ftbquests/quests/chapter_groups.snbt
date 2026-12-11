@@ -1,18 +1,30 @@
 {
 	chapter_groups: [
 		{
+			icon: {
+				id: "minecraft:sweet_berries"
+			}
 			id: "204C74E21BFD3C5E"
 			title: "Начало пути"
 		}
 		{
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
 			id: "65B288939F3A00D3"
 			title: "Дом и кухня"
 		}
 		{
+			icon: {
+				id: "thaumaturge:thaumonomicon"
+			}
 			id: "31DE0D05866A3E72"
 			title: "Магия"
 		}
 		{
+			icon: {
+				id: "minecraft:compass"
+			}
 			id: "5ACFB93F9C2A7E9B"
 			title: "Приключения"
 		}

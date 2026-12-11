@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -10.55d
-			y: 57.2d
+			x: 28.4d
+			y: -23.92d
 		}
 		{
 			height: 7.0d
@@ -27,28 +27,28 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 8.55d
-			y: 54.2d
+			x: 38.9d
+			y: -25.42d
 		}
 		{
-			height: 37.1d
+			height: 36.6d
 			id: "744E0B9D1FA57782"
 			image: "renaissance:textures/quests/px/bg_apotheosis.png"
 			order: -19
 			rotation: 0.0d
-			width: 34.13d
-			x: 0.0d
-			y: 41.5d
+			width: 33.68d
+			x: 28.4d
+			y: -1.62d
 		}
 		{
-			height: 37.1d
+			height: 36.6d
 			id: "1C748594F28EFB2B"
 			image: "renaissance:textures/block/qpx/frame_apotheosis.png"
 			order: -18
 			rotation: 0.0d
-			width: 34.13d
-			x: 0.0d
-			y: 41.5d
+			width: 33.68d
+			x: 28.4d
+			y: -1.62d
 		}
 	]
 	quests: [
@@ -84,7 +84,7 @@
 			icon: {
 				id: "botania:lexicon"
 			}
-			shape: "hexagon"
+			shape: "trq_apotheosis_hub"
 		}
 		{
 			id: "19ABD02CE1B1C354"
@@ -120,7 +120,7 @@
 			icon: {
 				id: "botania:apothecary_default"
 			}
-			shape: "circle"
+			shape: "trq_apotheosis_base1"
 		}
 		{
 			id: "4FFBEAFE2B311512"
@@ -156,14 +156,14 @@
 			icon: {
 				id: "botania:mana_pool"
 			}
-			shape: "circle"
+			shape: "trq_apotheosis_base2"
 		}
 		{
 			id: "5AD471876365EB71"
 			dependencies: [
 				"19ABD02CE1B1C354"
 			]
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 			rewards: [
 				{
 					id: "1FCAD5952E899F90"
@@ -228,7 +228,7 @@
 			icon: {
 				id: "botania:mana_powder"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "209E2BCA118DF944"
@@ -264,7 +264,7 @@
 			icon: {
 				id: "botania:runic_altar"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "2644D178AA47B4B9"
@@ -300,14 +300,14 @@
 			icon: {
 				id: "botania:rune_mana"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "1635774F1F2B5D74"
 			dependencies: [
 				"2644D178AA47B4B9"
 			]
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 			rewards: [
 				{
 					id: "36F82AE3891EBEF4"
@@ -343,7 +343,7 @@
 			dependencies: [
 				"1635774F1F2B5D74"
 			]
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 			rewards: [
 				{
 					id: "2D3CB0748C51968F"
@@ -379,7 +379,7 @@
 			dependencies: [
 				"3AFD86836484E903"
 			]
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 			rewards: [
 				{
 					id: "2CE1C507296EA1E4"
@@ -415,7 +415,7 @@
 			dependencies: [
 				"3D32FEAECC788A6A"
 			]
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 			rewards: [
 				{
 					id: "2B7BB5F95B173CC8"
@@ -480,7 +480,7 @@
 			icon: {
 				id: "botania:pure_daisy"
 			}
-			shape: "circle"
+			shape: "trq_apotheosis_base2"
 		}
 		{
 			id: "3CDA38F4189AEC5E"
@@ -516,7 +516,7 @@
 			icon: {
 				id: "botania:fertilizer"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "754C3469EE2BE502"
@@ -552,7 +552,7 @@
 			icon: {
 				id: "botania:ender_air_bottle"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "07E31FBFE1E01C85"
@@ -588,7 +588,7 @@
 			icon: {
 				id: "botania:mana_mirror"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "5EA388291A192400"
@@ -624,7 +624,7 @@
 			icon: {
 				id: "botania:mana_ring"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "6F989C6D76D83ED7"
@@ -660,7 +660,7 @@
 			icon: {
 				id: "botania:alchemy_catalyst"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "060D61B1E05AE28D"
@@ -696,7 +696,7 @@
 			icon: {
 				id: "masterfulbotany:kvasir_blood"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "40872A342FEC763F"
@@ -732,7 +732,7 @@
 			icon: {
 				id: "botania:endoflame"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "292684D3119F1729"
@@ -768,7 +768,7 @@
 			icon: {
 				id: "botania:hydroangeas"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "7A6FEECF91C4592A"
@@ -804,7 +804,7 @@
 			icon: {
 				id: "botania:gourmaryllis"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "0D03A8BE25F87315"
@@ -840,7 +840,7 @@
 			icon: {
 				id: "botania:thermalily"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "172320B5437A82C0"
@@ -876,7 +876,7 @@
 			icon: {
 				id: "botania:entropinnyum"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "09F30DAF2D328BDC"
@@ -912,7 +912,7 @@
 			icon: {
 				id: "botania:kekimurus"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "29AD761FD3F0C549"
@@ -948,7 +948,7 @@
 			icon: {
 				id: "botania:munchdew"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "14A3D8CD711910CE"
@@ -984,7 +984,7 @@
 			icon: {
 				id: "botania:narslimmus"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "1054E559F480DF17"
@@ -1020,7 +1020,7 @@
 			icon: {
 				id: "botania:rosa_arcana"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "06DB3A3EBBA8E480"
@@ -1056,7 +1056,7 @@
 			icon: {
 				id: "botania:dandelifeon"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "47509814FFE3C9AF"
@@ -1092,7 +1092,7 @@
 			icon: {
 				id: "botania:shulk_me_not"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "5CDAF4F5B596137D"
@@ -1128,7 +1128,7 @@
 			icon: {
 				id: "botania:spectrolus"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "5D04DABB19F44560"
@@ -1164,7 +1164,7 @@
 			icon: {
 				id: "botania:clayconia"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "15386CD652BFC380"
@@ -1200,7 +1200,7 @@
 			icon: {
 				id: "botania:agricarnation"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "0A584633A3E21280"
@@ -1236,7 +1236,7 @@
 			icon: {
 				id: "botania:hopperhock"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "3EA3F3B8A871B40F"
@@ -1272,7 +1272,7 @@
 			icon: {
 				id: "botania:rannuncarpus"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "475587354D94890A"
@@ -1308,7 +1308,7 @@
 			icon: {
 				id: "botania:orechid"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "3D0C3E626D11977A"
@@ -1344,7 +1344,7 @@
 			icon: {
 				id: "botania:orechid_ignem"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "352F84AA45A2F504"
@@ -1380,7 +1380,7 @@
 			icon: {
 				id: "botania:fallen_kanade"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "72E0E5F8B30DC7AB"
@@ -1416,7 +1416,7 @@
 			icon: {
 				id: "botania:bellethorn"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "3C8A635BB2BC52ED"
@@ -1452,7 +1452,7 @@
 			icon: {
 				id: "botania:dreadthorn"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "382D9968787A54CD"
@@ -1488,7 +1488,7 @@
 			icon: {
 				id: "botania:loonium"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "1925AFEF4C58DD52"
@@ -1524,7 +1524,7 @@
 			icon: {
 				id: "botania:jaded_amaranthus"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "7D5796B77D7B3EB7"
@@ -1560,7 +1560,7 @@
 			icon: {
 				id: "botania:exoflame"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "0242451053558F7F"
@@ -1596,7 +1596,7 @@
 			icon: {
 				id: "botania:pollidisiac"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "426F01C8801280A3"
@@ -1632,7 +1632,7 @@
 			icon: {
 				id: "botania:bubbell"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "51A72EC4ECFF9BF2"
@@ -1668,7 +1668,7 @@
 			icon: {
 				id: "botania:daffomill"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "5D93A5564D0B34BF"
@@ -1704,7 +1704,7 @@
 			icon: {
 				id: "botania:mana_distributor"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "4FA07823B77CF038"
@@ -1740,7 +1740,7 @@
 			icon: {
 				id: "botania:spark"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "3A9C64373FF374BA"
@@ -1776,7 +1776,7 @@
 			icon: {
 				id: "botania:mana_pylon"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "13AF621FB05FFDDC"
@@ -1812,7 +1812,7 @@
 			icon: {
 				id: "botania:mana_tablet"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "4DDF76AA2DDFF482"
@@ -1848,7 +1848,7 @@
 			icon: {
 				id: "botania:mana_diamond"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "3B7417AB8EAECD97"
@@ -1884,7 +1884,7 @@
 			icon: {
 				id: "botania:mana_pearl"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "3744DCF158D4B9BF"
@@ -1920,7 +1920,7 @@
 			icon: {
 				id: "botania:mana_ring_greater"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "00BA1CF257084143"
@@ -1956,7 +1956,7 @@
 			icon: {
 				id: "botania:travel_belt"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "77C339C00E4315DC"
@@ -1992,7 +1992,7 @@
 			icon: {
 				id: "botania:rune_air"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "430C849EBD92FD8B"
@@ -2028,7 +2028,7 @@
 			icon: {
 				id: "botania:rune_earth"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "46B24ED77B718C22"
@@ -2064,7 +2064,7 @@
 			icon: {
 				id: "botania:rune_water"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "4D451FF660AFE437"
@@ -2100,7 +2100,7 @@
 			icon: {
 				id: "botania:rune_fire"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "07C8F833EB1DCF08"
@@ -2136,7 +2136,7 @@
 			icon: {
 				id: "botania:rune_spring"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "02C9072430EDCB1B"
@@ -2172,7 +2172,7 @@
 			icon: {
 				id: "botania:rune_summer"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "4156B7D401D9E5DC"
@@ -2208,7 +2208,7 @@
 			icon: {
 				id: "botania:rune_autumn"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "78D642CA79CD45F0"
@@ -2244,7 +2244,7 @@
 			icon: {
 				id: "botania:rune_winter"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "18E5838C1B4D3E59"
@@ -2280,7 +2280,7 @@
 			icon: {
 				id: "botania:manasteel_chestplate"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "6F484B397A58E3BC"
@@ -2316,7 +2316,7 @@
 			icon: {
 				id: "botania:elementium_ingot"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "1505E5CB139BFE5D"
@@ -2352,7 +2352,7 @@
 			icon: {
 				id: "botania:elementium_sword"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "3B63C04FBE13FEBE"
@@ -2388,7 +2388,7 @@
 			icon: {
 				id: "botania:terra_pick"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "2C5118160C1F5ED2"
@@ -2424,7 +2424,7 @@
 			icon: {
 				id: "botania:terra_sword"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "5D0894E34CCD296D"
@@ -2460,7 +2460,7 @@
 			icon: {
 				id: "botania:terra_axe"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "123DD5E074396ED0"
@@ -2496,7 +2496,7 @@
 			icon: {
 				id: "botania:terraform_rod"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "087C8A86BB852858"
@@ -2532,7 +2532,7 @@
 			icon: {
 				id: "botania:alfheim_portal"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "717F3251054BE752"
@@ -2568,7 +2568,7 @@
 			icon: {
 				id: "botania:dreamwood_log"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "09852B58A0DCA077"
@@ -2604,7 +2604,7 @@
 			icon: {
 				id: "botania:dragonstone"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "7A21753D50A252D7"
@@ -2640,7 +2640,7 @@
 			icon: {
 				id: "botania:pixie_dust"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "34C7063EB1BBB9F2"
@@ -2676,7 +2676,7 @@
 			icon: {
 				id: "botania:gaia_pylon"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "29B770DB89923559"
@@ -2712,7 +2712,7 @@
 			icon: {
 				id: "botania:gaia_ingot"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "4FA128CDEDFDFB35"
@@ -2748,7 +2748,7 @@
 			icon: {
 				id: "botania:gaia_spreader"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "2AE8CAB764AD3F8D"
@@ -2784,7 +2784,7 @@
 			icon: {
 				id: "extrabotany:elementium_hammer"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "5D4A9DAF62DA03EE"
@@ -2820,7 +2820,7 @@
 			icon: {
 				id: "extrabotany:challenge_ticket"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "4558BCB45370DD8F"
@@ -2856,7 +2856,7 @@
 			icon: {
 				id: "masterfulbotany:alfsteel_sword"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "6244241000605ED9"
@@ -2892,7 +2892,7 @@
 			icon: {
 				id: "masterfulbotany:alfsteel_pick"
 			}
-			shape: "square"
+			shape: "trq_apotheosis_base3"
 		}
 		{
 			id: "21C2D007AA567302"
@@ -2928,7 +2928,7 @@
 			icon: {
 				id: "masterfulbotany:mana_infuser"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 		{
 			id: "5D903155F564E6C0"
@@ -2964,7 +2964,7 @@
 			icon: {
 				id: "masterfulbotany:kvasir_mead"
 			}
-			shape: "rsquare"
+			shape: "trq_apotheosis_sat"
 		}
 	]
 	group: "31DE0D05866A3E72"

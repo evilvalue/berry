@@ -254,55 +254,55 @@ hash = "c9517fc0bbf4c4052db7689755ea94bef982dff968d59ab23f3b0c7212106b2d"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "7149feec99eebd6c13911bee412d5fadec9f4b4dfceecea10766e359b1512b1f"
+hash = "74d2fb1b6639f3ca5c23d299968e182462278589d19b1410f700b71ad5e59b66"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "b899e914a82271c95dfa4dd83cd576ac20e606ad4f3f045dd70d57f329e99fe6"
+hash = "c5c4d9c730fab9af8cc3b196a61b55d0029082e300fd3d3654e6adf8c0e51498"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
-hash = "82f7ace06472a333a4768c3fce09bace22be2b5582c6e146584340479f5aef54"
+hash = "2e1973711310167351f4ef376fe6dfaa12ca86a63d61d635c267a27757f497a2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "e56f319d740cff67b7d2a0b7cd17321ae9e2f96afb992c76d9e86251c0cbffa1"
+hash = "5381f29a637c81a3aa33cc0e6e9abf676c146bb002cc992b84171f96cc7bc386"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "b075d3fb6bdc1f5b86c32bdf7b690e35990727008ddcbdae07473a0be5ed4d06"
+hash = "8e1b8ff5b543660690cec60e164cb6cfc81deb6993b4a16ed11f5ec8dc0b5bf6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "d7c286b67767251306c0042ae4d85d558e092b24bdabb742aafc135d97db37c8"
+hash = "8df8656324678c2f97631974a4241e1183c2a6b9df62d1d6a27320a8bbf1a5f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "27fb08088d6f8409be8163c3a5f1a21a05edcd6ad15c2a5832d6d0d79ceb34d8"
+hash = "9f7907d757179b13dccb760097be9f764ccc4f06476fd22bd2d821a9d6345972"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "c02aa5766f692fd02539d820d9a404b75062d015d6d3bbbba68212ba7eabf8ae"
+hash = "32ce4daf076e01c65742c0415f435e22fc6631fd7e7d0738607a56856e7e2a3b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "407a727fb81088cdc699664066814b40c10f50614532a6f630fe79645c1fe882"
+hash = "2301a68f4a96117e8498e1e283f6e27f448eaf954e6c569b36176027f173187f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "1384d83cfa11f87fcf2da1d3ef47954f3fef49ed365bebe27d605990df4c32d3"
+hash = "6a08380629de787c992c37c28b7b449576dce9138ae0caa05e8e6b444ecd038f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "06eae85406f0f2603e9d233ad74f479dac9369352d584ed073238fdbad34a30e"
+hash = "c12537ecb3a3134e13529dc91988c873e0d6ae7d26f16892f0d770c46843ee1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "0f2fe78ea182a21fe4816accb7de21a1bdb7d20a5290371e023c485fb840f340"
+hash = "a9fe8449645dcff801eadc4f3e14544294ba9a899da472be49239207ba19a9ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/thaumaturge.snbt"
-hash = "6e8f69c356c78c4f93d78a44df2dadb64fab374023254e07d7fda27e4a7af3fb"
+hash = "f79de0f66e74320743f6c6c1d586a30ecc04bc51701c449e6d4912f601f6d8bc"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -9423,6 +9423,58 @@ hash = "f3d2e3b9da8da6cb2bb292f5e7fcff8d9c166d06ad27a290d102e2668a0846ba"
 [[files]]
 file = "kubejs/assets/renaissance/textures/block/qpx/key_thaum.png.mcmeta"
 hash = "1150fc1b6f7c62c3d1f21fd3d63660ff528edb700793f34c279afe73722ddab4"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/ml_altar.png"
+hash = "6801aad0549f214272c37e43136104d0e0deeff07c4899b3c0fce41e3c9314c7"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/ml_brazier.png"
+hash = "98558cacc704176acb9b75e324fee68b9bb02b3e00a87b45e9169d72bad1d156"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/ml_crucible.png"
+hash = "a5c1617c25d1fea99f54b30cc887770aee53266d3c0d13bbf5d585e1ab58f47d"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/ml_spirits.png"
+hash = "a476c063ba220a74f72a9a8589a261189cd2dd234c2e3754e47c2580162095dd"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/ml_totem.png"
+hash = "1512ff8afe23124b50d971a7b89adcdeed0f2435af453943a40a9df3c27d302d"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/ml_well.png"
+hash = "51ed9192958cb8a74144e7ab7c2081970403a98435196d3e88144ada5a6b1754"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/th_crucible.png"
+hash = "d588adbd99ca51468c6ca17835068c1689711779eda48fa46f5de51153757cc6"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/th_essentia.png"
+hash = "cb9fe0c5a47361a5f0dfd9b255dd99cb04c22bbede04d7103d05d605c79a9c15"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/th_focus.png"
+hash = "258637291efdbe8820adda4fbfbfe1e13bd5ebeb5bdd441ea7e171fe43b0edd8"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/th_golems.png"
+hash = "97d30859f7c9557f4fe73409e7a3dee6e28f16ae30dc30a1eb2807549f14b577"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/th_infusion.png"
+hash = "51503b8662ef2fd4bdf91931392813edae6dc4b8989c4743576ec00688ec84ad"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/th_research.png"
+hash = "648bc10ba5f5f424b698a345db48b1f8e78fb3c5c086103a742719fac9123f70"
+
+[[files]]
+file = "kubejs/assets/renaissance/textures/quests/guide/th_wand.png"
+hash = "73689f72cdf75ff0aa0691f88cfbfc12696a5637702da041681c6de1b8bc60b7"
 
 [[files]]
 file = "kubejs/assets/renaissance/textures/quests/px/bg_apotheosis.png"

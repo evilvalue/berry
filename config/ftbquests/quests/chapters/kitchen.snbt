@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -3.25d
-			y: 23.8d
+			x: 10.89d
+			y: -15.18d
 		}
 		{
 			height: 7.0d
@@ -27,34 +27,34 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 1.25d
-			y: 20.8d
+			x: 21.39d
+			y: -16.68d
 		}
 		{
-			height: 18.5d
+			height: 21.74d
 			id: "3807215D879A84D3"
 			image: "renaissance:textures/quests/px/bg_cataclysm.png"
 			order: -19
 			rotation: 0.0d
-			width: 18.5d
-			x: 0.0d
-			y: 17.5d
+			width: 20d
+			x: 10.89d
+			y: -0.31d
 		}
 		{
-			height: 18.5d
+			height: 21.74d
 			id: "6BA0B0C78349C2F0"
 			image: "renaissance:textures/block/qpx/frame_cataclysm.png"
 			order: -18
 			rotation: 0.0d
-			width: 18.5d
-			x: 0.0d
-			y: 17.5d
+			width: 20d
+			x: 10.89d
+			y: -0.31d
 		}
 	]
 	quests: [
 		{
 			id: "6D0332DEF2B1BC36"
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 			rewards: [
 				{
 					id: "38205CC1890AD61C"
@@ -91,7 +91,7 @@
 			dependencies: [
 				"6D0332DEF2B1BC36"
 			]
-			shape: "rsquare"
+			shape: "trq_cataclysm_sat"
 			rewards: [
 				{
 					id: "0837F98FB619BF8C"
@@ -124,7 +124,7 @@
 		}
 		{
 			id: "51CE4B28575B5C5C"
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 			rewards: [
 				{
 					id: "1D502DBDA31F81C4"
@@ -163,7 +163,7 @@
 			dependencies: [
 				"51CE4B28575B5C5C"
 			]
-			shape: "rsquare"
+			shape: "trq_cataclysm_sat"
 			rewards: [
 				{
 					id: "177007FC9314A69F"
@@ -199,7 +199,7 @@
 			dependencies: [
 				"0C090716CD200545"
 			]
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 			rewards: [
 				{
 					id: "24F0CFA9B92380DC"
@@ -230,7 +230,7 @@
 			dependencies: [
 				"0C090716CD200545"
 			]
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 			rewards: [
 				{
 					id: "61F4FB5A2CF8F032"
@@ -261,7 +261,7 @@
 			dependencies: [
 				"206A09447A39E9F4"
 			]
-			shape: "rsquare"
+			shape: "trq_cataclysm_sat"
 			rewards: [
 				{
 					id: "31EEA5CFD52476FB"
@@ -321,7 +321,7 @@
 			icon: {
 				id: "candlelight:cooking_pot"
 			}
-			shape: "hexagon"
+			shape: "trq_cataclysm_hub"
 		}
 		{
 			id: "253382C90C83C6EE"
@@ -357,7 +357,7 @@
 			icon: {
 				id: "brewery:barrel_main"
 			}
-			shape: "circle"
+			shape: "trq_cataclysm_base1"
 		}
 		{
 			id: "13121E2B6C3A2C92"
@@ -393,7 +393,7 @@
 			icon: {
 				id: "brewery:hops"
 			}
-			shape: "rsquare"
+			shape: "trq_cataclysm_sat"
 		}
 		{
 			id: "163381687CF52CCE"
@@ -429,7 +429,7 @@
 			icon: {
 				id: "coffee_delight:coffee_beans"
 			}
-			shape: "circle"
+			shape: "trq_cataclysm_base1"
 		}
 		{
 			id: "7330841899A5DDC5"
@@ -460,7 +460,7 @@
 			icon: {
 				id: "coffee_delight:cap_black_coffee"
 			}
-			shape: "rsquare"
+			shape: "trq_cataclysm_sat"
 		}
 	]
 	group: "65B288939F3A00D3"

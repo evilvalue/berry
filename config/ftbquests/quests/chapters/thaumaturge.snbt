@@ -19,8 +19,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 4.0d
-			x: 8.5d
-			y: 86.7d
+			x: 24.12d
+			y: 1.62d
 		}
 		{
 			alpha: 95
@@ -30,8 +30,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 11.65d
-			y: 86.3d
+			x: 27.27d
+			y: 1.22d
 		}
 		{
 			alpha: 95
@@ -41,8 +41,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 23.2d
-			y: 85.0d
+			x: 38.82d
+			y: -0.08d
 		}
 		{
 			alpha: 95
@@ -52,8 +52,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 30.1d
-			y: 69.2d
+			x: 45.72d
+			y: -15.88d
 		}
 		{
 			alpha: 95
@@ -63,8 +63,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 45.25d
-			y: 80.0d
+			x: 60.87d
+			y: -5.08d
 		}
 		{
 			alpha: 95
@@ -74,8 +74,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 45.85d
-			y: 86.1d
+			x: 61.47d
+			y: 1.02d
 		}
 		{
 			alpha: 95
@@ -85,8 +85,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 28.9d
-			y: 85.3d
+			x: 44.52d
+			y: 0.22d
 		}
 		{
 			alpha: 95
@@ -96,8 +96,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 23.7d
-			y: 109.3d
+			x: 39.32d
+			y: 24.22d
 		}
 		{
 			alpha: 95
@@ -107,8 +107,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 22.4d
-			y: 76.0d
+			x: 38.02d
+			y: -9.08d
 		}
 		{
 			alpha: 95
@@ -118,8 +118,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 17.2d
-			y: 67.4d
+			x: 32.82d
+			y: -17.68d
 		}
 		{
 			alpha: 95
@@ -129,8 +129,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 28.4d
-			y: 94.0d
+			x: 44.02d
+			y: 8.92d
 		}
 		{
 			alpha: 80
@@ -140,8 +140,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 43.0d
-			y: 61.8d
+			x: 58.62d
+			y: -23.28d
 		}
 		{
 			alpha: 80
@@ -151,8 +151,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 46.0d
-			y: 103.8d
+			x: 61.62d
+			y: 18.72d
 		}
 		{
 			alpha: 80
@@ -162,8 +162,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 8.0d
-			y: 111.8d
+			x: 23.62d
+			y: 26.72d
 		}
 		{
 			alpha: 80
@@ -173,8 +173,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 28.0d
-			y: 61.8d
+			x: 43.62d
+			y: -23.28d
 		}
 		{
 			alpha: 80
@@ -184,8 +184,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 15.0d
-			y: 111.8d
+			x: 30.62d
+			y: 26.72d
 		}
 		{
 			alpha: 80
@@ -195,8 +195,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 38.0d
-			y: 115.8d
+			x: 53.62d
+			y: 30.72d
 		}
 		{
 			alpha: 80
@@ -206,8 +206,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 10.0d
-			y: 75.8d
+			x: 25.62d
+			y: -9.28d
 		}
 		{
 			alpha: 80
@@ -217,8 +217,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 14.0d
-			y: 102.8d
+			x: 29.62d
+			y: 17.72d
 		}
 		{
 			alpha: 80
@@ -228,8 +228,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 54.0d
-			y: 89.8d
+			x: 69.62d
+			y: 4.72d
 		}
 		{
 			alpha: 80
@@ -239,8 +239,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 6.0d
-			y: 96.8d
+			x: 21.62d
+			y: 11.72d
 		}
 		{
 			alpha: 80
@@ -250,8 +250,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 4.0d
-			y: 90.8d
+			x: 19.62d
+			y: 5.72d
 		}
 		{
 			alpha: 80
@@ -261,8 +261,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 52.0d
-			y: 101.8d
+			x: 67.62d
+			y: 16.72d
 		}
 		{
 			alpha: 80
@@ -272,8 +272,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 51.0d
-			y: 71.8d
+			x: 66.62d
+			y: -13.28d
 		}
 		{
 			alpha: 80
@@ -283,8 +283,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 42.0d
-			y: 98.8d
+			x: 57.62d
+			y: 13.72d
 		}
 		{
 			alpha: 80
@@ -294,8 +294,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 57.0d
-			y: 96.8d
+			x: 72.62d
+			y: 11.72d
 		}
 		{
 			alpha: 80
@@ -305,8 +305,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 31.0d
-			y: 106.8d
+			x: 46.62d
+			y: 21.72d
 		}
 		{
 			alpha: 80
@@ -316,8 +316,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 49.0d
-			y: 114.8d
+			x: 64.62d
+			y: 29.72d
 		}
 		{
 			alpha: 80
@@ -327,8 +327,8 @@
 			order: -3
 			rotation: 0.0d
 			width: 2.0d
-			x: 56.0d
-			y: 66.8d
+			x: 71.62d
+			y: -18.28d
 		}
 		{
 			height: 4.0d
@@ -337,8 +337,8 @@
 			order: -2
 			rotation: 0.0d
 			width: 4.0d
-			x: 5.35d
-			y: 80.6d
+			x: 20.97d
+			y: -4.48d
 		}
 		{
 			height: 4.0d
@@ -347,8 +347,8 @@
 			order: -2
 			rotation: 0.0d
 			width: 4.0d
-			x: 41.0d
-			y: 80.6d
+			x: 56.62d
+			y: -4.48d
 		}
 		{
 			height: 4.0d
@@ -357,8 +357,8 @@
 			order: -2
 			rotation: 0.0d
 			width: 4.0d
-			x: 17.5d
-			y: 70.6d
+			x: 33.12d
+			y: -14.48d
 		}
 		{
 			height: 82.0d
@@ -367,8 +367,8 @@
 			order: -19
 			rotation: 0.0d
 			width: 84.0d
-			x: 28.7d
-			y: 88.0d
+			x: 44.32d
+			y: 2.92d
 		}
 		{
 			height: 82.0d
@@ -377,8 +377,8 @@
 			order: -18
 			rotation: 0.0d
 			width: 84.0d
-			x: 28.7d
-			y: 88.0d
+			x: 44.32d
+			y: 2.92d
 		}
 	]
 	order_index: 1
@@ -401,7 +401,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -437,7 +437,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -473,7 +473,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 2.0d
 			tasks: [
 				{
@@ -508,7 +508,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -543,7 +543,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -578,7 +578,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -613,7 +613,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "7C0CF55683C6DB86"
@@ -647,7 +647,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					count: 8L
@@ -685,7 +685,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -722,7 +722,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -757,7 +757,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -793,7 +793,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -829,7 +829,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -864,7 +864,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "02FB39A6E4B3C28C"
@@ -898,7 +898,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "0BC53DC073D73EA7"
@@ -932,7 +932,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -977,7 +977,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -1013,7 +1013,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -1048,7 +1048,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -1084,7 +1084,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -1120,7 +1120,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -1156,7 +1156,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -1195,7 +1195,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -1231,7 +1231,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -1267,7 +1267,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -1314,7 +1314,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -1352,7 +1352,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -1388,7 +1388,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -1424,7 +1424,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -1461,7 +1461,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -1497,7 +1497,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "0CBC855ACC29158F"
@@ -1532,7 +1532,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "424D0B0A18F769E7"
@@ -1566,7 +1566,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -1603,7 +1603,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -1646,7 +1646,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -1691,7 +1691,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -1728,7 +1728,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -1764,7 +1764,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "2071E218CFD152EF"
@@ -1798,7 +1798,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "10BA0824B541439E"
@@ -1833,7 +1833,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -1870,7 +1870,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -1906,7 +1906,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -1942,7 +1942,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -1986,7 +1986,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -2022,7 +2022,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -2060,7 +2060,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -2103,7 +2103,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -2149,7 +2149,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -2194,7 +2194,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -2232,7 +2232,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -2268,7 +2268,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 2.0d
 			tasks: [
 				{
@@ -2303,7 +2303,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -2349,7 +2349,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -2385,7 +2385,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -2420,7 +2420,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -2456,7 +2456,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -2491,7 +2491,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -2527,7 +2527,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -2561,7 +2561,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -2592,7 +2592,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -2629,7 +2629,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -2666,7 +2666,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -2703,7 +2703,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -2741,7 +2741,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -2778,7 +2778,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -2813,7 +2813,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -2845,7 +2845,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -2882,7 +2882,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -2918,7 +2918,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "3C618D3638CDD89D"
@@ -2953,7 +2953,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "383B7139B5D2CFCE"
@@ -2989,7 +2989,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -3025,7 +3025,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "5BE4922BA2AC9B42"
@@ -3060,7 +3060,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "15EA3321497C80F9"
@@ -3095,7 +3095,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -3131,7 +3131,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -3167,7 +3167,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -3203,7 +3203,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -3238,7 +3238,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -3273,7 +3273,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -3305,7 +3305,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -3341,7 +3341,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -3376,7 +3376,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -3407,7 +3407,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -3443,7 +3443,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -3475,7 +3475,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -3510,7 +3510,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -3546,7 +3546,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -3584,7 +3584,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -3620,7 +3620,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -3656,7 +3656,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -3694,7 +3694,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.25d
 			tasks: [
 				{
@@ -3730,7 +3730,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "36E2911FF53E9775"
@@ -3765,7 +3765,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "5A57FAFC519278DD"
@@ -3800,7 +3800,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "39BBA09050867354"
@@ -3835,7 +3835,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "371E1430B149B9EB"
@@ -3870,7 +3870,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -3905,7 +3905,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -3951,7 +3951,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -3988,7 +3988,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -4024,7 +4024,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -4061,7 +4061,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4098,7 +4098,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4134,7 +4134,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4170,7 +4170,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4205,7 +4205,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -4241,7 +4241,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4277,7 +4277,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4313,7 +4313,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4348,7 +4348,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -4384,7 +4384,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4420,7 +4420,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -4457,7 +4457,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4494,7 +4494,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4531,7 +4531,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4567,7 +4567,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4602,7 +4602,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -4639,7 +4639,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -4676,7 +4676,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -4713,7 +4713,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -4745,7 +4745,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -4788,7 +4788,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -4823,7 +4823,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -4867,7 +4867,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -4902,7 +4902,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -4937,7 +4937,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -4972,7 +4972,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -5007,7 +5007,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -5042,7 +5042,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -5085,7 +5085,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -5121,7 +5121,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -5157,7 +5157,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5193,7 +5193,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5230,7 +5230,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5267,7 +5267,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5304,7 +5304,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5340,7 +5340,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5376,7 +5376,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5414,7 +5414,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5449,7 +5449,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -5486,7 +5486,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5522,7 +5522,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "02734E96E832B71D"
@@ -5557,7 +5557,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "65639EBF6A6B0192"
@@ -5591,7 +5591,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -5626,7 +5626,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "58A639E098D603D0"
@@ -5660,7 +5660,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "5FC35E41B7AC8D76"
@@ -5697,7 +5697,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 2.0d
 			tasks: [
 				{
@@ -5741,7 +5741,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -5786,7 +5786,7 @@
 					type: "random"
 				}
 			]
-			shape: "square"
+			shape: "trq_thaum_base3"
 			size: 1.25d
 			tasks: [
 				{
@@ -5831,7 +5831,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5867,7 +5867,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -5902,7 +5902,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.25d
 			tasks: [
 				{
@@ -5937,7 +5937,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "7A4BC7092A111280"
@@ -5971,7 +5971,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "03C79376DA25C0B2"
@@ -6005,7 +6005,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "373324617F65C046"
@@ -6039,7 +6039,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "7B57F0D67DCBB0CA"
@@ -6073,7 +6073,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "62F220266544397D"
@@ -6107,7 +6107,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -6142,7 +6142,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -6179,7 +6179,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -6215,7 +6215,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -6251,7 +6251,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -6287,7 +6287,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -6322,7 +6322,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -6357,7 +6357,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "47D3624AA6A14313"
@@ -6391,7 +6391,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "3BFE8327D2F3B077"
@@ -6425,7 +6425,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.25d
 			tasks: [
 				{
@@ -6460,7 +6460,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "5439C012B657226D"
@@ -6494,7 +6494,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "067BE08D9C573B79"
@@ -6528,7 +6528,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "77E2651AC65B65B8"
@@ -6562,7 +6562,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -6594,7 +6594,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -6637,7 +6637,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -6670,7 +6670,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -6706,7 +6706,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -6739,7 +6739,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -6776,7 +6776,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -6813,7 +6813,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -6849,7 +6849,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "557279A05820EE6B"
@@ -6884,7 +6884,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "506E9FC329173020"
@@ -6920,7 +6920,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -6955,7 +6955,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "443A856E5B47280E"
@@ -6989,7 +6989,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			tasks: [
 				{
 					id: "3916C428D55918B4"
@@ -7024,7 +7024,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -7060,7 +7060,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -7098,7 +7098,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -7134,7 +7134,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -7171,7 +7171,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -7208,7 +7208,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -7246,7 +7246,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -7282,7 +7282,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -7317,7 +7317,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 2.5d
 			tasks: [
 				{
@@ -7349,7 +7349,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base2"
 			size: 1.25d
 			tasks: [
 				{
@@ -7382,7 +7382,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.875d
 			tasks: [
 				{
@@ -7416,7 +7416,7 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "trq_thaum_opt"
 			size: 1.25d
 			tasks: [
 				{
@@ -7446,7 +7446,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "trq_thaum_hub"
 			size: 1.55d
 			tasks: [
 				{
@@ -7482,7 +7482,7 @@
 					type: "random"
 				}
 			]
-			shape: "circle"
+			shape: "trq_thaum_base1"
 			size: 1.25d
 			tasks: [
 				{
@@ -7518,7 +7518,7 @@
 					type: "random"
 				}
 			]
-			shape: "rsquare"
+			shape: "trq_thaum_sat"
 			size: 1.0d
 			tasks: [
 				{

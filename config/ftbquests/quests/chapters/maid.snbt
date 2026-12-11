@@ -17,8 +17,8 @@
 			order: 2
 			rotation: 0.0d
 			width: 12.0d
-			x: -2.8d
-			y: 25.2d
+			x: 12.16d
+			y: -14.87d
 		}
 		{
 			height: 7.0d
@@ -27,34 +27,34 @@
 			order: 0
 			rotation: 0.0d
 			width: 7.0d
-			x: 0.8d
-			y: 22.2d
+			x: 22.66d
+			y: -16.37d
 		}
 		{
-			height: 20.1d
+			height: 21.74d
 			id: "45DBFB3A5711B102"
 			image: "renaissance:textures/quests/px/bg_enigmatic.png"
 			order: -19
 			rotation: 0.0d
-			width: 28.48d
-			x: 0.0d
-			y: 18.2d
+			width: 20d
+			x: 12.16d
+			y: 0d
 		}
 		{
-			height: 20.1d
+			height: 21.74d
 			id: "59ED8A9178533D26"
 			image: "renaissance:textures/block/qpx/frame_enigmatic.png"
 			order: -18
 			rotation: 0.0d
-			width: 28.48d
-			x: 0.0d
-			y: 18.2d
+			width: 20d
+			x: 12.16d
+			y: 0d
 		}
 	]
 	quests: [
 		{
 			id: "4B96FD3329191207"
-			shape: "hexagon"
+			shape: "trq_enigmatic_hub"
 			rewards: [
 				{
 					id: "1EC2768E6B5F63F6"
@@ -91,7 +91,7 @@
 			dependencies: [
 				"4B96FD3329191207"
 			]
-			shape: "circle"
+			shape: "trq_enigmatic_base1"
 			rewards: [
 				{
 					id: "0ED11328B1A64723"
@@ -156,7 +156,7 @@
 			icon: {
 				id: "touhou_little_maid:maid_backpack_small"
 			}
-			shape: "circle"
+			shape: "trq_enigmatic_base2"
 		}
 		{
 			id: "7F66E1D71604A0C2"
@@ -192,7 +192,7 @@
 			icon: {
 				id: "touhou_little_maid:maid_backpack_middle"
 			}
-			shape: "rsquare"
+			shape: "trq_enigmatic_sat"
 		}
 		{
 			id: "04E521779B02C69D"
@@ -228,7 +228,7 @@
 			icon: {
 				id: "touhou_little_maid:snack_cabinet"
 			}
-			shape: "circle"
+			shape: "trq_enigmatic_base2"
 		}
 		{
 			id: "7371EA996A6F0FE6"
@@ -264,7 +264,7 @@
 			icon: {
 				id: "touhou_little_maid:gomoku"
 			}
-			shape: "rsquare"
+			shape: "trq_enigmatic_sat"
 		}
 		{
 			id: "775540DC0B04FE4E"
@@ -300,7 +300,7 @@
 			icon: {
 				id: "touhou_little_maid:bookshelf"
 			}
-			shape: "rsquare"
+			shape: "trq_enigmatic_sat"
 		}
 		{
 			id: "6922035345AF3B80"
@@ -336,7 +336,7 @@
 			icon: {
 				id: "touhou_little_maid:model_switcher"
 			}
-			shape: "rsquare"
+			shape: "trq_enigmatic_sat"
 		}
 	]
 	group: "65B288939F3A00D3"
