@@ -6,22 +6,22 @@
 	id: "02D5430D1DDBF3DD"
 	images: [
 		{
-			height: 21.74d
+			height: 19d
 			id: "6BF08F9235EF3A08"
 			image: "renaissance:textures/quests/px/bg_aquamirae.png"
 			order: -19
 			rotation: 0.0d
-			width: 20d
+			width: 24.94d
 			x: 9.82d
 			y: 0d
 		}
 		{
-			height: 21.74d
+			height: 19d
 			id: "4ED95021DE819A13"
 			image: "renaissance:textures/block/qpx/frame_aquamirae.png"
 			order: -18
 			rotation: 0.0d
-			width: 20d
+			width: 24.94d
 			x: 9.82d
 			y: 0d
 		}
@@ -33,7 +33,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 9.82d
-			y: -14.87d
+			y: -13.5d
 		}
 		{
 			height: 7.0d
@@ -43,7 +43,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 20.32d
-			y: -16.37d
+			y: -15d
 		}
 	]
 	order_index: 2

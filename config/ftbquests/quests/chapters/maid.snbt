@@ -18,7 +18,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 12.16d
-			y: -14.87d
+			y: -10.62d
 		}
 		{
 			height: 7.0d
@@ -28,25 +28,25 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 22.66d
-			y: -16.37d
+			y: -12.12d
 		}
 		{
-			height: 21.74d
+			height: 13.25d
 			id: "45DBFB3A5711B102"
 			image: "renaissance:textures/quests/px/bg_enigmatic.png"
 			order: -19
 			rotation: 0.0d
-			width: 20d
+			width: 18.77d
 			x: 12.16d
 			y: 0d
 		}
 		{
-			height: 21.74d
+			height: 13.25d
 			id: "59ED8A9178533D26"
 			image: "renaissance:textures/block/qpx/frame_enigmatic.png"
 			order: -18
 			rotation: 0.0d
-			width: 20d
+			width: 18.77d
 			x: 12.16d
 			y: 0d
 		}

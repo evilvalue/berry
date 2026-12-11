@@ -4442,7 +4442,7 @@
 			image: "renaissance:textures/quests/px/bg_relics.png"
 			order: -19
 			rotation: 0.0d
-			width: 65.32d
+			width: 93.19d
 			x: 22.93d
 			y: -0.68d
 		}
@@ -4452,7 +4452,7 @@
 			image: "renaissance:textures/block/qpx/frame_relics.png"
 			order: -18
 			rotation: 0.0d
-			width: 65.32d
+			width: 93.19d
 			x: 22.93d
 			y: -0.68d
 		}

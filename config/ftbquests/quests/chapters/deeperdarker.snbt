@@ -10,22 +10,22 @@
 	title: "Глубины и Тьма"
 	images: [
 		{
-			height: 31.82d
+			height: 23.12d
 			id: "789D179AB94E23C0"
 			image: "renaissance:textures/quests/px/bg_astral.png"
 			order: -19
 			rotation: 0.0d
-			width: 29.27d
+			width: 35.84d
 			x: 25.87d
 			y: 0.65d
 		}
 		{
-			height: 31.82d
+			height: 23.12d
 			id: "01521A601D1FC64C"
 			image: "renaissance:textures/block/qpx/frame_astral.png"
 			order: -18
 			rotation: 0.0d
-			width: 29.27d
+			width: 35.84d
 			x: 25.87d
 			y: 0.65d
 		}
@@ -37,7 +37,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 25.87d
-			y: -19.26d
+			y: -14.91d
 		}
 		{
 			height: 7.0d
@@ -47,7 +47,7 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 36.37d
-			y: -20.76d
+			y: -16.41d
 		}
 	]
 	order_index: 0

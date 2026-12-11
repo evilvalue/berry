@@ -258,7 +258,7 @@ hash = "74d2fb1b6639f3ca5c23d299968e182462278589d19b1410f700b71ad5e59b66"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bees.snbt"
-hash = "c5c4d9c730fab9af8cc3b196a61b55d0029082e300fd3d3654e6adf8c0e51498"
+hash = "e7e8c49dd3c820f046dc3adfdc1bb3656d14475c6cd75875a7b8b80121f8c2fd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/botania.snbt"
@@ -266,15 +266,15 @@ hash = "2e1973711310167351f4ef376fe6dfaa12ca86a63d61d635c267a27757f497a2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/crossover.snbt"
-hash = "5381f29a637c81a3aa33cc0e6e9abf676c146bb002cc992b84171f96cc7bc386"
+hash = "7aee01c882d1591850956499cbb6dadeff9bfb85e804e314d2e2b325b47fca38"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deeperdarker.snbt"
-hash = "8e1b8ff5b543660690cec60e164cb6cfc81deb6993b4a16ed11f5ec8dc0b5bf6"
+hash = "34b9675b1fe8c0daa623fb59eab3531de6f2c0d3d7236049f90e103e0fb54ecd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "8df8656324678c2f97631974a4241e1183c2a6b9df62d1d6a27320a8bbf1a5f4"
+hash = "e44e1ffbcb43471a152a54b0dde3c4c82f64a29c4a64e0df80d26b62a6bd1f3e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
@@ -282,19 +282,19 @@ hash = "9f7907d757179b13dccb760097be9f764ccc4f06476fd22bd2d821a9d6345972"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "32ce4daf076e01c65742c0415f435e22fc6631fd7e7d0738607a56856e7e2a3b"
+hash = "7ea18ea1e28f38ec45e98cb6bd98930386d72abdb491c3c74bae5d5f0eddc853"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "2301a68f4a96117e8498e1e283f6e27f448eaf954e6c569b36176027f173187f"
+hash = "6070b0e7d0f46b8a4ad06c74028e4dd2999d35005bea7cc3a2a41aa472669ff6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchenpeoples.snbt"
-hash = "6a08380629de787c992c37c28b7b449576dce9138ae0caa05e8e6b444ecd038f"
+hash = "ba7c5aa11e63e056854c88893a9360e73dfb96cdbd2a586369f4f0a041e03e0a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/maid.snbt"
-hash = "c12537ecb3a3134e13529dc91988c873e0d6ae7d26f16892f0d770c46843ee1f"
+hash = "d02ab9a6843effe4db506e1f4fc442ec7160345061f2a452f7b8d2d87eec9b63"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"

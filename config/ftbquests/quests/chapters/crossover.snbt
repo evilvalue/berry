@@ -18,7 +18,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 13.66d
-			y: -15.05d
+			y: -9.75d
 		}
 		{
 			height: 7.0d
@@ -28,25 +28,25 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 24.16d
-			y: -16.55d
+			y: -11.25d
 		}
 		{
-			height: 21.74d
+			height: 11.12d
 			id: "7B079D19F8DE4E46"
 			image: "renaissance:textures/quests/px/bg_eternal_starlight.png"
 			order: -19
 			rotation: 0.0d
-			width: 20d
+			width: 17.38d
 			x: 13.66d
 			y: -0.18d
 		}
 		{
-			height: 21.74d
+			height: 11.12d
 			id: "13916FCC76FE79C5"
 			image: "renaissance:textures/block/qpx/frame_eternal_starlight.png"
 			order: -18
 			rotation: 0.0d
-			width: 20d
+			width: 17.38d
 			x: 13.66d
 			y: -0.18d
 		}

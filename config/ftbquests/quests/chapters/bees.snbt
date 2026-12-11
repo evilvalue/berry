@@ -18,7 +18,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 12.21d
-			y: -14.51d
+			y: -11.14d
 		}
 		{
 			height: 7.0d
@@ -28,25 +28,25 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 22.71d
-			y: -16.01d
+			y: -12.64d
 		}
 		{
-			height: 21.74d
+			height: 15d
 			id: "6E4655719E509A3D"
 			image: "renaissance:textures/quests/px/bg_thaumaturge.png"
 			order: -19
 			rotation: 0.0d
-			width: 20d
+			width: 15.37d
 			x: 12.21d
 			y: 0.36d
 		}
 		{
-			height: 21.74d
+			height: 15d
 			id: "0EE4BF52ACA5CC15"
 			image: "renaissance:textures/block/qpx/frame_thaumaturge.png"
 			order: -18
 			rotation: 0.0d
-			width: 20d
+			width: 15.37d
 			x: 12.21d
 			y: 0.36d
 		}

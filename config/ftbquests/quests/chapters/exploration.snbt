@@ -18,7 +18,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 10.06d
-			y: -15.14d
+			y: -12.33d
 		}
 		{
 			height: 7.0d
@@ -28,25 +28,25 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 20.56d
-			y: -16.64d
+			y: -13.83d
 		}
 		{
-			height: 21.74d
+			height: 16.12d
 			id: "17F832C696CE3892"
 			image: "renaissance:textures/quests/px/bg_crossroads.png"
 			order: -19
 			rotation: 0.0d
-			width: 20d
+			width: 16.12d
 			x: 10.06d
 			y: -0.27d
 		}
 		{
-			height: 21.74d
+			height: 16.12d
 			id: "7FC3E9C4E3435C0C"
 			image: "renaissance:textures/block/qpx/frame_crossroads.png"
 			order: -18
 			rotation: 0.0d
-			width: 20d
+			width: 16.12d
 			x: 10.06d
 			y: -0.27d
 		}

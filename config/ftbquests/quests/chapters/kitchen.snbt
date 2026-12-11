@@ -18,7 +18,7 @@
 			rotation: 0.0d
 			width: 12.0d
 			x: 10.89d
-			y: -15.18d
+			y: -11.45d
 		}
 		{
 			height: 7.0d
@@ -28,25 +28,25 @@
 			rotation: 0.0d
 			width: 7.0d
 			x: 21.39d
-			y: -16.68d
+			y: -12.95d
 		}
 		{
-			height: 21.74d
+			height: 14.28d
 			id: "3807215D879A84D3"
 			image: "renaissance:textures/quests/px/bg_cataclysm.png"
 			order: -19
 			rotation: 0.0d
-			width: 20d
+			width: 14.28d
 			x: 10.89d
 			y: -0.31d
 		}
 		{
-			height: 21.74d
+			height: 14.28d
 			id: "6BA0B0C78349C2F0"
 			image: "renaissance:textures/block/qpx/frame_cataclysm.png"
 			order: -18
 			rotation: 0.0d
-			width: 20d
+			width: 14.28d
 			x: 10.89d
 			y: -0.31d
 		}
