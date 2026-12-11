@@ -83,7 +83,7 @@
 				}
 			]
 			x: 9.05d
-			y: -2.36d
+			y: -1.64d
 			dependencies: [ ]
 		}
 		{
@@ -117,7 +117,7 @@
 				}
 			]
 			x: 11.25d
-			y: -0.36d
+			y: 0.36d
 			icon: {
 				id: "productivebees:advanced_oak_beehive"
 			}
@@ -153,7 +153,7 @@
 				}
 			]
 			x: 13.45d
-			y: 1.64d
+			y: 2.36d
 			icon: {
 				id: "productivebees:centrifuge"
 			}
@@ -189,7 +189,7 @@
 				}
 			]
 			x: 13.45d
-			y: -0.36d
+			y: 0.36d
 			icon: {
 				id: "productivebees:bee_cage"
 			}
@@ -224,7 +224,7 @@
 				}
 			]
 			x: 11.25d
-			y: -4.36d
+			y: -3.64d
 			icon: {
 				id: "minecraft:honey_bottle"
 			}
@@ -260,7 +260,7 @@
 				}
 			]
 			x: 11.25d
-			y: -2.36d
+			y: -1.64d
 			icon: {
 				id: "minecraft:beehive"
 			}
@@ -296,7 +296,7 @@
 				}
 			]
 			x: 15.65d
-			y: 5.64d
+			y: 4.36d
 			icon: {
 				id: "productivebees:bottler"
 			}
@@ -332,7 +332,7 @@
 				}
 			]
 			x: 15.65d
-			y: -0.36d
+			y: -1.64d
 			icon: {
 				id: "productivebees:catcher"
 			}
@@ -368,7 +368,7 @@
 				}
 			]
 			x: 13.45d
-			y: -2.36d
+			y: -1.64d
 			icon: {
 				id: "productivebees:expansion_box_oak"
 			}
@@ -404,7 +404,7 @@
 				}
 			]
 			x: 15.65d
-			y: 1.64d
+			y: 0.36d
 			icon: {
 				id: "productivebees:black_petrified_honey"
 			}
@@ -440,7 +440,7 @@
 				}
 			]
 			x: 15.65d
-			y: 3.64d
+			y: 2.36d
 			icon: {
 				id: "productivebees:configurable_honeycomb"
 			}
