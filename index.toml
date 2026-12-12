@@ -6,7 +6,7 @@ hash = "2870971b80c8d0dcde1b6d0259b4b4f71457bcf509d97fbfe75cefe499814878"
 
 [[files]]
 file = "berry-retired.txt"
-hash = "6d691db303cef55a72a0fec07e55ee7fdce6f070b5d42e2b8c22d31ba5c018b7"
+hash = "4d021fa824761e3a5e0fe69ac6a5eb14ecbf2698f4f89fc2f0cbefc9e9743fc0"
 
 [[files]]
 file = "config/BBEConfig.json"
@@ -11933,11 +11933,6 @@ metafile = true
 [[files]]
 file = "mods/servercore-neoforge-1.5.19_1.21.1.pw.toml"
 hash = "33454564d216f62d011ac78fc0aa2a49977ac1161f10f4accb1d33a9934969df"
-metafile = true
-
-[[files]]
-file = "mods/smooth-boot.pw.toml"
-hash = "7afc0875bddd17cf235c2ffb6d9788323c7b04a16c968a31f346bcd66701bb89"
 metafile = true
 
 [[files]]
