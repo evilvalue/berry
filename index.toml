@@ -9950,19 +9950,19 @@ hash = "437ec69b2b0df9a72317422d9b0a53e890e600d63582173e6bac0893354186ae"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/bastion_bridge.json"
-hash = "b8ce0d304772c0ced7ef425c6ec0c8c2c29f51ed726d83ce274160314f3821f6"
+hash = "95b31865a6f2151b2f395e846619c1a3dbed21be50462436a7b872626dad6e36"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/bastion_hoglin_stable.json"
-hash = "0a9167182cbf04209dd9cf6a27d2b58a6c024001fc2e55ecfaeffc46df66efa0"
+hash = "2fc2a44361308f25aff2c0a44164c1877510ab4d97a2d4c662b9b9feae609c4d"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/bastion_other.json"
-hash = "a2a846c1d740537eae7da3a3c7df8e03de1b68e4080a1b32120111125136812c"
+hash = "fcc0a9cdb7ec3658ede926df03e08f21f63cf3221444add62f3e03a3e183f31f"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/bastion_treasure.json"
-hash = "c5c75f39a71620026fa1614fffdf5b8a348845619d96c611ee3a13e478a4b316"
+hash = "8c0038062618010a534ea55a779c2086aa88e0ab564bb69067e8268d156156ab"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/buried_treasure.json"
@@ -9974,7 +9974,7 @@ hash = "feaef3e20a5267f01a06c935a2dabbeacbc1dc239fd4d65eb0684695fce8befa"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/end_city_treasure.json"
-hash = "eb1b1c7a839d2cc99e2be5f213d5cd0aa3ca1aacf4a9ba908cefb474f62201a8"
+hash = "47d6d8363161bc6803948623ac27a59a4331670f1a09a75cd74fe9b153ef3ee3"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/jungle_temple.json"
@@ -10018,35 +10018,35 @@ hash = "498fe4b3a4de9216dc036c0598ae09cec7f0d37869f2a0a59d974db36f309e93"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/corridor.json"
-hash = "42b8f0cc33528bf96d782fd6b0a8f2517281ee2284bca3a39f2163f5dbe2e2f3"
+hash = "3eaf8ca767b0702cbedcd2d1e42db6f95f6c7a8ad6bc173fd562c68ff407bc46"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_common.json"
-hash = "14a8be5067b78f6fa2500196de3dec0e0710757b62573a8092e4a588c146f268"
+hash = "98ba49038df9b57ffb2fd59e111a83747636dd4a1a06506e2f187bb3c8ffa41d"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_common.json"
-hash = "5490e845508ed423c6bac362d5e7284a4034ce5ae6ce9a081ae70231624b9a28"
+hash = "c6444bace4c78151932f1040797af342842ce4d2ba094528250b1734bfc8a92d"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_rare.json"
-hash = "71b88eaa9bf835541989c373e31cc0f6c8eabd1222b40f844113619adb77b0a2"
+hash = "3b2314cf53605a910c53449861f51fff5e733a73542f597a2c8775abe871160b"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_unique.json"
-hash = "8dad07f439611a988496fe0baec84d82c443ca20a11052ed2fb391df46a1d7a3"
+hash = "5038ed10ace2edd71da9ec8dfffc7cb9acea378fae960f68a7355decc8c2d048"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_rare.json"
-hash = "919d1df12902efe0cb825032870602c4549505f4b515aef9676e1e70c845d8dd"
+hash = "836c29b48acd9e1bfba25fe600e86ebddd4c5dbea8b26c89deb22cb5d327b8d2"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_unique.json"
-hash = "a0ec574eed56f687fc017f4a852255f3dc9da952ff597ebc989db26f26f2c607"
+hash = "db59b1686273d70e8186578eb26706fe8a8e428f5fb5929125b8aacd761848bb"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/supply.json"
-hash = "1d820e8df97969027c2a7b7111a0dfa3e10ecb54420a5af8ba9b5aa2f2f564e6"
+hash = "ad57218504744b0b4d096f183596b7690fe240f39862162b97a92d943e120c09"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/woodland_mansion.json"

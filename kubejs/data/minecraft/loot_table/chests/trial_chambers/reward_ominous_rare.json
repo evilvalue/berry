@@ -134,11 +134,35 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:enchanted_book",
-          "weight": 2,
+          "name": "productivebees:gene",
+          "weight": 1,
           "functions": [
             {
-              "function": "minecraft:enchant_randomly"
+              "function": "minecraft:set_components",
+              "components": {
+                "productivebees:gene_group": {
+                  "attribute": "productivity",
+                  "value": "productivity.high",
+                  "purity": 75
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "productivebees:gene",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "productivebees:gene_group": {
+                  "attribute": "endurance",
+                  "value": "endurance.medium",
+                  "purity": 100
+                }
+              }
             }
           ]
         },
