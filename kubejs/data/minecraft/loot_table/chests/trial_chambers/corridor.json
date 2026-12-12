@@ -149,12 +149,43 @@
         {
           "type": "minecraft:item",
           "name": "thaumaturge:research_note",
-          "weight": 3
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "thaumaturge:research_note": {
+                  "entry": "thaumaturge:armor_fortress",
+                  "index": 0,
+                  "color": 49344,
+                  "complete": false,
+                  "copies": 0,
+                  "cells": []
+                }
+              }
+            }
+          ]
         },
         {
           "type": "minecraft:item",
-          "name": "thaumaturge:research_note_complete",
-          "weight": 1
+          "name": "thaumaturge:research_note",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "thaumaturge:research_note": {
+                  "entry": "thaumaturge:charm_undying",
+                  "index": 0,
+                  "color": 14548997,
+                  "complete": true,
+                  "copies": 0,
+                  "cells": []
+                },
+                "thaumaturge:note_complete": true
+              }
+            }
+          ]
         },
         {
           "type": "minecraft:item",

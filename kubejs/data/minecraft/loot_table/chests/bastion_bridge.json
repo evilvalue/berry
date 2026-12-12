@@ -265,7 +265,22 @@
         {
           "type": "minecraft:item",
           "name": "thaumaturge:research_note",
-          "weight": 3
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "thaumaturge:research_note": {
+                  "entry": "thaumaturge:bottle_taint",
+                  "index": 0,
+                  "color": 8388736,
+                  "complete": false,
+                  "copies": 0,
+                  "cells": []
+                }
+              }
+            }
+          ]
         },
         {
           "type": "minecraft:item",

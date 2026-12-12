@@ -9950,19 +9950,19 @@ hash = "437ec69b2b0df9a72317422d9b0a53e890e600d63582173e6bac0893354186ae"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/bastion_bridge.json"
-hash = "95b31865a6f2151b2f395e846619c1a3dbed21be50462436a7b872626dad6e36"
+hash = "1bb6b30250d5d5dd63319c0d5a0c33798bc64d58dc84a7963db23f7e3ec10ac7"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/bastion_hoglin_stable.json"
-hash = "2fc2a44361308f25aff2c0a44164c1877510ab4d97a2d4c662b9b9feae609c4d"
+hash = "487f49538511db68e3e45e5beafa5a0735204466f30844f2f1da7a552d554072"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/bastion_other.json"
-hash = "fcc0a9cdb7ec3658ede926df03e08f21f63cf3221444add62f3e03a3e183f31f"
+hash = "22e872ecad5d71a5d541ddc4b8f5d5fac1f2ddd78c36bd6380614266e83b2d19"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/bastion_treasure.json"
-hash = "8c0038062618010a534ea55a779c2086aa88e0ab564bb69067e8268d156156ab"
+hash = "daffc0edf7893a1b71e65a637a9438030e96f63d01938c37f66aee62d2602749"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/buried_treasure.json"
@@ -9974,7 +9974,7 @@ hash = "feaef3e20a5267f01a06c935a2dabbeacbc1dc239fd4d65eb0684695fce8befa"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/end_city_treasure.json"
-hash = "47d6d8363161bc6803948623ac27a59a4331670f1a09a75cd74fe9b153ef3ee3"
+hash = "1eb4ef735bf321713883f3cc78195ad53d756303090f8d9f6997c77c71eada7a"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/jungle_temple.json"
@@ -9990,7 +9990,7 @@ hash = "bd47e6a2c574cd49ad66679b029e2b60fb6fe269f5f600222c54823b2eae7f11"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/ruined_portal.json"
-hash = "4798da1345665935c1eb0789b7ea7604a61fcac211a3f524cb1014b94bd40b8d"
+hash = "f8b7a46eb0388efcad71a9f436baab3bd154b8d172ed6c94e5f76d88e50920b4"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/shipwreck_supply.json"
@@ -10018,35 +10018,35 @@ hash = "498fe4b3a4de9216dc036c0598ae09cec7f0d37869f2a0a59d974db36f309e93"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/corridor.json"
-hash = "3eaf8ca767b0702cbedcd2d1e42db6f95f6c7a8ad6bc173fd562c68ff407bc46"
+hash = "5742609b3b60de963d23bc7cbd1146b7890c8a1ff8812c17df64ecd3205e676e"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_common.json"
-hash = "98ba49038df9b57ffb2fd59e111a83747636dd4a1a06506e2f187bb3c8ffa41d"
+hash = "bf79860224a6caac13382fa6d1a8771c6e067a9b0944d7bbf3d37ac18201d099"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_common.json"
-hash = "c6444bace4c78151932f1040797af342842ce4d2ba094528250b1734bfc8a92d"
+hash = "7412d3562bc83a13a8072ff5788cea38f61903d6e52b2b030b701d096ae98614"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_rare.json"
-hash = "3b2314cf53605a910c53449861f51fff5e733a73542f597a2c8775abe871160b"
+hash = "bb1159210a53d4211f85ccbffcd12e3acd1fd028ef6b98b7409b9585748debd0"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_ominous_unique.json"
-hash = "5038ed10ace2edd71da9ec8dfffc7cb9acea378fae960f68a7355decc8c2d048"
+hash = "82e9f9f809718415a4005f5d91b08fd05d897d1e0326b3c61ea481c71f7d8ae5"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_rare.json"
-hash = "836c29b48acd9e1bfba25fe600e86ebddd4c5dbea8b26c89deb22cb5d327b8d2"
+hash = "2e3e6041ff924dd877e48260851adaf96094911d33a2cb5d22c0ba65bb4cdb70"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/reward_unique.json"
-hash = "db59b1686273d70e8186578eb26706fe8a8e428f5fb5929125b8aacd761848bb"
+hash = "1bdc2c3d12d05db596083073b594346ae5855635ff674f6a1adef328c4ccd52f"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/trial_chambers/supply.json"
-hash = "ad57218504744b0b4d096f183596b7690fe240f39862162b97a92d943e120c09"
+hash = "d3272c468391ac322b39c5b3e46789b7c5395be08c0e215ca0af8ac505c62d3e"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/woodland_mansion.json"
