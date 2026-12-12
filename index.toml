@@ -8689,6 +8689,10 @@ file = "files/berry-continuity-framedblocks-1.0.0.jar"
 hash = "0bea607c05a71922b5931758eab48d4b495f03fa720dc8a66d92abc94851ad48"
 
 [[files]]
+file = "files/berry-framedfix-1.0.0.jar"
+hash = "486d021668f879bcf8512625df05b7470c2dee6b83c66f85a97c69fac6784c13"
+
+[[files]]
 file = "kubejs/assets/berrytrip/textures/gui/chapters/bees.png"
 hash = "65f95b064d0fa3b0d0a148cbda822fd34060514850f096312476ff4b21ad413a"
 
@@ -11190,6 +11194,11 @@ metafile = true
 [[files]]
 file = "mods/berry-continuity-framedblocks.pw.toml"
 hash = "0a83146470ffd2790f1bfdbef24a0d53af393c6d8b36d60d2f584d8ab3905897"
+metafile = true
+
+[[files]]
+file = "mods/berry-framedfix.pw.toml"
+hash = "ef99216c3b276d5ed615a7d68fe64c3774877d52d662fa798431f08ffcd95f50"
 metafile = true
 
 [[files]]

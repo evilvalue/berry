@@ -1,0 +1,8 @@
+name = "Berry FramedBlocks Fix"
+filename = "berry-framedfix-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://evilvalue.github.io/berry/files/berry-framedfix-1.0.0.jar"
+hash-format = "sha512"
+hash = "303255f3a57e449b2bae45552309e4600cc677462b4e806de0660f553617431ba9e06ded5d12f1833e94d63e9795bd4d1594f2ebeb0fa3ce3a2e626713d424ea"
