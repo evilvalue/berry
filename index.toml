@@ -1262,7 +1262,7 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "defaultconfigs/hourglass-server.toml"
-hash = "13ef30588b97ababd1afe0dec6970421c671aeddcd7515f1af08271c3a888ec9"
+hash = "2868461281a71589ce07c143308575b3e094d0f1b102da8c3f734f9b88f0c8d7"
 
 [[files]]
 file = "emotes/0947e876b429aeef.json"

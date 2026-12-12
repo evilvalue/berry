@@ -23,4 +23,3 @@
 	sleepSpeedAll = -1.0
 	sleepSpeedCurve = 0.3
 	clearWeatherOnWake = true
-	displayBedClock = false
