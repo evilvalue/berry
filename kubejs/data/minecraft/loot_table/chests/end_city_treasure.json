@@ -210,12 +210,17 @@
         },
         {
           "type": "minecraft:item",
-          "name": "productivebees:gene",
-          "weight": 3
+          "name": "minecraft:enchanted_book",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:enchant_randomly"
+            }
+          ]
         },
         {
           "type": "minecraft:item",
-          "name": "productivebees:gene_bottle",
+          "name": "thaumaturge:loot_bag_rare",
           "weight": 2
         },
         {
@@ -225,7 +230,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "productivebees:honey_treat_genetic",
+          "name": "thaumaturge:loot_bag_rare",
           "weight": 1
         },
         {
