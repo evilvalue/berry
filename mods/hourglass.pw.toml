@@ -1,0 +1,8 @@
+name = "Hourglass"
+filename = "hourglass-1.21-1.3.0.0-beta1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8624/77/hourglass-1.21-1.3.0.0-beta1.jar"
+hash-format = "sha512"
+hash = "d10e21436ca65742ef7e35c186a62e0e094beb3927b78293c97d570c857f4457371832441eb1538de351eef025febe8887d801ecd0c755e7894e263898a90662"

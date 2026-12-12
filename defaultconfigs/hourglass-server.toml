@@ -1,0 +1,26 @@
+# Hourglass: длинный день и короткая ночь, сон ванильный.
+# daySpeed 0.18: ванильные 13000 тиков дня / 0.18 ≈ 60 минут.
+# nightSpeed 0.61: ванильные 11000 тиков ночи / 0.61 ≈ 15 минут.
+# enableSleepFeature = false: сон работает как в ванили, время в кровати не ускоряется.
+# Эффекты времени выключены: они дают нагрузку на сервер.
+
+[time]
+	daySpeed = 0.18
+	nightSpeed = 0.61
+
+	[time.effects]
+		weatherEffect = "NEVER"
+		randomTickEffect = "NEVER"
+		baseRandomTickSpeed = 3
+		potionEffect = "NEVER"
+		hungerEffect = "NEVER"
+		blockEntityEffect = "NEVER"
+
+[sleep]
+	enableSleepFeature = false
+	sleepSpeedMax = 110.0
+	sleepSpeedMin = 1.0
+	sleepSpeedAll = -1.0
+	sleepSpeedCurve = 0.3
+	clearWeatherOnWake = true
+	displayBedClock = false
