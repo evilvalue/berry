@@ -45,7 +45,27 @@
         {
           "type": "item",
           "name": "minecraft:written_book",
-          "weight": 1
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_written_book_pages",
+              "mode": "replace_all",
+              "pages": [
+                {
+                  "raw": {
+                    "text": "Старая книга. Часть страниц вырвана."
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_book_cover",
+              "title": {
+                "raw": "Старая книга"
+              },
+              "author": "Неизвестный"
+            }
+          ]
         },
         {
           "type": "item",

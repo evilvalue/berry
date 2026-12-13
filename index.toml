@@ -9894,7 +9894,7 @@ hash = "0841a2caeccf3ceebef6f133e3d55f455539ea25719d4c2a9ff2a9a640af5a9f"
 
 [[files]]
 file = "kubejs/data/edo_japan/loot_table/chest/shrine.json"
-hash = "9650bf59ca8fc64d6d82eca3ba56d70ee66a6c1a90569fbd2c573824586f30d0"
+hash = "d14a6d519bbee05035e931b6ef33451f5639e148a96f6490aadfec8934fd8aae"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/loot_table/barrels/beekeeper_hut.json"
@@ -9986,7 +9986,7 @@ hash = "221778bede0996fed47fd58de5d1c61b81681aad3a0e10eb0356d74b5cd0a09b"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/pillager_outpost.json"
-hash = "bd47e6a2c574cd49ad66679b029e2b60fb6fe269f5f600222c54823b2eae7f11"
+hash = "b22ca3350a9f63575330e5cdb66bc4ace3ee573fd348d311c598176205897c4d"
 
 [[files]]
 file = "kubejs/data/minecraft/loot_table/chests/ruined_portal.json"
@@ -10170,7 +10170,7 @@ hash = "610d9737cb694cad037a4a247d69553a485a6f9ff674bfb0b4677412d2337ca0"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/red_tower/uncommon.json"
-hash = "ec187d2b9105d2f017477b31f38c24946729e84d733279765483b7e3f8917b7b"
+hash = "34eebdb44f39c63556c5844caad621a0743c5ccba61c26c0d0d68121fb76ecf5"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/stable.json"

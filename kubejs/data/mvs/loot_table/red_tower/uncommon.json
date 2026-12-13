@@ -123,7 +123,13 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "minecraft:goat_horn"
+          "name": "minecraft:goat_horn",
+          "functions": [
+            {
+              "function": "minecraft:set_instrument",
+              "options": "#minecraft:regular_goat_horns"
+            }
+          ]
         },
         {
           "type": "minecraft:item",
