@@ -9850,7 +9850,7 @@ hash = "e2b98b57ceb9c369e5a5f466580901d6a694ce0d40a6f1a8d3bf6e481567dc80"
 
 [[files]]
 file = "kubejs/data/deeperdarker/loot_table/chests/ancient_temple_apex.json"
-hash = "ff96dbac63f434c089b0c047ce60f7518d7288ad503d9cfd684436a138333b32"
+hash = "6178cb37ffe6d9900254568f7a41402156ef2e4d94036af0d9d8792a324f738f"
 
 [[files]]
 file = "kubejs/data/deeperdarker/loot_table/chests/ancient_temple_basement.json"
@@ -9862,7 +9862,7 @@ hash = "60b384e006ee4280653f1ec2bd340ff4e836489544767db77a46c74d08a13cf2"
 
 [[files]]
 file = "kubejs/data/deeperdarker/loot_table/chests/ancient_temple_secret.json"
-hash = "ea9a3d36f81c4395d555628a34defe7f2fa11a92574df628d47e207ffcef8f65"
+hash = "f2f708be00ce32c143417be1f0db146182bf6daf817a69d0e615fce86b8e90c7"
 
 [[files]]
 file = "kubejs/data/deeperdarker/loot_table/chests/ancient_temple_storage.json"
@@ -9890,7 +9890,7 @@ hash = "6d163cbeae7c6a66965de529bfea7c416ba8a370f13a4e6c82116c5d73db3212"
 
 [[files]]
 file = "kubejs/data/edo_japan/loot_table/chest/japanese_rare.json"
-hash = "b8d41214e47cb93f6313c1fc7d248678b93bbb422102c52a28b0d5e6cd29ebbd"
+hash = "0841a2caeccf3ceebef6f133e3d55f455539ea25719d4c2a9ff2a9a640af5a9f"
 
 [[files]]
 file = "kubejs/data/edo_japan/loot_table/chest/shrine.json"
@@ -9902,7 +9902,7 @@ hash = "820d25236a84c15b33fbe75b07963e6fed23ec9fb2ac25f66d8a9b1e52fa8dcf"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/loot_table/barrels/citadel.json"
-hash = "e7b0bfa014f951a1e97315aa61b1c58a5a873623439ad25b64e33d6829112d1c"
+hash = "55b9592b1fb14b55c69e3ea6acc8d32f16a882a4a3f88fca8d08aaf34bc9d905"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/loot_table/barrels/iceologer_cabin.json"
@@ -9922,7 +9922,7 @@ hash = "1a43e3b0b4e7250635512bd1f8cfff75af876a4485607c73593f437368a48c6b"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/loot_table/chests/citadel_explorer_map.json"
-hash = "991fb3c93cfb7bf78c90b6e59898b82197fae3912b5fa99c61de623ea386b354"
+hash = "0b40c60189c6bdda807a20a221a00e8030134ae913e2c06f7017e657dd4435c4"
 
 [[files]]
 file = "kubejs/data/friendsandfoes/loot_table/chests/iceologer_cabin.json"
@@ -10074,7 +10074,7 @@ hash = "f5aed7829db5156e0660d3f2577ccd32e53c894d90ecc23578a99c3d08e1a203"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/cathedral_rare.json"
-hash = "aeaa8395aa0997e4616bd57803b156c811b847db2b1e86fa3611a5c0efe58439"
+hash = "8f9a2c28dc62bcd8e1b22444fd820a6abe86ef8346dbaeec9c431e3804202bcb"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/crystal.json"
@@ -10114,7 +10114,7 @@ hash = "b1427d75bb4d043823984491d2383d23f99bd2102c1c2b82e9e3398788c98545"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/houses_rare.json"
-hash = "b0b4bcebbefa127d57e9eae3bbd1597c20cd8b705b3a87ab38447829460617cf"
+hash = "2170c04e752510a15bd2c23322c04440601ec4c8699424ba6717e1524ad92cd4"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/houses_uncommon.json"
@@ -10142,7 +10142,7 @@ hash = "333bb4a5a0c7bc148b0b62983024a3ef11b5e95602823dee03572634369df867"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/ocean_tower/treasure.json"
-hash = "9c69db4e4cd1d22e8e72bdaa5a4599d6191d026d1f68e533409f0f0cc86b63a7"
+hash = "46c2eb64c55906e3fdbb77d2f26c09e0bbbda1adb9ea7c2a2bc1a80139269f55"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/ocean_tower/uncommon.json"
@@ -10158,7 +10158,7 @@ hash = "95e3c9fe8ab03b2c8ecb60402dd55c572751466791600e49d7332d75e0a2ba7a"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/rare.json"
-hash = "1b717844e44d58f0b8814c94c2fa7f46c1233a14deb6338d6e37d456163f23a2"
+hash = "e44b6ae9b263080a6650d480467d1cf689054dcd87f864adee0eebd3c9fb4acb"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/red_tower/common.json"
@@ -10166,7 +10166,7 @@ hash = "c91a9b66c27664daec10b18f44f8dbcdc9f0d176a8da06a84aa00a6a08783067"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/red_tower/treasure.json"
-hash = "fc1e77cb3f47ec7d6ac2c1eb4011d94083fc00a73a85204ab5cb34c146ac6ff3"
+hash = "610d9737cb694cad037a4a247d69553a485a6f9ff674bfb0b4677412d2337ca0"
 
 [[files]]
 file = "kubejs/data/mvs/loot_table/red_tower/uncommon.json"
@@ -10234,7 +10234,7 @@ hash = "b42d189fae63311061b6e13779b0a272a74368aef2b94a3b0118296513846ca7"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/mage/treasure.json"
-hash = "13dcfd68463f84abc08645f6c0e53634bf9838b81f4ebdb4e6ccd6bf69df649c"
+hash = "16b9beca27242f22f80d78f0a0f8263c6181796ca18158462fe9b6cb3042657e"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/royal_jelly.json"
@@ -10258,11 +10258,11 @@ hash = "e700a9ee99c000f8b60e946e48d5edc9a4885b539110fffbe79bb9bedb65b92b"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/spire/rare.json"
-hash = "4f513efa1e6c901cf8e8b309e5eab333411b4015764a7cbb387852370307cc32"
+hash = "a5804b3268d5823087f8bf68b873d8e557b2be01e946b9aca4a01a53b31177f9"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/spire/treasure.json"
-hash = "d3c4eea99e88f6230b7768c35d158be3af21fe574af6cc01145a92b6294a7ea2"
+hash = "9a68936ad1b80c79277ca42e824b92d72b328c355aa8d98643d385380d6ab45c"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/underground/chest.json"
@@ -10334,7 +10334,7 @@ hash = "b41853dc80a3567862dffafe20ae52e955902c1d132b81d591cfa4fe55059a10"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/desert/treasure.json"
-hash = "ee2360f0ef631916ac892fa400a4248b344a1c840e175e3baeb647dadbd63b9c"
+hash = "03cb2832d354d954d345f7db6cb9d0a109a7c955203bb99e72020db8cb1fcea7"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/fortified/archer.json"
@@ -10402,19 +10402,19 @@ hash = "bd8a1af988d3ac43bff311e82bc0ffd462113299fac3d0916be8eed1f737c6de"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/fortified/treasure.json"
-hash = "737c9a7ada9e9efacbd67c8069e61924ce4fca047c6e22f6f81af415eaed84cd"
+hash = "10c56fb648b4be0ff388b18852a3f425e277960ca10a2f9a607021c7299e2378"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/treasure/diamond.json"
-hash = "283c50edc16b5b88e16137b10a3d8ccc75f9d6a30bf69068fb5c4c7fd84e7d26"
+hash = "5b91fd184ee88b4f20ef8007d2dbae01823bf8c963d1955386c5bae463173e28"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/treasure/emerald.json"
-hash = "8e7c7216bcc5fcf7b638db50c8e209e066e34c01d36fb60413093ea006097c93"
+hash = "a0c25883aed0b09b44765177bdf10feb98977c0d6257050d68a3f9fc2c2bf659"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/village/treasure/golem.json"
-hash = "beb3663db8e8f99aec0cf9297ba7dde44e83ce379362a1cc556d39cf5f7754de"
+hash = "f51fc86ca62f5af4a03df587dcb269133ef1c606642b90a9f84281968fd407c1"
 
 [[files]]
 file = "kubejs/data/terralith/loot_table/witch_hut.json"
@@ -10422,23 +10422,23 @@ hash = "f469652d61411894ae0ef24fd8de7a360f2518a26a23a984014509c1fbac5e93"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/chests/treasure_common.json"
-hash = "ff2437180280efc44b948f964ce4f6ab70b7393794f9eaa80bf0d9556fee9ceb"
+hash = "88c5d72f9323cea9859efd0ac5723cc4c4225d0025dce6436768ec9cd558e974"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/chests/treasure_library.json"
-hash = "0aec7e0c2e5bd45c79435d3ccbe998966702e54bbc510dd997f0a685d2f30cb5"
+hash = "ac55c5ff197c39b807d45e7ff9683e959f061c37b240ed04f392d2282a34067f"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/chests/treasure_rare.json"
-hash = "ecfa24141475819fbfeb1b4a54238cd0e086e8e31d824369dcd50f4f77ac78a7"
+hash = "fd09a81a07354a2cff872acfd16740fcdf59960d8d241f68ddaea1b83e7690ba"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/chests/treasure_smith.json"
-hash = "3c3edada6355dc45d526493ecf822b13d3f1123ec0cbeddcfc2eba2e239f5d3e"
+hash = "867349be1eb92b4461c1998281e7cae40b11f6fe64d42eb60dcdb8d6acefd7b2"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/chests/treasure_uncommon.json"
-hash = "b7679b97b90bb3c1ac1b75d0369f4590686f67aca0187e22aab59efbbe061b4e"
+hash = "d7e139a1054cc4c0742e78ae59a21a079ec06017b84ac03d57f24a6f4c7599e3"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_common.json"
@@ -10446,7 +10446,7 @@ hash = "4890eea9e27a71fff764904fcd7508102d771025a8c6262c729eaab91aa46768"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_rare.json"
-hash = "0703c80c1f043487655c2760d5e29ae81b97a33676acd53ab75899449ffcaa16"
+hash = "cdf4e1191f5c340a10fd5b3e6b2aec490a118670a03310823ead5e1cb92a6eef"
 
 [[files]]
 file = "kubejs/data/thaumaturge/loot_table/gameplay/loot_bag_uncommon.json"
@@ -10738,99 +10738,99 @@ hash = "3996caccdc642de76777b88a2717fa209d6cdbef44267b20aca88451cd7ef06b"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/abandoned_castle_pillager.json"
-hash = "d9efd787425d1230e8adb5fc248a67b9d3fdb482a2ddfff205278ecf6eec688f"
+hash = "41dfd0cc59aa65edd0291a3fb660796a9edb3176e9ff780ccf4e0b26a1c3eb7d"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/castle.json"
-hash = "432e42f2daa7ddace767e2fe5f957478b0d3d27144df5b5d9cdebf15e5cf7011"
+hash = "91a3b950b12170d527c0850ac5a309428ef6090c32fb88f4bf970fd0bb80688f"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/island_village_1/common_barrels.json"
-hash = "8fb8a9da55bc2c1049efa344ee952f3a57e8484f871fdbc46dab4db79df4f527"
+hash = "3840a3440765feb93eb7dda3ecf6e5510a6b1a1f899b18c5de8ce138e5382e6b"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/island_village_1/top_barrels.json"
-hash = "df2ddff76200ada9fccc47a0eb5db2c68709b3a1c31afe6cfcb4308d1319cb1e"
+hash = "77d19a3dd32e6394680c3036e691e8e2e6bb3ffe74d9db004e3689dca4ac0a21"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/mushroom_island/middle.json"
-hash = "16c9394b0c2ef02b495d262bedb6e713c5128006257bc7e5b94bbcc450f43b39"
+hash = "5d253408d0d840501f79b1afb8aa7fce82568d04689b2b644ec7596a9098b2f8"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/mushroom_island/top.json"
-hash = "1acb07717d1f621da090dba76d00f1d434c7cc30e6f07e20b10af2f524af1a40"
+hash = "1108b1fae02a069ce04e1567ca8b0b7fe8e49d4ef814dad1381736557d54a811"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/pyramide_of_anubis/bottom.json"
-hash = "0a008f922adac445b2b852da21f469f65cd28667cb811c6ac1dcab389656c440"
+hash = "95118f2540f89cf05b0185125c86f73df0b690289aed68a6e71e49ada0b75d9d"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/pyramide_of_anubis/top.json"
-hash = "57f6afaa8c6dac25117cc5e84c80b5e81c421fb608dda86491732c2844293dfd"
+hash = "3a68d193f90546844e5d146601fa3dba42d1549af338fa726c916e670f2899c2"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/sleepy_island_3.json"
-hash = "a3fbb6bcb0d696e54628c4092adb997465baa2f2ff3f3746b2ceb4a3b76c212d"
+hash = "0c34f9a5b3bfbe5df0955fb3179dcfa0004d418c3ae48d53a63b1bb5b2e3de8d"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/stronghold_dispenser.json"
-hash = "dcf77fbea0a0a9a7e41b5e91c1d001a75c2cc6d648f33d8e911cd7d08d796a3e"
+hash = "efc335df65da05ea5cbc01dc3c012e64d3de546947cfbc0086b09692154c2f28"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/tower_island.json"
-hash = "ad0fe7ec5fa2874de671910e9ad119a6e8e0005658feffb77e74bc237f3da59f"
+hash = "39fde286afaf2eb3847b0946cb9c77d543fab25e1ce5f5ae779f64ee9f24b531"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_castle/bedroom.json"
-hash = "848fd4901dc40ae5b3557f036d693d54a7c26994c624c41984c9c408ccbf384f"
+hash = "8be0505a9463126cf46f1e0a721f9c599392d1d607f13cbea174a2ace20217a0"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_castle/default_loot.json"
-hash = "6cd5cbe0507de5996464edbbae9c3a7320ece7dc689c86b3c0b89910643e574a"
+hash = "af7ba205e77ec6c8fa70fb5cd3313b0b5789c5c4b6f5dec2be22a3c4c514c743"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_castle/default_loot_food.json"
-hash = "3874f7acb5dd9916d0c999b42b3271781a4d5d1b1a79701259bfa4b46eb50145"
+hash = "0ffccbd9deed75e5fa426fe819b38e443af01e1e5c3c3be53d3faf72d9c0490d"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_castle/default_loot_food_better.json"
-hash = "e7b4a5d253840fc9fed0c1ad58f58a0f1dde8fc4f0ceaa8e338afbf49ff19025"
+hash = "03d0412e56346299115b1f4b23aa0098354152c5313f4e603cc0295663d5aac0"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_castle/default_loot_trash.json"
-hash = "a546f4e460181a91cc55eae4afb87a78b00c13c52c16a912318b3beb96a8f69e"
+hash = "9e674cdf9105f41e8781f4eaad68326a8771bf2a676f2418a165f5f028b92648"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_castle/defending_tower.json"
-hash = "9c9bb624dfce1083ec0ad2588ad5c78dce3b819fa3da73075b60d15a8aaeabfb"
+hash = "cc5d922a41e1ef729362fd05972c39eb3f1979929cbc569bf35c1ae4e2a940b7"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_castle/enchantment_room.json"
-hash = "cf2fe8fd80de13d96b6145f98af2eb2a9b808d9b52edad58dc6bea15306bf2dd"
+hash = "d3b8bfabe7249ca2ce52ae0ac9aac575b7e3325c718a48660027bb7dd9fb396c"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_castle/potions.json"
-hash = "136646863cb10ca81942dd9adf25a5bebf9cf6ee02ebbe4f1f31fc60b15d8774"
+hash = "74d883eb35ebc1e7a4e96cf88b7e78d96148348421b203ce660436e954a497ef"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_island/bottom_barrels.json"
-hash = "b287f4fad22d596a26cf0bc43fee5f6d5c68ec7fef7dee1d32940135c2827b55"
+hash = "5ea4535bfb40ee3778c00fe340e96ab8b8bcd531b40dee016a7f74c73e40f3df"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_island/good_loot.json"
-hash = "3240eb39b4e77c097d76069db6bc5aea9637f4a648c10ebb84ca89a0197dae17"
+hash = "5ec8d33cd1088f4e072c89aa11aa3a80a470c65768b9bc088739b33be54e696a"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/villager_island/lighthouse.json"
-hash = "669adb10cce29fd584d395bdf8d69fc6af54448747892b283cc2f404f4bd3b4d"
+hash = "fdd8bc657791f8efcc4e8800f3ec763522ddd348b5a1dd04c487a47bcdce5b8b"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/wooden_manor/blacksmith.json"
-hash = "556a0305dbfac435c09e048a99dc8ab5b6b3f03e4174afda5c36d61dc81f33ea"
+hash = "1cf7fd6a8305e538a890a34e9226ea25002a1106db7faa93e9af23ed8f1e36f9"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/rare/wooden_manor/default_loot.json"
-hash = "201c55115cd97393c1fdcec9a1e3834cb952761690b0b195d92031287a282776"
+hash = "a60ef118326b6089f76cebe8c53bb6441c65f6028b5ea74dfddbdd8d13b9d405"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/very_common/crystal_rock.json"
@@ -10838,23 +10838,23 @@ hash = "adbef2a58b012ca5d410b4d03578e547f28e1822c51d77e1f0f8c6fe9f9a76a0"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/very_rare/farm_island/house.json"
-hash = "90e5107c608cd1caa0fb5c64dbcb9c8d58ec93b4973ab3987181aa1e3785bf49"
+hash = "7a2fd7cd1f1b95e1f769522e14be1aedc4a656bd487132bc6649231246e9c04c"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/very_rare/farm_island/mill.json"
-hash = "0b07c44eeec1c284caefcdb6172401690c65e3aafa2fd5744b82947247db879f"
+hash = "7475b63435d123ddd2feaf26ab78ed67ba6886efc735be82e2a685b0e994eca4"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/very_rare/floating_farm_large/barn.json"
-hash = "03cca313a99af0c94e30c062be5d25edbb1c570636217240d6148bd887970303"
+hash = "b345c0317e2ef44ef9e455c6b451f5e1ee9d64a5a06258501526e98c85c5f3e8"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/very_rare/floating_farm_large/default_loot.json"
-hash = "88da76f705c46073b501b8d63a1c6e7388f880e0a11467862655c92bba842620"
+hash = "8946fdd45fe47b8cd7c616f5a25d154fbee68238316ad9332ecff25df310f10d"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/overworld/very_rare/floating_farm_large/pen.json"
-hash = "2dbdfe02d09b80c483b7287c0cb5a26c2bdaec3d5fc126a39a649185da0f5144"
+hash = "9471a457b62b6aba98f2f19a1d182e62a5381b710e5cd8581f948669b00b5d1e"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/pillagers/miner.json"
@@ -10894,7 +10894,7 @@ hash = "e3f6d929a0e8320624953cbe65ed78f573baf7a030fd9fb63d70ee38098abcf9"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/village/village_library_secret.json"
-hash = "7f6a99c1c86d599379bec61dca4c264846fde73e4c70cc456b0802efc5643e53"
+hash = "cd4c0545c9e3e86d1eb11a12b4458f335a6ec6319b7595cb63230dc6e492b241"
 
 [[files]]
 file = "kubejs/data/trek/loot_table/village/village_swamp_house.json"
