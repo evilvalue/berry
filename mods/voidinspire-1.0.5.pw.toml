@@ -1,0 +1,13 @@
+name = "Void Inspire"
+filename = "voidinspire-1.0.5.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10009/570/voidinspire-1.0.5.jar"
+hash-format = "sha1"
+hash = "025d8ef58ec5c7bac57a1c4a87dea93e0714db94"
+
+[update]
+[update.curseforge]
+file-id = 10009570
+project-id = 1811959

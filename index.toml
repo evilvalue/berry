@@ -11970,6 +11970,16 @@ hash = "2a09cdcc313ac3e4462f48f99852151903c5a8d4219a3f21126857defa282d1c"
 metafile = true
 
 [[files]]
+file = "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.pw.toml"
+hash = "3a010fbf4ab52e01818731fca2e136c0041bdc38049c554a02b4d3b3b43a1dc4"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-1.21.1-1.5.49.2524.pw.toml"
+hash = "6205e5d87955e38854aa45166fcfb820addf08434b4a74c0490a3622eccd0d8a"
+metafile = true
+
+[[files]]
 file = "mods/spark-1.10.124-neoforge.pw.toml"
 hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
@@ -12057,6 +12067,11 @@ metafile = true
 [[files]]
 file = "mods/voicechat-neoforge-1.21.1-2.6.27.pw.toml"
 hash = "6f9502735fcac7a35468358e2aa0fd9333b12df885db3325c472d298ce315a72"
+metafile = true
+
+[[files]]
+file = "mods/voidinspire-1.0.5.pw.toml"
+hash = "8ee2eeac0a8fd07ab24df29539becdab166361a8dae736c045de73bedfc6ea97"
 metafile = true
 
 [[files]]
