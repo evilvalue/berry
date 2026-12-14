@@ -41,6 +41,20 @@
       ]
     },
     {
+      "key": "berryworn",
+      "label": "Слои модов на игроке",
+      "hint": "рога шлема, шапка и шарф на карточке лаунчера",
+      "default": true,
+      "prefixes": [
+        "berryworn"
+      ],
+      "url": "https://evilvalue.github.io/berry/clients/berryworn-1.3.1.jar",
+      "urlFallback": "https://cdn.jsdelivr.net/gh/evilvalue/berry@main/clients/berryworn-1.3.1.jar",
+      "sha512": "ac8eb02c0cb37b6d533da0e66023a48ac61b64f0ff0adf8737908819f5a8f877475fe1cc300b0bad3de0a99b2489ef91b961134da1615d2c6dd290dd67e5b649",
+      "filename": "berryworn-1.3.1.jar",
+      "size": 23553
+    },
+    {
       "key": "distanthorizons",
       "label": "Distant Horizons",
       "hint": "дальние чанки; по умолчанию выключен",
