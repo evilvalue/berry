@@ -885,3 +885,4 @@ mods/berryauth-1.3.6.jar
 mods/berryauth-1.4.1.jar
 mods/berryauth-1.4.2.jar
 mods/berryauth-1.4.3.jar
+mods/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar

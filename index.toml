@@ -6,7 +6,7 @@ hash = "c4de17aae1ee5f60d9defafe0969599d654b2a9119ba679f59e1683a4413221c"
 
 [[files]]
 file = "berry-retired.txt"
-hash = "232e32a6b2d570742869cbf430a9b26e47bb06d7bf6973344c74f16e44d6231f"
+hash = "7e38c58cae0ad611cd6e883896bdbf5753cb97fc1ce4847b246fee813aecdbef"
 
 [[files]]
 file = "config/BBEConfig.json"
@@ -11315,6 +11315,11 @@ hash = "6c599a94d0c1111c1fdfc2ed466d1d535684b1e578ea7628e8c9b81a1994ce2c"
 metafile = true
 
 [[files]]
+file = "mods/deck_the_fir-neoforge-1.21.1-1.0.0.pw.toml"
+hash = "4b8d5d360037fcc594f5326ad799fcc98cf13122978f84dddf4a4fc9ccc448eb"
+metafile = true
+
+[[files]]
 file = "mods/deeper_additional_structures_1.0.2.pw.toml"
 hash = "ebb6e100858817310a2e0a8c48b0c3688049336c4df8c5bec4b75fc94c73f94a"
 metafile = true
@@ -11331,7 +11336,7 @@ metafile = true
 
 [[files]]
 file = "mods/diegesis-api.pw.toml"
-hash = "e4a42fe2d0e80389b4730ef4c02f354613b4aa23083b955cf0fcbaaf79d5b15c"
+hash = "7b69a1a43875959fe8b1ecb7ea98c2f9fc95bdebc07cf9c8ea21f272ac7f63b7"
 metafile = true
 
 [[files]]
