@@ -6,7 +6,7 @@ hash = "35ffe92c9ee9cb9dcbbb0ceba5484a12f8c08c3213cd1f20584ab4485e68d99f"
 
 [[files]]
 file = "berry-retired.txt"
-hash = "7fd3eea57669aa451196c40379b30f5c65686506c1f49851cb72740aff67713d"
+hash = "232e32a6b2d570742869cbf430a9b26e47bb06d7bf6973344c74f16e44d6231f"
 
 [[files]]
 file = "config/BBEConfig.json"
@@ -11202,8 +11202,8 @@ hash = "ef99216c3b276d5ed615a7d68fe64c3774877d52d662fa798431f08ffcd95f50"
 metafile = true
 
 [[files]]
-file = "mods/berryauth-1.4.3.jar"
-hash = "a1ff57e4e1e7ddd2da171ae648f787cd62fa1e17141f630c688a81acc1b6cd0f"
+file = "mods/berryauth-1.4.4.jar"
+hash = "cf4a621f7a55aa121c09f8d007e64512cd7ab82aa245b4cde6b3b31143a6c2a2"
 
 [[files]]
 file = "mods/berrycasino-1.0.1.jar"
